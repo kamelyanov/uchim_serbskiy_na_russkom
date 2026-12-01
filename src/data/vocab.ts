@@ -7,6 +7,8 @@
 //   • сербско-русские_пары.txt — ядро (collection: 'core');
 //   • еще-больше-слов.txt — дополнительные слова (collection: 'extra').
 
+import { isCognate } from '../lib/cognates';
+
 export type VocabCollection = 'core' | 'extra';
 
 export interface VocabWord {
@@ -15,6 +17,8 @@ export interface VocabWord {
   sr: string;
   ru: string;
   example?: string;
+  /** Когнат: сербское слово и перевод сходны корнем (эвристика, см. lib/cognates.ts). */
+  cognate: boolean;
 }
 
 export interface VocabTheme {
@@ -113,7 +117,7 @@ function parseFile(raw: string, collection: VocabCollection): VocabTheme[] {
     }
     if (!isValidPair(sr, rest, current.titleRu.includes('Разговорные фразы'))) continue;
 
-    current.words.push({ id: `${current.id}:${sr}`, sr, ru: rest, example });
+    current.words.push({ id: `${current.id}:${sr}`, sr, ru: rest, example, cognate: isCognate(sr, rest) });
   }
 
   return themes.filter((t) => t.words.length > 0);
@@ -147,3 +151,6 @@ export const allVocabWords: VocabWord[] = vocabThemes.flatMap((t) => t.words);
 export const coreVocabWords: VocabWord[] = coreVocabThemes.flatMap((t) => t.words);
 
 export const extraVocabWords: VocabWord[] = extraVocabThemes.flatMap((t) => t.words);
+
+/** Когнаты из ядра — лёгкий старт: «тот же корень, другая прошивка». */
+export const coreCognateWords: VocabWord[] = coreVocabWords.filter((w) => w.cognate);

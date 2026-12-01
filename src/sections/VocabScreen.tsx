@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BookOpenCheck, Check, Layers, RotateCcw, X } from 'lucide-react';
+import { ArrowLeft, BookOpenCheck, Check, Layers, RotateCcw, X, Zap } from 'lucide-react';
 import type { Script } from '../types';
 import {
   allVocabWords,
   coreVocabThemes,
   coreVocabWords,
+  coreCognateWords,
   extraVocabThemes,
   extraVocabWords,
   type VocabTheme,
@@ -275,6 +276,9 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         <div className="flex flex-1 flex-col items-center justify-center gap-6 py-6">
           <p className="text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
             {dir === 'sr2ru' ? 'сербский → русский' : 'русский → сербский'}
+            {current?.cognate && (
+              <span className="ml-2 text-[hsl(var(--gold-deep))]">· когнат</span>
+            )}
           </p>
         <div className="relative w-full max-w-[545px] mx-auto">
           {current && (
@@ -449,6 +453,15 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         className="btn-push mb-3 w-full bg-[hsl(var(--primary))] px-6 py-4 text-lg font-extrabold text-[hsl(var(--primary-foreground))]"
       >
         Начать изучение слов
+      </button>
+
+      <button
+        type="button"
+        onClick={() => startSession(coreCognateWords)}
+        className="btn-push mb-6 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-extrabold text-[hsl(var(--ink))]"
+      >
+        <Zap className="h-4 w-4" aria-hidden="true" />
+        Когнат-буст ({coreCognateWords.length.toLocaleString('ru-RU')} знакомых корней)
       </button>
 
       {openThemeId === null && learnedCount > 0 && (

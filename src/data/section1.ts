@@ -166,6 +166,7 @@ export const section1Units: Theme[] = [
           { type: 'choice', prompt: 'Srbija', promptLang: 'sr', options: ['Сербия', 'Россия', 'Город', 'Москва'], answer: 0 },
           { type: 'build', ru: 'Откуда ты?', sr: 'Odakle si?', extra: ['ste', 'iz'] },
           { type: 'choice', prompt: 'Я из Белграда', promptLang: 'ru', options: ['Ja sam iz Beograda', 'Ja sam iz Moskve', 'Ja sam u Beogradu', 'Odakle si?'], answer: 0 },
+          { type: 'transform', sr: 'Ja sam iz Rusije.', ru: 'Я из России.', instruction: 'Сделайте отрицание', options: ['Ja nisam iz Rusije.', 'Ja ne sam iz Rusije.', 'Ja sam ne iz Rusije.'], answer: 0 },
         ],
       },
       {
@@ -187,12 +188,15 @@ export const section1Units: Theme[] = [
           { type: 'choice', prompt: 'Ovo je Marko', promptLang: 'sr', options: ['Это Марко', 'Я Марко', 'Как Марко', 'Откуда Марко'], answer: 0 },
           { type: 'build', ru: 'Приятно познакомиться!', sr: 'Drago mi je!', extra: ['hvala', 'zdravo'] },
           { type: 'choice', prompt: 'Я Анна', promptLang: 'ru', options: ['Ja sam Ana', 'Ovo je Ana', 'Kako si Ana', 'Ana je'], answer: 0 },
+          { type: 'transform', sr: 'Ovo je Marko.', ru: 'Это Марко.', instruction: 'Сделайте вопрос', options: ['Da li je ovo Marko?', 'Ovo je li Marko?', 'Je ovo Marko?'], answer: 0 },
         ],
       },
       {
         id: 's1u1l4',
         titleRu: 'Семья',
         titleSr: 'Porodica',
+        insight:
+          '«Nemam» — это слияние «ne + imam»: отрицание не стоит отдельно, а прирастает к глаголу. Поэтому «у меня нет» — одно слово, а не два. Такой же фокус: ne + hoću → neću, ne + jesam → nisam.',
         exercises: [
           { type: 'choice', prompt: 'сестра', promptLang: 'ru', options: ['brat', 'sestra', 'majka', 'otac'], answer: 1 },
           { type: 'choice', prompt: 'Majka', promptLang: 'sr', options: ['Отец', 'Мать', 'Брат', 'Сестра'], answer: 1 },
@@ -208,6 +212,7 @@ export const section1Units: Theme[] = [
           { type: 'choice', prompt: 'Nemam brata', promptLang: 'sr', options: ['У меня есть брат', 'У меня нет брата', 'Мой брат', 'Это брат'], answer: 1 },
           { type: 'build', ru: 'Это моя мама.', sr: 'Ovo je moja mama.', extra: ['tata', 'brat'] },
           { type: 'choice', prompt: 'У меня есть сестра', promptLang: 'ru', options: ['Imam sestru', 'Nemam sestru', 'Imam brata', 'Moja sestra'], answer: 0 },
+          { type: 'transform', sr: 'Ja imam brata.', ru: 'У меня есть брат.', instruction: 'Сделайте отрицание', options: ['Ja nemam brata.', 'Ja ne imam brata.', 'Ja imam ne brata.'], answer: 0 },
         ],
       },
       {

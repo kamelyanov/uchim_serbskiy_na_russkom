@@ -8,6 +8,7 @@ import { BlankExerciseView } from '../components/exercises/BlankExercise';
 import { MatchExerciseView } from '../components/exercises/MatchExercise';
 import { MorphemeBuildExerciseView } from '../components/exercises/MorphemeBuildExercise';
 import { MinimalPairExerciseView } from '../components/exercises/MinimalPairExercise';
+import { TransformExerciseView } from '../components/exercises/TransformExercise';
 import { Owl } from '../components/Owl';
 import { cn } from '@/lib/utils';
 
@@ -74,7 +75,7 @@ export function MarathonRunner({
 
   const canCheck = useMemo(() => {
     if (checked !== null) return false;
-    if (exercise.type === 'choice' || exercise.type === 'minimal-pair') return choiceSel !== null;
+    if (exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform') return choiceSel !== null;
     if (exercise.type === 'build' || exercise.type === 'morpheme-build') return buildSel.length > 0;
     if (exercise.type === 'blank') return blankSel !== null;
     return false; // match completes automatically
@@ -82,7 +83,7 @@ export function MarathonRunner({
 
   const check = () => {
     let correct = false;
-    if (exercise.type === 'choice' || exercise.type === 'minimal-pair') correct = choiceSel === exercise.answer;
+    if (exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform') correct = choiceSel === exercise.answer;
     if (exercise.type === 'build') correct = buildSel.join(' ') === exercise.sr;
     if (exercise.type === 'morpheme-build') correct = buildSel.join('') === exercise.word;
     if (exercise.type === 'blank') correct = blankSel === exercise.answer;
@@ -97,7 +98,7 @@ export function MarathonRunner({
       setChecked('wrong');
       setWrongMarks((m) => [
         ...m,
-        exercise.type === 'choice' || exercise.type === 'minimal-pair'
+        exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform'
           ? String(choiceSel)
           : exercise.type === 'blank'
             ? blankSel!
@@ -258,6 +259,16 @@ export function MarathonRunner({
         )}
         {exercise.type === 'minimal-pair' && (
           <MinimalPairExerciseView
+            exercise={exercise}
+            script={script}
+            selected={choiceSel}
+            onChange={setChoiceSel}
+            checked={checked}
+            wrongMarks={wrongMarks}
+          />
+        )}
+        {exercise.type === 'transform' && (
+          <TransformExerciseView
             exercise={exercise}
             script={script}
             selected={choiceSel}

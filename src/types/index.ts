@@ -68,13 +68,29 @@ export interface MinimalPairExercise {
   answer: 0 | 1;
 }
 
+/** Трансформация фразы: русская логика → сербская (вопрос, отрицание, изменение формы). */
+export interface TransformExercise {
+  type: 'transform';
+  /** Сербская фраза-исходник. */
+  sr: string;
+  /** Русский перевод исходной фразы (контекст). */
+  ru: string;
+  /** Инструкция трансформации («Сделайте вопрос», «Сделайте отрицание»). */
+  instruction: string;
+  /** Варианты трансформированной фразы (сербские), включая правильный. */
+  options: string[];
+  /** Индекс правильного варианта. */
+  answer: number;
+}
+
 export type Exercise =
   | ChoiceExercise
   | BuildExercise
   | BlankExercise
   | MatchExercise
   | MorphemeBuildExercise
-  | MinimalPairExercise;
+  | MinimalPairExercise
+  | TransformExercise;
 
 export interface Lesson {
   id: string;
