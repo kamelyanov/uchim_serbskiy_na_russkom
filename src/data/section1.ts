@@ -143,6 +143,8 @@ export const section1Units: Theme[] = [
           { type: 'choice', prompt: 'Hvala', promptLang: 'sr', options: ['Пожалуйста', 'Спасибо', 'Привет', 'Пока'], answer: 1 },
           { type: 'build', ru: 'Добрый вечер!', sr: 'Dobro veče!', extra: ['jutro!', 'hvala'] },
           { type: 'choice', prompt: 'Пока (неформ.)', promptLang: 'ru', options: ['ćao', 'dobar dan', 'izvolite', 'molim'], answer: 0 },
+          { type: 'morpheme-build', ru: 'До свидания', morphemes: ['do', 'viđen', 'ja'], extra: ['vi', 'doš', 'ava'], word: 'doviđenja' },
+          { type: 'minimal-pair', ru: 'Добрый вечер!', options: ['Dobro veče!', 'Dobra veče!'], answer: 0 },
         ],
       },
       {

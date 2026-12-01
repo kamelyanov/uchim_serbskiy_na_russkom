@@ -7,6 +7,8 @@ import { ChoiceExerciseView } from '../components/exercises/ChoiceExercise';
 import { BuildExerciseView } from '../components/exercises/BuildExercise';
 import { BlankExerciseView } from '../components/exercises/BlankExercise';
 import { MatchExerciseView } from '../components/exercises/MatchExercise';
+import { MorphemeBuildExerciseView } from '../components/exercises/MorphemeBuildExercise';
+import { MinimalPairExerciseView } from '../components/exercises/MinimalPairExercise';
 import { Owl } from '../components/Owl';
 import { TipsSheet } from '../components/TipsSheet';
 import { cn } from '@/lib/utils';
@@ -76,16 +78,17 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
 
   const canCheck = useMemo(() => {
     if (checked !== null) return false;
-    if (exercise.type === 'choice') return choiceSel !== null;
-    if (exercise.type === 'build') return buildSel.length > 0;
+    if (exercise.type === 'choice' || exercise.type === 'minimal-pair') return choiceSel !== null;
+    if (exercise.type === 'build' || exercise.type === 'morpheme-build') return buildSel.length > 0;
     if (exercise.type === 'blank') return blankSel !== null;
     return false; // match completes automatically
   }, [checked, exercise, choiceSel, buildSel, blankSel]);
 
   const check = () => {
     let correct = false;
-    if (exercise.type === 'choice') correct = choiceSel === exercise.answer;
+    if (exercise.type === 'choice' || exercise.type === 'minimal-pair') correct = choiceSel === exercise.answer;
     if (exercise.type === 'build') correct = buildSel.join(' ') === exercise.sr;
+    if (exercise.type === 'morpheme-build') correct = buildSel.join('') === exercise.word;
     if (exercise.type === 'blank') correct = blankSel === exercise.answer;
     if (correct) {
       setChecked('correct');
@@ -98,7 +101,13 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
       setChecked('wrong');
       setWrongMarks((m) => [
         ...m,
-        exercise.type === 'choice' ? String(choiceSel) : exercise.type === 'blank' ? blankSel! : buildSel.join(' '),
+        exercise.type === 'choice' || exercise.type === 'minimal-pair'
+          ? String(choiceSel)
+          : exercise.type === 'blank'
+            ? blankSel!
+            : exercise.type === 'morpheme-build'
+              ? buildSel.join('')
+              : buildSel.join(' '),
       ]);
       setMistakes((m) => m + 1);
       const h = hearts - 1;
@@ -275,6 +284,26 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
         )}
         {exercise.type === 'match' && (
           <MatchExerciseView exercise={exercise} script={script} onComplete={onMatchComplete} />
+        )}
+        {exercise.type === 'morpheme-build' && (
+          <MorphemeBuildExerciseView
+            exercise={exercise}
+            script={script}
+            selected={buildSel}
+            onChange={setBuildSel}
+            checked={checked}
+            wrongMarks={wrongMarks}
+          />
+        )}
+        {exercise.type === 'minimal-pair' && (
+          <MinimalPairExerciseView
+            exercise={exercise}
+            script={script}
+            selected={choiceSel}
+            onChange={setChoiceSel}
+            checked={checked}
+            wrongMarks={wrongMarks}
+          />
         )}
         </div>
       </div>

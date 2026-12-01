@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { BuildExercise, Script } from '../../types';
 import { sr } from '../../lib/transliterate';
 import { cn } from '@/lib/utils';
@@ -32,12 +32,8 @@ export function BuildExerciseView({ exercise, script, selected, onChange, checke
   );
 
   // Track which bank indexes are used, so duplicate words work.
+  // Сброс при смене упражнения не нужен: раннер ремоунтит контейнер по key.
   const [usedIdx, setUsedIdx] = useState<number[]>([]);
-
-  useEffect(() => {
-    setUsedIdx([]);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [exercise]);
 
   const pick = (bankIndex: number) => {
     if (checked !== null) return;

@@ -44,7 +44,37 @@ export interface MatchExercise {
   pairs: { sr: string; ru: string }[];
 }
 
-export type Exercise = ChoiceExercise | BuildExercise | BlankExercise | MatchExercise;
+/** Сборка сербского слова из морфем (корень + приставки/суффиксы). */
+export interface MorphemeBuildExercise {
+  type: 'morpheme-build';
+  /** Русское значение собираемого слова (контекст). */
+  ru: string;
+  /** Правильные морфемы в порядке сборки. */
+  morphemes: string[];
+  /** Морфемы-отвлекатели в банке. */
+  extra: string[];
+  /** Полное правильное слово — результат склейки морфем. */
+  word: string;
+}
+
+/** Минимальная пара: два похожих сербских слова, выбрать верное по русскому контексту. */
+export interface MinimalPairExercise {
+  type: 'minimal-pair';
+  /** Русский контекст (фраза или слово). */
+  ru: string;
+  /** Два варианта-минимальной пары. */
+  options: [string, string];
+  /** Индекс правильного варианта (0 или 1). */
+  answer: 0 | 1;
+}
+
+export type Exercise =
+  | ChoiceExercise
+  | BuildExercise
+  | BlankExercise
+  | MatchExercise
+  | MorphemeBuildExercise
+  | MinimalPairExercise;
 
 export interface Lesson {
   id: string;

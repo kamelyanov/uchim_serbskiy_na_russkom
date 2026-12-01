@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import type { MatchExercise, Script } from '../../types';
 import { sr } from '../../lib/transliterate';
 import { SpeakerButton } from '../SpeakerButton';
@@ -44,7 +44,7 @@ export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: 
       out.push(srs[i], rus[i]);
     }
     return out;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+     
   }, [exercise]);
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -53,13 +53,8 @@ export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: 
   const [mistakes, setMistakes] = useState(0);
   const [done, setDone] = useState(false);
 
-  useEffect(() => {
-    setSelectedId(null);
-    setMatched(new Set());
-    setWrongIds(new Set());
-    setMistakes(0);
-    setDone(false);
-  }, [exercise]);
+  // Сброс стейта при смене упражнения не нужен: раннер ремоунтит
+  // контейнер упражнения по key.
 
   const tap = (card: Card) => {
     if (done || matched.has(card.pairIndex) || wrongIds.has(card.id)) return;
