@@ -15,20 +15,31 @@ const DEFAULT_BY_SECTION: Record<string, string> = {
 };
 
 const OVERRIDES: Record<string, string> = {
-  // Модуль 1 (Intro)
-  s1u1l2: 'predlozi', // Откуда вы — iz + родительный
-  s1u1l4: 'imenice-rod-broj', // Семья
-  s1u1l5: 'predlozi', // Места — u/na
-  s1u1l8: 'imenice-rod-broj', // Еда и напитки
-  s1u1l9: 'imenice-rod-broj', // Питомцы
+  // Модуль 2 (A1, скелет) — темы biti/имения по умолчанию, точечные привязки:
+  s1u1l6: 'imenice-rod-broj', // Род по окончанию
+  s1u1l7: 'zamenice-prisvojne-pokazne', // ovaj/taj/onaj
+  s1u1l8: 'glagoli-povratni', // se-глаголы
+  s1u1l9: 'predlozi', // u/na + Lok/Akz
 
-  // Модуль 2 (A1)
-  s2u1l2: 'glagoli-povratni', // личная жизнь
-  s2u1l6: 'brojevi', // расписание, время
-  s2u1l11: 'glagoli-povratni', // свидание
-  s2u1l16: 'glagoli-povratni', // у врача
-  s2u1l25: 'prilozi', // погода
-  s2u1l5: 'pridevi-osnovno', // одежда
+  // Модуль 3 (A1→A2, презент и падежи)
+  s2u1l5: 'glagoli-modalni', // da + prezent
+  s2u1l6: 'glagoli-prezent', // li
+  s2u1l7: 'zamenice-upitne', // ništa/nikad
+  s2u1l9: 'glagoli-povratni', // возвратные
+  s2u1l11: 'imenice-rod-broj', // nominativ
+  s2u1l12: 'predlozi', // genitiv iz/od/bez
+  s2u1l13: 'imenice-prvo-sklonjenje', // отрицание + генитив
+  s2u1l14: 'imenice-prvo-sklonjenje', // dativ
+  s2u1l15: 'imenice-prvo-sklonjenje', // akuzativ
+  s2u1l16: 'predlozi', // za/preko
+  s2u1l17: 'imenice-prvo-sklonjenje', // vokativ
+  s2u1l18: 'predlozi', // lokativ
+  s2u1l19: 'predlozi', // instrumental
+  s2u1l20: 'imenice-prvo-sklonjenje', // обзор 7 падежей
+  s2u1l21: 'imenice-rod-broj', // мн.ч.
+  s2u1l22: 'predlozi', // u/na
+  s2u1l23: 'zamenice-prisvojne-pokazne', // moj/tvoj/njegov
+  s2u1l24: 'zamenice-kratke', // клитики me/te/ga/je
 
   // Модуль 3 (A1, прошедшее)
   s3u1l3: 'imenice-prvo-sklonjenje', // документы
