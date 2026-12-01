@@ -1,4 +1,5 @@
 import type { Section } from '../types';
+import { section0Units } from './section0';
 import { section1Units } from './section1';
 import { section2Units } from './section2';
 import { section3Units } from './section3';
@@ -27,79 +28,88 @@ function withColors(units: Section['units'], offset: number): Section['units'] {
   });
 }
 
-const s1 = withColors(section1Units, 0);
-const s2 = withColors(section2Units, 1);
-const s3 = withColors(section3Units, 2);
-const s4 = withColors(section4Units, 3);
-const s5 = withColors(section5Units, 4);
-const s6 = withColors(section6Units, 5);
-const s7 = withColors(section7Units, 6);
-const s8 = withColors(section8Units, 7);
+const s1 = withColors(section0Units, 0);
+const s2 = withColors(section1Units, 1);
+const s3 = withColors(section2Units, 2);
+const s4 = withColors(section3Units, 3);
+const s5 = withColors(section4Units, 4);
+const s6 = withColors(section5Units, 5);
+const s7 = withColors(section6Units, 6);
+const s8 = withColors(section7Units, 7);
+const s9 = withColors(section8Units, 8);
 
 export const sections: Section[] = [
   {
+    id: 'section-0',
+    index: 0,
+    titleRu: 'Модуль 1',
+    cefr: 'A0',
+    descriptionRu: 'Фонетический код и две азбуки: звук = буква, ударение, чтение',
+    units: s1,
+  },
+  {
     id: 'section-1',
     index: 1,
-    titleRu: 'Модуль 1',
+    titleRu: 'Модуль 2',
     cefr: 'Intro',
     descriptionRu: 'Начните с основных фраз и простых грамматических понятий',
-    units: s1,
+    units: s2,
   },
   {
     id: 'section-2',
     index: 2,
-    titleRu: 'Модуль 2',
+    titleRu: 'Модуль 3',
     cefr: 'A1',
     descriptionRu: 'Выучите простые разговорные слова, фразы и грамматические конструкции',
-    units: s2,
+    units: s3,
   },
   {
     id: 'section-3',
     index: 3,
-    titleRu: 'Модуль 3',
+    titleRu: 'Модуль 4',
     cefr: 'A1',
     descriptionRu: 'Больше основных понятий и предложений для общения на базовом уровне',
-    units: s3,
+    units: s4,
   },
   {
     id: 'section-4',
     index: 4,
-    titleRu: 'Модуль 4',
+    titleRu: 'Модуль 5',
     cefr: 'A2',
     descriptionRu: 'Используйте предложения в разговорах на повседневные темы',
-    units: s4,
+    units: s5,
   },
   {
     id: 'section-5',
     index: 5,
-    titleRu: 'Модуль 5',
+    titleRu: 'Модуль 6',
     cefr: 'B1',
     descriptionRu: 'Составляйте предложения на разнообразные темы',
-    units: s5,
+    units: s6,
   },
   {
     id: 'section-6',
     index: 6,
-    titleRu: 'Модуль 6',
+    titleRu: 'Модуль 7',
     cefr: 'B1',
     descriptionRu: 'Обсуждайте более сложные темы',
-    units: s6,
+    units: s7,
   },
   {
     id: 'section-7',
     index: 7,
-    titleRu: 'Модуль 7',
+    titleRu: 'Модуль 8',
     cefr: 'B2',
     descriptionRu: 'Говорите об абстрактных чувствах и мнениях',
-    units: s7,
+    units: s8,
   },
   {
     id: 'section-8',
     index: 8,
-    titleRu: 'Модуль 8',
+    titleRu: 'Модуль 9',
     cefr: 'B2',
     descriptionRu: 'Уверенно общайтесь даже на более узкие темы',
-    units: s8,
+    units: s9,
   },
 ];
 

@@ -3,6 +3,7 @@
 // привязки по смыслу урока. Используется кнопкой «Грамматика» в уроке.
 
 const DEFAULT_BY_SECTION: Record<string, string> = {
+  s0: 'grafika-fonetika',
   s1: 'glagoli-prezent',
   s2: 'glagoli-prezent',
   s3: 'glagoli-perfekat',

@@ -38,10 +38,15 @@ export function buildMarathon(
   const target = sections.find((s) => s.index === sectionIndex);
   if (!target || target.units.length === 0) return null;
 
+  // Позиция целевой секции в массиве (loc.sectionIndex — array-индекс,
+  // а sectionIndex — её поле index; раньше тут была путаница и марафон
+  // захватывал упражнения следующего модуля).
+  const targetPos = sections.indexOf(target);
+
   // Last global index that belongs to the target section (range end).
   let endIdx = -1;
   allLessons.forEach((loc, i) => {
-    if (loc.sectionIndex <= sectionIndex) endIdx = i;
+    if (loc.sectionIndex <= targetPos) endIdx = i;
   });
   if (endIdx < 0) return null;
 

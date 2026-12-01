@@ -17,6 +17,7 @@ import {
   ThumbsDown, Swords, CloudLightning, Brain, HelpCircle, BadgeCheck, Ban,
   Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw,
   BookMarked, Library,
+  Volume2, Type,
   type LucideIcon,
 } from 'lucide-react';
 import type { Progress, Script, Theme } from '../types';
@@ -40,6 +41,7 @@ const ICONS: Record<string, LucideIcon> = {
   Wallet, ScrollText, Recycle, Luggage, Phone, Repeat, Medal, Wrench,
   Compass, Mic, HeartPulse, Share2, Clock, Camera, Navigation,
   Palette: PaletteIcon,
+  Volume2, Type,
   Handshake, Smile, Laugh, Mountain, Tv, CalendarCheck, Megaphone, Quote,
   Lightbulb, HeartCrack, Target, KeyRound, Thermometer, Boxes, Scale,
   ClipboardCheck, Sprout, Route, Gavel, CloudRain, Flag, Shield, Radio,
@@ -81,7 +83,9 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
     // incomplete lesson of that section, not all of them
     const loc = findLesson(lessonId);
     if (loc == null) return false;
-    const sectionId = loc.sectionIndex + 1;
+    // sectionIndex — позиция в массиве sections, а не её поле index
+    // (совпадают, пока массив упорядочен по index, но не полагаемся на это)
+    const sectionId = sections[loc.sectionIndex].index;
     if (!progress.unlockedSections.includes(sectionId)) return false;
     return lessonId === firstIncompleteInSection(sectionId, progress.completedLessons);
   };
