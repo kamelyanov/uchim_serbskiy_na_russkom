@@ -122,18 +122,12 @@ sections.forEach((sec, sectionIndex) => {
   });
 });
 
-export function findLesson(lessonId: string): LessonLocation | null {
-  for (const loc of allLessons) {
-    if (loc.theme.lessons[loc.lessonIndex].id === lessonId) return loc;
-  }
-  return null;
-}
+const lessonById = new Map<string, LessonLocation>(
+  allLessons.map((loc) => [loc.theme.lessons[loc.lessonIndex].id, loc])
+);
 
-/** Global order index of a lesson in the full path (for locking logic). */
-export function lessonOrder(lessonId: string): number {
-  return allLessons.findIndex(
-    (loc) => loc.theme.lessons[loc.lessonIndex].id === lessonId
-  );
+export function findLesson(lessonId: string): LessonLocation | null {
+  return lessonById.get(lessonId) ?? null;
 }
 
 /** First lesson in global order that is not yet completed. */

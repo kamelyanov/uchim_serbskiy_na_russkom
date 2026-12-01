@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Script } from './types';
 import { findLesson, findNextLessonId } from './data';
 import { grammarTopicForLesson } from './data/grammar-map';
@@ -8,9 +8,17 @@ import { Home } from './sections/Home';
 import { LessonRunner } from './sections/LessonRunner';
 import { MarathonRunner } from './sections/MarathonRunner';
 import { SummaryScreen } from './sections/SummaryScreen';
-import { GrammarScreen } from './sections/GrammarScreen';
-import { VocabScreen } from './sections/VocabScreen';
-import { ReadingScreen } from './sections/ReadingScreen';
+
+// Тяжёлые экраны (grammar.ts ~1400 строк, словарь ~18k пар) грузятся отдельными чанками.
+const GrammarScreen = lazy(() =>
+  import('./sections/GrammarScreen').then((m) => ({ default: m.GrammarScreen }))
+);
+const VocabScreen = lazy(() =>
+  import('./sections/VocabScreen').then((m) => ({ default: m.VocabScreen }))
+);
+const ReadingScreen = lazy(() =>
+  import('./sections/ReadingScreen').then((m) => ({ default: m.ReadingScreen }))
+);
 
 import { PALETTES, nextPalette, type Palette } from './lib/palettes';
 import { initTts } from './lib/tts';
@@ -245,15 +253,19 @@ export default function App() {
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <main className="flex-1">{content}</main>
+      <main className="flex-1">
+        <Suspense fallback={<div className="min-h-dvh" />}>{content}</Suspense>
+      </main>
       {showFooter && <AppFooter />}
       {grammarCtx && (
         <div className="fixed inset-0 z-50 overflow-y-auto bg-background">
-          <GrammarScreen
-            script={script}
-            onBack={() => setGrammarCtx(null)}
-            initialTopicId={grammarCtx.topicId}
-          />
+          <Suspense fallback={<div className="min-h-dvh" />}>
+            <GrammarScreen
+              script={script}
+              onBack={() => setGrammarCtx(null)}
+              initialTopicId={grammarCtx.topicId}
+            />
+          </Suspense>
         </div>
       )}
     </div>
