@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { BookOpen, Check, Heart, X } from 'lucide-react';
+import { BookOpen, Check, Heart, Lightbulb, X } from 'lucide-react';
 import type { Script } from '../types';
 import type { LessonLocation } from '../data';
 import type { Exercise } from '../types';
@@ -91,8 +91,9 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
       setChecked('correct');
       // С первого раза — полный XP, после ошибок — урезанный
       setXp((x) => x + (wrongMarks.length ? 5 : 10));
-      // Автопереход: «Проверить» + «Продолжить» в один клик
-      nextTimer.current = window.setTimeout(next, 500);
+      // Автопереход: «Проверить» + «Продолжить» в один клик. При наличии
+      // инсайта автопереход отключён, чтобы пользователь успел его прочитать.
+      if (!lesson.insight) nextTimer.current = window.setTimeout(next, 500);
     } else {
       setChecked('wrong');
       setWrongMarks((m) => [
@@ -142,7 +143,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
     setXp((x) => x + (matchMistakes === 0 ? 10 : 5));
     // Ошибки в парах — как неверный ответ: упражнение уйдёт в конец урока
     if (matchMistakes > 0) setWrongMarks(['match']);
-    nextTimer.current = window.setTimeout(next, 500);
+    if (!lesson.insight) nextTimer.current = window.setTimeout(next, 500);
   };
 
   if (failed) {
@@ -309,6 +310,12 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
               </div>
             )}
           </div>
+          {checked === 'correct' && lesson.insight && (
+            <div className="slide-up mb-3 flex items-start gap-2.5 rounded-2xl border-2 border-border bg-secondary/50 p-3.5 text-left">
+              <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
+              <p className="text-sm leading-relaxed font-semibold">{lesson.insight}</p>
+            </div>
+          )}
           {checked === null ? (
             exercise.type === 'match' ? (
               <p className="flex min-h-[52px] items-center justify-center text-center font-bold text-muted-foreground">
@@ -332,9 +339,13 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
                 checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--error))]'
               )}
               onClick={checked === 'wrong' ? retry : next}
-              disabled={checked === 'correct'}
+              disabled={checked === 'correct' && !lesson.insight}
             >
-              {checked === 'correct' ? 'Отлично!' : checked === 'wrong' ? 'Повторить' : 'Продолжить'}
+              {checked === 'correct' && !lesson.insight
+                ? 'Отлично!'
+                : checked === 'wrong'
+                  ? 'Повторить'
+                  : 'Продолжить'}
             </button>
           )}
           <button

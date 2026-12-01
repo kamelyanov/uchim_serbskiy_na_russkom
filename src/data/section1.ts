@@ -126,6 +126,8 @@ export const section1Units: Theme[] = [
         id: 's1u1l1',
         titleRu: 'Приветствия',
         titleSr: 'Pozdravi',
+        insight:
+          'Сербский «zdravo» — тот же корень, что русское «здоровье»: изначально это пожелание здоровья, как в старом русском «здорово». Поэтому оно и произносится, и пишется без редукции: каждая гласная звучит так, как написана.',
         exercises: [
           { type: 'choice', prompt: 'Здравствуйте', promptLang: 'ru', options: ['zdravo', 'hvala', 'da', 'doviđenja'], answer: 0 },
           { type: 'choice', prompt: 'Doviđenja', promptLang: 'sr', options: ['Спасибо', 'До свидания', 'Да', 'Пожалуйста'], answer: 1 },

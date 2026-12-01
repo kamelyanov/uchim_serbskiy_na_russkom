@@ -51,6 +51,9 @@ export interface Lesson {
   titleRu: string;
   /** Serbian title (Latin); shown after the Russian one and follows the script toggle. */
   titleSr: string;
+  /** «Инсайт» урока: почему в языке именно так (этимология, дельта с русским).
+   *  Показывается после верного ответа; автопереход в этом случае отключён. */
+  insight?: string;
   exercises: Exercise[];
 }
 
