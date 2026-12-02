@@ -192,7 +192,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 className="flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full bg-card px-3 py-1.5 text-xs font-medium text-[hsl(var(--primary))] transition-colors hover:bg-muted"
               >
                 <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-                Марафон
+                Начать модуль
               </button>
             </div>
           ) : (
