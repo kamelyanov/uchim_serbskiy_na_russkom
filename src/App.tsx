@@ -19,6 +19,9 @@ const VocabScreen = lazy(() =>
 const ReadingScreen = lazy(() =>
   import('./sections/ReadingScreen').then((m) => ({ default: m.ReadingScreen }))
 );
+const WordLabScreen = lazy(() =>
+  import('./sections/WordLabScreen').then((m) => ({ default: m.WordLabScreen }))
+);
 
 import { PALETTES, nextPalette, type Palette } from './lib/palettes';
 import { initTts } from './lib/tts';
@@ -27,7 +30,7 @@ import { AppFooter } from './components/AppFooter';
 // TTS: load voices on app start.
 initTts();
 
-type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'reading';
+type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'reading' | 'lab';
 
 const SCRIPT_KEY = 'ucimo-srpski-script';
 const PALETTE_KEY = 'ucimo-srpski-palette';
@@ -230,6 +233,8 @@ export default function App() {
     );
   } else if (view === 'reading') {
     content = <ReadingScreen script={script} onBack={() => setView('home')} />;
+  } else if (view === 'lab') {
+    content = <WordLabScreen script={script} onBack={() => setView('home')} />;
   } else {
     content = (
       <Home
@@ -245,6 +250,7 @@ export default function App() {
         onOpenGrammar={() => setView('grammar')}
         onOpenVocab={() => setView('vocab')}
         onOpenReading={() => setView('reading')}
+        onOpenLab={() => setView('lab')}
       />
     );
   }

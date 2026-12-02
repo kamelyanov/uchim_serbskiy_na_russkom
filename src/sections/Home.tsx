@@ -17,7 +17,7 @@ import {
   ThumbsDown, Swords, CloudLightning, Brain, HelpCircle, BadgeCheck, Ban,
   Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw,
   BookMarked, Library,
-  Volume2, Type,
+  Volume2, Type, Beaker,
   type LucideIcon,
 } from 'lucide-react';
 import type { Progress, Script, Theme } from '../types';
@@ -65,9 +65,10 @@ interface Props {
   onOpenGrammar: () => void;
   onOpenVocab: () => void;
   onOpenReading: () => void;
+  onOpenLab: () => void;
 }
 
-export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onOpenGrammar, onOpenVocab, onOpenReading }: Props) {
+export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab }: Props) {
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
   const isMobile = useIsMobile();
 
@@ -183,6 +184,16 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             <Newspaper className="h-3.5 w-3.5" aria-hidden="true" />
           </span>
           <span className="text-[10px] font-extrabold uppercase tracking-wide text-muted-foreground">Чтение</span>
+        </button>
+        <button
+          type="button"
+          onClick={onOpenLab}
+          className="group flex flex-1 cursor-pointer items-center justify-center gap-1.5 py-0.5"
+        >
+          <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
+            <Beaker className="h-3.5 w-3.5" aria-hidden="true" />
+          </span>
+          <span className="text-[10px] font-extrabold uppercase tracking-wide text-muted-foreground">Лаборатория</span>
         </button>
       </div>
 
