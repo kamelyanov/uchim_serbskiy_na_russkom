@@ -1,4 +1,6 @@
 Прилагательные: согласование, определённые/неопределённые формы
+Падежи и вопросы: N — ko? šta? · G — koga? čega? · D — kome? čemu? · A — koga? šta? · V — обращение · I — (s) kim? (s) čim? · L — o kome? o čemu?
+
 7.1. Согласование в роде и числе
 Род	Ед.ч.	Пример	Мн.ч.	Пример
 Мужской	-∅ (согласный)	dobar grad	-i	dobri gradovi
@@ -40,3 +42,19 @@ majčina kuća — majčine kuće — majčinoj kući
 Markov auto — Markovog auta — Markovom autu
 
 To je bratov novi stan. Idem u bratov novi stan. Razgovaramo o bratovom novom stanu.
+
+Упражнения
+1. Согласуйте: dobar (grad, žena, selo, studenti).
+2. Определённая или неопределённая форма: Ovo je ___ (lep) grad. Taj ___ (lep) grad mi se sviđa.
+3. Просклоняйте novi grad: G, D, A, I, L.
+4. Вставьте нужную форму: Živim u ___ (novi) gradu. Idem s ___ (lepa) ženom.
+5. Образуйте G и D: očev stan.
+6. Найдите ошибку: Idem u novi gradu.
+
+Ключи
+1. dobar grad, dobra žena, dobro selo, dobri studenti.
+2. lep; lepi.
+3. novog grada, novom gradu, novi grad, novim gradom, novom gradu.
+4. novom; lepom.
+5. očevog stana, očevom stanu.
+6. Idem u novi grad. (движение) / Živim u novom gradu. (место)

@@ -23,7 +23,7 @@
 
 на -o: selo, more, dete
 
-на -e: polje, morе
+на -e: polje, more
 
 исключение: doba (на -a)
 
@@ -68,3 +68,19 @@ Bela jagnjad pasu na livadi. Mala deca se igraju u parku.
 
 Ср.р.: drveće (drvo), cveće (cvet), lišće (list), žbunje (žbun), perje, klasje.
 Zeleno drveće raste ispred kuće. Cveće je lepo.
+
+Упражнения
+1. Определите род: sto, kuća, selo, noć, tata, auto, misao, doba.
+2. Образуйте множественное число: grad, student, sto, puž, radnik, vrabac, građanin, čovek, dete, brat.
+3. Вставьте правильную форму: pet ___ (student); tri ___ (žena); dva ___ (grad).
+4. Найдите ошибку: Mala deca se igra.
+5. Какие существительные собирательные: deca, grad, braća, drveće, student?
+6. Переведите: «У меня два брата и три сестры».
+
+Ключи
+1. м.; ж.; ср.; ж.; м.; м.; ж.; ср.
+2. gradovi, studenti, stolovi, puževi, radnici, vrapci, građani, ljudi, deca, braća.
+3. pet studenata; tri žene; dva grada.
+4. Mala deca se igraju.
+5. deca, braća, drveće.
+6. Imam dva brata i tri sestre.

@@ -1,3 +1,5 @@
+Падежи и вопросы: N — ko? šta? · G — koga? čega? · D — kome? čemu? · A — koga? šta? · V — обращение · I — (s) kim? (s) čim? · L — o kome? o čemu?
+
 10.1. Притяжательные местоимения
 moj, tvoj, njegov, njen, naš, vaš, njihov.
 
@@ -52,3 +54,19 @@ L	ovoj lepoj ženi	ovim lepim ženama
 Ovaj novi grad mi se sviđa. Idem u ovaj novi grad. Živim u ovom novom gradu.
 Ta lepa žena je moja majka. Razgovaramo o toj lepoj ženi.
 Onaj stari most je veoma lep. Idem prema onom starom mostu.
+
+Упражнения
+1. Просклоняйте moj stan: G, D, A, I, L.
+2. Согласуйте: ___ (moj) lepa kuća; ___ (tvoj) novi stanovi.
+3. Вставьте нужную форму: Idem kod ___ (moj) dobrog prijatelja.
+4. Вставьте указательное местоимение: ___ knjiga ovde je moja. ___ knjiga tamo je tvoja.
+5. Просклоняйте ovaj grad: G, D, A, I, L.
+6. Переведите: «Я живу в этой новой квартире».
+
+Ключи
+1. mog stana, mom stanu, moj stan, mojim stanom, mom stanu.
+2. moja; tvoji.
+3. mog.
+4. Ova; Ona.
+5. ovog grada, ovom gradu, ovaj grad, ovim gradom, ovom gradu.
+6. Živim u ovom novom stanu.

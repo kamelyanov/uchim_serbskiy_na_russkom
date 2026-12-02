@@ -72,3 +72,21 @@ vreme	vrijeme
 lep	lijep
 deca	djeca
 čovek	čovjek
+
+Упражнения
+1. Запишите латиницей: Љубав, Његош, Ђорђе, Ћирилица, Џеп.
+2. Запишите кириллицей: čaša, žena, šuma, džak, đak.
+3. Найдите слова со слогообразующим r: trg, more, prst, grad, krst, srce, prozor.
+4. Образуйте форму: poljubac → мн.ч. ____; težak → ж.р. ____; sladak → ж.р. ____.
+5. Определите тип ударения: gás, kònj, čìtati, gásiti.
+6. Переведите в иекавицу: mleko, reka, lep, deca, vreme.
+7. Твёрдо или мягко произносятся согласные: novi, lepa, ljubav, njuška?
+
+Ключи
+1. Ljubav, Njegoš, Đorđe, Ćirilica, Džep.
+2. чаша, жена, шума, џак, ђак.
+3. trg, prst, krst, srce.
+4. poljupci; teška; slatka.
+5. долгое нисходящее; краткое нисходящее; краткое восходящее; долгое восходящее.
+6. mlijeko, rijeka, lijep, djeca, vrijeme.
+7. novi, lepa — твёрдо; ljubav, njuška — мягкие lj, nj.

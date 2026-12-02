@@ -1,34 +1,6 @@
-22. Наречия
-22.1. Разряды
-Разряд	Примеры
-Времени	danas, juče, sutra, sada, uvek, nikad, često, retko, rano, kasno
-Места	ovde, tamo, gore, dole, napred, nazad, blizu, daleko, unutra, napolju
-Образа действия	brzo, polako, lepo, dobro, loše, tiho, glasno, lako, teško
-Количества	mnogo, malo, više, manje, dovoljno, previše
-Причины	zato, stoga
-22.2. Примеры
-Danas je lepo vreme. Juče sam bio u gradu. Sutra idem u školu.
-
-Ovde je tiho, a tamo je bučno. Idem napred, ne nazad.
-
-On govori brzo, a ona polako. Radim dobro, ali mogu bolje.
-
-Imam mnogo posla. Treba mi malo vremena.
-
-Zato ne idem, jer nemam vremena.
-
-22.3. Степени сравнения наречий
-Положительная	Сравнительная	Превосходная
-brzo	brže	najbrže
-lepo	lepše	najlepše
-dobro	bolje	najbolje
-mnogo	više	najviše
-malo	manje	najmanje
-On trči brže od mene. Ona peva najlepše. Danas radim bolje nego juče.
-
-text
-=== ФАЙЛ: 23-predlozi.md ===
 23. Предлоги (с управлением)
+Падежи и вопросы: N — ko? šta? · G — koga? čega? · D — kome? čemu? · A — koga? šta? · V — обращение · I — (s) kim? (s) čim? · L — o kome? o čemu?
+
 23.1. Генитив (G)
 bez, od, iz, do, kod, nakon, pre, posle, zbog, između, ispred, iza, pored, blizu, daleko od, umesto.
 
@@ -119,3 +91,22 @@ Razgovaramo o novom filmu. Gledam novi film. Posle filma idem kući.
 
 Idem s dobrim prijateljem. Bez dobrog prijatelja ne idem. Zahvaljujući dobrom prijatelju, sve je u redu.
 
+Упражнения
+1. Вставьте предлог: Idem ___ grad. Dolazim ___ grada. Živim ___ gradu.
+2. Выберите предлог с генитивом: ___ kiše idem kući. Došao sam ___ škole. Sedim ___ kuće.
+3. Вставьте предлог с дативом: Idem ___ kući. ___ dobrom prijatelju sve je uspelo.
+4. Аккузатив или локатив? Idem ___ veliki grad. Živim ___ velikom gradu.
+5. Аккузатив или локатив? Ležim ___ lepoj plaži. Idem ___ lepu plažu.
+6. Вставьте предлог: Idem ___ dobrim prijateljem. Razgovaramo ___ novom filmu.
+7. Исправьте ошибку: Idem u velikom gradu.
+8. Переведите: «Я иду к врачу». «После работы иду домой».
+
+Ключи
+1. u; iz; u
+2. zbog; iz; ispred
+3. ka / prema; Zahvaljujući
+4. u; u
+5. na; na
+6. s; o
+7. Idem u veliki grad.
+8. Idem kod lekara. Posle posla idem kući.

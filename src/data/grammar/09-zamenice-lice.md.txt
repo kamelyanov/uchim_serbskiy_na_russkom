@@ -1,3 +1,5 @@
+Падежи и вопросы: N — ko? šta? · G — koga? čega? · D — kome? čemu? · A — koga? šta? · V — обращение · I — (s) kim? (s) čim? · L — o kome? o čemu?
+
 9.1. Полная парадигма
 Падеж	ja	ti	on	ona	ono	mi	vi	oni/one/ona
 N	ja	ti	on	ona	ono	mi	vi	oni/one/ona
@@ -21,7 +23,7 @@ Oni su nam se predstavili.
 
 Bez tebe ne idem. S tobom idem.
 
-Razgovaramo o njoj. Ponosan sam na njom.
+Razgovaramo o njoj. Ponosan sam na njoj.
 
 9.3. Возвратное sebe / se
 Падеж	Форма
@@ -31,3 +33,19 @@ A	sebe / se
 I	sobom
 L	sebi
 Umivam se. Kupujem sebi knjigu. Govorim o sebi. Ponosan sam sobom.
+
+Упражнения
+1. Замените полные формы краткими: Dajem knjigu tebi. Vidim njega.
+2. Вставьте нужную форму: Bez ___ (ti) ne idem. S ___ (on) idem.
+3. Просклоняйте ja: G, D, A, I, L.
+4. Исправьте ошибку: Ponosan sam na njom.
+5. Вставьте возвратное местоимение: Umivam ___. Kupujem ___ knjigu. Govorim o ___.
+6. Переведите: «Он мне его дал».
+
+Ключи
+1. Dajem ti knjigu. Vidim ga.
+2. tebe; njim.
+3. mene / me, meni / mi, mene / me, mnom(e), meni.
+4. Ponosan sam na njoj. (или: Ponosan sam njome.)
+5. se; sebi; sebi.
+6. On mi ga je dao.

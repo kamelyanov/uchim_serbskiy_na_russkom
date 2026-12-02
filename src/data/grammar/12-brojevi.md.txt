@@ -1,3 +1,5 @@
+Падежи и вопросы: N — ko? šta? · G — koga? čega? · D — kome? čemu? · A — koga? šta? · V — обращение · I — (s) kim? (s) čim? · L — o kome? o čemu?
+
 12.1. Количественные (osnovni brojevi)
 jedan, dva, tri, četiri, pet, šest, sedam, osam, devet, deset, jedanaest, dvanaest, trinaest, četrnaest, petnaest, šesnaest, sedamnaest, osamnaest, devetnaest, dvadeset, trideset, četrdeset, pedeset, šezdeset, sedamdeset, osamdeset, devedeset, sto, dvesta, trista, četiristo, petsto, hiljada, milion.
 
@@ -34,3 +36,19 @@ dvojica, trojica, četvorica, petorica (о лицах м.р.); dvojka, trojka (�
 
 Dvojica studenata su došla. Trojica prijatelja su čekala.
 Dobio sam dvojku iz matematike.
+
+Упражнения
+1. Согласуйте: dva (grad), tri (žena), pet (student).
+2. Просклоняйте dva grada: G, D.
+3. Образуйте порядковые числительные: 1, 2, 3, 10.
+4. Вставьте собирательное числительное: ___ (dvoje) dece; ___ (troje) ljudi.
+5. Вставьте: U gradu živi pet ___ (hiljada) ljudi.
+6. Исправьте: dva nova gradovi.
+
+Ключи
+1. dva grada, tri žene, pet studenata.
+2. dvaju gradova, dvama gradovima.
+3. prvi, drugi, treći, deseti.
+4. dvoje dece; troje ljudi.
+5. hiljada.
+6. dva nova grada.

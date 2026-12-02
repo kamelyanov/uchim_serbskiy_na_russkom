@@ -2,7 +2,7 @@
 26.1. Правило
 Энклитики стоят на втором месте в предложении (после первого ударного слова). Порядок:
 
-глагол (sam/si/je/ću…) → датив (mi/ti/mu/joj/nam/vam/im) → аккузатив (me/te/ga/je/nas/vas/ih) → se → je (3 л. ед.ч. ж.р.)
+глагол (sam/si/ću…; nisam/nisi…) → датив (mi/ti/mu/joj/nam/vam/im) → аккузатив (me/te/ga/nas/vas/ih) → se → je (3 л. ед.ч. biti и акк. ж.р.), nije
 
 26.2. Примеры
 Ja sam mu ga dao. — sam + mu + ga.
@@ -32,3 +32,19 @@ Nisam ti ga dao. — nisam + ti + ga.
 On mi ga je dao. — mi + ga + je. (порядок: датив → аккузатив → je)
 
 Ona mi ih je poslala. — mi + ih + je.
+
+Упражнения
+1. Назовите порядок энклитик в предложении.
+2. Расставьте энклитики: Ja (sam) (mu) (ga) dao.
+3. Вставьте: Dao ___ (ti) ___ (je).
+4. Исправьте: Ja ga sam video.
+5. Переведите: «Они нам представились».
+6. Найдите ошибку: On je mi dao.
+
+Ключи
+1. глагол → датив → аккузатив → se → je.
+2. Ja sam mu ga dao.
+3. Dao sam ti je.
+4. Ja sam ga video.
+5. Oni su nam se predstavili.
+6. On mi je dao.

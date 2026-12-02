@@ -1,11 +1,14 @@
-3.1. Падежи (Padeži)
-N (номинатив) — ko? šta?
-G (генитив) — koga? čega?
-D (датив) — kome? čemu?
-A (акузатив) — koga? šta?
-V (вокатив) — обращение
-I (инструментал) — s kim? s čim?
-L (локатив) — o kome? o čemu?
+3.1. Падежи и вопросы (Padeži i pitanja)
+Падеж	Вопросы	По-русски
+N (номинатив)	ko? šta?	кто? что?
+G (генитив)	koga? čega?	кого? чего?
+D (датив)	kome? čemu?	кому? чему?
+A (акузатив)	koga? šta?	кого? что?
+V (вокатив)	— (обращение)	—
+I (инструментал)	(s) kim? (s) čim?	кем? чем?
+L (локатив)	o kome? o čemu?	о ком? о чём?
+
+Дополнительно: gde? (где?) — локатив с u/na; kuda? (куда?) — аккузатив с u/na.
 
 3.2. Полная парадигма: student (одушевлённый) / grad (неодушевлённый)
 Падеж	Ед.ч. (student)	Ед.ч. (grad)	Мн.ч. (studenti)	Мн.ч. (gradovi)
@@ -53,4 +56,20 @@ L	autu	autima
 Moj novi auto je brz. Vidim moj novi auto. Idem s mojim novim autom.
 U malom bifeu pijem kafu. Razgovaramo o zanimljivom intervjuu.
 Vozim moskovski žuti taksi.
+
+Упражнения
+1. Просклоняйте student в ед.ч.: G, D, A, I, L.
+2. Вставьте нужную форму: Idem kod ___ (stari lekar). Dajem knjigu ___ (moj dobar prijatelj). Razgovaramo o ___ (novi film).
+3. Определите падеж: «Vidim novog studenta.» «Idem s dobrim prijateljem.»
+4. Выберите форму: Vidim ___ (novi grad / novog studenta).
+5. Образуйте вокатив: student, grad, tata.
+6. Переведите: «Я живу в большом городе».
+
+Ключи
+1. studenta, studentu, studenta, studentom, studentu.
+2. starog lekara; mom dobrom prijatelju; novom filmu.
+3. A (аккузатив); I (инструментал).
+4. Vidim novi grad. / Vidim novog studenta.
+5. studente!, grade!, tata!
+6. Živim u velikom gradu.
 

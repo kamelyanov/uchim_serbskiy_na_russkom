@@ -40,3 +40,19 @@ dobar — bolji — najbolji
 zao — gori — najgori
 velik — veći — najveći
 mali — manji — najmanji
+
+Упражнения
+1. Образуйте сравнительную степень: lep, star, mlad, jak, dobar, velik, mali.
+2. Образуйте превосходную степень: lep, dobar, velik, mali.
+3. Вставьте: Beograd je ___ (veći) od Novog Sada.
+4. Образуйте сравнительную степень наречий: brzo, dobro, mnogo, malo.
+5. Переведите: «Она поёт красивее всех».
+6. Исправьте: On je najbolji od mene.
+
+Ключи
+1. lepši, stariji, mlađi, jači, bolji, veći, manji.
+2. najlepši, najbolji, najveći, najmanji.
+3. veći.
+4. brže, bolje, više, manje.
+5. Ona peva najlepše.
+6. On je bolji od mene.

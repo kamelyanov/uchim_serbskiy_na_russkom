@@ -1,3 +1,5 @@
+Падежи и вопросы: N — ko? šta? · G — koga? čega? · D — kome? čemu? · A — koga? šta? · V — обращение · I — (s) kim? (s) čim? · L — o kome? o čemu?
+
 11.1. Вопросительные
 ko? šta? koji? čiji? kakav? koliki?
 
@@ -40,3 +42,19 @@ niko, ništa, nijedan, ničiji, nikakav, nikoliki.
 
 Niko nije došao. Ništa ne znam. Nijedan student nije položio ispit.
 Ne razgovaram ni s kim. Ne idem nikuda.
+
+Упражнения
+1. Просклоняйте ko / šta: G, D, A, I, L.
+2. Вставьте: ___ si došao? (s kim)
+3. Вставьте относительное местоимение: Čitam knjigu ___ si mi poklonio.
+4. Поставьте в отрицательную форму: Niko ___ (doći) na vreme.
+5. Вставьте: Ne znam ___ (ništa).
+6. Переведите: «О ком ты говоришь?»
+
+Ключи
+1. koga / čega; kome / čemu; koga / šta; s kim / s čim; o kome / o čemu.
+2. S kim.
+3. koju.
+4. nije došao.
+5. ništa.
+6. O kome govoriš?

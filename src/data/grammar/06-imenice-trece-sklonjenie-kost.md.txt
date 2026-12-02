@@ -1,4 +1,13 @@
 06. Третье склонение: женский род на согласный
+Падежи и вопросы
+N — ko? šta? (кто? что?)
+G — koga? čega? (кого? чего?)
+D — kome? čemu? (кому? чему?)
+A — koga? šta? (кого? что?)
+V — обращение
+I — (s) kim? (s) čim? (кем? чем?)
+L — o kome? o čemu? (о ком? о чём?)
+
 6.1. Полная парадигма: kost / noć / radost
 Падеж	Ед.ч. (kost)	Ед.ч. (noć)	Ед.ч. (radost)	Мн.ч. (kosti)
 N	kost	noć	radost	kosti
@@ -21,4 +30,20 @@ So je u maloj posudi. Dodajem so u toplo jelo.
 
 6.3. Особенность инструментала
 В I ед.ч. — -ju / -i: kost — košću / kosti; noć — noću / noći; radost — radošću / radosti; ljubav — ljubavlju / ljubavi; misao — mišlju / misli.
+
+Упражнения
+1. Просклоняйте kost: G, D, A, I, L.
+2. Вставьте нужную форму: Razgovaramo o velikoj ___ (radost). Idem prema staroj ___ (kost). U mračnoj ___ (noć) ne idem sam.
+3. Образуйте I ед.ч.: kost, noć, ljubav, misao.
+4. Образуйте множественное число: kost, noć.
+5. Согласуйте: Ova stara ___ (kost) je slomljena.
+6. Переведите: «Я чувствую большую радость».
+
+Ключи
+1. kosti, kosti, kost, košću / kosti, kosti.
+2. radosti; kosti; noći.
+3. košću / kosti; noću / noći; ljubavlju / ljubavi; mišlju / misli.
+4. kosti, noći.
+5. kost.
+6. Osećam veliku radost.
 
