@@ -190,7 +190,7 @@ export function ReadingScreen({ script, onBack }: Props) {
               key={t.id}
               type="button"
               onClick={() => setActiveId(t.id)}
-              className="flex w-full cursor-pointer items-center gap-3 rounded-xl border-2 border-b-4 border-border bg-card px-4 py-3 text-left transition-colors hover:bg-secondary"
+              className="flex w-full cursor-pointer items-center gap-3 rounded-xl border border-border bg-card px-4 py-3 text-left transition-colors hover:bg-secondary"
             >
               <BookOpen className="h-5 w-5 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
               <span className="min-w-0">

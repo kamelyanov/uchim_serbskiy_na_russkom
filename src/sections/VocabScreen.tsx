@@ -62,7 +62,7 @@ function ThemeList({
           <div
             key={theme.id}
             className={cn(
-              'overflow-hidden rounded-xl border-2 border-b-4 border-border bg-card transition-colors',
+              'overflow-hidden rounded-xl border border-border bg-card transition-colors',
               open && 'border-[hsl(var(--primary))]'
             )}
           >
@@ -300,7 +300,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               setDragX(0);
             }}
             className={cn(
-              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-2xl border-2 border-b-4 border-border bg-card px-6 py-10 text-center select-none transition-all duration-100',
+              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-2xl border border-border bg-card px-6 py-10 text-center select-none transition-all duration-100',
               revealed && 'cursor-default',
               hintSwipe && !revealed && !dragX && 'hint-swipe',
               !exitDir && 'card-enter',
@@ -487,7 +487,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
 
       {extraVocabThemes.length > 0 && (
         <section className="mt-5">
-          <div className="mb-3 rounded-xl border-2 border-b-4 border-border bg-card px-4 py-4">
+          <div className="mb-3 rounded-xl border border-border bg-card px-4 py-4">
             <h2 className="flex items-center gap-2 font-display text-lg text-[hsl(var(--primary))]">
               <Layers className="h-5 w-5" aria-hidden="true" />
               Ещё больше слов

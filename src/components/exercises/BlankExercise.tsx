@@ -20,12 +20,12 @@ export function BlankExerciseView({ exercise, script, selected, onChange, checke
       </p>
       <p className="mb-4 text-muted-foreground font-semibold">{exercise.ru}</p>
 
-      <div className="mb-5 rounded-2xl border-2 border-border bg-card px-4 py-5">
+      <div className="mb-5 rounded-xl border bg-card px-4 py-5">
         <p className="font-serifbian text-2xl leading-relaxed">
           {sr(exercise.before, script)}
           <span
             className={cn(
-              'mx-1 inline-block min-w-[72px] rounded-lg border-b-4 px-2 text-center align-baseline',
+              'mx-1 inline-block min-w-[72px] rounded-md border-b-2 px-2 text-center align-baseline',
               selected
                 ? 'border-[hsl(var(--primary))] text-[hsl(var(--primary))]'
                 : 'border-border text-transparent',
@@ -52,7 +52,7 @@ export function BlankExerciseView({ exercise, script, selected, onChange, checke
               className={cn(
                 'tile px-5 py-3 text-lg',
                 checked === null && isSelected &&
-                  'border-[hsl(var(--primary))] bg-[hsl(142_55%_92%)] text-[hsl(var(--primary))]',
+                  'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]',
                 checked === 'correct' && isAnswer &&
                   'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]',
                 checked === 'correct' && !isAnswer && 'opacity-60',

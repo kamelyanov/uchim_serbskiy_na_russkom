@@ -168,7 +168,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
         <button
           type="button"
           onClick={() => setTipsOpen(true)}
-          className="flex w-full max-w-xs items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-4 py-3 text-left transition-colors"
+          className="flex w-full max-w-xs items-center justify-center gap-2 rounded-2xl border px-4 py-3 text-left transition-colors"
           style={{
             borderColor: `hsl(${theme.colorDeep})`,
             backgroundColor: `hsl(${theme.color})`,
@@ -217,7 +217,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
       {/* Top bar */}
-      <div className="flex items-center gap-3 pt-4 pb-2">
+      <div className="flex items-center gap-3 pt-2 pb-2">
         <button
           type="button"
           onClick={onExit}
@@ -227,7 +227,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
           <X className="h-6 w-6" />
         </button>
         <div
-          className="h-4 flex-1 overflow-hidden rounded-full bg-secondary"
+          className="h-2.5 flex-1 overflow-hidden rounded-full bg-secondary"
           role="progressbar"
           aria-valuenow={Math.round(progress * 100)}
           aria-valuemin={0}
@@ -323,7 +323,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
       <div className="flex-1" />
 
       {/* Bottom: проверка/фидбек + грамматика, приколочены к низу экрана */}
-      <div className="sticky bottom-0 -mx-4 border-t-2 border-border bg-background px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto w-full lg:w-[600px]">
           {/* Фидбек занимает место всегда — кнопка не прыгает при появлении */}
           <div className="mb-3 flex min-h-[32px] items-center">
@@ -341,7 +341,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
                 </span>
                 <p
                   className={cn(
-                    'font-display text-lg',
+                    'text-base font-semibold',
                     checked === 'correct' ? 'text-[hsl(var(--success))]' : 'text-[hsl(var(--error))]'
                   )}
                 >
@@ -351,7 +351,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
             )}
           </div>
           {checked === 'correct' && lesson.insight && (
-            <div className="slide-up mb-3 flex items-start gap-2.5 rounded-2xl border-2 border-border bg-secondary/50 p-3.5 text-left">
+            <div className="slide-up mb-3 flex items-start gap-2.5 rounded-xl border bg-secondary/50 p-3 text-left">
               <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
               <p className="text-sm leading-relaxed font-semibold">{lesson.insight}</p>
             </div>
@@ -364,7 +364,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
             ) : (
               <button
                 type="button"
-                className="btn-push w-full bg-[hsl(var(--primary))] px-6 py-3.5 text-[hsl(var(--primary-foreground))]"
+                className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))]"
                 disabled={!canCheck}
                 onClick={check}
               >
@@ -375,7 +375,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
             <button
               type="button"
               className={cn(
-                'btn-push w-full px-6 py-3.5 text-white',
+                'btn-push w-full px-5 py-3 text-white',
                 checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--error))]'
               )}
               onClick={checked === 'wrong' ? retry : next}

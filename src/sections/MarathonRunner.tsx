@@ -174,7 +174,7 @@ export function MarathonRunner({
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
       {/* Top bar */}
-      <div className="flex items-center gap-3 pt-4 pb-2">
+      <div className="flex items-center gap-3 pt-2 pb-2">
         <button
           type="button"
           onClick={onExit}
@@ -184,7 +184,7 @@ export function MarathonRunner({
           <X className="h-6 w-6" />
         </button>
         <div
-          className="h-4 flex-1 overflow-hidden rounded-full bg-secondary"
+          className="h-2.5 flex-1 overflow-hidden rounded-full bg-secondary"
           role="progressbar"
           aria-valuenow={Math.round(progress * 100)}
           aria-valuemin={0}
@@ -284,7 +284,7 @@ export function MarathonRunner({
       <div className="flex-1" />
 
       {/* Bottom: проверка/фидбек + грамматика, приколочены к низу экрана */}
-      <div className="sticky bottom-0 -mx-4 border-t-2 border-border bg-background px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto w-full lg:w-[600px]">
           {/* Фидбек занимает место всегда — кнопка не прыгает при появлении */}
           <div className="mb-3 flex min-h-[32px] items-center">
@@ -302,7 +302,7 @@ export function MarathonRunner({
                 </span>
                 <p
                   className={cn(
-                    'font-display text-lg',
+                    'text-base font-semibold',
                     checked === 'correct' ? 'text-[hsl(var(--success))]' : 'text-[hsl(var(--error))]'
                   )}
                 >
@@ -319,7 +319,7 @@ export function MarathonRunner({
             ) : (
               <button
                 type="button"
-                className="btn-push w-full bg-[hsl(var(--primary))] px-6 py-3.5 text-[hsl(var(--primary-foreground))]"
+                className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))]"
                 disabled={!canCheck}
                 onClick={check}
               >
@@ -330,7 +330,7 @@ export function MarathonRunner({
             <button
               type="button"
               className={cn(
-                'btn-push w-full px-6 py-3.5 text-white',
+                'btn-push w-full px-5 py-3 text-white',
                 checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--error))]'
               )}
               onClick={checked === 'wrong' && exercise.type !== 'match' ? retry : next}

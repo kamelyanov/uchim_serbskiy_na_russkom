@@ -144,18 +144,15 @@
 }
 
 @layer components {
-  /* Chunky push button, Duolingo-style */
+  /* Clean flat button */
   .btn-push {
-    @apply relative inline-flex items-center justify-center gap-2 rounded-lg font-medium uppercase tracking-wide transition-all duration-150 select-none cursor-pointer;
-    box-shadow: 0 2px 0 0 rgb(0 0 0 / 0.18);
-    transform: translateY(0);
+    @apply relative inline-flex items-center justify-center gap-2 rounded-xl font-medium transition-colors duration-150 select-none cursor-pointer;
   }
   .btn-push:hover:not(:disabled) {
     filter: brightness(1.05);
   }
   .btn-push:active:not(:disabled) {
-    transform: translateY(2px);
-    box-shadow: 0 0 0 0 rgb(0 0 0 / 0.18);
+    transform: scale(0.99);
   }
   .btn-push:disabled {
     @apply opacity-40 cursor-not-allowed;
@@ -167,7 +164,7 @@
 
   /* Word tile */
   .tile {
-    @apply inline-flex items-center justify-center rounded-xl border-2 border-b-4 bg-card px-2.5 py-1.5 font-medium cursor-pointer transition-all duration-150 select-none;
+    @apply inline-flex items-center justify-center rounded-lg border-2 bg-card px-2.5 py-1.5 font-medium cursor-pointer transition-all duration-150 select-none;
     min-height: 40px;
   }
   .tile:hover:not(:disabled) { @apply bg-secondary; }

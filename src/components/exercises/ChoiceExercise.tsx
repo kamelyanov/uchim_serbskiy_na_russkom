@@ -26,7 +26,7 @@ export function ChoiceExerciseView({ exercise, script, selected, onChange, check
       <p className="text-sm font-medium uppercase tracking-wider text-muted-foreground mb-2">
         {exercise.promptLang === 'ru' ? 'Переведите на сербский' : 'Переведите на русский'}
       </p>
-      <div className="mb-4 flex items-center gap-1 rounded-2xl border-2 border-border bg-card px-4 py-3">
+      <div className="mb-4 flex items-center gap-1 rounded-xl border bg-card px-4 py-3">
         <p className="font-serifbian text-xl flex-1">{prompt}</p>
         {exercise.promptLang === 'sr' && <SpeakerButton text={exercise.prompt} size="sm" />}
       </div>
@@ -41,10 +41,10 @@ export function ChoiceExerciseView({ exercise, script, selected, onChange, check
               disabled={checked !== null}
               onClick={() => onChange(i)}
               className={cn(
-                'w-full rounded-2xl border-2 border-b-4 px-4 py-3 text-left font-medium text-lg transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
+                'w-full rounded-xl border-2 px-4 py-3 text-left font-medium text-lg transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
                 checked === null &&
                   (isSelected
-                    ? 'border-[hsl(var(--primary))] bg-[hsl(142_55%_92%)] text-[hsl(var(--primary))]'
+                    ? 'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]'
                     : 'border-border bg-card hover:bg-secondary active:scale-[0.98]'),
                 checked === 'correct' && isAnswer &&
                   'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]',

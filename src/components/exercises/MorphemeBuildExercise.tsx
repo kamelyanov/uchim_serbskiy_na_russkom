@@ -53,7 +53,7 @@ export function MorphemeBuildExerciseView({ exercise, script, selected, onChange
       <p className="text-sm font-medium uppercase tracking-wider text-muted-foreground mb-2">
         Соберите слово из морфем
       </p>
-      <div className="mb-4 rounded-2xl border-2 border-border bg-card px-4 py-3">
+      <div className="mb-4 rounded-xl border bg-card px-4 py-3">
         <p className="font-serifbian text-xl">{exercise.ru}</p>
       </div>
 

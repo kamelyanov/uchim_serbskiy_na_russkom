@@ -82,7 +82,7 @@ function RootList({ onPick, script }: { onPick: (id: string) => void; script: Sc
             key={r.id}
             type="button"
             onClick={() => onPick(r.id)}
-            className="btn-push rounded-2xl border-2 border-b-4 border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
+            className="btn-push rounded-2xl border border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
           >
             <p className="font-serifbian text-2xl font-medium text-[hsl(var(--primary))]">
               {sr(r.root, script)}-

@@ -113,7 +113,7 @@ export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: 
                 className={cn(
                   'tile w-full pop-in text-base px-2 py-3',
                   isSelected &&
-                    'border-[hsl(var(--primary))] bg-[hsl(142_55%_92%)] text-[hsl(var(--primary))]',
+                    'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]',
                   isWrong &&
                     'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))] wiggle',
                   isMatched &&

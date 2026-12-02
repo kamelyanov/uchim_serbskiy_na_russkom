@@ -34,7 +34,7 @@ export function SummaryScreen({ xp, total, mistakes, streak, nextLessonTitle, on
     <div className="mx-auto flex min-h-dvh w-full max-w-md lg:max-w-2xl flex-col items-center justify-center gap-6 px-6 text-center">
       <Owl size={140} mood="excited" className="float-slow" />
       <div>
-        <h2 className="font-display text-3xl text-[hsl(var(--primary))]">
+        <h2 className="text-2xl font-semibold text-[hsl(var(--primary))]">
           {perfect ? 'Идеальный урок!' : 'Урок пройден!'}
         </h2>
         <p className="mt-1 font-medium text-muted-foreground">
@@ -42,27 +42,27 @@ export function SummaryScreen({ xp, total, mistakes, streak, nextLessonTitle, on
         </p>
       </div>
 
-      <div className="grid w-full grid-cols-3 gap-3 pop-in-stagger">
-        <div className="rounded-2xl border-2 border-b-4 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-2 py-4">
-          <Zap className="mx-auto mb-1 h-6 w-6 fill-[hsl(var(--ink))] text-[hsl(var(--ink))]" />
-          <p className="font-display text-xl text-[hsl(var(--ink))]">+{xp}</p>
-          <p className="text-xs font-medium uppercase tracking-wide text-[hsl(var(--ink))]/75">XP</p>
+      <div className="grid w-full grid-cols-3 gap-2.5 pop-in-stagger">
+        <div className="rounded-xl bg-secondary px-2 py-3">
+          <Zap className="mx-auto mb-1 h-5 w-5 fill-[hsl(var(--gold))] text-[hsl(var(--gold))]" />
+          <p className="text-lg font-semibold">+{xp}</p>
+          <p className="text-xs text-muted-foreground">XP</p>
         </div>
-        <div className="rounded-2xl border-2 border-b-4 border-[hsl(210_50%_37%)] bg-[hsl(210_45%_50%)] px-2 py-4 text-white">
-          <Target className="mx-auto mb-1 h-6 w-6" />
-          <p className="font-display text-xl">{accuracy}%</p>
-          <p className="text-xs font-medium uppercase tracking-wide text-white/85">Точность</p>
+        <div className="rounded-xl bg-secondary px-2 py-3">
+          <Target className="mx-auto mb-1 h-5 w-5 text-[hsl(var(--primary))]" />
+          <p className="text-lg font-semibold">{accuracy}%</p>
+          <p className="text-xs text-muted-foreground">Точность</p>
         </div>
-        <div className="rounded-2xl border-2 border-b-4 border-[hsl(8_62%_44%)] bg-[hsl(8_68%_58%)] px-2 py-4 text-white">
-          <Flame className="mx-auto mb-1 h-6 w-6 fill-current" />
-          <p className="font-display text-xl">{streak}</p>
-          <p className="text-xs font-medium uppercase tracking-wide text-white/85">Серия</p>
+        <div className="rounded-xl bg-secondary px-2 py-3">
+          <Flame className="mx-auto mb-1 h-5 w-5 fill-[hsl(var(--error))] text-[hsl(var(--error))]" />
+          <p className="text-lg font-semibold">{streak}</p>
+          <p className="text-xs text-muted-foreground">Серия</p>
         </div>
       </div>
 
       <button
         type="button"
-        className="btn-push w-full bg-[hsl(var(--primary))] px-6 py-4 text-lg text-[hsl(var(--primary-foreground))]"
+        className="btn-push w-full bg-[hsl(var(--primary))] px-6 py-3.5 text-[hsl(var(--primary-foreground))]"
         onClick={onContinue}
       >
         Продолжить
@@ -71,7 +71,7 @@ export function SummaryScreen({ xp, total, mistakes, streak, nextLessonTitle, on
       {onNextLesson && (
         <button
           type="button"
-          className="btn-push w-full border-2 border-[hsl(var(--primary))] bg-background px-6 py-3 text-[hsl(var(--primary))]"
+          className="btn-push w-full border border-[hsl(var(--primary))] bg-background px-6 py-3 text-[hsl(var(--primary))]"
           onClick={onNextLesson}
         >
           Следующее задание{nextLessonTitle ? `: ${nextLessonTitle}` : ''} →
