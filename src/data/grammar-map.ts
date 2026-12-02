@@ -8,7 +8,7 @@ const DEFAULT_BY_SECTION: Record<string, string> = {
   s2: 'glagoli-prezent',
   s3: 'glagoli-perfekat',
   s4: 'glagoli-kondicional',
-  s5: 'glagoli-vid',
+  s5: 'slozene-recenice',
   s6: 'glagoli-aorist',
   s7: 'glagoli-kondicional',
   s8: 'slozene-recenice',
@@ -120,15 +120,54 @@ const OVERRIDES: Record<string, string> = {
   s4u1l59: 'slozene-recenice', // iako, mada
   s4u1l60: 'slozene-recenice', // итоговая практика
 
-  // Модуль 5 (B1, вид глагола / прошедшее)
-  s5u1l7: 'glagoli-perfekat', // past tense
-  s5u1l13: 'glagoli-perfekat', // memories, past events
-  s5u1l19: 'glagoli-perfekat', // the past
-  s5u1l29: 'glagoli-perfekat', // form the past tense
-  s5u1l37: 'glagoli-vid', // verb phrases
-  s5u1l51: 'glagoli-perfekat', // recount experiences
-  s5u1l42: 'brojevi', // transactions
-  s5u1l46: 'glagoli-modalni', // wants and needs
+  // Модуль 6 (B1→B2, косвенная речь и сложный синтаксис)
+  s5u1l1: 'slozene-recenice', // kaže da
+  s5u1l2: 'slozene-recenice', // rekao je da
+  s5u1l3: 'slozene-recenice', // косвенный вопрос da li
+  s5u1l4: 'slozene-recenice', // šta/ko/kako
+  s5u1l5: 'slozene-recenice', // команда da+prezent
+  s5u1l6: 'slozene-recenice', // практика
+  s5u1l7: 'zamenice-upitne', // koji
+  s5u1l8: 'zamenice-upitne', // koji по падежам
+  s5u1l9: 'zamenice-upitne', // čiji
+  s5u1l10: 'zamenice-upitne', // koji с предлогами
+  s5u1l11: 'zamenice-upitne', // практика
+  s5u1l12: 'veznici', // zato što, jer
+  s5u1l13: 'glagoli-kondicional', // da bih
+  s5u1l14: 'veznici', // iako, uprkos
+  s5u1l15: 'veznici', // dok, čim, nakon što
+  s5u1l16: 'veznici', // ukoliko
+  s5u1l17: 'veznici', // kao da
+  s5u1l18: 'veznici', // практика
+  s5u1l19: 'enklitike', // клитики на втором месте
+  s5u1l20: 'zamenice-kratke', // me/te/ga/je
+  s5u1l21: 'zamenice-kratke', // двойные клитики
+  s5u1l22: 'red-reci', // порядок и акцент
+  s5u1l23: 'red-reci', // практика
+  s5u1l24: 'veznici-recce-uzvici', // dakle, znači
+  s5u1l25: 'veznici-recce-uzvici', // naravno, možda
+  s5u1l26: 'veznici-recce-uzvici', // čini se da
+  s5u1l27: 'veznici-recce-uzvici', // ukratko, uopšte
+  s5u1l28: 'veznici-recce-uzvici', // практика
+  s5u1l29: 'pasiv-bezlicne', // mora se
+  s5u1l30: 'pasiv-bezlicne', // hladno mi je
+  s5u1l31: 'pasiv-bezlicne', // lako je reći
+  s5u1l32: 'pasiv-bezlicne', // практика
+  s5u1l33: 'veznici-recce-uzvici', // upravo, baš, čak
+  s5u1l34: 'veznici-recce-uzvici', // ipak, ionako
+  s5u1l35: 'veznici-recce-uzvici', // samo, jedino, bar
+  s5u1l36: 'veznici-recce-uzvici', // практика
+  s5u1l37: 'slozene-recenice', // siguran sam da
+  s5u1l38: 'slozene-recenice', // bojim se da
+  s5u1l39: 'slozene-recenice', // žao mi je što
+  s5u1l40: 'slozene-recenice', // практика
+  s5u1l41: 'slozene-recenice', // хронология
+  s5u1l42: 'slozene-recenice', // причины и следствия
+  s5u1l43: 'slozene-recenice', // прошлое vs настоящее
+  s5u1l44: 'slozene-recenice', // связный текст
+  s5u1l49: 'slozene-recenice', // po mom mišljenju
+  s5u1l50: 'slozene-recenice', // slažem se
+  s5u1l51: 'slozene-recenice', // итоговая практика
 
   // Модуль 6 (B1, аорист / сложное)
   s6u1l13: 'slozene-recenice', // report what someone said
