@@ -15,7 +15,7 @@ import {
   Lightbulb, HeartCrack, Target, KeyRound, Thermometer, Boxes, Scale,
   ClipboardCheck, Sprout, Route, Gavel, CloudRain, Flag, Shield, Radio,
   ThumbsDown, Swords, CloudLightning, Brain, HelpCircle, BadgeCheck, Ban,
-  Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw,
+  Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw, ChevronRight,
   BookMarked, Library,
   Volume2, Type, Beaker,
   type LucideIcon,
@@ -25,7 +25,6 @@ import { sections, findLesson, findNextLessonId, firstIncompleteInSection } from
 import { sr } from '../lib/transliterate';
 import { TipsSheet } from '../components/TipsSheet';
 import { Owl } from '../components/Owl';
-import { useIsMobile } from '../hooks/use-mobile';
 import { PALETTE_NAMES, PALETTE_SWATCH, PALETTES, nextPalette, type Palette } from '../lib/palettes';
 import { cn } from '@/lib/utils';
 
@@ -49,9 +48,6 @@ const ICONS: Record<string, LucideIcon> = {
   Feather, Percent, Globe, HomeIcon, Play,
 };
 
-// Zigzag offsets for the lesson nodes (Duolingo-style winding path).
-const OFFSETS = [0, 44];
-
 interface Props {
   script: Script;
   onToggleScript: () => void;
@@ -70,7 +66,6 @@ interface Props {
 
 export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab }: Props) {
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
-  const isMobile = useIsMobile();
 
   const nextLessonId = useMemo(
     () => findNextLessonId(progress.completedLessons),
@@ -99,7 +94,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-14">
       {/* Sticky header */}
-      <header className="sticky top-0 z-40 -mx-4 border-b-2 border-border bg-background/95 px-4 py-2 backdrop-blur">
+      <header className="sticky top-0 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-2 backdrop-blur">
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2">
             <button
@@ -107,11 +102,11 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               aria-label="Наверх"
               title="Наверх"
-              className="flex min-w-0 cursor-pointer items-center gap-2 rounded-full transition-transform hover:scale-105 focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]"
+              className="flex min-w-0 cursor-pointer items-center gap-2 rounded-full focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]"
             >
-              <Owl size={32} />
+              <Owl size={28} />
               <span
-                className="truncate font-narrow text-[24px] font-semibold uppercase leading-none tracking-tight text-[hsl(var(--primary))] sm:text-[32px]"
+                className="truncate font-narrow text-lg font-semibold uppercase leading-none tracking-tight text-[hsl(var(--primary))] sm:text-xl"
                 title="Učimo srpski znajući ruski"
               >
                 Učimo srpski znajući ruski
@@ -119,12 +114,12 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             </button>
           </div>
           <div className="flex items-center gap-2 sm:gap-3">
-            <span className="flex items-center gap-1 font-medium text-[hsl(var(--gold-deep))]" title="Streak">
-              <Flame className="h-5 w-5 fill-current" aria-hidden="true" />
+            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--gold-deep))]" title="Streak">
+              <Flame className="h-4 w-4 fill-current" aria-hidden="true" />
               {progress.streak}
             </span>
-            <span className="flex items-center gap-1 font-medium text-[hsl(var(--primary))]" title="Total XP">
-              <Zap className="h-5 w-5 fill-current" aria-hidden="true" />
+            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--primary))]" title="Total XP">
+              <Zap className="h-4 w-4 fill-current" aria-hidden="true" />
               {progress.xp}
             </span>
             <button
@@ -132,7 +127,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               onClick={onTogglePalette}
               aria-label={`Цветовая гамма: ${PALETTE_NAMES[palette]}. Нажми, чтобы переключить`}
               title={`Гамма: ${PALETTE_NAMES[palette]} → ${PALETTE_NAMES[nextPalette(palette)]}`}
-              className="btn-push bg-secondary px-3 py-1.5 text-sm text-secondary-foreground"
+              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-secondary-foreground transition-colors hover:bg-muted"
             >
               <PaletteIcon className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -140,7 +135,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               type="button"
               onClick={onToggleScript}
               aria-label="Переключить латиницу / кириллицу"
-              className="btn-push bg-secondary px-3 py-1.5 text-sm text-secondary-foreground"
+              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-sm text-secondary-foreground transition-colors hover:bg-muted"
               title="Латиница / кириллица"
             >
               <span className="flex items-center gap-1 leading-none">
@@ -153,80 +148,62 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
         </div>
       </header>
 
-      {/* Tabs: dictionary & grammar (main menu only) */}
-      <div className="sticky top-[calc(3rem+2px)] z-30 -mx-4 flex gap-2 border-b-2 border-border bg-background/95 px-4 py-1 backdrop-blur">
-        <button
-          type="button"
-          onClick={onOpenVocab}
-          className="group flex flex-1 cursor-pointer items-center justify-center gap-1.5 py-0.5"
-        >
-          <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
-            <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
-          </span>
-          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Слова</span>
-        </button>
-        <button
-          type="button"
-          onClick={onOpenGrammar}
-          className="group flex flex-1 cursor-pointer items-center justify-center gap-1.5 py-0.5"
-        >
-          <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
-            <Library className="h-3.5 w-3.5" aria-hidden="true" />
-          </span>
-          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Грамматика</span>
-        </button>
-        <button
-          type="button"
-          onClick={onOpenReading}
-          className="group flex flex-1 cursor-pointer items-center justify-center gap-1.5 py-0.5"
-        >
-          <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
-            <Newspaper className="h-3.5 w-3.5" aria-hidden="true" />
-          </span>
-          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Чтение</span>
-        </button>
-        <button
-          type="button"
-          onClick={onOpenLab}
-          className="group flex flex-1 cursor-pointer items-center justify-center gap-1.5 py-0.5"
-        >
-          <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
-            <Beaker className="h-3.5 w-3.5" aria-hidden="true" />
-          </span>
-          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Лаборатория</span>
-        </button>
+      {/* Tabs: segmented control */}
+      <div className="sticky top-[calc(3rem+2px)] z-30 -mx-4 border-b border-border bg-background/95 px-4 py-2 backdrop-blur">
+        <div className="flex gap-1 rounded-full bg-secondary p-1">
+          {[
+            { onClick: onOpenVocab, icon: BookMarked, label: 'Слова' },
+            { onClick: onOpenGrammar, icon: Library, label: 'Грамматика' },
+            { onClick: onOpenReading, icon: Newspaper, label: 'Чтение' },
+            { onClick: onOpenLab, icon: Beaker, label: 'Лаборатория' },
+          ].map(({ onClick, icon: TabIcon, label }) => (
+            <button
+              key={label}
+              type="button"
+              onClick={onClick}
+              className="flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full px-2 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
+            >
+              <TabIcon className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="hidden min-[420px]:inline">{label}</span>
+            </button>
+          ))}
+        </div>
       </div>
 
       {sections.map((section) => (
-        <div key={section.id} className="mt-5">
-          {/* Section banner */}
+        <div key={section.id} className="mt-3">
+          {/* Section card */}
           {section.units.length > 0 ? (
-            <div className="mb-4 rounded-2xl border-2 border-b-4 px-5 py-4 text-white"
-              style={{
-                backgroundColor: `hsl(${section.units[0].color})`,
-                borderColor: `hsl(${section.units[0].colorDeep})`,
-              }}
-            >
-              <p className="text-xs font-medium uppercase tracking-widest text-white/85">
-                {section.titleRu} · CEFR {section.cefr}
-              </p>
-              <p className="font-display text-lg leading-snug">{section.descriptionRu}</p>
+            <div className="mb-2.5 flex items-center gap-3 rounded-2xl bg-secondary px-4 py-3">
+              <div className="min-w-0 flex-1">
+                <div className="mb-0.5 flex items-center gap-2">
+                  <p className="text-sm font-semibold">
+                    {section.titleRu}
+                  </p>
+                  <span className="rounded-full bg-card px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+                    CEFR {section.cefr}
+                  </span>
+                </div>
+                <p className="truncate text-xs text-muted-foreground">{section.descriptionRu}</p>
+              </div>
               <button
                 type="button"
                 onClick={() => onStartSection(section.index)}
-                className="btn-push mt-3 flex items-center gap-1.5 bg-white px-4 py-2 text-sm font-medium uppercase tracking-wide"
-                style={{ color: `hsl(${section.units[0].colorDeep})` }}
+                className="flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full bg-card px-3 py-1.5 text-xs font-medium text-[hsl(var(--primary))] transition-colors hover:bg-muted"
               >
-                <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-                Начать этот модуль
+                <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+                Марафон
               </button>
             </div>
           ) : (
-            <div className="mb-4 rounded-2xl border-2 border-dashed border-border bg-secondary/40 px-5 py-4">
-              <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
-                {section.titleRu} · CEFR {section.cefr} · Скоро
-              </p>
-              <p className="font-display text-base text-muted-foreground">{section.descriptionRu}</p>
+            <div className="mb-2.5 rounded-2xl border border-dashed border-border px-4 py-3">
+              <div className="flex items-center gap-2">
+                <p className="text-sm font-medium text-muted-foreground">{section.titleRu}</p>
+                <span className="rounded-full bg-secondary px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+                  {section.cefr} · Скоро
+                </span>
+              </div>
+              <p className="mt-0.5 text-xs text-muted-foreground">{section.descriptionRu}</p>
             </div>
           )}
 
@@ -238,109 +215,96 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             ).length;
             const unitDone = completedCount === unit.lessons.length;
             return (
-              <div key={unit.id} className="mb-10">
-                {/* Unit header */}
-                <div
-                  className="mb-4 flex items-center justify-between gap-3 rounded-2xl border-2 border-b-4 px-4 py-3 text-white"
-                  style={{
-                    backgroundColor: `hsl(${unit.color})`,
-                    borderColor: `hsl(${unit.colorDeep})`,
-                  }}
-                >
-                  <div className="min-w-0">
-                    <p className="font-display text-lg leading-tight">{unit.titleRu}</p>
-                    <p className="truncate text-sm font-medium text-white/85">
+              <div key={unit.id} className="mb-4">
+                {/* Unit header card */}
+                <div className="mb-2.5 flex items-center gap-3 rounded-2xl bg-secondary px-3 py-2.5">
+                  <span
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl"
+                    style={{ backgroundColor: `hsl(${unit.color} / 0.15)`, color: `hsl(${unit.colorDeep})` }}
+                  >
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm font-semibold leading-tight">{unit.titleRu}</p>
+                    <p className="truncate text-xs text-muted-foreground">
                       {sr(unit.titleSr, script)} · {completedCount}/{unit.lessons.length}
+                      {unitDone && ' · пройдено ★'}
                     </p>
                   </div>
                   <button
                     type="button"
                     onClick={() => setTipsTheme(unit)}
-                    className="btn-push flex shrink-0 items-center gap-1.5 bg-white px-3 py-2 text-sm"
-                    style={{ color: `hsl(${unit.colorDeep})` }}
+                    className="flex shrink-0 cursor-pointer items-center gap-1 rounded-full bg-card px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
                     aria-label={`Справочник: ${unit.titleRu}`}
                   >
-                    <BookOpen className="h-4 w-4" aria-hidden="true" />
-                    Справочник
+                    <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span className="hidden sm:inline">Справочник</span>
                   </button>
                 </div>
 
-                {/* Lesson nodes */}
-                <div className="flex flex-col items-center gap-8 pt-5">
+                {/* Lesson list cards */}
+                <div className="flex flex-col gap-2.5">
                   {unit.lessons.map((lesson, li) => {
                     const done = progress.completedLessons.includes(lesson.id);
                     const unlocked = isUnlocked(lesson.id);
                     const clickable = done || unlocked;
                     const isNext = lesson.id === nextLessonId;
-                    const offset = (isMobile ? [0, 20] : OFFSETS)[li % OFFSETS.length] * (li % 4 < 2 ? 1 : -1);
                     return (
-                      <div
+                      <button
                         key={lesson.id}
-                        className={cn('flex items-center gap-3', offset < 0 && 'flex-row-reverse')}
-                        style={{ transform: `translateX(${offset}px)` }}
+                        type="button"
+                        disabled={!clickable}
+                        onClick={() => clickable && onStartLesson(lesson.id)}
+                        title={done ? 'Пройдено — нажми, чтобы повторить' : undefined}
+                        aria-label={`${lesson.titleRu}${done ? ' (пройден, нажми чтобы повторить)' : unlocked ? '' : ' (заблокирован)'}`}
+                        className={cn(
+                          'flex w-full items-center gap-3 rounded-xl border bg-card px-3 py-2.5 text-left transition-colors',
+                          clickable && 'cursor-pointer hover:bg-secondary/60',
+                          isNext
+                            ? 'border-[hsl(var(--primary))]'
+                            : 'border-border',
+                          !clickable && 'cursor-not-allowed opacity-55'
+                        )}
                       >
-                        <button
-                          type="button"
-                          disabled={!clickable}
-                          onClick={() => clickable && onStartLesson(lesson.id)}
-                          title={done ? 'Пройдено — нажми, чтобы повторить' : undefined}
-                          aria-label={`${lesson.titleRu}${done ? ' (пройден, нажми чтобы повторить)' : unlocked ? '' : ' (заблокирован)'}`}
-                          className={cn(
-                            'group relative flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full border-b-6 transition-all duration-150 focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--ring))]',
-                            done &&
-                              'cursor-pointer border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] text-[hsl(var(--ink))] hover:brightness-105 active:translate-y-1 active:border-b-2',
-                            !done && unlocked &&
-                              'cursor-pointer text-white hover:brightness-105 active:translate-y-1 active:border-b-2',
-                            !clickable &&
-                              'cursor-not-allowed border-[hsl(110_10%_70%)] bg-[hsl(110_12%_82%)] text-[hsl(110_8%_55%)]',
-                            isNext && 'star-pop'
-                          )}
+                        <span
+                          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg"
                           style={
-                            !done && unlocked
-                              ? {
-                                  backgroundColor: `hsl(${unit.color})`,
-                                  borderColor: `hsl(${unit.colorDeep})`,
-                                }
-                              : undefined
+                            done
+                              ? { backgroundColor: 'hsl(var(--gold) / 0.18)', color: 'hsl(var(--gold-deep))' }
+                              : unlocked
+                                ? { backgroundColor: `hsl(${unit.color} / 0.15)`, color: `hsl(${unit.colorDeep})` }
+                                : { backgroundColor: 'hsl(var(--secondary))', color: 'hsl(var(--muted-foreground))' }
                           }
                         >
-                          {done ? (
-                            <Check className="h-8 w-8" strokeWidth={3.5} />
-                          ) : unlocked ? (
-                            <Icon className="h-8 w-8" />
-                          ) : (
-                            <Lock className="h-7 w-7" />
-                          )}
-                          {isNext && (
-                            <span
-                              className="absolute -top-8 left-1/2 -translate-x-1/2 rounded-xl border-2 border-b-4 bg-card px-2.5 py-0.5 text-xs font-medium uppercase tracking-wide whitespace-nowrap"
-                              style={{
-                                color: `hsl(${unit.colorDeep})`,
-                                borderColor: `hsl(${unit.color})`,
-                              }}
-                            >
-                              Старт
-                            </span>
-                          )}
-                        </button>
-                        <span
-                          className={cn(
-                            'max-w-[160px] text-sm font-medium leading-tight sm:max-w-[200px]',
-                            done && 'text-muted-foreground',
-                            !unlocked && 'text-muted-foreground/60'
-                          )}
-                        >
-                          {lesson.titleRu} / {sr(lesson.titleSr, script)}
+                          <Icon className="h-4 w-4" aria-hidden="true" />
                         </span>
-                      </div>
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-[11px] leading-tight text-muted-foreground">
+                            Урок {li + 1} · {sr(lesson.titleSr, script)}
+                          </span>
+                          <span className={cn(
+                            'block truncate text-sm font-medium leading-snug',
+                            !clickable && 'text-muted-foreground'
+                          )}>
+                            {lesson.titleRu}
+                          </span>
+                        </span>
+                        {isNext && (
+                          <span className="shrink-0 rounded-full bg-[hsl(var(--primary))] px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-[hsl(var(--primary-foreground))]">
+                            Старт
+                          </span>
+                        )}
+                        {done ? (
+                          <Check className="h-4 w-4 shrink-0 text-[hsl(var(--gold-deep))]" aria-hidden="true" />
+                        ) : unlocked ? (
+                          <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                        ) : (
+                          <Lock className="h-4 w-4 shrink-0 text-muted-foreground/60" aria-hidden="true" />
+                        )}
+                      </button>
                     );
                   })}
                 </div>
-                {unitDone && (
-                  <p className="mt-4 text-center text-sm font-medium text-[hsl(var(--gold-deep))]">
-                    Раздел пройден! ★
-                  </p>
-                )}
               </div>
             );
           })}
@@ -351,7 +315,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               {section.plannedUnits.map((u, i) => (
                 <div
                   key={i}
-                  className="flex items-center gap-2.5 rounded-xl border-2 border-dashed border-border px-3.5 py-2.5 text-muted-foreground"
+                  className="flex items-center gap-2.5 rounded-xl border border-dashed border-border px-3.5 py-2.5 text-muted-foreground"
                 >
                   <Lock className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span className="text-sm font-medium">{u.titleRu}</span>
