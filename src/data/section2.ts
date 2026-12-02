@@ -10,7 +10,7 @@ export const section2Units: Theme[] = [
     id: 's2u1',
     titleRu: 'Презент: три спряжения',
     titleSr: 'Prezent: tri spreženja',
-    icon: 'Languages',
+    icon: 'Repeat',
     color: '',
     colorDeep: '',
     tips: [
