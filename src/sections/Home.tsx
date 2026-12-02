@@ -243,7 +243,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 </div>
 
                 {/* Lesson list cards */}
-                <div className="flex flex-col gap-2.5">
+                <div className="mx-auto flex w-4/5 flex-col gap-2.5">
                   {unit.lessons.map((lesson, li) => {
                     const done = progress.completedLessons.includes(lesson.id);
                     const unlocked = isUnlocked(lesson.id);
