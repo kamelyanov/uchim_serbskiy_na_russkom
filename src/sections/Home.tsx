@@ -217,7 +217,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             return (
               <div key={unit.id} className="mb-4">
                 {/* Unit header card */}
-                <div className="mb-2.5 flex items-center gap-3 rounded-2xl bg-secondary px-3 py-2.5">
+                <div className="mx-auto mb-2.5 flex w-[90%] items-center gap-3 rounded-2xl bg-secondary px-3 py-2.5">
                   <span
                     className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl"
                     style={{ backgroundColor: `hsl(${unit.color} / 0.15)`, color: `hsl(${unit.colorDeep})` }}
