@@ -170,7 +170,14 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
         </div>
       </div>
 
-      {sections.map((section) => (
+      {sections.map((section) => {
+        // Кнопка «Начать модуль» скрыта на первом модуле и на уже начатых
+        // (есть хотя бы один пройденный урок — модуль идёт по урокам).
+        const started = section.units.some((u) =>
+          u.lessons.some((l) => progress.completedLessons.includes(l.id))
+        );
+        const showStart = section.index !== sections[0].index && !started;
+        return (
         <div key={section.id} className="mt-3">
           {/* Section card */}
           {section.units.length > 0 ? (
@@ -186,14 +193,16 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 </div>
                 <p className="truncate text-xs text-muted-foreground">{section.descriptionRu}</p>
               </div>
-              <button
-                type="button"
-                onClick={() => onStartSection(section.index)}
-                className="flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full bg-card px-3 py-1.5 text-xs font-medium text-[hsl(var(--primary))] transition-colors hover:bg-muted"
-              >
-                <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-                Начать модуль
-              </button>
+              {showStart && (
+                <button
+                  type="button"
+                  onClick={() => onStartSection(section.index)}
+                  className="flex shrink-0 cursor-pointer items-center gap-1.5 rounded-full bg-card px-3 py-1.5 text-xs font-medium text-[hsl(var(--primary))] transition-colors hover:bg-muted"
+                >
+                  <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+                  Начать модуль
+                </button>
+              )}
             </div>
           ) : (
             <div className="mb-2.5 rounded-2xl border border-dashed border-border px-4 py-3">
@@ -324,7 +333,8 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             </div>
           )}
         </div>
-      ))}
+        );
+      })}
 
       {/* Footer stats */}
       <footer className="mt-6 border-t-2 border-border pt-4 text-center">
