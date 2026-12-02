@@ -224,6 +224,7 @@ export const grammarSections: GrammarSection[] = [
         id: 'imenice-srednji-rod',
         titleRu: 'Средний род',
         blocks: [
+          { type: 'p', text: 'Вопросы падежей: N — ko? šta?; G — koga? čega?; D — kome? čemu?; A — koga? šta?; V — обращение; I — s kim? s čim?; L — o kome? o čemu? (gde?).' },
           { type: 'p', text: 'Полная парадигма: selo (твёрдая основа) / polje (мягкая основа):' },
           {
             type: 'table',
@@ -253,6 +254,7 @@ export const grammarSections: GrammarSection[] = [
         id: 'imenice-drugo-sklonjenje',
         titleRu: 'Второе склонение: женский род на -a',
         blocks: [
+          { type: 'p', text: 'Вопросы падежей: N — ko? šta?; G — koga? čega?; D — kome? čemu?; A — koga? šta?; V — обращение; I — s kim? s čim?; L — o kome? o čemu? (gde?).' },
           {
             type: 'table',
             header: ['Падеж', 'Ед.ч. (žena)', 'Ед.ч. (kuća)', 'Мн.ч. (žene)', 'Мн.ч. (kuće)'],
@@ -294,6 +296,7 @@ export const grammarSections: GrammarSection[] = [
         id: 'imenice-trece-sklonjenje',
         titleRu: 'Третье склонение: женский род на согласный',
         blocks: [
+          { type: 'p', text: 'Вопросы падежей: N — ko? šta?; G — koga? čega?; D — kome? čemu?; A — koga? šta?; V — обращение; I — s kim? s čim?; L — o kome? o čemu? (gde?).' },
           {
             type: 'table',
             header: ['Падеж', 'Ед.ч. (kost)', 'Ед.ч. (noć)', 'Ед.ч. (radost)', 'Мн.ч. (kosti)'],

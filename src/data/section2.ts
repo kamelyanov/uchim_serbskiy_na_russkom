@@ -268,8 +268,9 @@ export const section2Units: Theme[] = [
       {
         heading: 'Семь падежей — та же система, что в русском',
         paragraphs: [
-          'Nominativ (кто/что), Genitiv (кого/чего), Dativ (кому/чему), Akuzativ (кого/что), Vokativ (обращение), Instrumental (кем/чем), Lokativ (о ком/где).',
-          'Дельта с русским: система общая, отличаются окончания и два имени (Akuzativ = винительный, Lokativ = предложный).',
+          'Nominativ — ko? šta? (кто? что?) · Genitiv — koga? čega? (кого? чего?) · Dativ — kome? čemu? (кому? чему?)',
+          'Akuzativ — koga? šta? (кого? что?) · Vokativ — обращение (Petre! Majko!) · Instrumental — s kim? s čim? (с кем? с чем?) · Lokativ — o kome? o čemu? gde? (о ком? о чём? где?)',
+          'Дельта с русским: система общая, отличаются окончания и два имени (Akuzativ = винительный, Lokativ = предложный). Вопросы учим по-сербски — они же подсказывают предлоги: o + Lokativ, s + Instrumental.',
         ],
         examples: [
           { sr: 'knjiga (N)', ru: 'книга (им.)' },
