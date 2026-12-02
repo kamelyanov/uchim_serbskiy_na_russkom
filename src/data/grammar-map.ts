@@ -7,7 +7,7 @@ const DEFAULT_BY_SECTION: Record<string, string> = {
   s1: 'glagoli-prezent',
   s2: 'glagoli-prezent',
   s3: 'glagoli-perfekat',
-  s4: 'glagoli-futur',
+  s4: 'glagoli-kondicional',
   s5: 'glagoli-vid',
   s6: 'glagoli-aorist',
   s7: 'glagoli-kondicional',
@@ -41,22 +41,84 @@ const OVERRIDES: Record<string, string> = {
   s2u1l23: 'zamenice-prisvojne-pokazne', // moj/tvoj/njegov
   s2u1l24: 'zamenice-kratke', // клитики me/te/ga/je
 
-  // Модуль 3 (A1, прошедшее)
-  s3u1l3: 'imenice-prvo-sklonjenje', // документы
-  s3u1l12: 'predlozi', // где живёте
-  s3u1l18: 'glagoli-modalni', // предпочтения
-  s3u1l25: 'glagoli-vid', // изучение языков
+  // Модуль 4 (A2, время и вид: perfekt / futur / вид / imperativ)
+  s3u1l1: 'glagoli-perfekat', // Perfekt: ja sam čitao
+  s3u1l2: 'glagoli-perfekat', // причастие -o/-la/-li
+  s3u1l3: 'glagoli-perfekat', // мн.ч.
+  s3u1l4: 'glagoli-povratni', // perfekt с возвратными
+  s3u1l5: 'glagoli-futur', // futur I
+  s3u1l6: 'glagoli-futur', // futur: вопрос и отрицание
+  s3u1l7: 'glagoli-perfekat', // perfekt или prezent
+  s3u1l8: 'glagoli-futur', // futur: da + prezent
+  s3u1l9: 'glagoli-perfekat', // причастие -ao/-io/-eo
+  s3u1l10: 'glagoli-futur', // futur: тренировка
+  s3u1l11: 'glagoli-perfekat', // рассказ о прошлом
+  s3u1l12: 'glagoli-perfekat', // практика
+  s3u1l13: 'glagoli-vid', // pisati/napisati
+  s3u1l14: 'glagoli-vid', // приставки na-, pro-, po-
+  s3u1l15: 'glagoli-imperativ', // imperativ: idi, čitaj
+  s3u1l16: 'glagoli-imperativ', // -te
+  s3u1l17: 'glagoli-imperativ', // ne čitaj
+  s3u1l18: 'glagoli-imperativ', // nemoj
+  s3u1l19: 'glagoli-vid', // вид в императиве
+  s3u1l20: 'glagoli-vid', // ići/dolaziti
+  s3u1l21: 'glagoli-vid', // вид в прошлом
+  s3u1l22: 'glagoli-vid', // вид в будущем
+  s3u1l23: 'glagoli-aorist', // аорист и impf
+  s3u1l24: 'glagoli-perfekat', // рассказ о выходных
+  s3u1l25: 'glagoli-vid', // время и вид: практика
 
-  // Модуль 4 (A2, будущее)
-  s4u1l6: 'glagoli-prezent', // будни
-  s4u1l10: 'glagoli-prezent', // свой день
-  s4u1l16: 'glagoli-imperativ', // правила
-  s4u1l35: 'veznici-recce-uzvici', // причина
-  s4u1l42: 'pridevi-osnovno', // мода
-  s4u1l43: 'pridevi-osnovno', // начальник
-  s4u1l56: 'prilozi', // природа
-  s4u1l58: 'glagoli-prezent', // вечерние дела
-  s4u1l22: 'glagoli-imperativ', // телефонный разговор
+  // Модуль 5 (B1, kondicional, причастия, se-глаголы, предлоги и связи)
+  s4u1l1: 'glagoli-kondicional', // ja bih čitao
+  s4u1l2: 'glagoli-kondicional', // лица bi
+  s4u1l3: 'glagoli-kondicional', // voleo bih
+  s4u1l4: 'glagoli-kondicional', // da li bi
+  s4u1l5: 'glagoli-kondicional', // ako + prezent
+  s4u1l6: 'glagoli-kondicional', // ako + kondicional
+  s4u1l7: 'glagoli', // деепричастие наст. čitajući
+  s4u1l8: 'glagoli', // деепричастие прош. pročitavši
+  s4u1l9: 'pasiv', // причастие -n
+  s4u1l10: 'pasiv', // причастие -t
+  s4u1l11: 'pasiv', // knjiga je napisana
+  s4u1l12: 'pasiv', // od strane
+  s4u1l13: 'glagoli', // причастие -oći
+  s4u1l14: 'glagoli', // причастие -vši
+  s4u1l15: 'glagoli', // причастия: практика
+  s4u1l16: 'glagoli-kondicional', // bio bih
+  s4u1l17: 'glagoli-kondicional', // da sam znao
+  s4u1l18: 'glagoli-kondicional', // da + prezent (пожелания)
+  s4u1l19: 'glagoli-modalni', // treba da
+  s4u1l20: 'glagoli-modalni', // može da se
+  s4u1l21: 'glagoli-modalni', // mora da se
+  s4u1l22: 'glagoli-povratni', // svideti se
+  s4u1l23: 'glagoli-povratni', // bojati se
+  s4u1l24: 'glagoli-povratni', // sastati se
+  s4u1l25: 'pasiv-bezlicne', // se как пассив
+  s4u1l26: 'glagoli-povratni', // se-глаголы: обзор
+  s4u1l27: 'predlozi', // pre, posle
+  s4u1l28: 'predlozi', // od...do, za
+  s4u1l29: 'veznici', // i, a, ali, jer
+  s4u1l30: 'slozene-recenice', // da, što, kako
+  s4u1l31: 'predlozi', // kod + genitiv
+  s4u1l32: 'predlozi', // kroz, kraj, pored, uz
+  s4u1l33: 'predlozi', // ka, prema, do
+  s4u1l34: 'predlozi', // сводная практика
+  s4u1l35: 'pridevi-komparativ', // bolji, veći, manji
+  s4u1l36: 'pridevi-komparativ', // nego, od
+  s4u1l37: 'pridevi-komparativ', // najbolji
+  s4u1l38: 'prilozi', // brzo, sporo, dobro
+  s4u1l39: 'prilozi', // ovde, tamo, gore
+  s4u1l40: 'prilozi', // sada, kasnije, uvek
+  s4u1l41: 'prilozi', // jednom, dva puta
+  s4u1l42: 'brojevi', // prvi, drugi, treći
+  s4u1l43: 'brojevi', // sto, hiljadu, milion
+  s4u1l44: 'brojevi', // дата
+  s4u1l45: 'brojevi', // koliko je sati
+  s4u1l46: 'brojevi', // dinar, cena
+  s4u1l57: 'veznici', // mislim da, po meni
+  s4u1l58: 'slozene-recenice', // dok, čim, pre nego što
+  s4u1l59: 'slozene-recenice', // iako, mada
+  s4u1l60: 'slozene-recenice', // итоговая практика
 
   // Модуль 5 (B1, вид глагола / прошедшее)
   s5u1l7: 'glagoli-perfekat', // past tense
