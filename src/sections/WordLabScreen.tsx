@@ -42,7 +42,7 @@ export function WordLabScreen({ script, onBack }: Props) {
   const root = wordLabRoots.find((r) => r.id === rootId) ?? null;
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl px-4 pb-16">
+    <div className="mx-auto min-h-dvh w-full max-w-xl px-4 pb-10">
       <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
@@ -84,10 +84,10 @@ function RootList({ onPick, script }: { onPick: (id: string) => void; script: Sc
             onClick={() => onPick(r.id)}
             className="btn-push rounded-2xl border-2 border-b-4 border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
           >
-            <p className="font-serifbian text-2xl font-bold text-[hsl(var(--primary))]">
+            <p className="font-serifbian text-2xl font-medium text-[hsl(var(--primary))]">
               {sr(r.root, script)}-
             </p>
-            <p className="mt-1 text-sm font-bold">{r.gloss}</p>
+            <p className="mt-1 text-sm font-medium">{r.gloss}</p>
             <p className="mt-1 text-xs font-semibold text-muted-foreground">
               {r.members.length} слов в семье
             </p>
@@ -110,10 +110,10 @@ function RootDetail({
   return (
     <div>
       <div className="mb-4 rounded-2xl border-2 border-border bg-card p-4">
-        <p className="font-serifbian text-3xl font-bold text-[hsl(var(--primary))]">
+        <p className="font-serifbian text-3xl font-medium text-[hsl(var(--primary))]">
           {sr(root.root, script)}-
         </p>
-        <p className="mt-1 font-bold">{root.gloss}</p>
+        <p className="mt-1 font-medium">{root.gloss}</p>
       </div>
 
       <div className="mb-4 flex items-start gap-2 rounded-2xl border-2 border-border bg-secondary/50 p-4">
@@ -121,7 +121,7 @@ function RootDetail({
         <p className="text-sm font-semibold leading-relaxed">{root.insight}</p>
       </div>
 
-      <div className="mb-6 overflow-hidden rounded-2xl border-2 border-border">
+      <div className="mb-4 overflow-hidden rounded-2xl border-2 border-border">
         {root.members.map((m, i) => (
           <div
             key={m.word}
@@ -131,7 +131,7 @@ function RootDetail({
             )}
           >
             <div className="min-w-0 flex-1">
-              <p className="font-serifbian text-lg font-bold">
+              <p className="font-serifbian text-lg font-medium">
                 {m.parts.map((p, j) => (
                   <span key={j}>
                     <span className={cn(p === root.root || p.startsWith(root.root) || root.root.startsWith(p) ? 'text-[hsl(var(--primary))]' : 'text-muted-foreground')}>
@@ -151,7 +151,7 @@ function RootDetail({
       <button
         type="button"
         onClick={onTrain}
-        className="btn-push w-full rounded-2xl bg-[hsl(var(--primary))] px-4 py-3 font-extrabold uppercase tracking-wide text-white"
+        className="btn-push w-full rounded-2xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white"
       >
         Тренировать: собрать {root.members.length} слов
       </button>
@@ -210,10 +210,10 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
       <div className="flex flex-col items-center pt-16 text-center">
         <Check className="mb-4 h-16 w-16 text-[hsl(var(--success))]" aria-hidden="true" />
         <h2 className="mb-2 font-display text-2xl">Семья собрана!</h2>
-        <p className="mb-1 font-bold">
+        <p className="mb-1 font-medium">
           {sr(root.root, script)}-: {order.length} слов, ошибок: {mistakes}
         </p>
-        <p className="mb-6 text-sm font-semibold text-muted-foreground">
+        <p className="mb-4 text-sm font-semibold text-muted-foreground">
           Теперь эти слова не нужно учить по одному — вы знаете, как они устроены.
         </p>
         <button
@@ -226,7 +226,7 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
             setMistakes(0);
             setDone(false);
           }}
-          className="btn-push rounded-2xl bg-secondary px-6 py-3 font-extrabold uppercase tracking-wide text-secondary-foreground"
+          className="btn-push rounded-2xl bg-secondary px-6 py-3 font-medium uppercase tracking-wide text-secondary-foreground"
         >
           Ещё раз
         </button>
@@ -243,7 +243,7 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
             style={{ width: `${(pos / order.length) * 100}%` }}
           />
         </div>
-        <span className="text-xs font-extrabold text-muted-foreground">
+        <span className="text-xs font-medium text-muted-foreground">
           {pos + 1}/{order.length}
         </span>
       </div>
@@ -258,40 +258,40 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
         wrongMarks={wrongMarks}
       />
 
-      <div className="sticky bottom-0 -mx-4 mt-6 border-t-2 border-border bg-background/95 px-4 py-4 backdrop-blur">
+      <div className="sticky bottom-0 -mx-4 mt-4 border-t-2 border-border bg-background/95 px-4 py-4 backdrop-blur">
         {checked === null ? (
           <button
             type="button"
             onClick={check}
             disabled={!canCheck}
-            className="btn-push w-full rounded-2xl bg-[hsl(var(--primary))] px-4 py-3 font-extrabold uppercase tracking-wide text-white disabled:opacity-40"
+            className="btn-push w-full rounded-2xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white disabled:opacity-40"
           >
             Проверить
           </button>
         ) : checked === 'correct' ? (
           <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 font-extrabold text-[hsl(var(--success))]">
+            <span className="flex items-center gap-1.5 font-medium text-[hsl(var(--success))]">
               <Check className="h-5 w-5" aria-hidden="true" />
               {sr(exercise.word, script)}
             </span>
             <button
               type="button"
               onClick={next}
-              className="btn-push ml-auto rounded-2xl bg-[hsl(var(--success))] px-6 py-3 font-extrabold uppercase tracking-wide text-white"
+              className="btn-push ml-auto rounded-2xl bg-[hsl(var(--success))] px-6 py-3 font-medium uppercase tracking-wide text-white"
             >
               {pos + 1 >= order.length ? 'Готово' : 'Дальше'}
             </button>
           </div>
         ) : (
           <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 font-extrabold text-[hsl(var(--error))]">
+            <span className="flex items-center gap-1.5 font-medium text-[hsl(var(--error))]">
               <X className="h-5 w-5" aria-hidden="true" />
               Не так
             </span>
             <button
               type="button"
               onClick={retry}
-              className="btn-push ml-auto flex items-center gap-1.5 rounded-2xl bg-[hsl(var(--error))] px-6 py-3 font-extrabold uppercase tracking-wide text-white"
+              className="btn-push ml-auto flex items-center gap-1.5 rounded-2xl bg-[hsl(var(--error))] px-6 py-3 font-medium uppercase tracking-wide text-white"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               Повторить

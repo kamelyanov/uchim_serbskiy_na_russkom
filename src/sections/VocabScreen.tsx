@@ -72,14 +72,14 @@ function ThemeList({
               className="flex w-full cursor-pointer items-center justify-between gap-3 px-4 py-3 text-left hover:bg-secondary"
             >
               <span className="min-w-0">
-                <span className="block truncate font-bold">{theme.titleRu}</span>
+                <span className="block truncate font-medium">{theme.titleRu}</span>
                 {theme.description && (
                   <span className="block truncate text-xs text-muted-foreground">
                     {theme.description}
                   </span>
                 )}
               </span>
-              <span className="shrink-0 text-sm font-extrabold text-muted-foreground">
+              <span className="shrink-0 text-sm font-medium text-muted-foreground">
                 {learned}/{theme.words.length}
               </span>
             </button>
@@ -88,7 +88,7 @@ function ThemeList({
                 <button
                   type="button"
                   onClick={() => onStart(theme.words)}
-                  className="btn-push bg-[hsl(var(--primary))] px-4 py-2.5 font-extrabold text-[hsl(var(--primary-foreground))]"
+                  className="btn-push bg-[hsl(var(--primary))] px-4 py-2.5 font-medium text-[hsl(var(--primary-foreground))]"
                 >
                   Начать изучение темы
                 </button>
@@ -96,7 +96,7 @@ function ThemeList({
                   type="button"
                   disabled={learned === 0}
                   onClick={() => onReview(theme.words)}
-                  className="btn-push flex items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-4 py-2 font-extrabold text-[hsl(var(--ink))] disabled:cursor-not-allowed disabled:opacity-50"
+                  className="btn-push flex items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-4 py-2 font-medium text-[hsl(var(--ink))] disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   <RotateCcw className="h-4 w-4" aria-hidden="true" />
                   Повторить выученные слова этой темы ({learned})
@@ -244,7 +244,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
 
   if (mode === 'session' && !done) {
     return (
-      <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 flex-col px-4">
+      <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-4xl flex-col px-4">
         <div className="flex items-center gap-3 pt-4 pb-2">
           <button
             type="button"
@@ -268,13 +268,13 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               }}
             />
           </div>
-          <span className="text-sm font-extrabold text-muted-foreground">
+          <span className="text-sm font-medium text-muted-foreground">
             {total - queue.length}/{total}
           </span>
         </div>
 
-        <div className="flex flex-1 flex-col items-center justify-center gap-6 py-6">
-          <p className="text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+        <div className="flex flex-1 flex-col items-center justify-center gap-4 py-4">
+          <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
             {dir === 'sr2ru' ? 'сербский → русский' : 'русский → сербский'}
             {current?.cognate && (
               <span className="ml-2 text-[hsl(var(--gold-deep))]">· когнат</span>
@@ -370,7 +370,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               <button
                 type="button"
                 onClick={() => answer(false)}
-                className="btn-push flex flex-1 items-center justify-center gap-2 border-2 border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] px-6 py-3.5 font-extrabold text-[hsl(var(--error))]"
+                className="btn-push flex flex-1 items-center justify-center gap-2 border-2 border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] px-6 py-3.5 font-medium text-[hsl(var(--error))]"
               >
                 <RotateCcw className="h-5 w-5" aria-hidden="true" />
                 Не знаю
@@ -378,14 +378,14 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               <button
                 type="button"
                 onClick={() => answer(true)}
-                className="btn-push flex flex-1 items-center justify-center gap-2 bg-[hsl(var(--success))] px-6 py-3.5 font-extrabold text-white"
+                className="btn-push flex flex-1 items-center justify-center gap-2 bg-[hsl(var(--success))] px-6 py-3.5 font-medium text-white"
               >
                 <Check className="h-5 w-5" aria-hidden="true" />
                 Знаю
               </button>
             </div>
           ) : (
-            <p className="flex h-[52px] items-center justify-center text-center font-bold text-muted-foreground">
+            <p className="flex h-[52px] items-center justify-center text-center font-medium text-muted-foreground">
               Вспомни перевод и нажми на карточку
             </p>
           )}
@@ -399,7 +399,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
 
   if (mode === 'session' && done) {
     return (
-      <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 flex-col items-center justify-center gap-5 px-6 text-center">
+      <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-4xl flex-col items-center justify-center gap-5 px-6 text-center">
         <BookOpenCheck className="h-16 w-16 text-[hsl(var(--primary))]" aria-hidden="true" />
         <h2 className="font-display text-2xl">Урок завершён!</h2>
         <p className="font-semibold text-muted-foreground">
@@ -429,7 +429,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
   // ----------------------------------------------------------------- themes
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 px-4 pb-16">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
       <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
@@ -441,7 +441,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
             <ArrowLeft className="h-5 w-5" />
           </button>
           <h1 className="font-display text-lg text-[hsl(var(--primary))]">Слова</h1>
-          <span className="ml-auto text-sm font-extrabold text-muted-foreground">
+          <span className="ml-auto text-sm font-medium text-muted-foreground">
             выучено: {learnedCount}
           </span>
         </div>
@@ -450,7 +450,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
       <button
         type="button"
         onClick={() => startSession(coreVocabWords)}
-        className="btn-push mb-3 w-full bg-[hsl(var(--primary))] px-6 py-4 text-lg font-extrabold text-[hsl(var(--primary-foreground))]"
+        className="btn-push mb-3 w-full bg-[hsl(var(--primary))] px-6 py-4 text-lg font-medium text-[hsl(var(--primary-foreground))]"
       >
         Начать изучение слов
       </button>
@@ -458,7 +458,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
       <button
         type="button"
         onClick={() => startSession(coreCognateWords)}
-        className="btn-push mb-6 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-extrabold text-[hsl(var(--ink))]"
+        className="btn-push mb-4 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
       >
         <Zap className="h-4 w-4" aria-hidden="true" />
         Когнат-буст ({coreCognateWords.length.toLocaleString('ru-RU')} знакомых корней)
@@ -468,7 +468,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         <button
           type="button"
           onClick={() => startReview(allVocabWords)}
-          className="btn-push mb-6 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-extrabold text-[hsl(var(--ink))]"
+          className="btn-push mb-4 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
         >
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Повторить выученные слова из разных тем
@@ -486,7 +486,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
       />
 
       {extraVocabThemes.length > 0 && (
-        <section className="mt-8">
+        <section className="mt-5">
           <div className="mb-3 rounded-xl border-2 border-b-4 border-border bg-card px-4 py-4">
             <h2 className="flex items-center gap-2 font-display text-lg text-[hsl(var(--primary))]">
               <Layers className="h-5 w-5" aria-hidden="true" />
@@ -500,7 +500,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
             <button
               type="button"
               onClick={() => startSession(extraVocabWords)}
-              className="btn-push mt-3 w-full bg-secondary px-4 py-2.5 font-extrabold text-secondary-foreground"
+              className="btn-push mt-3 w-full bg-secondary px-4 py-2.5 font-medium text-secondary-foreground"
             >
               Учить слова из «Ещё больше слов»
             </button>

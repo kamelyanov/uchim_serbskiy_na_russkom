@@ -15,7 +15,7 @@ export function VoiceInstallLinks() {
   ];
   return (
     <div className="mt-4 border-t-2 border-border pt-3">
-      <p className="mb-1.5 text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+      <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-muted-foreground">
         Нет сербского голоса?
       </p>
       <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
@@ -25,7 +25,7 @@ export function VoiceInstallLinks() {
             href={l.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs font-bold text-[hsl(var(--primary))] underline-offset-2 hover:underline"
+            className="text-xs font-medium text-[hsl(var(--primary))] underline-offset-2 hover:underline"
           >
             {l.label} ↗
           </a>

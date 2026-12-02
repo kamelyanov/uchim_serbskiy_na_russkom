@@ -175,7 +175,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
           }}
         >
           <BookOpen className="h-5 w-5 shrink-0 text-white" aria-hidden="true" />
-          <span className="text-sm leading-tight font-extrabold text-white">
+          <span className="text-sm leading-tight font-medium text-white">
             Кажется, стоит повторить справочник: «{theme.titleRu}»
           </span>
         </button>
@@ -241,7 +241,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
             }}
           />
         </div>
-        <div className="flex items-center gap-1 font-extrabold text-[hsl(var(--error))]">
+        <div className="flex items-center gap-1 font-medium text-[hsl(var(--error))]">
           <Heart className="h-5 w-5 fill-current" aria-hidden="true" />
           <span aria-label={`Осталось жизней: ${hearts}`}>{hearts}</span>
         </div>
@@ -249,8 +249,8 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
 
       {/* Exercise body */}
       <div className="mx-auto w-full lg:w-[600px]">
-        <div ref={exerciseRef} className="flex scroll-mt-16 flex-col items-start py-6" key={`${lesson.id}-${exerciseIndex}-${attempt}`}>
-        <p className="mb-1 text-xs font-extrabold uppercase tracking-widest" style={{ color: `hsl(${theme.color})` }}>
+        <div ref={exerciseRef} className="flex scroll-mt-16 flex-col items-start py-4" key={`${lesson.id}-${exerciseIndex}-${attempt}`}>
+        <p className="mb-1 text-xs font-medium uppercase tracking-widest" style={{ color: `hsl(${theme.color})` }}>
           {theme.titleRu} · {completed + 1}/{totalUnits}
         </p>
         {exercise.type === 'choice' && (
@@ -358,7 +358,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
           )}
           {checked === null ? (
             exercise.type === 'match' ? (
-              <p className="flex min-h-[52px] items-center justify-center text-center font-bold text-muted-foreground">
+              <p className="flex min-h-[52px] items-center justify-center text-center font-medium text-muted-foreground">
                 Соедините все пары, чтобы продолжить
               </p>
             ) : (
@@ -391,7 +391,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
           <button
             type="button"
             onClick={onOpenGrammar}
-            className="mx-auto mt-3 flex items-center gap-1.5 text-sm font-bold text-muted-foreground transition-colors hover:text-foreground cursor-pointer"
+            className="mx-auto mt-3 flex items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground cursor-pointer"
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />
             Грамматика по теме урока

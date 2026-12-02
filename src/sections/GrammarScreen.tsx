@@ -31,7 +31,7 @@ function Block({ block, script }: { block: GrammarBlock; script: Script }) {
               {block.header.map((h, i) => (
                 <th
                   key={i}
-                  className="border-b-2 border-border px-3 py-2 text-left font-extrabold whitespace-nowrap"
+                  className="border-b-2 border-border px-3 py-2 text-left font-medium whitespace-nowrap"
                 >
                   {sr(h, script)}
                 </th>
@@ -61,7 +61,7 @@ function Block({ block, script }: { block: GrammarBlock; script: Script }) {
     <ul className="mb-4 space-y-1.5">
       {block.items.map((ex, i) => (
         <li key={i} className="leading-relaxed">
-          <span className="font-bold">{sr(ex.sr, script)}</span>
+          <span className="font-medium">{sr(ex.sr, script)}</span>
           {ex.ru && <span className="text-muted-foreground"> — {ex.ru}</span>}
         </li>
       ))}
@@ -113,7 +113,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
   };
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 px-4 pb-16">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
       {/* Sticky header */}
       <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
@@ -142,10 +142,10 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
 
       {/* Оглавление по секциям */}
       {tocOpen && (
-        <nav ref={tocRef} className="mb-8 scroll-mt-20 space-y-4">
+        <nav ref={tocRef} className="mb-5 scroll-mt-20 space-y-4">
           {grammarSections.map((section) => (
             <div key={section.id}>
-              <p className="mb-1.5 text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+              <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-muted-foreground">
                 {section.titleRu}
               </p>
               <div className="overflow-hidden rounded-xl border-2 border-border">
@@ -154,7 +154,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
                     key={topic.id}
                     type="button"
                     onClick={() => scrollToTopic(topic.id)}
-                    className="flex w-full items-center justify-between gap-2 border-t border-border px-4 py-2.5 text-left text-sm font-bold transition-colors first:border-t-0 hover:bg-secondary cursor-pointer"
+                    className="flex w-full items-center justify-between gap-2 border-t border-border px-4 py-2.5 text-left text-sm font-medium transition-colors first:border-t-0 hover:bg-secondary cursor-pointer"
                   >
                     {topic.titleRu}
                     <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
@@ -169,7 +169,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
       {/* Статьи */}
       <div ref={articlesRef} className="scroll-mt-20">
       {grammarSections.map((section) => (
-        <div key={section.id} className="mb-6">
+        <div key={section.id} className="mb-4">
           <h2 className="mb-4 border-b-2 border-border pb-2 font-display text-xl text-[hsl(var(--primary))]">
             {section.titleRu}
           </h2>
@@ -177,7 +177,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
             <article
               key={topic.id}
               id={`grammar-topic-${topic.id}`}
-              className="mb-8 scroll-mt-20"
+              className="mb-5 scroll-mt-20"
             >
               <h3 className="mb-3 font-display text-lg">{topic.titleRu}</h3>
               {topic.blocks.map((block, i) => (

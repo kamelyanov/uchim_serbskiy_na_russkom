@@ -15,12 +15,12 @@ interface Props {
 export function BlankExerciseView({ exercise, script, selected, onChange, checked, wrongMarks }: Props) {
   return (
     <div className="w-full">
-      <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2">
+      <p className="text-sm font-medium uppercase tracking-wider text-muted-foreground mb-2">
         Вставьте пропущенное слово
       </p>
       <p className="mb-4 text-muted-foreground font-semibold">{exercise.ru}</p>
 
-      <div className="mb-8 rounded-2xl border-2 border-border bg-card px-4 py-5">
+      <div className="mb-5 rounded-2xl border-2 border-border bg-card px-4 py-5">
         <p className="font-serifbian text-2xl leading-relaxed">
           {sr(exercise.before, script)}
           <span

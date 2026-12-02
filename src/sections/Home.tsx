@@ -97,7 +97,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
   );
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 px-4 pb-24">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-14">
       {/* Sticky header */}
       <header className="sticky top-0 z-40 -mx-4 border-b-2 border-border bg-background/95 px-4 py-2 backdrop-blur">
         <div className="flex items-center justify-between gap-2">
@@ -119,11 +119,11 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             </button>
           </div>
           <div className="flex items-center gap-2 sm:gap-3">
-            <span className="flex items-center gap-1 font-extrabold text-[hsl(var(--gold-deep))]" title="Streak">
+            <span className="flex items-center gap-1 font-medium text-[hsl(var(--gold-deep))]" title="Streak">
               <Flame className="h-5 w-5 fill-current" aria-hidden="true" />
               {progress.streak}
             </span>
-            <span className="flex items-center gap-1 font-extrabold text-[hsl(var(--primary))]" title="Total XP">
+            <span className="flex items-center gap-1 font-medium text-[hsl(var(--primary))]" title="Total XP">
               <Zap className="h-5 w-5 fill-current" aria-hidden="true" />
               {progress.xp}
             </span>
@@ -144,9 +144,9 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               title="Латиница / кириллица"
             >
               <span className="flex items-center gap-1 leading-none">
-                <span className={cn(script === 'latin' ? 'text-sm font-extrabold' : 'text-[10px] font-bold text-muted-foreground/60')}>ĆL</span>
+                <span className={cn(script === 'latin' ? 'text-sm font-medium' : 'text-[10px] font-medium text-muted-foreground/60')}>ĆL</span>
                 <span className="text-[10px] text-muted-foreground/60" aria-hidden="true">↔</span>
-                <span className={cn(script === 'cyrillic' ? 'text-sm font-extrabold' : 'text-[10px] font-bold text-muted-foreground/60')}>ЋЛ</span>
+                <span className={cn(script === 'cyrillic' ? 'text-sm font-medium' : 'text-[10px] font-medium text-muted-foreground/60')}>ЋЛ</span>
               </span>
             </button>
           </div>
@@ -163,7 +163,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
             <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
           </span>
-          <span className="text-[10px] font-extrabold uppercase tracking-wide text-muted-foreground">Слова</span>
+          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Слова</span>
         </button>
         <button
           type="button"
@@ -173,7 +173,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
             <Library className="h-3.5 w-3.5" aria-hidden="true" />
           </span>
-          <span className="text-[10px] font-extrabold uppercase tracking-wide text-muted-foreground">Грамматика</span>
+          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Грамматика</span>
         </button>
         <button
           type="button"
@@ -183,7 +183,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
             <Newspaper className="h-3.5 w-3.5" aria-hidden="true" />
           </span>
-          <span className="text-[10px] font-extrabold uppercase tracking-wide text-muted-foreground">Чтение</span>
+          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Чтение</span>
         </button>
         <button
           type="button"
@@ -193,28 +193,28 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           <span className="rounded-lg bg-secondary p-1.5 text-secondary-foreground transition-colors group-hover:bg-muted">
             <Beaker className="h-3.5 w-3.5" aria-hidden="true" />
           </span>
-          <span className="text-[10px] font-extrabold uppercase tracking-wide text-muted-foreground">Лаборатория</span>
+          <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">Лаборатория</span>
         </button>
       </div>
 
       {sections.map((section) => (
-        <div key={section.id} className="mt-8">
+        <div key={section.id} className="mt-5">
           {/* Section banner */}
           {section.units.length > 0 ? (
-            <div className="mb-6 rounded-2xl border-2 border-b-4 px-5 py-4 text-white"
+            <div className="mb-4 rounded-2xl border-2 border-b-4 px-5 py-4 text-white"
               style={{
                 backgroundColor: `hsl(${section.units[0].color})`,
                 borderColor: `hsl(${section.units[0].colorDeep})`,
               }}
             >
-              <p className="text-xs font-extrabold uppercase tracking-widest text-white/85">
+              <p className="text-xs font-medium uppercase tracking-widest text-white/85">
                 {section.titleRu} · CEFR {section.cefr}
               </p>
               <p className="font-display text-lg leading-snug">{section.descriptionRu}</p>
               <button
                 type="button"
                 onClick={() => onStartSection(section.index)}
-                className="btn-push mt-3 flex items-center gap-1.5 bg-white px-4 py-2 text-sm font-extrabold uppercase tracking-wide"
+                className="btn-push mt-3 flex items-center gap-1.5 bg-white px-4 py-2 text-sm font-medium uppercase tracking-wide"
                 style={{ color: `hsl(${section.units[0].colorDeep})` }}
               >
                 <Play className="h-4 w-4 fill-current" aria-hidden="true" />
@@ -223,7 +223,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             </div>
           ) : (
             <div className="mb-4 rounded-2xl border-2 border-dashed border-border bg-secondary/40 px-5 py-4">
-              <p className="text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+              <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
                 {section.titleRu} · CEFR {section.cefr} · Скоро
               </p>
               <p className="font-display text-base text-muted-foreground">{section.descriptionRu}</p>
@@ -241,7 +241,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               <div key={unit.id} className="mb-10">
                 {/* Unit header */}
                 <div
-                  className="mb-6 flex items-center justify-between gap-3 rounded-2xl border-2 border-b-4 px-4 py-3 text-white"
+                  className="mb-4 flex items-center justify-between gap-3 rounded-2xl border-2 border-b-4 px-4 py-3 text-white"
                   style={{
                     backgroundColor: `hsl(${unit.color})`,
                     borderColor: `hsl(${unit.colorDeep})`,
@@ -249,7 +249,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 >
                   <div className="min-w-0">
                     <p className="font-display text-lg leading-tight">{unit.titleRu}</p>
-                    <p className="truncate text-sm font-bold text-white/85">
+                    <p className="truncate text-sm font-medium text-white/85">
                       {sr(unit.titleSr, script)} · {completedCount}/{unit.lessons.length}
                     </p>
                   </div>
@@ -313,7 +313,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                           )}
                           {isNext && (
                             <span
-                              className="absolute -top-8 left-1/2 -translate-x-1/2 rounded-xl border-2 border-b-4 bg-card px-2.5 py-0.5 text-xs font-extrabold uppercase tracking-wide whitespace-nowrap"
+                              className="absolute -top-8 left-1/2 -translate-x-1/2 rounded-xl border-2 border-b-4 bg-card px-2.5 py-0.5 text-xs font-medium uppercase tracking-wide whitespace-nowrap"
                               style={{
                                 color: `hsl(${unit.colorDeep})`,
                                 borderColor: `hsl(${unit.color})`,
@@ -325,7 +325,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                         </button>
                         <span
                           className={cn(
-                            'max-w-[160px] text-sm font-bold leading-tight sm:max-w-[200px]',
+                            'max-w-[160px] text-sm font-medium leading-tight sm:max-w-[200px]',
                             done && 'text-muted-foreground',
                             !unlocked && 'text-muted-foreground/60'
                           )}
@@ -337,7 +337,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                   })}
                 </div>
                 {unitDone && (
-                  <p className="mt-4 text-center text-sm font-extrabold text-[hsl(var(--gold-deep))]">
+                  <p className="mt-4 text-center text-sm font-medium text-[hsl(var(--gold-deep))]">
                     Раздел пройден! ★
                   </p>
                 )}
@@ -354,7 +354,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                   className="flex items-center gap-2.5 rounded-xl border-2 border-dashed border-border px-3.5 py-2.5 text-muted-foreground"
                 >
                   <Lock className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span className="text-sm font-bold">{u.titleRu}</span>
+                  <span className="text-sm font-medium">{u.titleRu}</span>
                 </div>
               ))}
             </div>
@@ -363,8 +363,8 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
       ))}
 
       {/* Footer stats */}
-      <footer className="mt-10 border-t-2 border-border pt-6 text-center">
-        <p className="text-sm font-bold text-muted-foreground">
+      <footer className="mt-6 border-t-2 border-border pt-4 text-center">
+        <p className="text-sm font-medium text-muted-foreground">
           {progress.completedLessons.length}/{totalLessons} уроков пройдено ·{' '}
           {progress.xp} XP · серия {progress.streak} дн.
         </p>
@@ -378,14 +378,14 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               onResetProgress();
             }
           }}
-          className="mt-4 inline-flex items-center gap-2 rounded-xl border-2 border-border px-4 py-2 text-sm font-bold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          className="mt-4 inline-flex items-center gap-2 rounded-xl border-2 border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
         >
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Сбросить прогресс
         </button>
 
         {/* Palette picker */}
-        <div className="mt-6 border-t-2 border-border pt-4">          <p className="mb-2 text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+        <div className="mt-4 border-t-2 border-border pt-4">          <p className="mb-2 text-xs font-medium uppercase tracking-widest text-muted-foreground">
             Цветовая гамма
           </p>
           <div className="flex flex-wrap justify-center gap-2.5">

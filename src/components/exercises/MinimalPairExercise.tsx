@@ -15,10 +15,10 @@ interface Props {
 export function MinimalPairExerciseView({ exercise, script, selected, onChange, checked, wrongMarks }: Props) {
   return (
     <div className="w-full">
-      <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2">
+      <p className="text-sm font-medium uppercase tracking-wider text-muted-foreground mb-2">
         Отличите минимальную пару
       </p>
-      <div className="mb-6 rounded-2xl border-2 border-border bg-card px-4 py-3">
+      <div className="mb-4 rounded-2xl border-2 border-border bg-card px-4 py-3">
         <p className="font-serifbian text-xl">{exercise.ru}</p>
       </div>
       <div className="grid gap-3 sm:grid-cols-2 pop-in-stagger">
@@ -32,7 +32,7 @@ export function MinimalPairExerciseView({ exercise, script, selected, onChange, 
               disabled={checked !== null}
               onClick={() => onChange(i)}
               className={cn(
-                'w-full rounded-2xl border-2 border-b-4 px-4 py-4 text-center font-serifbian font-bold text-xl transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
+                'w-full rounded-2xl border-2 border-b-4 px-4 py-4 text-center font-serifbian font-medium text-xl transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
                 checked === null &&
                   (isSelected
                     ? 'border-[hsl(var(--primary))] bg-[hsl(142_55%_92%)] text-[hsl(var(--primary))]'

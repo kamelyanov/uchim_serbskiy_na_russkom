@@ -48,7 +48,7 @@ function Paragraph({
         line.heading ? (
           <h2
             key={i}
-            className="mt-6 mb-3 font-display text-xl text-[hsl(var(--primary))] first:mt-0"
+            className="mt-4 mb-3 font-display text-xl text-[hsl(var(--primary))] first:mt-0"
           >
             {renderWords(line.sr, line.ru)}
           </h2>
@@ -78,7 +78,7 @@ function TextView({
   };
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 px-4 pb-16">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
       <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
@@ -95,7 +95,7 @@ function TextView({
         </div>
       </header>
 
-      <div className="pb-24">
+      <div className="pb-14">
         {text.paragraphs.map((p, pi) => (
           <Paragraph key={pi} lines={p.lines} script={script} onWord={onWord} />
         ))}
@@ -121,7 +121,7 @@ function TextView({
                   <SpeakerButton text={banner.word} size="sm" rate={0.8} />
                 </div>
                 {banner.dict ? (
-                  <p className="mt-1 text-base font-bold">{banner.dict}</p>
+                  <p className="mt-1 text-base font-medium">{banner.dict}</p>
                 ) : (
                   <p className="mt-1 text-sm font-semibold text-muted-foreground">
                     В словаре не найдено — посмотри перевод абзаца ниже
@@ -160,7 +160,7 @@ export function ReadingScreen({ script, onBack }: Props) {
   }
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-none lg:w-1/2 px-4 pb-16">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
       <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
@@ -194,7 +194,7 @@ export function ReadingScreen({ script, onBack }: Props) {
             >
               <BookOpen className="h-5 w-5 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
               <span className="min-w-0">
-                <span className="block truncate font-bold">{t.titleRu}</span>
+                <span className="block truncate font-medium">{t.titleRu}</span>
                 <span className="block text-xs font-semibold text-muted-foreground">
                   {t.paragraphs.length} абз.
                 </span>

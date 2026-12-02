@@ -34,7 +34,7 @@ export function TipsSheet({ theme, script, onClose }: Props) {
             </div>
             <div>
               <p className="font-display text-white text-lg leading-tight">{theme.titleRu}</p>
-              <p className="text-white/85 text-sm font-bold">{sr(theme.titleSr, script)}</p>
+              <p className="text-white/85 text-sm font-medium">{sr(theme.titleSr, script)}</p>
             </div>
           </div>
           <button
@@ -48,7 +48,7 @@ export function TipsSheet({ theme, script, onClose }: Props) {
         </div>
 
         <div className="overflow-y-auto px-5 py-5 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
-          <p className="mb-4 text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-muted-foreground">
             Справочник по грамматике
           </p>
           {theme.tips.map((tip, i) => (

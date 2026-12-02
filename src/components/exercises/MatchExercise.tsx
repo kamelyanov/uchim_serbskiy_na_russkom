@@ -97,7 +97,7 @@ export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: 
 
   return (
     <div className="w-full">
-      <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2">
+      <p className="text-sm font-medium uppercase tracking-wider text-muted-foreground mb-2">
         Соедините пары
       </p>
       <div className="grid grid-cols-2 gap-3">

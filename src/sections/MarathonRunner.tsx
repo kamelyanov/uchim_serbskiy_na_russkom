@@ -195,11 +195,11 @@ export function MarathonRunner({
             style={{ width: `${progress * 100}%`, backgroundColor: `hsl(${color})` }}
           />
         </div>
-        <div className="flex items-center gap-1 font-extrabold" style={{ color: `hsl(${colorDeep})` }}>
+        <div className="flex items-center gap-1 font-medium" style={{ color: `hsl(${colorDeep})` }}>
           <Zap className="h-5 w-5 fill-current" aria-hidden="true" />
           {xp}
         </div>
-        <div className="flex items-center gap-1 font-extrabold text-[hsl(var(--error))]">
+        <div className="flex items-center gap-1 font-medium text-[hsl(var(--error))]">
           <Heart className="h-5 w-5 fill-current" aria-hidden="true" />
           <span aria-label={`Осталось жизней: ${hearts}`}>{hearts}</span>
         </div>
@@ -207,9 +207,9 @@ export function MarathonRunner({
 
       {/* Exercise body */}
       <div className="mx-auto w-full lg:w-[600px]">
-        <div ref={exerciseRef} className="flex scroll-mt-16 flex-col items-start py-6" key={`marathon-${index}`}>
+        <div ref={exerciseRef} className="flex scroll-mt-16 flex-col items-start py-4" key={`marathon-${index}`}>
         <p
-          className="mb-1 text-xs font-extrabold uppercase tracking-widest"
+          className="mb-1 text-xs font-medium uppercase tracking-widest"
           style={{ color: `hsl(${color})` }}
         >
           Marathon · {sectionTitle} · {index + 1}/{exercises.length}
@@ -313,7 +313,7 @@ export function MarathonRunner({
           </div>
           {checked === null ? (
             exercise.type === 'match' ? (
-              <p className="flex min-h-[52px] items-center justify-center text-center font-bold text-muted-foreground">
+              <p className="flex min-h-[52px] items-center justify-center text-center font-medium text-muted-foreground">
                 Соедините все пары, чтобы продолжить
               </p>
             ) : (
@@ -346,7 +346,7 @@ export function MarathonRunner({
           <button
             type="button"
             onClick={onOpenGrammar}
-            className="mx-auto mt-3 flex items-center gap-1.5 text-sm font-bold text-muted-foreground transition-colors hover:text-foreground cursor-pointer"
+            className="mx-auto mt-3 flex items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground cursor-pointer"
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />
             Грамматика

@@ -50,17 +50,17 @@ export function MorphemeBuildExerciseView({ exercise, script, selected, onChange
 
   return (
     <div className="w-full">
-      <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground mb-2">
+      <p className="text-sm font-medium uppercase tracking-wider text-muted-foreground mb-2">
         Соберите слово из морфем
       </p>
-      <div className="mb-6 rounded-2xl border-2 border-border bg-card px-4 py-3">
+      <div className="mb-4 rounded-2xl border-2 border-border bg-card px-4 py-3">
         <p className="font-serifbian text-xl">{exercise.ru}</p>
       </div>
 
       {/* Зона сборки */}
       <div
         className={cn(
-          'mb-6 flex min-h-[64px] flex-wrap items-center gap-1 rounded-2xl border-2 border-dashed px-3 py-3 transition-colors',
+          'mb-4 flex min-h-[64px] flex-wrap items-center gap-1 rounded-2xl border-2 border-dashed px-3 py-3 transition-colors',
           checked === null && 'border-border bg-secondary/40',
           checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
           checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
@@ -103,7 +103,7 @@ export function MorphemeBuildExerciseView({ exercise, script, selected, onChange
       </div>
 
       {wrongMarks && wrongMarks.length > 0 && selected.length === 0 && (
-        <p className="mb-4 font-bold text-[hsl(var(--error))]">
+        <p className="mb-4 font-medium text-[hsl(var(--error))]">
           Не подходит:{' '}
           {wrongMarks.map((w, i) => (
             <span key={i} className="font-serifbian line-through">

@@ -33,7 +33,7 @@ export function TtsSettingsPanel() {
 
   return (
     <div>
-      <p className="mb-2 flex items-center justify-center gap-2 text-xs font-extrabold uppercase tracking-widest text-muted-foreground">
+      <p className="mb-2 flex items-center justify-center gap-2 text-xs font-medium uppercase tracking-widest text-muted-foreground">
         {settings.enabled ? (
           <Volume2 className="h-4 w-4" aria-hidden="true" />
         ) : (
@@ -43,7 +43,7 @@ export function TtsSettingsPanel() {
       </p>
 
       <div className="flex flex-col items-center gap-2">
-        <label className="flex cursor-pointer items-center gap-2 text-sm font-bold">
+        <label className="flex cursor-pointer items-center gap-2 text-sm font-medium">
           <input
             type="checkbox"
             checked={settings.enabled}
@@ -76,7 +76,7 @@ export function TtsSettingsPanel() {
                 </select>
               )}
 
-              <label className="flex items-center gap-2 text-sm font-bold">
+              <label className="flex items-center gap-2 text-sm font-medium">
                 Скорость
                 <input
                   type="range"
@@ -90,7 +90,7 @@ export function TtsSettingsPanel() {
                 <button
                   type="button"
                   onClick={() => speak('Dobro došli! Kako ste?')}
-                  className="rounded-lg border-2 border-border px-2 py-0.5 text-xs font-bold text-muted-foreground transition-colors hover:bg-secondary"
+                  className="rounded-lg border-2 border-border px-2 py-0.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary"
                 >
                   Тест
                 </button>
