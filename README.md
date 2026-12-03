@@ -1,41 +1,62 @@
-# Učimo Srpski — Learn Serbian
+# Učimo Srpski — учим сербский с русского
 
 **Live:** https://kamelyanov.github.io/uchim_serbskiy_na_russkom/
 
-A Duolingo-style web app for learning Serbian with text-only exercises, organized
-theme by theme following the Duolingo course section plan (English↔Russian plan,
-adapted to Serbian).
+Дуолинго-подобное веб-приложение для изучения сербского языка с русского.
+Методический принцип: учим систему языка, а не фразы — фонетический код,
+скелет языка, падежная машина, вид и время, синтаксис. Каждый урок содержит
+«инсайт» — почему в языке именно так (этимология, дельта с русским).
 
-## What is inside
+## Что внутри
 
-- **Sections 1–2 fully playable** (CEFR Intro + A1): 35 units, 70 lessons,
-  ~420 exercises. Sections 3–8 follow the Duolingo plan as coming-soon units.
-- **4 exercise types** (no voice/sound): multiple-choice translation (both
-  directions), word-bank sentence building, fill-in-the-blank, matching pairs.
-- **Grammar tips per unit** (guidebook style): Serbian rules explained in
-  English with example tables — open via the "Tips" button on each unit.
-- **Latinica / Ćirilica toggle**: all Serbian content converts between scripts
-  (deterministic transliteration).
-- **Gamification**: XP, streak, hearts (5 per lesson), completion summary with
-  confetti. Progress is saved in the browser's localStorage (this browser only —
-  clearing browser data resets it).
-- **PWA**: installable, offline-capable static assets, custom owl icon.
+- **9 модулей (A0 → B2)**: «Фонетический код», «Скелет языка», «Падежная
+  машина», «Время и вид», «Kondicional и причастия», «Косвенная речь и
+  сложный синтаксис» и далее. Сотни уроков, тысячи упражнений.
+- **6 типов упражнений**: перевод с выбором варианта (в обе стороны), сборка
+  предложения из банка слов, пропуск в предложении, пары на соответствие,
+  сборка слова из морфем (morpheme-build), минимальные пары (minimal-pair),
+  трансформация фразы (отрицание/вопрос).
+- **Марафоны**: 15 случайных упражнений из пройденного материала модуля;
+  прохождение открывает следующий модуль.
+- **Грамматический справочник**: 30+ тем с таблицами и примерами, привязан
+  к урокам (баннер «повторить справочник» при ошибках).
+- **Словарь**: ядро 3500 пар по частотности + «Ещё больше слов» (~15k),
+  карточки со свайпами, «когнат-буст» — тренировка слов, похожих на русские.
+- **Чтение**: интерактивные тексты с построчным переводом и словарём текста
+  (перевод слова по тапу).
+- **Лаборатория слов**: словообразовательные семьи «корень + приставки и
+  суффиксы» — 17 корней, 107 слов с морфемным разбором и тренажёром.
+- **Озвучка (TTS)**: Web Speech API, голоса sr-RS → hr → bs fallback,
+  озвучка по кнопке-динамику, настройки скорости и голоса.
+- **Латиница / ћирилица**: весь сербский контент хранится латиницей,
+  кириллица — детерминированная транслитерация в рантайме.
+- **Геймификация**: XP, серия дней, сердечки, итоговый экран с конфетти.
+  Прогресс — в localStorage браузера (очистка данных браузера его сбросит).
+- **5 цветовых схем**: светлая, тёмная, зелёная, голубая, фиолетовая.
+- **PWA**: устанавливается на устройство, работает офлайн.
 
-## Tech
+## Технологии
 
-React + TypeScript + Vite + Tailwind CSS. Fonts: Dela Gothic One (display),
-Manrope (body, full Latin Extended + Cyrillic coverage).
+React 19 + TypeScript + Vite 7 + Tailwind CSS v3, lucide-react, canvas-confetti.
+Навигация — ручной переключатель экранов (без роутера), экраны
+грамматики/словаря/чтения/лаборатории — lazy-чанки.
 
-## Run
+Шрифты: Dela Gothic One (display), Manrope (текст), Barlow Condensed
+(название приложения).
+
+## Запуск
 
 ```bash
 npm install
-npm run dev    # development
-npm run build  # production build to dist/
+npm run dev    # разработка
+npm run build  # продакшн-сборка в dist/ (с валидацией словаря)
 ```
 
-## Deploy
+Утилиты контента — в `scripts/`: сборка и валидация словаря
+(`build_vocab.py`, `validate_vocab.mjs`), слияние пар (`merge_vocab.py`).
 
-Every push to `main` is built and published to GitHub Pages automatically via
-`.github/workflows/deploy.yml` (Pages source must be set to "GitHub Actions" in
-repo settings).
+## Деплой
+
+Каждый пуш в `main` собирается и публикуется на GitHub Pages автоматически
+через `.github/workflows/deploy.yml` (в настройках репозитория источник
+Pages должен быть «GitHub Actions»).
