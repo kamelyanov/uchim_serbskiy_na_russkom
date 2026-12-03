@@ -168,7 +168,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
         <button
           type="button"
           onClick={() => setTipsOpen(true)}
-          className="flex w-full max-w-xs items-center justify-center gap-2 rounded-2xl border px-4 py-3 text-left transition-colors"
+          className="flex w-full max-w-xs items-center justify-center gap-2 rounded-xl border px-4 py-3 text-left transition-colors"
           style={{
             borderColor: `hsl(${theme.colorDeep})`,
             backgroundColor: `hsl(${theme.color})`,

@@ -96,7 +96,7 @@ function ThemeList({
                   type="button"
                   disabled={learned === 0}
                   onClick={() => onReview(theme.words)}
-                  className="btn-push flex items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-4 py-2 font-medium text-[hsl(var(--ink))] disabled:cursor-not-allowed disabled:opacity-50"
+                  className="btn-push flex items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-4 py-2 font-medium text-[hsl(var(--ink))] disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   <RotateCcw className="h-4 w-4" aria-hidden="true" />
                   Повторить выученные слова этой темы ({learned})
@@ -300,7 +300,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               setDragX(0);
             }}
             className={cn(
-              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-2xl border border-border bg-card px-6 py-10 text-center select-none transition-all duration-100',
+              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-xl border border-border bg-card px-6 py-10 text-center select-none transition-all duration-100',
               revealed && 'cursor-default',
               hintSwipe && !revealed && !dragX && 'hint-swipe',
               !exitDir && 'card-enter',
@@ -370,7 +370,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               <button
                 type="button"
                 onClick={() => answer(false)}
-                className="btn-push flex flex-1 items-center justify-center gap-2 border-2 border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] px-6 py-3.5 font-medium text-[hsl(var(--error))]"
+                className="btn-push flex flex-1 items-center justify-center gap-2 border border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] px-6 py-3.5 font-medium text-[hsl(var(--error))]"
               >
                 <RotateCcw className="h-5 w-5" aria-hidden="true" />
                 Не знаю
@@ -430,7 +430,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
+      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -458,7 +458,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
       <button
         type="button"
         onClick={() => startSession(coreCognateWords)}
-        className="btn-push mb-4 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
+        className="btn-push mb-4 flex w-full items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
       >
         <Zap className="h-4 w-4" aria-hidden="true" />
         Когнат-буст ({coreCognateWords.length.toLocaleString('ru-RU')} знакомых корней)
@@ -468,7 +468,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         <button
           type="button"
           onClick={() => startReview(allVocabWords)}
-          className="btn-push mb-4 flex w-full items-center justify-center gap-2 border-2 border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
+          className="btn-push mb-4 flex w-full items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
         >
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Повторить выученные слова из разных тем

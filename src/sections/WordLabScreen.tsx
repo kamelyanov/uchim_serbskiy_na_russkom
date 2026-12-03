@@ -43,7 +43,7 @@ export function WordLabScreen({ script, onBack }: Props) {
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
+      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -82,7 +82,7 @@ function RootList({ onPick, script }: { onPick: (id: string) => void; script: Sc
             key={r.id}
             type="button"
             onClick={() => onPick(r.id)}
-            className="btn-push rounded-2xl border border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
+            className="btn-push rounded-xl border border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
           >
             <p className="font-serifbian text-2xl font-medium text-[hsl(var(--primary))]">
               {sr(r.root, script)}-
@@ -109,19 +109,19 @@ function RootDetail({
 }) {
   return (
     <div>
-      <div className="mb-4 rounded-2xl border-2 border-border bg-card p-4">
+      <div className="mb-4 rounded-xl border border-border bg-card p-4">
         <p className="font-serifbian text-3xl font-medium text-[hsl(var(--primary))]">
           {sr(root.root, script)}-
         </p>
         <p className="mt-1 font-medium">{root.gloss}</p>
       </div>
 
-      <div className="mb-4 flex items-start gap-2 rounded-2xl border-2 border-border bg-secondary/50 p-4">
+      <div className="mb-4 flex items-start gap-2 rounded-xl border border-border bg-secondary/50 p-4">
         <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
         <p className="text-sm font-semibold leading-relaxed">{root.insight}</p>
       </div>
 
-      <div className="mb-4 overflow-hidden rounded-2xl border-2 border-border">
+      <div className="mb-4 overflow-hidden rounded-xl border border-border">
         {root.members.map((m, i) => (
           <div
             key={m.word}
@@ -151,7 +151,7 @@ function RootDetail({
       <button
         type="button"
         onClick={onTrain}
-        className="btn-push w-full rounded-2xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white"
+        className="btn-push w-full rounded-xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white"
       >
         Тренировать: собрать {root.members.length} слов
       </button>
@@ -226,7 +226,7 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
             setMistakes(0);
             setDone(false);
           }}
-          className="btn-push rounded-2xl bg-secondary px-6 py-3 font-medium uppercase tracking-wide text-secondary-foreground"
+          className="btn-push rounded-xl bg-secondary px-6 py-3 font-medium uppercase tracking-wide text-secondary-foreground"
         >
           Ещё раз
         </button>
@@ -264,7 +264,7 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
             type="button"
             onClick={check}
             disabled={!canCheck}
-            className="btn-push w-full rounded-2xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white disabled:opacity-40"
+            className="btn-push w-full rounded-xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white disabled:opacity-40"
           >
             Проверить
           </button>
@@ -277,7 +277,7 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
             <button
               type="button"
               onClick={next}
-              className="btn-push ml-auto rounded-2xl bg-[hsl(var(--success))] px-6 py-3 font-medium uppercase tracking-wide text-white"
+              className="btn-push ml-auto rounded-xl bg-[hsl(var(--success))] px-6 py-3 font-medium uppercase tracking-wide text-white"
             >
               {pos + 1 >= order.length ? 'Готово' : 'Дальше'}
             </button>
@@ -291,7 +291,7 @@ function Training({ root, script }: { root: WordLabRoot; script: Script }) {
             <button
               type="button"
               onClick={retry}
-              className="btn-push ml-auto flex items-center gap-1.5 rounded-2xl bg-[hsl(var(--error))] px-6 py-3 font-medium uppercase tracking-wide text-white"
+              className="btn-push ml-auto flex items-center gap-1.5 rounded-xl bg-[hsl(var(--error))] px-6 py-3 font-medium uppercase tracking-wide text-white"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               Повторить

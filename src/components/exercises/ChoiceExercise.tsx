@@ -41,7 +41,7 @@ export function ChoiceExerciseView({ exercise, script, selected, onChange, check
               disabled={checked !== null}
               onClick={() => onChange(i)}
               className={cn(
-                'w-full rounded-xl border-2 px-4 py-3 text-left font-medium text-lg transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
+                'w-full rounded-xl border px-4 py-3 text-left font-medium text-lg transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
                 checked === null &&
                   (isSelected
                     ? 'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]'

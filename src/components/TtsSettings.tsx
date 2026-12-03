@@ -65,7 +65,7 @@ export function TtsSettingsPanel() {
                 <select
                   value={settings.voiceURI ?? ''}
                   onChange={(e) => patch({ voiceURI: e.target.value || null })}
-                  className="max-w-full rounded-xl border-2 border-border bg-card px-3 py-1.5 text-sm font-semibold"
+                  className="max-w-full rounded-xl border border-border bg-card px-3 py-1.5 text-sm font-semibold"
                 >
                   <option value="">Голос: автоматически</option>
                   {voices.map((v) => (
@@ -90,7 +90,7 @@ export function TtsSettingsPanel() {
                 <button
                   type="button"
                   onClick={() => speak('Dobro došli! Kako ste?')}
-                  className="rounded-lg border-2 border-border px-2 py-0.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary"
+                  className="rounded-lg border border-border px-2 py-0.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary"
                 >
                   Тест
                 </button>

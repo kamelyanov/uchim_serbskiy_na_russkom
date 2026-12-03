@@ -181,7 +181,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
         <div key={section.id} className="mt-3">
           {/* Section card */}
           {section.units.length > 0 ? (
-            <div className="mb-2.5 flex items-center gap-3 rounded-2xl bg-secondary px-4 py-3">
+            <div className="mb-2.5 flex items-center gap-3 rounded-xl bg-secondary px-4 py-3">
               <div className="min-w-0 flex-1">
                 <div className="mb-0.5 flex items-center gap-2">
                   <p className="text-sm font-semibold">
@@ -205,7 +205,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               )}
             </div>
           ) : (
-            <div className="mb-2.5 rounded-2xl border border-dashed border-border px-4 py-3">
+            <div className="mb-2.5 rounded-xl border border-dashed border-border px-4 py-3">
               <div className="flex items-center gap-2">
                 <p className="text-sm font-medium text-muted-foreground">{section.titleRu}</p>
                 <span className="rounded-full bg-secondary px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
@@ -226,7 +226,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             return (
               <div key={unit.id} className="mb-4">
                 {/* Unit header card */}
-                <div className="mx-auto mb-2.5 flex w-[90%] items-center gap-3 rounded-2xl bg-secondary px-3 py-2.5">
+                <div className="mx-auto mb-2.5 flex w-[90%] items-center gap-3 rounded-xl bg-secondary px-3 py-2.5">
                   <span
                     className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl"
                     style={{ backgroundColor: `hsl(${unit.color} / 0.15)`, color: `hsl(${unit.colorDeep})` }}
@@ -352,7 +352,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               onResetProgress();
             }
           }}
-          className="mt-4 inline-flex items-center gap-2 rounded-xl border-2 border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          className="mt-4 inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
         >
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Сбросить прогресс
@@ -372,7 +372,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 aria-label={PALETTE_NAMES[p]}
                 title={PALETTE_NAMES[p]}
                 className={cn(
-                  'flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border-2 transition-all',
+                  'flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border transition-all',
                   palette === p
                     ? 'scale-110 border-[hsl(var(--primary))]'
                     : 'border-transparent hover:scale-105'

@@ -64,7 +64,7 @@ export function BuildExerciseView({ exercise, script, selected, onChange, checke
       {/* Answer area */}
       <div
         className={cn(
-          'mb-4 flex min-h-[64px] flex-wrap items-center gap-2 rounded-2xl border-2 border-dashed px-3 py-3 transition-colors',
+          'mb-4 flex min-h-[64px] flex-wrap items-center gap-2 rounded-xl border border-dashed px-3 py-3 transition-colors',
           checked === null && 'border-border bg-secondary/40',
           checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
           checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'

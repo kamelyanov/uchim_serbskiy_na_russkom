@@ -179,6 +179,110 @@ export const wordLabRoots: WordLabRoot[] = [
       { word: 'izvoditi', ru: 'выводить; исполнять', parts: ['iz', 'vod', 'iti'] },
     ],
   },
+  {
+    id: 'drz',
+    root: 'drž',
+    gloss: 'держ- (держать)',
+    insight:
+      'država — «государство», буквально «то, что держит» (власть). Чередование ž как в русском «держать/держу». održati — не только «поддержать», но и «состояться»: predavanje se održava — «лекция состоится».',
+    members: [
+      { word: 'držati', ru: 'держать', parts: ['drž', 'ati'] },
+      { word: 'država', ru: 'государство', parts: ['drž', 'ava'] },
+      { word: 'državni', ru: 'государственный', parts: ['drž', 'avni'] },
+      { word: 'zadržati', ru: 'удержать', parts: ['za', 'drž', 'ati'] },
+      { word: 'održati', ru: 'поддержать; провести (о событии)', parts: ['o', 'drž', 'ati'] },
+      { word: 'zadrška', ru: 'задержка', parts: ['zadr', 'ška'] },
+    ],
+  },
+  {
+    id: 'misl',
+    root: 'misl',
+    gloss: 'мысл- (думать)',
+    insight:
+      'Точная калька русского: misliti — «думать», mišljenje — «мнение» (ср. «мышление»). Чередование s↔š перед j — то же, что в русском «мысль → мышление». Misao — «мысль».',
+    members: [
+      { word: 'misliti', ru: 'думать', parts: ['misl', 'iti'] },
+      { word: 'mišljenje', ru: 'мнение', parts: ['mišl', 'jenje'] },
+      { word: 'razmišljati', ru: 'размышлять', parts: ['raz', 'mišlj', 'ati'] },
+      { word: 'razmišljanje', ru: 'размышление', parts: ['raz', 'mišlj', 'anje'] },
+      { word: 'mislilac', ru: 'мыслитель', parts: ['misl', 'ilac'] },
+      { word: 'zamišljati', ru: 'задумывать; воображать', parts: ['za', 'mišlj', 'ati'] },
+    ],
+  },
+  {
+    id: 'igra',
+    root: 'igr',
+    gloss: 'игр- (играть)',
+    insight:
+      'Полный параллелизм с русским: igrati — «играть», igrač — «игрок», igraonica — «игровая комната». Суффикс -aonica «место» уже знаком: čitaonica, učionica.',
+    members: [
+      { word: 'igrati', ru: 'играть', parts: ['igr', 'ati'] },
+      { word: 'igra', ru: 'игра', parts: ['igr', 'a'] },
+      { word: 'igranje', ru: 'играние; игра', parts: ['igr', 'anje'] },
+      { word: 'igrač', ru: 'игрок', parts: ['igr', 'ač'] },
+      { word: 'igraonica', ru: 'игровая (комната)', parts: ['igr', 'aonica'] },
+      { word: 'odigrati', ru: 'сыграть; отыграть', parts: ['od', 'igr', 'ati'] },
+    ],
+  },
+  {
+    id: 'kup',
+    root: 'kup',
+    gloss: 'куп- (покупать)',
+    insight:
+      'Видовая пара kupovati (нсв) / kupiti (св) — «покупать/купить», как в русском. Kupac — «покупатель» (суффикс -ac деятеля). Русское «купить» — родственное слово, отсюда прозрачность.',
+    members: [
+      { word: 'kupiti', ru: 'купить', parts: ['kup', 'iti'] },
+      { word: 'kupovati', ru: 'покупать', parts: ['kup', 'ovati'] },
+      { word: 'kupac', ru: 'покупатель', parts: ['kup', 'ac'] },
+      { word: 'kupnja', ru: 'покупка', parts: ['kup', 'nja'] },
+      { word: 'kupovina', ru: 'покупка; торговля', parts: ['kup', 'ovina'] },
+    ],
+  },
+  {
+    id: 'put',
+    root: 'put',
+    gloss: 'пут- (путь)',
+    insight:
+      'Put — «путь» (и «дорога»): putovati — «путешествовать», putnik — «пассажир». Putopis — «путевые заметки», собрано как в русском: puto+pis, «путь+письмо».',
+    members: [
+      { word: 'put', ru: 'путь; дорога', parts: ['put'] },
+      { word: 'putovati', ru: 'путешествовать; ехать', parts: ['put', 'ovati'] },
+      { word: 'putovanje', ru: 'путешествие; поездка', parts: ['put', 'ovanje'] },
+      { word: 'putnik', ru: 'пассажир; путник', parts: ['put', 'nik'] },
+      { word: 'putnica', ru: 'пассажирка', parts: ['put', 'nica'] },
+      { word: 'putopis', ru: 'путевые заметки', parts: ['puto', 'pis'] },
+    ],
+  },
+  {
+    id: 'ruk',
+    root: 'ruk',
+    gloss: 'рук- (рука)',
+    insight:
+      'Ruka — «рука», ručni — «ручной» (чередование k↔č, как в русском). Ručak — «обед»: буквально «ручное», еда, которую едят руками. Rukavica — «перчатка», буквально «рукавица».',
+    members: [
+      { word: 'ruka', ru: 'рука', parts: ['ruk', 'a'] },
+      { word: 'ručni', ru: 'ручной', parts: ['ruč', 'ni'] },
+      { word: 'ručak', ru: 'обед', parts: ['ruč', 'ak'] },
+      { word: 'ručati', ru: 'обедать', parts: ['ruč', 'ati'] },
+      { word: 'rukavica', ru: 'перчатка', parts: ['ruk', 'avica'] },
+      { word: 'rukovanje', ru: 'рукопожатие; управление', parts: ['rukov', 'anje'] },
+    ],
+  },
+  {
+    id: 'svet',
+    root: 'svet',
+    gloss: 'свет- (свет / мир)',
+    insight:
+      'Svet — и «свет», и «мир», как в русском «белый свет». Svetionik — «маяк» (светильник-указатель). Svetlost — «свет, светлость» (суффикс -ost как в «-ость»).',
+    members: [
+      { word: 'svet', ru: 'свет; мир', parts: ['svet'] },
+      { word: 'svetlost', ru: 'свет; светлость', parts: ['svet', 'lost'] },
+      { word: 'svetao', ru: 'светлый', parts: ['svet', 'ao'] },
+      { word: 'svetionik', ru: 'маяк', parts: ['svet', 'ionik'] },
+      { word: 'osvetliti', ru: 'осветить', parts: ['o', 'svet', 'liti'] },
+      { word: 'svetlo', ru: 'светло', parts: ['svet', 'lo'] },
+    ],
+  },
 ];
 
 /** Общий пул морфем-отвлекателей для тренажёра лаборатории. */

@@ -17,21 +17,21 @@ function Block({ block, script }: { block: GrammarBlock; script: Script }) {
   }
   if (block.type === 'note') {
     return (
-      <div className="mb-4 rounded-xl border-2 border-[hsl(var(--primary)/0.35)] bg-[hsl(var(--primary)/0.08)] px-4 py-3 leading-relaxed">
+      <div className="mb-4 rounded-xl border border-[hsl(var(--primary)/0.35)] bg-[hsl(var(--primary)/0.08)] px-4 py-3 leading-relaxed">
         {sr(block.text, script)}
       </div>
     );
   }
   if (block.type === 'table') {
     return (
-      <div className="mb-4 overflow-x-auto rounded-xl border-2 border-border">
+      <div className="mb-4 overflow-x-auto rounded-xl border border-border">
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-secondary">
               {block.header.map((h, i) => (
                 <th
                   key={i}
-                  className="border-b-2 border-border px-3 py-2 text-left font-medium whitespace-nowrap"
+                  className="border-b border-border px-3 py-2 text-left font-medium whitespace-nowrap"
                 >
                   {sr(h, script)}
                 </th>
@@ -115,7 +115,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
       {/* Sticky header */}
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b-2 border-border bg-background/95 px-4 py-3 backdrop-blur">
+      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -148,7 +148,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
               <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-muted-foreground">
                 {section.titleRu}
               </p>
-              <div className="overflow-hidden rounded-xl border-2 border-border">
+              <div className="overflow-hidden rounded-xl border border-border">
                 {section.topics.map((topic) => (
                   <button
                     key={topic.id}
@@ -170,7 +170,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
       <div ref={articlesRef} className="scroll-mt-20">
       {grammarSections.map((section) => (
         <div key={section.id} className="mb-4">
-          <h2 className="mb-4 border-b-2 border-border pb-2 font-display text-xl text-[hsl(var(--primary))]">
+          <h2 className="mb-4 border-b border-border pb-2 font-display text-xl text-[hsl(var(--primary))]">
             {section.titleRu}
           </h2>
           {section.topics.map((topic) => (

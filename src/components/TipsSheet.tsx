@@ -23,7 +23,7 @@ export function TipsSheet({ theme, script, onClose }: Props) {
         if (e.key === 'Escape') onClose();
       }}
     >
-      <div className="slide-up flex max-h-[88dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-3xl bg-background sm:rounded-3xl">
+      <div className="slide-up flex max-h-[88dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-2xl bg-background sm:rounded-3xl">
         <div
           className="flex items-center justify-between gap-3 px-5 py-4"
           style={{ backgroundColor: `hsl(${theme.color})` }}
@@ -62,7 +62,7 @@ export function TipsSheet({ theme, script, onClose }: Props) {
                 </p>
               ))}
               {tip.examples.length > 0 && (
-                <div className="mt-3 overflow-hidden rounded-xl border-2 border-border">
+                <div className="mt-3 overflow-hidden rounded-xl border border-border">
                   {tip.examples.map((ex, j) => (
                     <div
                       key={j}
