@@ -177,7 +177,7 @@ export const section2Units: Theme[] = [
       {
         id: 's2u1l7',
         titleRu: 'ne и ni-ряд: ništa, nikad',
-        titleSr: 'Ne i ni-raд',
+        titleSr: 'Ne i ni-red',
         insight:
           'В сербском, как в русском, двойное отрицание — норма: «Ne razumem ništa» = «Я ничего не понимаю» (буквально: не понимаю ничего). ni-ряд: ništa (ничто), nikad (никогда), niko (никто).',
         exercises: [
@@ -561,7 +561,7 @@ export const section2Units: Theme[] = [
             { sr: 'moj grad', ru: 'мой город' },
             { sr: 'moja knjiga', ru: 'моя книга' },
             { sr: 'moje selo', ru: 'моё село' },
-            { sr: 'njena sestra', ru: 'его сестра' },
+            { sr: 'njena sestra', ru: 'её сестра' },
           ] },
           { type: 'build', ru: 'Это моя книга.', sr: 'Ovo je moja knjiga.', extra: ['moj', 'tvoja'] },
           { type: 'minimal-pair', ru: 'Моё село', options: ['moje selo', 'moja selo'], answer: 0 },

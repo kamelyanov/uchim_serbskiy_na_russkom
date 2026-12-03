@@ -228,7 +228,7 @@ export const section3Units: Theme[] = [
             { sr: 'čitao', ru: 'читал (a)' },
             { sr: 'učio', ru: 'учил (i)' },
             { sr: 'jeo', ru: 'ел (e)' },
-            { sr: 'pijo', ru: 'пил (e)' },
+            { sr: 'pio', ru: 'пил (i)' },
           ] },
           { type: 'build', ru: 'Я учил сербский.', sr: 'Ja sam učio srpski.', extra: ['učao', 'jeo'] },
           { type: 'minimal-pair', ru: 'Я ел хлеб', options: ['Ja sam jeo hleb', 'Ja sam jao hleb'], answer: 0 },
@@ -499,17 +499,17 @@ export const section3Units: Theme[] = [
         titleRu: 'Длительное прошлое: аорист и impf',
         titleSr: 'Aorist i imperfect',
         insight:
-          'В сербской речи живут аорист (ja čitah — я читал) и имперфект (ja čitijah — я читывал), но в разговорном языке они уступили perfektu. Знать формы — чтобы понимать литературу; говорить — perfekt.',
+          'Аорист — книжное прошедшее для завершённого действия (ja rekoh — я сказал), имперфект — для длительного или повторяющегося (ja čitah — я читал). В разговорной речи оба уступили перфекту; знать их нужно, чтобы понимать литературу.',
         exercises: [
-          { type: 'choice', prompt: 'Какое прошедшее время основное в речи?', promptLang: 'ru', options: ['perfekt (ja sam čitao)', 'аорист (ja čitah)', 'имперфект (ja čitijah)'], answer: 0 },
+          { type: 'choice', prompt: 'Какое прошедшее время основное в речи?', promptLang: 'ru', options: ['perfekt (ja sam čitao)', 'аорист (ja rekoh)', 'имперфект (ja čitah)'], answer: 0 },
           { type: 'match', pairs: [
             { sr: 'ja sam čitao', ru: 'perfekt (разговорн.)' },
-            { sr: 'ja čitah', ru: 'аорист (лит.)' },
-            { sr: 'ja čitijah', ru: 'имперфект (лит.)' },
+            { sr: 'ja rekoh', ru: 'аорист (лит.)' },
+            { sr: 'ja čitah', ru: 'имперфект (лит.)' },
             { sr: 'ja sam pisao', ru: 'я писал (perfekt)' },
           ] },
-          { type: 'choice', prompt: '«Ja čitah» — это…', promptLang: 'ru', options: ['аорист (литературное)', 'perfekt (разговорное)', 'будущее время'], answer: 0 },
-          { type: 'choice', prompt: 'Говорим и пишем в жизни…', promptLang: 'ru', options: ['perfekt', 'аорист', 'имперфект'], answer: 0 },
+          { type: 'choice', prompt: '«Ja rekoh» — это…', promptLang: 'ru', options: ['аорист (литературное)', 'perfekt (разговорное)', 'будущее время'], answer: 0 },
+          { type: 'choice', prompt: '«Ja čitah» — это…', promptLang: 'ru', options: ['имперфект (литературное)', 'perfekt (разговорное)', 'аорист (литературное)'], answer: 0 },
           { type: 'build', ru: 'Я читал книгу.', sr: 'Ja sam čitao knjigu.', extra: ['čitah', 'ću'] },
         ],
       },
@@ -521,7 +521,7 @@ export const section3Units: Theme[] = [
           'Собираем рассказ: subotom sam se umorio (в субботу я устал), zatim sam gledao film (затем смотрел фильм), a u nedelju sam spavao (а в воскресенье спал). Perfekt + маркеры дней = готовая история.',
         exercises: [
           { type: 'choice', prompt: '«В субботу»', promptLang: 'ru', options: ['subotom', 'u nedelju', 'u petak'], answer: 0 },
-          { type: 'blank', ru: 'В субботу я устал.', before: 'Subotom sam se ', after: '.', answer: 'umorao', options: ['umorao', 'umaram', 'će se umoriti'] },
+          { type: 'blank', ru: 'В субботу я устал.', before: 'Subotom sam se ', after: '.', answer: 'umorio', options: ['umorio', 'umaram', 'će se umoriti'] },
           { type: 'match', pairs: [
             { sr: 'subotom', ru: 'в субботу' },
             { sr: 'u nedelju', ru: 'в воскресенье' },

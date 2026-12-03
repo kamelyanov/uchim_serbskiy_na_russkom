@@ -34,7 +34,7 @@ export const wordLabRoots: WordLabRoot[] = [
       { word: 'napisati', ru: 'написать', parts: ['na', 'pis', 'ati'] },
       { word: 'prepisati', ru: 'переписать', parts: ['pre', 'pis', 'ati'] },
       { word: 'ispisati', ru: 'выписать', parts: ['is', 'pis', 'ati'] },
-      { word: 'popisati', ru: 'подписать', parts: ['po', 'pis', 'ati'] },
+      { word: 'potpisati', ru: 'подписать', parts: ['pot', 'pis', 'ati'] },
       { word: 'dopisati', ru: 'дописать', parts: ['do', 'pis', 'ati'] },
       { word: 'pisac', ru: 'писатель', parts: ['pis', 'ac'] },
       { word: 'pisarnica', ru: 'канцелярия (контора)', parts: ['pis', 'arnica'] },
@@ -132,7 +132,7 @@ export const wordLabRoots: WordLabRoot[] = [
       { word: 'poznanik', ru: 'знакомый (человек)', parts: ['po', 'zna', 'nik'] },
       { word: 'saznati', ru: 'узнать', parts: ['sa', 'zna', 'ti'] },
       { word: 'neznalica', ru: 'невежда', parts: ['ne', 'zna', 'lica'] },
-      { word: 'znanstvenik', ru: 'учёный', parts: ['zna', 'nstvenik'] },
+      { word: 'prepoznati', ru: 'узнать (распознать)', parts: ['pre', 'po', 'zna', 'ti'] },
     ],
   },
   {
@@ -160,8 +160,8 @@ export const wordLabRoots: WordLabRoot[] = [
     members: [
       { word: 'ljubav', ru: 'любовь', parts: ['ljub', 'av'] },
       { word: 'ljubiti', ru: 'любить; целовать', parts: ['ljub', 'iti'] },
-      { word: 'zaljubiti', ru: 'влюбить', parts: ['za', 'ljub', 'iti'] },
-      { word: 'ljubljenje', ru: 'поцелуй; обожание', parts: ['ljub', 'ljenje'] },
+      { word: 'zaljubljen', ru: 'влюблённый', parts: ['za', 'ljub', 'ljen'] },
+      { word: 'ljubljenje', ru: 'целование; обожание', parts: ['ljub', 'ljenje'] },
       { word: 'ljubavni', ru: 'любовный', parts: ['ljub', 'avni'] },
     ],
   },

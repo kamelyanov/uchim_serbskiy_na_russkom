@@ -40,7 +40,7 @@ export interface BlankExercise {
 
 export interface MatchExercise {
   type: 'match';
-  /** 4-5 Serbian/Russian pairs to match. */
+  /** Exactly 7 Serbian/Russian pairs to match. */
   pairs: { sr: string; ru: string }[];
 }
 

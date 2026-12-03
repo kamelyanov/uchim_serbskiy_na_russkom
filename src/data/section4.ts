@@ -237,7 +237,7 @@ export const section4Units: Theme[] = [
         titleRu: 'Причастие страдательное: -t',
         titleSr: 'Trpni prilog: -t',
         insight:
-          'Второй суффикс пассива: -t-: poš-t? Нет — poslat (отправлен), zatvoriti → zatvoren? Открыть → otvoren. Короткие глаголы берут -t: otvoriti → otvoren? Нет: otvoren с -n. Правило: -t у односложных основ (peći → pečen, uze-t → uzet).',
+          'Страдательные причастия образуются с -n/-en (otvoren, napisan) или -t (poslat, uzet). Форма -t характерна для отдельных глаголов, её нужно запоминать: poslati → poslat, uzeti → uzet.',
         exercises: [
           { type: 'choice', prompt: '«Отправлен»', promptLang: 'ru', options: ['poslat', 'poslan', 'poslao'], answer: 0 },
           { type: 'choice', prompt: '«Взят»', promptLang: 'ru', options: ['uzet', 'uzan', 'uzeo'], answer: 0 },
@@ -294,40 +294,40 @@ export const section4Units: Theme[] = [
       },
       {
         id: 's4u1l13',
-        titleRu: 'Причастие настоящего активное: -oći',
-        titleSr: 'Prilog sadašnji: -oći',
+        titleRu: 'Относительные придаточные: koji',
+        titleSr: 'Odnosne rečenice: koji',
         insight:
-          'Прилагательное от глагола: čitajući (читающий): muškarac čitajući knjigu (мужчина, читающий книгу). От 3-го лица мн.ч.: čitaju → čitajući. Редкое в речи, частое в тексте.',
+          'Русские причастия («читающий», «говорящий») по-сербски обычно передаются придаточным с koji: muškarac koji čita knjigu — мужчина, который читает книгу. Форма koji согласуется с определяемым словом: devojka koja govori, ljudi koji rade.',
         exercises: [
-          { type: 'choice', prompt: 'Причастие от «čitati»', promptLang: 'ru', options: ['čitajući', 'čitao', 'napisan'], answer: 0 },
-          { type: 'choice', prompt: 'Причастие от «govoriti»', promptLang: 'ru', options: ['govoreći', 'govorio', 'govoren'], answer: 0 },
+          { type: 'choice', prompt: '«Мужчина, который читает»', promptLang: 'ru', options: ['muškarac koji čita', 'muškarac koji čitajući', 'muškarac čitajući'], answer: 0 },
+          { type: 'choice', prompt: '«Девушка, которая говорит»', promptLang: 'ru', options: ['devojka koja govori', 'devojka koji govori', 'devojka koje govori'], answer: 0 },
           { type: 'match', pairs: [
-            { sr: 'čitajući', ru: 'читающий' },
-            { sr: 'govoreći', ru: 'говорящий' },
-            { sr: 'pišući', ru: 'пишущий' },
-            { sr: 'učeći', ru: 'учащийся' },
+            { sr: 'muškarac koji čita', ru: 'мужчина, который читает' },
+            { sr: 'devojka koja govori', ru: 'девушка, которая говорит' },
+            { sr: 'ljudi koji rade', ru: 'люди, которые работают' },
+            { sr: 'knjiga koja se čita', ru: 'книга, которая читается' },
           ] },
-          { type: 'blank', ru: 'Мужчина, читающий книгу.', before: 'Muškarac ', after: ' knjigu.', answer: 'čitajući', options: ['čitajući', 'čitao', 'napisan'] },
-          { type: 'choice', prompt: 'Devojka govoreća srpski', promptLang: 'sr', options: ['Девушка, говорящая по-сербски', 'Девушка говорила по-сербски', 'Девушка будет говорить'], answer: 0 },
+          { type: 'blank', ru: 'Мужчина, который читает книгу.', before: 'Muškarac ', after: ' čita knjigu.', answer: 'koji', options: ['koji', 'koja', 'koje'] },
+          { type: 'choice', prompt: 'Devojka koja govori srpski', promptLang: 'sr', options: ['Девушка, которая говорит по-сербски', 'Девушка говорила по-сербски', 'Девушка будет говорить'], answer: 0 },
         ],
       },
       {
         id: 's4u1l14',
-        titleRu: 'Причастие прошедшее активное: -vši',
-        titleSr: 'Prilog prošli: -vši',
+        titleRu: 'Относительные придаточные: прошедшее время',
+        titleSr: 'Odnosne rečenice: prošlost',
         insight:
-          'Прилагательное «сделавший»: pročitavši (прочитавший), napisavši (написавший). Та же форма, что деепричастие, но как определение: čovek pročitavši knjigu (человек, прочитавший книгу).',
+          '«Прочитавший книгу человек» — čovek koji je pročitao knjigu. В сербском придаточное с koji + перфект заменяет русское причастие прошедшего времени; краткое причастие pročitan — страдательное («прочитанный»).',
         exercises: [
-          { type: 'choice', prompt: '«Прочитавший»', promptLang: 'ru', options: ['pročitavši', 'pročitao', 'pročitan'], answer: 0 },
-          { type: 'choice', prompt: '«Написавший»', promptLang: 'ru', options: ['napisavši', 'napisao', 'napisan'], answer: 0 },
+          { type: 'choice', prompt: '«Человек, который прочитал книгу»', promptLang: 'ru', options: ['čovek koji je pročitao knjigu', 'čovek pročitavši knjigu', 'čovek koji je pročitan'], answer: 0 },
+          { type: 'choice', prompt: '«Письмо, которое он написал»', promptLang: 'ru', options: ['pismo koje je napisao', 'pismo koji je napisao', 'pismo koje je napisan'], answer: 0 },
           { type: 'match', pairs: [
-            { sr: 'pročitavši', ru: 'прочитавший' },
-            { sr: 'napisavši', ru: 'написавший' },
-            { sr: 'stigavši', ru: 'приехавший' },
-            { sr: 'uzavši', ru: 'взявший' },
+            { sr: 'čovek koji je pročitao knjigu', ru: 'человек, прочитавший книгу' },
+            { sr: 'pismo koje je napisao', ru: 'письмо, которое он написал' },
+            { sr: 'knjiga koja je napisana', ru: 'написанная книга' },
+            { sr: 'ljudi koji su došli', ru: 'люди, которые пришли' },
           ] },
-          { type: 'choice', prompt: 'Čovek pročitavši knjigu', promptLang: 'sr', options: ['Человек, прочитавший книгу', 'Человек читает книгу', 'Человек прочитан книгой', 'Человек будет читать'], answer: 0 },
-          { type: 'build', ru: 'Человек, написавший письмо.', sr: 'Čovek napisavši pismo.', extra: ['napisao', 'napisan'] },
+          { type: 'choice', prompt: 'Čovek koji je pročitao knjigu', promptLang: 'sr', options: ['Человек, прочитавший книгу', 'Человек читает книгу', 'Человек прочитан книгой', 'Человек будет читать'], answer: 0 },
+          { type: 'build', ru: 'Человек, который написал письмо.', sr: 'Čovek koji je napisao pismo.', extra: ['napisao', 'napisan'] },
         ],
       },
       {
@@ -335,16 +335,16 @@ export const section4Units: Theme[] = [
         titleRu: 'Причастия: практика',
         titleSr: 'Prilozi: vežba',
         insight:
-          'Четыре причастия: čitajući (читая), pročitavši (прочитав), čitajući (читающий), pročitavši (прочитавший) — две пары «деепричастие/причастие». Различие — в роли в предложении.',
+          'Формы на -ći и -vši — деепричастия (adverbial): čitajući — «читая», pročitavši — «прочитав». Они не изменяются и обозначают действие, одновременное или предшествующее главному. Русские причастия («читающий», «прочитавший») передаются придаточным с koji.',
         exercises: [
           { type: 'choice', prompt: '«Читая» и «прочитав»', promptLang: 'ru', options: ['čitajući / pročitavši', 'pročitavši / čitajući', 'čitao / čitan'], answer: 0 },
           { type: 'blank', ru: 'Учась, я читаю.', before: '', after: ', čitam.', answer: 'Učeći', options: ['Učeći', 'Učio', 'Učen'] },
           { type: 'choice', prompt: 'Pročitavši pismo, otišao je', promptLang: 'sr', options: ['Прочитав письмо, он ушёл', 'Читая письмо, он ушёл', 'Прочитанное письмо ушло', 'Он ушёл читать'], answer: 0 },
           { type: 'match', pairs: [
-            { sr: 'čitajući', ru: 'читая / читающий' },
-            { sr: 'pročitavši', ru: 'прочитав / прочитавший' },
-            { sr: 'napisan', ru: 'написанный' },
-            { sr: 'učeći', ru: 'учась / учащийся' },
+            { sr: 'čitajući', ru: 'читая' },
+            { sr: 'pročitavši', ru: 'прочитав' },
+            { sr: 'učeći', ru: 'учась' },
+            { sr: 'došavši', ru: 'придя' },
           ] },
           { type: 'build', ru: 'Взяв книгу, она ушла.', sr: 'Uzavši knjigu, otišla je.', extra: ['uzeo', 'uzeta'] },
           { type: 'minimal-pair', ru: 'Прочитав', options: ['pročitavši', 'pročitao'], answer: 0 },
@@ -426,7 +426,7 @@ export const section4Units: Theme[] = [
             { sr: 'treba mi novac', ru: 'мне нужны деньги' },
             { sr: 'trebalo bi da', ru: 'стоило бы' },
           ] },
-          { type: 'build', ru: 'Надо читать.', sr: 'Treba da čitaš.', extra: ['treba', 'čitaj'] },
+          { type: 'build', ru: 'Тебе надо читать.', sr: 'Treba da čitaš.', extra: ['treba', 'čitaj'] },
           { type: 'minimal-pair', ru: 'Не надо', options: ['ne treba', 'treba ne'], answer: 0 },
         ],
       },
@@ -437,7 +437,7 @@ export const section4Units: Theme[] = [
         insight:
           'Возможность безлично: može da se + глагол: Može da se vidi (можно увидеть), Može da se kaže (можно сказать). «Se» превращает актив в безличное: «видится».',
         exercises: [
-          { type: 'choice', prompt: 'Можно увидеть', promptLang: 'ru', options: ['Može da se vidi', 'Može se videti', 'Može da vidi', 'Vidi se može'], answer: 0 },
+          { type: 'choice', prompt: 'Можно увидеть', promptLang: 'ru', options: ['Može da se vidi', 'Može da vidi', 'Može se vidi', 'Vidi se može'], answer: 0 },
           { type: 'blank', ru: 'Можно сказать.', before: 'Može da se ', after: '.', answer: 'kaže', options: ['kaže', 'kažeš', 'kazao'] },
           { type: 'choice', prompt: 'Može da se uči', promptLang: 'sr', options: ['Можно учиться', 'Я учусь', 'Учить можно', 'Нельзя учиться'], answer: 0 },
           { type: 'match', pairs: [
@@ -457,7 +457,7 @@ export const section4Units: Theme[] = [
         insight:
           'Безличная необходимость: mora da se + глагол: Mora da se uči (надо учиться), Mora da se radi (надо работать). Отрицание: ne mora da se (не обязательно).',
         exercises: [
-          { type: 'choice', prompt: 'Надо учиться', promptLang: 'ru', options: ['Mora da se uči', 'Mora se učiti', 'Mora da uči', 'Uči se mora'], answer: 0 },
+          { type: 'choice', prompt: 'Надо учиться', promptLang: 'ru', options: ['Mora da se uči', 'Mora da uči', 'Mora se uči', 'Uči se mora'], answer: 0 },
           { type: 'blank', ru: 'Надо работать.', before: 'Mora da se ', after: '.', answer: 'radi', options: ['radi', 'raditi', 'radio'] },
           { type: 'choice', prompt: 'Ne mora da se ide', promptLang: 'sr', options: ['Не обязательно идти', 'Надо идти', 'Нельзя идти', 'Я не иду'], answer: 0 },
           { type: 'match', pairs: [
@@ -515,7 +515,7 @@ export const section4Units: Theme[] = [
         titleRu: '«Sastati se»: встречаться',
         titleSr: 'Sastati se',
         insight:
-          'Взаимность через se: sastati se (встретиться друг с другом), videti se (увидеться), zvati se (звонить друг другу? нет — zvati se = называться; звонить друг другу = zvati se телефонски). Взаимность: mi se vidimo (мы увидимся).',
+          'Взаимность через se: sastati se — встретиться, videti se — увидеться, dopisivati se — переписываться. Форма zvati se значит «называться» (Zovem se Marko), а не «звонить друг другу»; «созвониться» — čuti se (Čujemo se sutra).',
         exercises: [
           { type: 'choice', prompt: 'Мы встретимся', promptLang: 'ru', options: ['Sastaćemo se', 'Sastaćemo', 'Mi se sastati', 'Sastajemo se mi'], answer: 0 },
           { type: 'blank', ru: 'Мы увидимся.', before: 'Mi se ', after: '.', answer: 'vidimo', options: ['vidimo', 'vidimo se', 'videti'] },
@@ -646,7 +646,7 @@ export const section4Units: Theme[] = [
             { sr: 'kako', ru: 'как' },
             { sr: 'Kažem da učim.', ru: 'Я говорю, что учусь.' },
           ] },
-          { type: 'build', ru: 'Я знаю, что ты учишься.', sr: 'Znam da se učiš.', extra: ['da', 'što'] },
+          { type: 'build', ru: 'Я знаю, что ты учишься.', sr: 'Znam da učiš.', extra: ['da', 'što'] },
           { type: 'transform', sr: 'Učim srpski.', ru: 'Я учу сербский.', instruction: 'Сделайте «я говорю, что учу сербский»', options: ['Kažem da učim srpski.', 'Kažem što učim srpski.', 'Učim srpski kažem.'], answer: 0 },
         ],
       },
@@ -797,7 +797,7 @@ export const section4Units: Theme[] = [
             { sr: 'najbolji', ru: 'лучший' },
           ] },
           { type: 'build', ru: 'Этот город больше.', sr: 'Ovaj grad je veći.', extra: ['veći', 'manji'] },
-          { type: 'minimal-pair', ru: 'Хуже', options: ['gori', 'lošiji'], answer: 0 },
+          { type: 'minimal-pair', ru: 'Хуже', options: ['gori', 'bolji'], answer: 0 },
         ],
       },
       {
@@ -805,19 +805,19 @@ export const section4Units: Theme[] = [
         titleRu: 'Сравнение: nego, od',
         titleSr: 'Komparativ: nego, od',
         insight:
-          'Сравнение: «nego» (чем): bolji nego ti (лучше тебя); «od» + генитив: veći od kuće (больше дома). «Od» — с предметами, «nego» — с людьми и полными формами.',
+          'Сравнение с существительным или местоимением: «od» + генитив — стандарт: bolji od tebe (лучше тебя), veći od kuće (больше дома). «Nego» (чем) вводит целое придаточное или параллельную форму: bolji nego što sam mislio.',
         exercises: [
-          { type: 'choice', prompt: 'Лучше тебя', promptLang: 'ru', options: ['bolji nego ti', 'bolji od tebe', 'bolji ti'], answer: 0 },
-          { type: 'choice', prompt: 'Больше дома', promptLang: 'ru', options: ['veći od kuće', 'veći nego kuća', 'veći kuće'], answer: 0 },
+          { type: 'choice', prompt: 'Лучше тебя', promptLang: 'ru', options: ['bolji od tebe', 'bolji nego tebe', 'bolji od ti'], answer: 0 },
+          { type: 'choice', prompt: 'Больше дома', promptLang: 'ru', options: ['veći od kuće', 'veći nego kuće', 'veći od kuća'], answer: 0 },
           { type: 'blank', ru: 'Он выше меня.', before: 'On je viši ', after: ' mene.', answer: 'od', options: ['od', 'nego', 'kao'] },
           { type: 'match', pairs: [
-            { sr: 'nego', ru: 'чем' },
             { sr: 'od + gen.', ru: 'чем (с род. п.)' },
-            { sr: 'bolji nego ti', ru: 'лучше тебя' },
+            { sr: 'bolji od tebe', ru: 'лучше тебя' },
             { sr: 'veći od kuće', ru: 'больше дома' },
+            { sr: 'nego', ru: 'чем (перед придаточным)' },
           ] },
           { type: 'build', ru: 'Сербский легче русского.', sr: 'Srpski je lakši od ruskog.', extra: ['nego', 'od'] },
-          { type: 'transform', sr: 'On je visok.', ru: 'Он высокий.', instruction: 'Сделайте «он выше меня»', options: ['On je viši od mene.', 'On je visok od mene.', 'On je viši nego ja.'], answer: 0 },
+          { type: 'transform', sr: 'On je visok.', ru: 'Он высокий.', instruction: 'Сделайте «он выше меня»', options: ['On je viši od mene.', 'On je visok od mene.', 'On je viši od ja.'], answer: 0 },
         ],
       },
       {
@@ -1028,7 +1028,7 @@ export const section4Units: Theme[] = [
           'Покупки — видовые пары: kupovati/kupiti (покупать/купить), plaćati/platiti (платить/заплатить), prodavati/prodati (продавать/продать). Совершенный вид = одно завершённое действие.',
         exercises: [
           { type: 'choice', prompt: '«Купить» (сов. вид)', promptLang: 'ru', options: ['kupiti', 'kupovati', 'prodati'], answer: 0 },
-          { type: 'choice', prompt: '«Заплатить»', promptLang: 'ru', options: ['platiti', 'plaćati', 'platiti'], answer: 0 },
+          { type: 'choice', prompt: '«Заплатить»', promptLang: 'ru', options: ['platiti', 'plaćati', 'plaćen'], answer: 0 },
           { type: 'blank', ru: 'Я купил книгу.', before: 'Ja sam ', after: ' knjigu.', answer: 'kupio', options: ['kupio', 'kupovao', 'kupujem'] },
           { type: 'match', pairs: [
             { sr: 'kupiti', ru: 'купить' },
@@ -1089,7 +1089,7 @@ export const section4Units: Theme[] = [
         exercises: [
           { type: 'choice', prompt: '«Меню»', promptLang: 'ru', options: ['meni', 'račun', 'konobar'], answer: 0 },
           { type: 'choice', prompt: '«Счёт»', promptLang: 'ru', options: ['račun', 'meni', 'sto'], answer: 0 },
-          { type: 'blank', ru: 'Принесите меню.', before: 'Doneti ', after: ', molim.', answer: 'meni', options: ['meni', 'račun', 'sto'] },
+          { type: 'blank', ru: 'Принесите меню.', before: 'Donesite ', after: ', molim.', answer: 'meni', options: ['meni', 'račun', 'sto'] },
           { type: 'match', pairs: [
             { sr: 'meni', ru: 'меню' },
             { sr: 'račun', ru: 'счёт' },
@@ -1234,7 +1234,7 @@ export const section4Units: Theme[] = [
             { sr: 'mislim da', ru: 'я думаю, что' },
             { sr: 'mislim da ne', ru: 'я думаю, что не' },
             { sr: 'po meni', ru: 'по мне' },
-            { sr: 'u mom mišljenju', ru: 'по моему мнению' },
+            { sr: 'po mom mišljenju', ru: 'по моему мнению' },
           ] },
           { type: 'build', ru: 'Я думаю, что сербский лёгкий.', sr: 'Mislim da je srpski lak.', extra: ['mislim', 'da'] },
           { type: 'transform', sr: 'Mislim da je dobro.', ru: 'Я думаю, что это хорошо.', instruction: 'Сделайте отрицание', options: ['Mislim da nije dobro.', 'Ne mislim da je dobro.', 'Mislim da ne je dobro.'], answer: 0 },

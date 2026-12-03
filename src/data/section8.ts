@@ -162,7 +162,7 @@ export const section8Units: Theme[] = [
           '«Pripovedati» — рассказывать. «Prestraviti» — напугать. «Opisan je» — описан. «Pripoveda se» — рассказывается.',
         ],
         examples: [
-          { sr: 'Priča se pripoveda oko vatre.', ru: 'История рассказывается у костра.' },
+          { sr: 'Uz logorsku vatru pripovedaju priču.', ru: 'У костра рассказывают историю.' },
           { sr: 'Priča je opisana.', ru: 'История описана.' },
           { sr: 'To nas je prestrašilo.', ru: 'Это напугало нас.' },
         ],
@@ -255,7 +255,7 @@ export const section8Units: Theme[] = [
         heading: 'Будущее совершенное длительное',
         paragraphs: [
           '«budućnost» — будущее, «trajanje» — длительность, «do» — до, «kraj» — конец.',
-          '«Do tada» — к тому времени. «Biću...» — я буду... «Raditi ću» — я буду работать. «Godinama» — годами.',
+          '«Do tada» — к тому времени. «Biću...» — я буду... «Radiću» — я буду работать. «Godinama» — годами.',
         ],
         examples: [
           { sr: 'Do tada ću raditi ovde godinu dana.', ru: 'К тому времени я буду работать здесь год.' },
@@ -331,7 +331,7 @@ export const section8Units: Theme[] = [
         ],
         examples: [
           { sr: 'Sećam se starih vremena.', ru: 'Я вспоминаю старые времена.' },
-          { sr: 'Ispričao sam mu uspomenu.', ru: 'Я рассказал ему воспоминание.' },
+          { sr: 'Podelio sam s njim uspomenu.', ru: 'Я поделился с ним воспоминанием.' },
           { sr: 'Nastavimo razgovor.', ru: 'Давай продолжим разговор.' },
         ],
       },
@@ -711,7 +711,7 @@ export const section8Units: Theme[] = [
             { sr: 'tajanstven', ru: 'таинственный' },
             { sr: 'pripovedati', ru: 'рассказывать' },
           ] },
-          { type: 'build', ru: 'История рассказывается у костра.', sr: 'Priča se pripoveda oko vatre.', extra: ['strah', 'tajanstven'] },
+          { type: 'build', ru: 'У костра рассказывают историю.', sr: 'Uz logorsku vatru pripovedaju priču.', extra: ['strah', 'tajanstven'] },
           { type: 'blank', ru: 'История описана.', before: 'Priča je ', after: '.', answer: 'opisana', options: ['opisana', 'opisan', 'opisano'] },
           { type: 'choice', prompt: 'Pripoveda se tajanstvena priča', promptLang: 'sr', options: ['Рассказывается таинственная история', 'Описывается таинственная история', 'Пугает таинственная история', 'Слушается таинственная история'], answer: 0 },
           { type: 'build', ru: 'Это напугало нас.', sr: 'To nas je prestrašilo.', extra: ['strah', 'vatra'] },
@@ -965,7 +965,7 @@ export const section8Units: Theme[] = [
           ] },
           { type: 'build', ru: 'Спасибо, но я должен отказаться.', sr: 'Hvala, ali moram da odbijem.', extra: ['ponudu', 'razlog'] },
           { type: 'blank', ru: 'Благодарю за предложение.', before: 'Zahvaljujem na ', after: '.', answer: 'ponudi', options: ['ponuda', 'ponudi', 'ponudu'] },
-          { type: 'choice', prompt: 'Odbiti sam uz zahvalnost', promptLang: 'sr', options: ['Я отказал с благодарностью', 'Я поблагодарил с отказом', 'Я объяснил с благодарностью', 'Я извинился с благодарностью'], answer: 0 },
+          { type: 'choice', prompt: 'Odbio sam uz zahvalnost', promptLang: 'sr', options: ['Я отказал с благодарностью', 'Я поблагодарил с отказом', 'Я объяснил с благодарностью', 'Я извинился с благодарностью'], answer: 0 },
           { type: 'build', ru: 'Это моя причина.', sr: 'To je moj razlog.', extra: ['ponuda', 'zahvalnost'] },
           { type: 'choice', prompt: 'Благодарность', promptLang: 'ru', options: ['Zahvalnost', 'Ponuda', 'Razlog', 'Odbiti'], answer: 0 },
         ],
@@ -1006,7 +1006,7 @@ export const section8Units: Theme[] = [
             { sr: 'setiti se', ru: 'вспомнить' },
           ] },
           { type: 'build', ru: 'Я вспоминаю старые времена.', sr: 'Sećam se starih vremena.', extra: ['uspomenu', 'razgovor'] },
-          { type: 'blank', ru: 'Я рассказал ему воспоминание.', before: 'Ispričao sam mu ', after: '.', answer: 'uspomenu', options: ['uspomena', 'uspomenu', 'uspomene'] },
+          { type: 'blank', ru: 'Я поделился с ним воспоминанием.', before: 'Podelio sam s njim ', after: '.', answer: 'uspomenu', options: ['uspomena', 'uspomenu', 'uspomene'] },
           { type: 'choice', prompt: 'Mnogo si se promenio', promptLang: 'sr', options: ['Ты сильно изменился', 'Ты много рассказал', 'Ты много вспомнил', 'Ты продолжил'], answer: 0 },
           { type: 'build', ru: 'Давай продолжим разговор.', sr: 'Nastavimo razgovor.', extra: ['prijatelj', 'promena'] },
           { type: 'choice', prompt: 'Рассказать', promptLang: 'ru', options: ['Ispričati', 'Setiti se', 'Promeniti se', 'Nastaviti'], answer: 0 },

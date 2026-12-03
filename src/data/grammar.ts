@@ -113,7 +113,7 @@ export const grammarSections: GrammarSection[] = [
               ['Женский', 'согласный', 'kost, radost, noć'],
               ['Женский', '-o', 'so'],
               ['Женский', '-ao', 'misao'],
-              ['Средний', '-o', 'selo, more, dete'],
+              ['Средний', '-o', 'selo, jelo'],
               ['Средний', '-e', 'polje, more'],
               ['Средний', 'исключение на -a', 'doba'],
             ],
@@ -125,7 +125,7 @@ export const grammarSections: GrammarSection[] = [
             rows: [
               ['Многосложные', '-i', 'student — studenti, autobus — autobusi, orman — ormani'],
               ['Односложные', '-ov-i / -ev-i', 'grad — gradovi, sto — stolovi, muž — muževi, stric — stričevi'],
-              ['Основа на j, lj, nj, ć, d, č, dž, š, ž', '-ev-', 'puž — puževi, malj — maljevi'],
+              ['Основа на j, lj, nj, ć, đ, č, dž, š, ž', '-ev-', 'puž — puževi, malj — maljevi'],
               ['Основа на твёрдый', '-ov- (с вариантами)', 'vic — vicevi, nos — nosevi, put — putevi'],
               ['Основа на g, k, h', '-zi, -ci, -si', 'geolog — geolozi, radnik — radnici, uspeh — uspesi'],
             ],
@@ -137,7 +137,7 @@ export const grammarSections: GrammarSection[] = [
           {
             type: 'examples',
             items: [
-              { sr: 'čovek — ljudi (м.р.)' },
+              { sr: 'čovek — ljudi', ru: 'м.р., собирательное' },
               { sr: 'dete — deca', ru: 'ж.р., собирательное: Mala deca se igraju u parku.' },
               { sr: 'brat — braća', ru: 'ж.р., собирательное: Moja braća su bila dobra. Прилагательные — в ед.ч. ж.р., глаголы — во мн.ч.' },
             ],
@@ -146,7 +146,7 @@ export const grammarSections: GrammarSection[] = [
           {
             type: 'examples',
             items: [
-              { sr: 'Bela jagnjad pasu na livadi.', ru: 'Белые ягнята пасутся на лугу.' },
+              { sr: 'Bela jagnjad pase na livadi.', ru: 'Белые ягнята пасутся на лугу.' },
               { sr: 'Zeleno drveće raste ispred kuće. Cveće je lepo.', ru: 'Зелёные деревья растут перед домом. Цветы красивые.' },
             ],
           },
@@ -315,7 +315,7 @@ export const grammarSections: GrammarSection[] = [
             items: [
               { sr: 'Ova stara kost je slomljena. Vidim staru kost.', ru: 'Эта старая кость сломана. Вижу старую кость.' },
               { sr: 'Osećam veliku radost. S velikom radošću idem kući.', ru: 'Чувствую большую радость. С большой радостью иду домой.' },
-              { sr: 'Mračna noć je pala. U mračnoj noći ne idem sam.', ru: 'Тёмная ночь наступила. В тёмную ночь не иду один.' },
+              { sr: 'Mračna noć je pala. U mračnoj noći ne idem sam.', ru: 'Тёмная ночь наступила. В тёмной ночи не иду один.' },
               { sr: 'Teška misao mi ne da mira. Razgovaramo o teškoj misli.', ru: 'Тяжёлая мысль не даёт мне покоя. Говорим о тяжёлой мысли.' },
             ],
           },
@@ -391,7 +391,7 @@ export const grammarSections: GrammarSection[] = [
           {
             type: 'examples',
             items: [
-              { sr: 'Beograd je veći od Novog Sada.', ru: 'Белград больше Нови-Сада.' },
+              { sr: 'Beograd je veći od Novog Sada.', ru: 'Белград больше Нового Сада.' },
               { sr: 'On je najbolji student u našoj grupi.', ru: 'Он лучший студент в нашей группе.' },
               { sr: 'Moja starija sestra je mirnija od mene.', ru: 'Моя старшая сестра спокойнее меня.' },
               { sr: 'Danas je hladnije nego juče.', ru: 'Сегодня холоднее, чем вчера.' },
@@ -686,22 +686,22 @@ export const grammarSections: GrammarSection[] = [
             type: 'table',
             header: ['Класс', '1 л. ед.ч.', 'Примеры'],
             rows: [
-              ['I (a-тип)', '-am', 'čitam, radim, gledam, putujem'],
-              ['II (e-тип)', '-em', 'pišem, govorim, idem, nosim'],
-              ['III (i-тип)', '-im', 'volim, želim, trčim'],
+              ['I (a-тип)', '-am', 'čitam, gledam, znam, imam'],
+              ['II (e-тип)', '-em', 'pišem, idem, putujem, kupujem'],
+              ['III (i-тип)', '-im', 'volim, želim, trčim, radim'],
             ],
           },
-          { type: 'p', text: 'Полная парадигма: raditi (I), pisati (II), govoriti (III):' },
+          { type: 'p', text: 'Полная парадигма: čitati (I), pisati (II), govoriti (III):' },
           {
             type: 'table',
-            header: ['Лицо', 'raditi (I)', 'pisati (II)', 'govoriti (III)'],
+            header: ['Лицо', 'čitati (I)', 'pisati (II)', 'govoriti (III)'],
             rows: [
-              ['ja', 'radim', 'pišem', 'govorim'],
-              ['ti', 'radiš', 'pišeš', 'govoriš'],
-              ['on/ona/ono', 'radi', 'piše', 'govori'],
-              ['mi', 'radimo', 'pišemo', 'govorimo'],
-              ['vi', 'radite', 'pišete', 'govorite'],
-              ['oni/one/ona', 'rade', 'pišu', 'govore'],
+              ['ja', 'čitam', 'pišem', 'govorim'],
+              ['ti', 'čitaš', 'pišeš', 'govoriš'],
+              ['on/ona/ono', 'čita', 'piše', 'govori'],
+              ['mi', 'čitamo', 'pišemo', 'govorimo'],
+              ['vi', 'čitate', 'pišete', 'govorite'],
+              ['oni/one/ona', 'čitaju', 'pišu', 'govore'],
             ],
           },
           { type: 'p', text: 'Глагол biti (настоящее время):' },
@@ -873,7 +873,7 @@ export const grammarSections: GrammarSection[] = [
               ['reći', 'rekoh, reče, reče, rekosmo, rekoste, rekoše'],
               ['doći', 'dođoh, dođe, dođe, dođosmo, dođoste, dođoše'],
               ['biti', 'bih, bi, bi, bismo, biste, biše'],
-              ['pisati', 'pisah, pisa, pisa, pismosmo, pisaste, pisaše'],
+              ['pisati', 'pisah, pisa, pisa, pisasmo, pisaste, pisaše'],
             ],
           },
           {
@@ -1184,13 +1184,13 @@ export const grammarSections: GrammarSection[] = [
               ['od-', 'от', 'odići, odnesti, odvesti'],
               ['u-', 'в', 'ući, uneti, uvesti'],
               ['iz-', 'из', 'izaći, izneti, izvesti'],
-              ['po-', 'по', 'poći, poneti, povest'],
+              ['po-', 'по', 'poći, poneti, povesti'],
             ],
           },
-          { type: 'p', text: 'Суффиксы существительных: -nik (radnik, učenik), -ica (učiteljica, radnica), -ost (radost, lepota), -stvo (prijateljstvo, društvo), -telj (učitelj, prijatelj), -ač (čitalac, gledalac).' },
-          { type: 'p', text: 'Суффиксы прилагательных: -ski (srpski, gradski), -an (dobar, star), -iv (lep, živ), -ljiv (pažljiv, ljubazan).' },
+          { type: 'p', text: 'Суффиксы существительных: -nik (radnik, učenik), -ica (učiteljica, radnica), -ost (radost, lepota), -stvo (prijateljstvo, društvo), -telj (učitelj, prijatelj), -alac (čitalac, gledalac), -ač (nosač, igrač).' },
+          { type: 'p', text: 'Суффиксы прилагательных: -ski (srpski, gradski), -an (gladan, žedan), -iv (strpljiv, milostiv), -ljiv (pažljiv, govorljiv).' },
           { type: 'p', text: 'Суффиксы глаголов: -ovati (radovati se, putovati), -iti (raditi, učiti), -ati (čitati, gledati).' },
-          { type: 'p', text: 'Словосложение: Beograd (beo + grad), Novi Sad, Jadransko more; poluvreme, polufinale, samoposluga, samousluga.' },
+          { type: 'p', text: 'Словосложение: Beograd (beo + grad), vodopad (voda + pad), poluvreme, polufinale, samoposluga.' },
           {
             type: 'examples',
             items: [
@@ -1264,7 +1264,7 @@ export const grammarSections: GrammarSection[] = [
             type: 'examples',
             items: [
               { sr: 'Nisam ti ga dao.', ru: 'nisam + ti + ga — нормативный образец.' },
-              { sr: 'Nije mi ga dao.', ru: 'mi + ga + nije — nije замыкает цепочку.' },
+              { sr: 'Nije mi ga dao.', ru: 'nije + mi + ga — отрицание в начале цепочки.' },
               { sr: 'Neću ti ga dati.', ru: 'neću + ti + ga.' },
               { sr: 'Zašto mi nisi rekao? Zašto mi ga nije dao?', ru: 'В вопросах: mi + nisi; mi + ga + nije.' },
             ],
@@ -1321,7 +1321,7 @@ export const grammarSections: GrammarSection[] = [
               { sr: 'Posao se završava sutra. Kuća se gradi već godinu dana.', ru: 'Работа заканчивается завтра. Дом строится уже год.' },
             ],
           },
-          { type: 'p', text: 'Агент выражается творительным с od strane: Pismo je napisano od strane mog prijatelja. Kuća je sagrađena od strane poznatog arhitekte.' },
+          { type: 'p', text: 'Агент выражается творительным без предлога или конструкцией od + генитив: Pismo je napisano mojim prijateljem / od mog prijatelja. Kuća je sagrađena od poznatog arhitekte.' },
           { type: 'p', text: 'Безличные предложения — без подлежащего:' },
           {
             type: 'examples',
@@ -1367,7 +1367,7 @@ export const grammarSections: GrammarSection[] = [
             type: 'examples',
             items: [
               { sr: 'Zato što je kiša padala, ostali smo kod kuće.', ru: 'Потому что шёл дождь, мы остались дома.' },
-              { sr: 'Pošto je bio umoran, rano je zaspao.', ru: 'Так как он был уставшим, рано заснул.' },
+              { sr: 'Pošto je bio umoran, rano je zaspao.', ru: 'Так как он устал, рано заснул.' },
             ],
           },
           { type: 'p', text: 'Временные (с kada, dok, čim, pre nego što, posle):' },
@@ -1384,7 +1384,7 @@ export const grammarSections: GrammarSection[] = [
             type: 'examples',
             items: [
               { sr: 'Čovek s kojim radim je dobar.', ru: 'Человек, с которым я работаю, хороший.' },
-              { sr: 'Iako je bio umoran, nastavio je da radi.', ru: 'Хотя он был уставшим, продолжал работать.' },
+              { sr: 'Iako je bio umoran, nastavio je da radi.', ru: 'Хотя он устал, продолжал работать.' },
             ],
           },
           { type: 'p', text: 'Целевые (с da bi) и следственные (с pa, te, tako da):' },
@@ -1393,7 +1393,7 @@ export const grammarSections: GrammarSection[] = [
             items: [
               { sr: 'Učim da bih položio ispit.', ru: 'Учусь, чтобы сдать экзамен.' },
               { sr: 'Bilo je hladno, pa smo ostali kod kuće.', ru: 'Было холодно, поэтому мы остались дома.' },
-              { sr: 'Toliko je bio umoran da je odmah zaspao.', ru: 'Он был так уставшим, что сразу заснул.' },
+              { sr: 'Toliko je bio umoran da je odmah zaspao.', ru: 'Он был так устал, что сразу заснул.' },
             ],
           },
         ],
@@ -1418,8 +1418,8 @@ export const grammarSections: GrammarSection[] = [
             header: ['Сочетание', 'Правило', 'Пример'],
             rows: [
               ['ne + глагол', 'раздельно', 'ne idem, ne znam, ne mogu'],
-              ['ne + прилагательное/наречие', 'раздельно', 'ne dobar, ne lepo'],
-              ['ne + существительное', 'раздельно; но слова с приставкой ne- — слитно', 'ne student, ne čovek; neprijatelj, nesreća, nepravda'],
+              ['ne + прилагательное/наречие', 'обычно слитно; раздельно при противопоставлении', 'nedobar, nelepo; ne dobar, nego loš'],
+              ['ne + существительное', 'отрицание при сказуемом — раздельно; приставка ne- — слитно', 'on nije student; neprijatelj, nesreća, nepravda'],
               ['нико, ништа, нигде, никада', 'слитно', 'niko, ništa, nigde, nikada'],
             ],
           },

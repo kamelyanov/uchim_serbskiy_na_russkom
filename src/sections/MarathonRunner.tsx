@@ -36,6 +36,7 @@ export function MarathonRunner({
   onOpenGrammar,
 }: Props) {
   const [index, setIndex] = useState(0);
+  const [attempt, setAttempt] = useState(0);
   const [choiceSel, setChoiceSel] = useState<number | null>(null);
   const [buildSel, setBuildSel] = useState<string[]>([]);
   const [blankSel, setBlankSel] = useState<string | null>(null);
@@ -119,6 +120,9 @@ export function MarathonRunner({
     setBuildSel([]);
     setBlankSel(null);
     setChecked(null);
+    // Меняем key контейнера, чтобы дочерние упражнения (банк слов, плитки)
+    // сбросили внутреннее состояние и слова снова стали доступны.
+    setAttempt((a) => a + 1);
   };
 
   const next = () => {
@@ -207,7 +211,7 @@ export function MarathonRunner({
 
       {/* Exercise body */}
       <div className="mx-auto w-full lg:w-[600px]">
-        <div ref={exerciseRef} className="flex scroll-mt-16 flex-col items-start py-4" key={`marathon-${index}`}>
+        <div ref={exerciseRef} className="flex scroll-mt-16 flex-col items-start py-4" key={`marathon-${index}-${attempt}`}>
         <p
           className="mb-1 text-xs font-medium uppercase tracking-widest"
           style={{ color: `hsl(${color})` }}

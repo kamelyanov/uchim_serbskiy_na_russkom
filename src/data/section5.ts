@@ -105,10 +105,10 @@ export const section5Units: Theme[] = [
           { type: 'blank', ru: 'Она спросила, работаю ли я.', before: 'Pitala me je da li ', after: '.', answer: 'radim', options: ['radim', 'radiš', 'radi'] },
           { type: 'choice', prompt: 'Znam da li dolazi', promptLang: 'sr', options: ['Я знаю, придёт ли он', 'Я знаю, что он придёт', 'Я знаю, когда он придёт', 'Я не знаю, придёт ли он'], answer: 0 },
           { type: 'match', pairs: [
-            { sr: 'pita me da li', ru: 'спрашивает меня, ли' },
-            { sr: 'pitao je da li', ru: 'он спросил, ли' },
-            { sr: 'ne znam da li', ru: 'не знаю, ли' },
-            { sr: 'vidim da li', ru: 'вижу, ли' },
+            { sr: 'pita me da li dolazim', ru: 'спрашивает меня, приду ли я' },
+            { sr: 'pitao je da li radim', ru: 'он спросил, работаю ли я' },
+            { sr: 'ne znam da li dolazi', ru: 'не знаю, придёт ли он' },
+            { sr: 'vidim da li je tu', ru: 'вижу, здесь ли он' },
           ] },
           { type: 'build', ru: 'Не знаю, придёт ли она.', sr: 'Ne znam da li dolazi.', extra: ['da', 'što'] },
           { type: 'transform', sr: 'Da li radi sutra?', ru: 'Работает ли он завтра?', instruction: 'Сделайте косвенный вопрос: «Он спрашивает...»', options: ['On pita da li radi sutra.', 'On pita radi li sutra da.', 'On pita da radi sutra.'], answer: 0 },
@@ -203,7 +203,7 @@ export const section5Units: Theme[] = [
         exercises: [
           { type: 'choice', prompt: 'Книга, которую я читаю', promptLang: 'ru', options: ['Knjiga koju čitam', 'Knjiga koja čitam', 'Knjiga koji čitam', 'Knjiga čitam koju'], answer: 0 },
           { type: 'blank', ru: 'Дом, в котором я живу.', before: 'Kuća u ', after: ' živim.', answer: 'kojoj', options: ['kojoj', 'koja', 'koji'] },
-          { type: 'choice', prompt: 'Prijatelj kom... tačnije: prijatelj kojem pišem', promptLang: 'sr', options: ['Друг, которому я пишу', 'Друг, который пишет мне', 'Друг, которого я пишу', 'Друг пишет'], answer: 0 },
+          { type: 'choice', prompt: 'Prijatelj kojem pišem', promptLang: 'sr', options: ['Друг, которому я пишу', 'Друг, который пишет мне', 'Друг, которого я пишу', 'Друг пишет'], answer: 0 },
           { type: 'match', pairs: [
             { sr: 'knjigu koju čitam', ru: 'книгу, которую я читаю' },
             { sr: 'kuća u kojoj živim', ru: 'дом, в котором я живу' },
@@ -239,7 +239,7 @@ export const section5Units: Theme[] = [
         titleRu: 'Koji с предлогами',
         titleSr: 'Koji s predlozima',
         insight:
-          'Предлог прилипает к «koji»: s kojim (с которым), za koji (для которого), od koga... — стоп, для одушевлённых «ko»: prijatelj s kojim razgovaram. Предлог стоит прямо перед «koji», как в русском «с которым».',
+          'Предлог стоит прямо перед «koji»: s kojim (с которым), na koje (на которое), u kojoj (в которой). Для одушевлённых может выступать «ko»: prijatelj s kojim razgovaram / prijatelj s kim razgovaram. Падеж «koji» зависит от роли во второй части.',
         exercises: [
           { type: 'choice', prompt: 'Друг, с которым я разговариваю', promptLang: 'ru', options: ['Prijatelj s kojim razgovaram', 'Prijatelj kojim s razgovaram', 'Prijatelj koji s razgovaram', 'Prijatelj s koji razgovaram'], answer: 0 },
           { type: 'blank', ru: 'Письмо, на которое отвечаю.', before: 'Pismo na ', after: ' odgovaram.', answer: 'koje', options: ['koje', 'koji', 'koju'] },
@@ -262,7 +262,7 @@ export const section5Units: Theme[] = [
           'Схема: определяемое слово + koji (в нужном падеже) + вторая часть. «Čiji» — только для принадлежности. Это главный инструмент длинных фраз на B2.',
         exercises: [
           { type: 'choice', prompt: 'Фильм, который мы вчера смотрели', promptLang: 'ru', options: ['Film koji smo juče gledali', 'Film koji gledali smo juče', 'Film koji smo gledali juče su', 'Film koji smo juče gledali su'], answer: 0 },
-          { type: 'blank', ru: 'Девушка, которую я люблю.', before: 'Devojka ', after: ' volim.', answer: 'koja', options: ['koja', 'koju', 'koji'] },
+          { type: 'blank', ru: 'Девушка, которую я люблю.', before: 'Devojka ', after: ' volim.', answer: 'koju', options: ['koju', 'koja', 'koji'] },
           { type: 'choice', prompt: 'Auto čiji je motor pokvaren', promptLang: 'sr', options: ['Машина, у которой сломан мотор', 'Машина, которую сломал мотор', 'Машина, мотор которой чинят', 'Машина со сломанным мотором была'], answer: 0 },
           { type: 'match', pairs: [
             { sr: 'film koji smo gledali', ru: 'фильм, который мы смотрели' },
@@ -290,7 +290,7 @@ export const section5Units: Theme[] = [
             { sr: 'zato', ru: 'поэтому' },
             { sr: 'pa zato', ru: 'и поэтому' },
           ] },
-          { type: 'build', ru: 'Я дома, потому что идёт дождь.', sr: 'Kući sam zato što pada kiša.', extra: ['jer', 'ne'] },
+          { type: 'build', ru: 'Я дома, потому что идёт дождь.', sr: 'Kod kuće sam zato što pada kiša.', extra: ['jer', 'ne'] },
           { type: 'transform', sr: 'Radio sam. Umoran sam.', ru: 'Я работал. Я устал.', instruction: 'Соедините причиной', options: ['Umoran sam zato što sam radio.', 'Radio sam zato što sam umoran.', 'Umoran sam jer radio sam.'], answer: 0 },
         ],
       },
@@ -299,7 +299,7 @@ export const section5Units: Theme[] = [
         titleRu: 'Цель: da bih',
         titleSr: 'Da bih, kako bih',
         insight:
-          'Цель с субъектом: «da bih + причастие» или «kako bih»: Učim da bih položio ispit. (Учусь, чтобы сдать экзамен.) «Da» + prezent — только если субъект тот же и действие настоящее/будущее: Učim da polagam ispit.',
+          'Цель с субъектом: «da bih + причастие» или «kako bih»: Učim da bih položio ispit. (Учусь, чтобы сдать экзамен.) «Da» + prezent — только если субъект тот же и действие настоящее/будущее: Učim da položim ispit.',
         exercises: [
           { type: 'choice', prompt: 'Учусь, чтобы сдать экзамен', promptLang: 'ru', options: ['Učim da bih položio ispit', 'Učim da položim ispit', 'Učim da bih polagao ispit juče', 'Učim kako položim ispit'], answer: 0 },
           { type: 'blank', ru: 'Пришёл, чтобы поговорить.', before: 'Došao sam ', after: ' bih razgovarao.', answer: 'da', options: ['da', 'kako', 'da li'] },
@@ -368,7 +368,7 @@ export const section5Units: Theme[] = [
             { sr: 'ukoliko', ru: 'если (офиц.)' },
             { sr: 'pod uslovom da', ru: 'при условии, что' },
             { sr: 'u slučaju da', ru: 'в случае если' },
-            { sr: 'bez obzira da li', ru: 'независимо от того, ли' },
+            { sr: 'bez obzira da li', ru: 'независимо от того, ... ли' },
           ] },
           { type: 'build', ru: 'Если будет время, позвоню.', sr: 'Ukoliko budem imao vremena, zvaću.', extra: ['da li', 'sam'] },
           { type: 'transform', sr: 'Ako pada kiša, ostajemo.', ru: 'Если идёт дождь, остаёмся.', instruction: 'Сделайте официально (ukoliko)', options: ['Ukoliko pada kiša, ostajemo.', 'Ukoliko kiša pada, ostajemo li.', 'Pod uslovom pada kiša, ostajemo.'], answer: 0 },
@@ -430,7 +430,7 @@ export const section5Units: Theme[] = [
             { sr: 'on se nije vratio', ru: 'он не вернулся' },
             { sr: 'zašto si kasnio?', ru: 'почему ты опоздал?' },
           ] },
-          { type: 'build', ru: 'Сегодня я работаю дома.', sr: 'Danas sam kući radio.', extra: ['sam', 'li'] },
+          { type: 'build', ru: 'Сегодня я работаю дома.', sr: 'Danas radim kod kuće.', extra: ['sam', 'li'] },
           { type: 'transform', sr: 'Video sam ga juče.', ru: 'Я видел его вчера.', instruction: 'Начните с «juče»', options: ['Juče sam ga video.', 'Juče ga video sam.', 'Sam juče video ga.'], answer: 0 },
         ],
       },
@@ -470,7 +470,7 @@ export const section5Units: Theme[] = [
             { sr: 'mu ih je dao', ru: 'дал их ему' },
             { sr: 'nam je rekao', ru: 'сказал нам' },
           ] },
-          { type: 'build', ru: 'Он отправил её мне.', sr: 'Poslao mi je.', extra: ['ga', 'sam'] },
+          { type: 'build', ru: 'Он отправил его мне.', sr: 'Poslao mi ga je.', extra: ['sam', 'ti'] },
           { type: 'transform', sr: 'On daje knjigu meni.', ru: 'Он даёт книгу мне.', instruction: 'Замените клитиками (книга → je)', options: ['On mi je daje.', 'On je mi daje.', 'Mi je on daje.'], answer: 0 },
         ],
       },
@@ -487,11 +487,11 @@ export const section5Units: Theme[] = [
           { type: 'match', pairs: [
             { sr: 'knjigu sam pročitao', ru: 'книгу я прочитал' },
             { sr: 'juče sam radio', ru: 'вчера я работал' },
-            { sr: 'beograd poznajem dobro', ru: 'Белград я хорошо знаю' },
+            { sr: 'Beograd poznajem dobro', ru: 'Белград я хорошо знаю' },
             { sr: 'njega ne poznajem', ru: 'его я не знаю' },
           ] },
           { type: 'build', ru: 'Сербский я учу год.', sr: 'Srpski učim godinu dana.', extra: ['sam', 'ga'] },
-          { type: 'transform', sr: 'Volim srbiju.', ru: 'Я люблю Сербию.', instruction: 'Вынесите «Srbiju» в начало (акцент)', options: ['Srbiju volim.', 'Srbiju ja volim sam.', 'Volim srbiju ja.'], answer: 0 },
+          { type: 'transform', sr: 'Volim Srbiju.', ru: 'Я люблю Сербию.', instruction: 'Вынесите «Srbiju» в начало (акцент)', options: ['Srbiju volim.', 'Srbiju ja volim sam.', 'Volim Srbiju ja.'], answer: 0 },
         ],
       },
       {
@@ -511,7 +511,7 @@ export const section5Units: Theme[] = [
             { sr: 'ovde se ne puši', ru: 'здесь не курят' },
           ] },
           { type: 'build', ru: 'Эту книгу я читал дважды.', sr: 'Ovu knjigu sam čitao dvaput.', extra: ['sam', 'je'] },
-          { type: 'transform', sr: 'Dao sam mu ga.', ru: 'Я дал ему его.', instruction: 'Начните с «mu» нельзя — начните с «Ga» (акцент на «его»)', options: ['Ga sam mu dao.', 'Mu ga dao sam.', 'Ga dao sam mu je.'], answer: 0 },
+          { type: 'transform', sr: 'Dao sam mu ga.', ru: 'Я дал ему его.', instruction: 'Выделите «его»: начните с полной формы «Njega»', options: ['Njega sam mu dao.', 'Ga sam mu dao.', 'Njega mu sam dao.'], answer: 0 },
         ],
       },
       {
@@ -522,7 +522,7 @@ export const section5Units: Theme[] = [
           '«Dakle» = «итак», «znači» = «значит», «inače» = «иначе/кстати». Эти слова склеивают текст: Znači, dolaziš? (Значит, придёшь?) Dakle, počinjemo. (Итак, начинаем.)',
         exercises: [
           { type: 'choice', prompt: 'Значит, ты придёшь?', promptLang: 'ru', options: ['Znači, dolaziš?', 'Dakle, dolaziš li?', 'Inače, dolaziš?', 'Znači li, dolaziš?'], answer: 0 },
-          { type: 'blank', ru: 'Итак, начинаем.', before: ', počinjemo.', after: '', answer: 'Dakle', options: ['Dakle', 'Znači', 'Inače'] },
+          { type: 'blank', ru: 'Итак, начинаем.', before: 'Dakle', after: ', počinjemo.', answer: 'Dakle', options: ['Dakle', 'Znači', 'Inače'] },
           { type: 'choice', prompt: 'Inače, gde si bio?', promptLang: 'sr', options: ['Кстати, где ты был?', 'Иначе, где ты был?', 'Значит, где ты был?', 'Итак, куда ты идёшь?'], answer: 0 },
           { type: 'match', pairs: [
             { sr: 'dakle', ru: 'итак' },
@@ -542,7 +542,7 @@ export const section5Units: Theme[] = [
           '«Naravno» = «конечно», «verovatno» = «вероятно», «možda» = «возможно». Степень уверенности — важная часть B2-речи: «Verovatno će doći» (вероятно, придёт).',
         exercises: [
           { type: 'choice', prompt: 'Вероятно, он придёт', promptLang: 'ru', options: ['Verovatno će doći', 'Naravno da dolazi', 'Možda došao je', 'Verovatno dolazi je'], answer: 0 },
-          { type: 'blank', ru: 'Возможно, пойдёт дождь.', before: ', padaće kiša.', after: '', answer: 'Možda', options: ['Možda', 'Naravno', 'Dakle'] },
+          { type: 'blank', ru: 'Возможно, пойдёт дождь.', before: 'Možda', after: ', padaće kiša.', answer: 'Možda', options: ['Možda', 'Naravno', 'Dakle'] },
           { type: 'choice', prompt: 'Naravno da znam', promptLang: 'sr', options: ['Конечно, я знаю', 'Возможно, знаю', 'Вероятно, знаю', 'Наверное, не знаю'], answer: 0 },
           { type: 'match', pairs: [
             { sr: 'naravno', ru: 'конечно' },
@@ -579,7 +579,7 @@ export const section5Units: Theme[] = [
         titleRu: 'Обобщение: ukratko, uopšte',
         titleSr: 'Ukratko, uopšte',
         insight:
-          '«Ukratko» = «коротко говоря», «uopšte» = «вообще», «sve u svemu» = «в целом». Завершение мысли: Uopšte, sve je bilo dobro. (В общем, всё было хорошо.)',
+          '«Ukratko» = «коротко говоря», «uopšte» = «вообще», «sve u svemu» = «в целом». Завершение мысли: Sve u svemu, sve je bilo dobro. (В общем, всё было хорошо.)',
         exercises: [
           { type: 'choice', prompt: 'Коротко говоря, всё прошло хорошо', promptLang: 'ru', options: ['Ukratko, sve je prošlo dobro', 'Uopšte, sve je dobro prošlo', 'Ukratko je, prošlo sve dobro', 'Sve ukratko je prošlo dobro'], answer: 0 },
           { type: 'blank', ru: 'В общем, я согласен.', before: 'Sve u ', after: ', slažem se.', answer: 'svemu', options: ['svemu', 'kratko', 'opšte'] },
@@ -799,9 +799,9 @@ export const section5Units: Theme[] = [
         titleRu: 'Bojim se da / drago mi je što',
         titleSr: 'Bojim se da, drago mi je',
         insight:
-          '«Bojim se da + prezent» = «боюсь, что...» (Bojim se da će kiša — боюсь, будет дождь). «Drago mi je što» = «рад, что». Заметь: «bojati se» само возвратное, а «da» после него — про содержание страха.',
+          '«Bojim se da + prezent» = «боюсь, что...» (Bojim se da će padati kiša — боюсь, что будет дождь). «Drago mi je što» = «рад, что». Заметь: «bojati se» само возвратное, а «da» после него — про содержание страха.',
         exercises: [
-          { type: 'choice', prompt: 'Боюсь, что будет дождь', promptLang: 'ru', options: ['Bojim se da će kiša', 'Bojim da se će kiša', 'Bojim se što kiša', 'Se bojim da kiša će'], answer: 0 },
+          { type: 'choice', prompt: 'Боюсь, что будет дождь', promptLang: 'ru', options: ['Bojim se da će padati kiša', 'Bojim da se će padati kiša', 'Bojim se što pada kiša', 'Se bojim da kiša pada'], answer: 0 },
           { type: 'blank', ru: 'Рад, что ты здесь.', before: 'Drago mi je ', after: ' si ovde.', answer: 'što', options: ['što', 'da', 'li'] },
           { type: 'choice', prompt: 'Bojim se da neću stići', promptLang: 'sr', options: ['Боюсь, что не успею', 'Боюсь опоздать вчера', 'Не боюсь, что успею', 'Боюсь, что ты не успеешь'], answer: 0 },
           { type: 'match', pairs: [
@@ -882,7 +882,7 @@ export const section5Units: Theme[] = [
           '«Pa» = «и (поэтому)», «zato» = «поэтому», «stoga» = «вследствие этого»: Bilo je kasno, pa smo ostali. (Было поздно, поэтому остались.) Связка причина→следствие — хребет любого рассказа.',
         exercises: [
           { type: 'choice', prompt: 'Было поздно, поэтому мы остались', promptLang: 'ru', options: ['Bilo je kasno, pa smo ostali', 'Bilo je kasno, zato ostali smo', 'Bilo je kasno, stoga ostali', 'Kasno je bilo, pa ostali smo'], answer: 0 },
-          { type: 'blank', ru: 'Шёл дождь, поэтому мы сидели дома.', before: 'Padao je kiša, ', after: ' smo sedeli kući.', answer: 'pa', options: ['pa', 'iako', 'čim'] },
+          { type: 'blank', ru: 'Шёл дождь, поэтому мы сидели дома.', before: 'Padala je kiša, ', after: ' smo sedeli kući.', answer: 'pa', options: ['pa', 'iako', 'čim'] },
           { type: 'choice', prompt: 'Nije bilo vremena, stoga nismo stigli', promptLang: 'sr', options: ['Не было времени, поэтому не успели', 'Было время, но не успели', 'Не было времени, хотя успели', 'Времени не было, и успели'], answer: 0 },
           { type: 'match', pairs: [
             { sr: 'pa', ru: 'и, поэтому' },
@@ -976,22 +976,22 @@ export const section5Units: Theme[] = [
       },
       {
         id: 's5u1l47',
-        titleRu: 'Формальная просьба: bih li mogli',
-        titleSr: 'Bih li mogli...',
+        titleRu: 'Формальная просьба: biste li mogli',
+        titleSr: 'Biste li mogli...',
         insight:
-          'Вежливая просьба: «Bih li mogli da...?» (Не могли бы вы...?) или «Da li biste mogli da...?». Kondicional + «da» — стандарт делового письма: Bih li mogli da mi odgovorite? (Не могли бы вы ответить?)',
+          'Вежливая просьба: «Biste li mogli da...?» (Не могли бы вы...?) или «Da li biste mogli da...?». Для «мы» — «Bismo li mogli da...?»: Bismo li mogli da se čujemo sutra? (Не могли бы мы созвониться завтра?)',
         exercises: [
-          { type: 'choice', prompt: 'Не могли бы вы ответить?', promptLang: 'ru', options: ['Bih li mogli da mi odgovorite?', 'Da li ste mogli odgovoriti?', 'Mogli bih da odgovorite li?', 'Biste li da mogli odgovorite?'], answer: 0 },
+          { type: 'choice', prompt: 'Не могли бы вы ответить?', promptLang: 'ru', options: ['Biste li mogli da mi odgovorite?', 'Da li ste mogli odgovoriti?', 'Mogli biste da odgovorite li?', 'Biste li da mogli odgovorite?'], answer: 0 },
           { type: 'blank', ru: 'Не могли бы вы прислать документ?', before: 'Da li biste mogli da ', after: ' dokument?', answer: 'pošaljete', options: ['pošaljete', 'šaljete li', 'posalo'] },
-          { type: 'choice', prompt: 'Bih li mogli da se čujemo sutra?', promptLang: 'sr', options: ['Не могли бы мы созвониться завтра?', 'Мы слышимся завтра?', 'Не могли бы вы услышать завтра?', 'Хотел бы созвониться вчера'], answer: 0 },
+          { type: 'choice', prompt: 'Bismo li mogli da se čujemo sutra?', promptLang: 'sr', options: ['Не могли бы мы созвониться завтра?', 'Мы слышимся завтра?', 'Не могли бы вы услышать завтра?', 'Хотел бы созвониться вчера'], answer: 0 },
           { type: 'match', pairs: [
-            { sr: 'bih li mogli da odgovorite', ru: 'не могли бы вы ответить' },
+            { sr: 'biste li mogli da odgovorite', ru: 'не могли бы вы ответить' },
             { sr: 'da li biste mogli da pošaljete', ru: 'не могли бы вы прислать' },
-            { sr: 'molio bih da', ru: 'просил бы, чтобы' },
+            { sr: 'bismo li mogli da se čujemo', ru: 'не могли бы мы созвониться' },
             { sr: 'bio bih zahvalan', ru: 'был бы благодарен' },
           ] },
           { type: 'build', ru: 'Я был бы благодарен за ответ.', sr: 'Bio bih zahvalan za odgovor.', extra: ['bih', 'li'] },
-          { type: 'transform', sr: 'Pošaljite dokument.', ru: 'Пришлите документ.', instruction: 'Сделайте вежливой просьбой', options: ['Bih li mogli da pošaljete dokument?', 'Pošaljite dokument, molim vas li.', 'Da li šaljete dokument?'], answer: 0 },
+          { type: 'transform', sr: 'Pošaljite dokument.', ru: 'Пришлите документ.', instruction: 'Сделайте вежливой просьбой', options: ['Biste li mogli da pošaljete dokument?', 'Pošaljite dokument, molim vas li.', 'Da li šaljete dokument?'], answer: 0 },
         ],
       },
       {
@@ -1071,7 +1071,7 @@ export const section5Units: Theme[] = [
             { sr: 'hvala što si došao', ru: 'спасибо, что пришёл' },
           ] },
           { type: 'build', ru: 'Надо сказать, что я согласен.', sr: 'Mora se reći da se slažem.', extra: ['li', 'bih'] },
-          { type: 'transform', sr: 'On kaže: "Dolazim." Ja kažem: "Slažem se."', ru: 'Он говорит: «Приду». Я говорю: «Согласен».', instruction: 'Передайте косвенно с «koji»', options: ['Rekao je da dolazi, a ja sam rekao da se slažem.', 'On kaže da dolazim, a ja slažem se.', 'Rekao je da dolazi, pa se slažem ja li.'], answer: 0 },
+          { type: 'transform', sr: 'On kaže: "Dolazim." Ja kažem: "Slažem se."', ru: 'Он говорит: «Приду». Я говорю: «Согласен».', instruction: 'Передайте косвенно с «da»', options: ['Rekao je da dolazi, a ja sam rekao da se slažem.', 'On kaže da dolazim, a ja slažem se.', 'Rekao je da dolazi, pa se slažem ja li.'], answer: 0 },
         ],
       },
     ],

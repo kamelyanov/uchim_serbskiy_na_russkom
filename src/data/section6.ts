@@ -158,12 +158,12 @@ export const section6Units: Theme[] = [
       {
         heading: 'Передача слов',
         paragraphs: [
-          '«reći» — сказать, «izjaviti» — заявить, «tvrditi» — утверждать, «navod» — цитата.',
+          '«reći» — сказать, «izjaviti» — заявить, «tvrditi» — утверждать, «citat» — цитата.',
           '«Rekao je da...» — «Он сказал, что...». «Preneti» — передать. «Citat» — цитата. «Izjava» — заявление.',
         ],
         examples: [
           { sr: 'Rekao je da će doći.', ru: 'Он сказал, что придёт.' },
-          { sr: 'Prenosim njegovu citatu.', ru: 'Я передаю его цитату.' },
+          { sr: 'Prenosim njegov citat.', ru: 'Я передаю его цитату.' },
           { sr: 'Ona je dala izjavu.', ru: 'Она сделала заявление.' },
         ],
       },
@@ -631,7 +631,7 @@ export const section6Units: Theme[] = [
         ],
         examples: [
           { sr: 'Želim ti sreću.', ru: 'Я желаю тебе удачи.' },
-          { sr: 'Imam veliku želju.', ru: 'У меня большая мечта.' },
+          { sr: 'Imam veliku želju.', ru: 'У меня большое желание.' },
           { sr: 'Nadam se najboljem.', ru: 'Я надеюсь на лучшее.' },
         ],
       },
