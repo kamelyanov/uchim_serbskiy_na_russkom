@@ -25,11 +25,10 @@ furuna - печь
 gostojubiv - хлебосол
 gozbenik - хозяин званого обеда
 grabljar - мастер
-grbžđe - виноград
 grozd - гроздь
 grozdovača - виноградная водка
 grožlje - виноград
-hrana - пища
+hrana - еда
 hranajelo - пища
 hranu / hrane / hrana - еда
 ibrik - кувшин
@@ -41,11 +40,8 @@ jajar - торговец яйцами
 jajara - сковорода
 jbmuža - парное молоко
 jedivo - еда
-jelbvnik - меню
-jorgaccja - мастер
 jorgandžija - мастер
 jufka - тесто
-kafccja - содержатель кофейни
 kajgana - яичница
 kajrana - яичница
 kalajlija - оловянная тарелка
@@ -57,7 +53,6 @@ kavovac - кофейное дерево
 kašičar - ложкарь
 kinkavica - мелкая фасоль
 klopati - есть
-knjngoveznica - переплётная мастерская
 kolarska - тележная мастер
 kolbnjska - вода одеколон
 kolitva - забивание кольев в виноград
@@ -81,7 +76,7 @@ krčag - кувшин
 kuhila - кухня
 kuhirska - поварепная соль
 kujna - кухня
-kuvar - готовить
+kuvar - повар
 limonit - лимонит
 lokvanj - кувшинка
 lomilica - вилка
@@ -92,7 +87,6 @@ majstorstvo - мастерство
 maslo / maslac - масло
 mastif - мастиф
 medeiak - пряник
-menza - обществениая столовая
 merdžanac - розовая фасоль
 mesojeđe - мясоед
 meze - закуска
@@ -112,7 +106,7 @@ oprašica - мелкий сухой снег
 orguljar - мастер
 ozimača - зимнее яблоко
 palač - блинчик
-paprika - паприка
+paprika - перец
 papudžija - мастер
 parakuvar - поварёнок
 pasuj - фасоль
@@ -203,11 +197,9 @@ stono - столовое вино
 strugarnica - токарная мастерская
 sumporač - жёлтая фасоль
 suočio - столкнулся
-suvbmeđina - каменная ограда сухой
 suvomrazica - сухой мороз
 sušac - сухой снег
 svežina - свежесть
-svežpna - свежесть
 tabakana - кожевенная мастерская
 tacna - блюдце
 taran - мелкий виноград
@@ -215,7 +207,6 @@ tarana - тёртое тесто
 tava - сковорода
 taze - свежий
 taćadžija - мастер
-tbčilac - виночерпий
 tekućica - проточная вода
 tena - плёнка яйца
 tetanus - столбняк
@@ -260,7 +251,6 @@ višan - дикая вишня
 višia - вишня
 višla - вишня
 višnja - вишня
-voda - водазамёрзла
 vode / vodu / voda / vodom - вода
 vodene - вода
 voletina - воловье мясо
@@ -304,15 +294,12 @@ doping - допинг
 džudista - дзюдоист
 džudo - дзюдо
 finiš - финиш
-gbmbalište - гимнастический зал
-gimnastik / gimnastika / gimnastička - гимнасти
 gimnastičar - гимнаст
 gluma - игра
-gol - гол
+gol - голый
 gombač - гимнаст
 igra / igru / igri / igrao - игра
 japad - тенистое место
-kbndir - кубок
 koicke - бега
 kolajna - медаль
 konto - счёт
@@ -321,7 +308,6 @@ koturaš - велосипедист
 košarkaš - баскетболист
 koše - копьё
 kragna - воротник
-lbptanje - игра в мяч
 mačevanje - фехтование
 meč / meču - матч
 mladić - юноша
@@ -334,7 +320,6 @@ pak - шайба
 pištajka - свисток
 plovac - пловец
 plovidba - плавание на судне
-pločrca - шайба
 pobeda / pobedu - победа
 pobeđivati - побеждать
 predstavu - игра
@@ -353,7 +338,6 @@ veslački - гребной спорт
 vežbaonica - гимнастический зал
 zahlađe - тенистое место
 zviždaljka - свисток
-ćurčjje - меховой воротник
 šahista - шахматист
 štafeta - эстафета
 
@@ -400,7 +384,6 @@ kbfer - чемодан
 kolnik - проезжая дорога
 kolodvbr - вокзал
 kolodvor - вокзал
-kovati - превозно
 križište - перекрёсток
 krojačica - портниха
 kufer - чемодан
@@ -448,7 +431,7 @@ privraće - часть двора перед входом
 probigora - бродяга
 prospekat - проспект
 protivdokaz - опровержение дока
-provodnik - проводник на желе
+provodnik - проводник
 prtina - путь
 prtjag - багаж
 prtljažar - приёмщик багажа
@@ -462,14 +445,13 @@ rogal - угол
 sapon - путо
 sbkak - улица
 selič - мостовое бревно
-semafor - семафор
+semafor - светофор
 seoska - воз
 smetlište - мусорная яма
 smetljara - мусорная яма
 sokak - переулок
 stanka - короткая остановка
 svetijka - фонарь
-svetilža - фонарь
 temnjak - портупея
 toplonoša - проводник тепла
 topovlača - канонерская лодка
@@ -478,9 +460,7 @@ trotbar - тротуар
 trotinet - самокат
 tucak - уст бродяга
 tumaralo - бродяга
-tčk - угол
 ugaj - уголь
-ugjen - уголь
 ugš - уголь
 ulaznina - плата за вход
 urna - урна
@@ -495,7 +475,6 @@ zasekačica - врубовая машина
 ćošjjak - угол
 ćuprija - мост
 čošće - уголок
-đubrbvnik - совок для мусора
 đubretar - мусорщик
 đubrovnik - совок для мусора
 
@@ -504,7 +483,7 @@ arenda - аренда
 arendator - арендатор
 baj - слухов ое окно
 bačija - становище на горном пастбище
-boja - краска
+boja - цвет
 cegla - кирпич
 cepika - привитое дерево
 cimetnjak - коричное дерево
@@ -521,10 +500,8 @@ elektrika - электричество
 fluorescentna - лампа
 fosna - толстая доска
 gaziran - с газом
-grejjue - отопление
 gro - разбитое молнией дерево
 guber - толстое шерстяное одеяло
-hbdnik - коридор
 hotelijer - хозяин отеля
 ibrišimka - гвоздика
 jorgan - стёганое одеяло
@@ -532,14 +509,12 @@ jorran - стёганое одеяло
 juuč - ключ
 juučarica - ключница
 juučiača - ключица
-juučna - ключгща
 kablogram - каблограмма
 kandilo - лампада
 karanfil / karanfilić - гвоздика
 kastel - замок
 kaučukovac - каучуковое дерево
 kaštel - замок
-kbmšijka - соседка
 kidaonica - окно в конюшне
 kipanka - кисть
 kirajdžija - жилец
@@ -550,7 +525,7 @@ ključarica - ключница
 ključnjača - ключица
 korać - молоток
 kosmetičko - румяна
-krem - у крема ж крем
+krem - крем
 krematorijum - крематорий
 kremen - кремень
 kremenčić - кремешок
@@ -622,7 +597,7 @@ susedni - соседний
 susetka - соседка
 svela - свеча
 sveća - свеча
-svećica - свеча зажигания
+svećica - свечка
 talpa - толстая доска
 tapet - обивка на стенах
 tavanica - потолок
@@ -646,10 +621,8 @@ zubobolja - зубная боль
 četkica za zube - зубная щётка
 čistota - чистота
 čiviluk - вешалка
-čnšpenje - чистка
 šamdud - тутовое дерево
 štikla - каблук
-žensko - существоженского пола
 žice / žica - провод
 
 # Тема: 👕 Одежда и обувь
@@ -698,11 +671,11 @@ pertla - шнурок
 pletak - шнурок
 polusvila - полушёлковая ткань
 postriž - разрез на платье
-potkošulja - нижняя рубашка
+potkošulja - майка
 potpasak - пояс
 povezača - головной платок
 prale - стирка
-pranje - стирать
+pranje - стирка
 prekoramica - ремень через плечо
 prel - пряжка
 presvlakuša - ночная рубашка
@@ -818,7 +791,7 @@ mjui - мать
 mladojka - молодая девушка
 momčina - детина
 muškara - мужеподобная женщина
-muškarac - человек
+muškarac - мужчина
 muško / muška - мужчина
 nadevati - давать имя
 napijač - человек
@@ -861,7 +834,6 @@ plačidrug - друг в горе
 podbel - мать-и-мачеха
 podraslica - девочка-подросток
 podstanar - лицо
-podsvbjkinja - приёмная дочь
 pokperka - приёмная дочь
 pomajka - приёмная мать
 popravljač - лицо
@@ -903,13 +875,11 @@ pučkoškolac - ученик народной
 ranilac - человек
 raskolen - кривоногий человек
 raspuštenica - разведённая жена
-rbtkinja - плодовитая женщина
 rbđak - родственник
 robotnik - человек
 rodom - родом
 roljak - родственник
 roljena - родная мать
-rukbvalac - лицо
 samoglavac - одинокий человек
 samohran - женщина
 sazivač - лицо
@@ -928,7 +898,7 @@ srpkila - сербка
 srpkinja - сербка
 srpski - сербский
 starac / starke / starčić - старик
-starina - старик
+starina - старина
 starkelja - старикан
 starokućić - потомок старинного рода
 sučevica - жена судьи
@@ -972,7 +942,6 @@ zvanik - гость
 čeonik - лицо
 češljarica - женщина
 čovekoljubac - человеколюбец
-čovekomrzac - человеконенавист
 čupava - папаха
 čupač - мужчина
 šetalac - гуляющий человек
@@ -1022,7 +991,6 @@ glavar - глава
 glavoia - голован
 glaz - глазурь
 glelj - глазурь
-gnbjavica - гнойная рана
 goia - обглоданная кость
 gorla / gorli - верхняя губа
 govedarstvo - животноводство
@@ -1044,14 +1012,11 @@ izgoretina - ожог
 izjedina - рана
 jagodična - скуловая кость
 jara - жара
-jbd - йод
 jod - йод
 jodna - настойка йода
-judctvo - человечество
 judeki - человеческая жизнь
 karlična - тазовая кость
 kašaj - кашель
-kbst - кость
 kecteiacte - карие глаза
 kijavica - насморк
 kika - коса
@@ -1085,7 +1050,6 @@ mesožder - плотоядное животное
 mikstura - микстура
 miška - плечо
 modrica - синяк
-modrrca - синяк
 mount - устанавливать
 mozgov - мозговое вещество
 moždanica - мозговая оболочка
@@ -1101,7 +1065,7 @@ nokat - ноготь
 obraz - щека
 obrazovale - образование
 okce - глазок
-oko - око
+oko - глаз
 okobolja - болезнь глаз
 oprljotina - ожог
 oset - ощущение
@@ -1227,7 +1191,6 @@ cvatenje - цветение
 cveillak - цветник
 cvetna - вербная неделя
 cvetnjak - цветник
-cvetonja - цветбня
 cvetoša - цветоша
 cvetulja - цветуля
 cvećarstvo - цветоводство
@@ -1316,7 +1279,6 @@ meljuvreme - промежуток времени
 mesečarstvo - лунатизм
 mlakost - тепловатость
 moreilovac - морегшаватель
-moreplbvstvo - мореплавание
 moreplovac - мореплаватель
 moreplovstvo - мореплавание
 mornarstvo - мореходное дело
@@ -1354,10 +1316,8 @@ ostrvjanin - островитянин
 ostrvljanin - островитянин
 osvarivare - рассвет
 osvit - рассвет
-otkos - скошенная травав рядах
 otočanin - островитянин
 pazite - берегись
-pbmrzao - мороз
 pelud - цветень
 pepina - пещера
 pečurka - гриб
@@ -1392,9 +1352,8 @@ putnjica - грязь
 razbijati - ломать лёд
 razdanilo - наступил день
 razdblje - долина
-rbđendan - день рождения
 rečna - берег реки
-rit - болото
+rit - зад
 rodna - родная страна
 roljendan - день рождения
 rosata - утренняя роса
@@ -1441,9 +1400,8 @@ utb - в это время
 uvala - долина
 uzburkano - бушующее море
 vallei - долина
-vatrogasac - пожарник
+vatrogasac - пожарный
 vatrogaska - пожарная
-vazduhoplovac - воздухоплава
 vazdušne - воздух
 veliki - пожарище
 veterina - ветеринария
@@ -1452,7 +1410,7 @@ večerinka - вечеринка
 večernjača - вечерняя звезда
 vihor - вихрь
 vredno - полезно
-vremenski - временно
+vremenski - временной
 vremenskih - погода
 vremenu - время
 vrtača - долина
@@ -1468,11 +1426,10 @@ zemja / zemjak - земля
 zemjište - земля
 zemjotres - землетрясение
 zemunica - землянка
-zima - скоро зима
+zima - зима
 zime / zima - зима
 zimno - холодно
 zimovka - снегирь
-zrakoplbvstvo - воздухоплавание
 zvučan - громкий
 čair - луг
 đurđic - юрьев день
@@ -1484,7 +1441,6 @@ zvučan - громкий
 šumica - роща
 šumska - земляника
 šušnjar - куст
-žbfnište - кустарник
 žir / žirka - жёлудь
 župa - солнечная страна
 
@@ -1516,7 +1472,6 @@ dabar - бобр
 deva - верблюд
 divja - кабан
 divokoza - серна
-dojija - кормишща
 dorat - гнедой конь
 drenaža - дренаж
 dub - дуб
@@ -1528,7 +1483,6 @@ fauna - фауна
 ganj - брикет прессованного навоза
 gblub - голубь
 gloginja - плод
-gnbjivo - удобрение
 gnojanik - навозная куча
 gnojište - навозная яма
 golubar - голубятник
@@ -1580,7 +1534,6 @@ katun - летнее горное пастбище
 kašikara - ручная граната
 kerče - щенок
 kitolov - охота на китов
-kj - клюв
 klen - клён
 klenovina - клён
 koi - конь
@@ -1607,7 +1560,6 @@ lastavica / lastavičje - ласточка
 latica - лепесток
 lbe - лось
 letina - урожай
-ležpšte - гнездо
 lija - лисица
 lipa - липа
 lipovina - липа
@@ -1618,7 +1570,7 @@ los - лось
 losos - лосось
 lučevina - сосна
 macan - кот
-malter - штукатурка
+malter - раствор
 malterisati - штукатурить
 menažerija - зверинец
 merdžan - коралл
@@ -1660,7 +1612,6 @@ pitomi - кролик
 plavetnilo - голубизна
 plodno - плодородная
 plov / plovka - утка
-pluta - корапробкового дерева
 povrtar - огородник
 povrtarstvo - огородничество
 povrtiak - огород
@@ -1832,28 +1783,25 @@ kamatna - процентная ста
 kasir - кассир
 klijentela - клиентура
 knjigovodstvo - бухгалтерия
-knjnžničar - библиотекарь
 koksara - фабрика кокса
 konakovina - плата за ночлег
 konferencij - пресс
 kontrakt - контракт
 koprodukcija - совместное производство
 korparstvo - корзинное дело
-krivolbvac - браконьер
 kru - банкомёт
 kujundžiluk - ювелирное дело
 kušla - проба
 letva - планка
 liferant - поставщик
 limena - банка
-limenka - жестяная банка
+limenka - жестянка
 listonoša - почтальон
 ličilac - маляр
 lovokradica - браконьер
 magazarina - плата за хранение на складе
 maklen - платан
 materijalista - материалист
-materijalizacija - материализа
 materijalizam - материализм
 matičar - служащий
 mašinist - машинист
@@ -1880,7 +1828,6 @@ narul - заказ
 naručilac - заказчик
 naručivalac - заказчик
 navoj - завод
-nedbtka - брак в ткани
 neprava - документ
 normala - норма
 novac - деньги
@@ -1901,7 +1848,6 @@ paor - крестьянин
 parbh - приходский священник
 paroh - приходский священник
 patentirati - патентовать
-pbdnesak - заявление
 penzioner - пенсионер
 pečat - печать
 piljarina - плата за право на торговлю
@@ -1928,7 +1874,6 @@ preduzimjivost - деловитость
 premapotpis - вторая подпись
 preraljevina - фабрикат
 presa - пресс
-prevbdilac - переводчик
 prevozarina - плата за перевозку
 prikucalo - последний танцор в цепи
 primeni - подать заявление
@@ -1943,7 +1888,6 @@ pčel - пчеловод
 pčelar - пчеловод
 pčelarstvo - пчеловодство
 rad - дело
-raditn - работап
 radnog - работа
 razvoditi - расторгать брак
 reda - заказ
@@ -1966,7 +1910,6 @@ sapatnik - товарищ по несчастью
 saračluk - шорное дело
 sde - лать заявление
 seljanin - крестьянин
-sindikalni - профсою
 sipina - песчаная банка
 siromašni - крестьянин
 sitarnica - фабрика
@@ -2051,7 +1994,6 @@ akademac - студент
 apsolvent - дипломант
 bdšalica - ответная шутка
 beležnica - записная книжка
-bogoslbvac - семинарист
 bogoslovac - семинарист
 brašnara - мучной магазин
 brisalo - тряпка
@@ -2086,7 +2028,6 @@ historija - история
 imenica - существительное
 ispirača - тряпка
 ispitanik - экзаменующийся
-ispitna - экзаменацио
 isttroija - история
 jalov - бесплодное занятие
 kelj - клей
@@ -2126,7 +2067,6 @@ otporuka - ответное известие
 otpozdrav - ответное приветствие
 pamćenje - память
 pedagogija - педагогия
-pedagoška - педагогиче
 pernica - пенал
 pisaljka - карандаш
 pisanka - тетрадь
@@ -2160,11 +2100,9 @@ sećanje - память
 skami - парта
 skaza - стрелка часов
 slikarnica - магазин
-slikbvnica - книга с картинками
 spajalica - скрепка
 spomen - память
 spomenica - книга
-srednjoškblac - ученик средней
 tarčuguška - пастушеская сумка
 teka - тетрадь
 tečajni - курсовой экзамен
@@ -2245,7 +2183,6 @@ namet - налог
 namira - уплата долга
 naprazno - попусту
 oduzetost - парализованность
-oporezanik - налогоплатель
 ovčarina - налог на овец
 paralela - параллель
 paralelbgram - параллелограмм
@@ -2256,7 +2193,6 @@ parametar - параметр
 parohija - приход
 pazar - базар
 pokovina - оплата
-poreskp - налогоплате
 poreznik - сборщик налогов
 poslastičarnica - кондитерская
 potrkušica - мелочь
@@ -2315,7 +2251,6 @@ uzetost - парализованность
 veresij / veresija - кредит
 zaduženbst - задолженность
 zaduženost - задолженность
-zadužnica - долговаярасписка
 založnica - закладная квитанция
 zavežlaj - пакет
 zavežljaj - пакет
@@ -2353,8 +2288,6 @@ izumevač - изобретатель
 kabao - кабель
 kavgadžija - спорщик
 kavgaj - спорщик
-kbčnica - тормоз
-kbčnjača - предохранитель
 kliknuti - кликнуть | Klikni ovde. — Кликни здесь.
 krmilo - руль
 krmišo - руль
@@ -2368,7 +2301,6 @@ mrežu / mreža / mreži - сеть
 mutno - мутное стекло
 naftalin - нафталин
 naočare / naočari - очки
-napregnuće - напряже
 nared - старший сержант
 netvork - сеть
 numera - номер
@@ -2385,7 +2317,6 @@ pojačivač - усилитель
 polov - старое
 praktikant - практикант
 preda - передача
-predvbrje - вестибюль
 prepirač / prepirka - спор
 primopredaja - передача
 profilaksa - профилактика
@@ -2395,7 +2326,6 @@ prvosedelac - старожил
 radiofon - радиопередатчик
 radiolokacija - радиолокация
 radioterapija - радиотерапия
-razvijjue - развитие
 razvipe - развитие
 razvitak - развитие
 robot / robota - робот
@@ -2405,7 +2335,7 @@ sabiranje - сложение
 sjaj - светить
 skopak - старая стёртая лопата
 skrama - плёнка
-slušalice - наушник
+slušalice - наушники
 spiker - диктор
 spodoba - внешний вид
 sprečavanje - профилактика
@@ -2432,7 +2362,6 @@ tarifski - тарифная ставка
 tastatura - клавиатура
 tebrija - теория
 telalin - старьёвщик
-telefbn - телефон
 truljar - старьёвщик
 uključuju - включать
 upravjač - руль
@@ -2478,7 +2407,6 @@ krepkost - крепость
 letrikovac - дача
 mitr - праздник святого
 monument - памятник
-mrrpački - гроб
 nace / naceje - посёлок
 odjaviti se - выписаться | Odjavljujem se. — Я выписываюсь.
 okru - циркуляр
@@ -2496,7 +2424,7 @@ pretpraznik - канун праздника
 prijaviti se - зарегистрироваться (в отеле) | Prijavljujem se. — Я регистрируюсь.
 putovođa - гид
 raspis - циркуляр
-recepcija - ресепшн, стойка регистрации
+recepcija - ресепшн
 ringišpil - карусель
 rmaža - пляж
 sanatorij - санаторий
@@ -2532,7 +2460,6 @@ deset / desetica - десять
 devet - девять
 dnevne - ежедневно
 dockan - поздно
-drugbm - во второй раз
 drugu - еще один
 dul - длина
 dvadeset - двадцать
@@ -2546,12 +2473,10 @@ dvoženstvo - двоежёнство
 epoha - эпоха
 godimice - ежегодно
 gramatičar - грамматист
-grambfbn - граммофон
 gramofonska - граммофонная
 iznajpre - прежде всего
 iznebuha - внезапно
 jedanaest - одиннадцать
-jedanaesterac - одиннадцатистоп
 jednina - единственное число
 judski - век
 jun / juna / junu - июнь
@@ -2573,7 +2498,6 @@ ljakovaibe - период обучения
 malenkost - малость
 maloduillije - малодушие
 malokad - редко
-malokalibarska - малока
 maloletnost - малолетство
 metjjar - метр
 milibn - миллион
@@ -2609,7 +2533,6 @@ ponajbliže - ближе всего
 ponajlako - легче всего
 ponajpre - прежде всего
 ponajviše - чаще всего
-poslepbdne - вторая половина дня
 pove - грамота
 povelja - грамота
 pozno - поздно
@@ -2627,13 +2550,11 @@ rani / ranim / ranog / ranoj - рано
 razdobje - период
 razmer - размер
 retko - редко
-rujjjan - сентябрь
 ruč - ручник
 sam - один
 sama / same / samog / samim - один
 samački - одинокая жизнь
 samaštvo - одиночество
-sambća - одиночество
 samost - одиночество
 samotinja - одиночество
 santimetar - сантиметр
@@ -2693,7 +2614,6 @@ zupčasti - шестерня
 četvrtinka - четверть
 čisaonica - пряжа в три нити
 čuk - дубина
-đakbvanje - период обучения
 šest - шесть
 šestica - шестёрка
 šezdesetogodišnjak - шестидесятилетний
@@ -2743,7 +2663,6 @@ dvojba - сомнение
 dvoumica - сомнение
 eminentna - ложь
 fama - молва
-gaziti - поинрать закон
 ginuti - страстно
 glagolski - причастие
 glasovi - молва
@@ -2812,15 +2731,12 @@ malaksalost - слабость
 maloumnost - слабоумие
 marvel - чудо
 mbral - мораль
-megdaccja - участник поединка
 megdandžija - участник поединка
-milbsrđe - сострадание
 milosrlje - сострадание
 mirele - примирение
 mirenje - примирение
 mirolomstvo - нарушение мира
 moralista - моралист
-mrzbst - злоба
 mrzost - злоба
 mržla - ненависть
 muk - молчание
@@ -2880,13 +2796,11 @@ plašljivko - трусишка
 plašnja - испуг
 podbeležnik - помощник нотариуса
 podvaladžija - обманщик
-pogaziti - нарупшть закон
 pogonska - движущая сила
 pohvale - хвалить
 pojubac - поцелуй
 pokretlivost - живость
 pombć - помощь
-pombćnik - помощник
 pomirele - примирение
 pomop - помощь
 pomutiti - омрачить счастье
@@ -2984,7 +2898,7 @@ takt - такт
 taktičar - тактик
 talon - часть карт
 trabulale - пустая болтовня
-tuga - печаль
+tuga - грусть
 tugja - печаль
 tužiti se - жаловаться | Tužim se na glavobolju. — Я жалуюсь на головную боль.
 ubi - менязаела скука
@@ -3001,7 +2915,6 @@ učestvovali / učestvovala - принимала участие
 učestvovao - принимала участие
 učestvuju - участвовать
 učešpe - участие
-uživale / uživalac - наслаждающ
 varalac - обманщик
 veranda - веранда
 verovanje - вера (убеждение)
@@ -3027,7 +2940,6 @@ zavada - ссора
 zavarati - отвлечь внимание
 zbijati - шутить
 zbr - сила
-zlbća - злость
 zli - злость
 zloba - злоба
 zlopa - злость
@@ -3110,7 +3022,6 @@ posrtaj - почти падение
 poznajem - я знаю
 pozovem - я звоню
 pravim - я делаю
-prbpisno - как следует
 precizno - именно так
 pričam - я говорю
 razgovaram - я говорю
@@ -3118,7 +3029,7 @@ razmišljam - я думаю
 razumem - я понимаю
 sebi - для себя
 sećam - я помню
-slatkiš - что-либо сладкое
+slatkiš - сладость
 slažem - я согласен
 smatram - я думаю
 sneruke - не с руки
@@ -3173,8 +3084,7 @@ dim - курить
 dobacivati - подавать
 dodavati - добавлять
 dodeli - назначать
-dodir - трогать
-dokopati - захвюить власть
+dodir - прикосновение
 dolazi - приближается
 doleteti - прилететь
 dominiraju - доминировать
@@ -3192,7 +3102,7 @@ dođi - приезжать
 doživeti - потерпеть крах
 dresirati - дрессировать
 drhtati - дрожать
-drug - начинать
+drug - товарищ
 drže / držati - держать
 duvati - дуть
 džamija - мечеть
@@ -3313,17 +3223,14 @@ napariti - усладить взор
 nareznica - ломоть
 nasleđivati - наследовать
 nastavi / nastavite / nastaviti - продолжать
-nastjuenost - наеелённоеть
 natovariti - взвалить
 natočiti - налить
 natruniti - повредить
 navući - нахмурить брови
-nfjsiti - рисковать
 nimalo - ничуть
 nit - нить
 nokautirati - нокаутировать
 nuditi - предлагать
-nužnost - необходимоеть
 obezbede - предоставлять
 obezbeđuju - предоставлять
 obijati - обивать
@@ -3684,7 +3591,6 @@ bećarstvo - холостяцкая
 biografski - биографический
 blagajnička - кассовая
 blidirani - железобетонное
-borbvnjača - можжевёловая водка
 botanička - ботанический
 božjak - нищий
 bređa - беременная
@@ -3837,7 +3743,6 @@ krmelj - гной
 kroj - крой
 krojačnica - швейная
 krompirova - колорадский
-krpara - тряинчная дорожка
 kruškovača - грушевая водка
 krvavica - кровяная колбаса
 krznen - меховой
@@ -3851,7 +3756,6 @@ kupusište - капустное поле
 kurjakuša - крупная дробь
 kustura - тупой
 lakom - алчная
-lemilica - прниой
 letre - летняя пора
 lečilište - лечебное учреждение
 libanski - ливанский
@@ -3880,7 +3784,6 @@ marina - морской флот
 mađarski - венгерский
 meksikanski - мексиканский
 meljupaluba - средняя палуба
-mezjjimac - младший
 međugradski - междугородний
 mešovita - смешанная
 mic - мелкое
@@ -3963,13 +3866,11 @@ padavica - падучая
 padežni - падежное
 padomice - падая
 pakistanski - пакистанский
-pampurač - детский пистолёт
 pamučna - бумажная
 partizanski - партизанская
 pasunce - ложное солнце
 paušal - общая
 pbjenje - водопой
-pbjište - водопой
 pekna - рождественский поросёнок
 pendžerlija - твёрдая
 perionica - прачечная
@@ -4013,7 +3914,6 @@ poli - домашняя воровка
 polni - половой орган
 polužalbst - неглубокий траур
 ponegde - кое-где
-popravjač - шщоисправляющее
 poskok - рогатая гадюка
 poslasti - сладкое
 potka - межевой кол
@@ -4028,12 +3928,9 @@ prastale - первичное состояние
 prastanje - первичное состояние
 prav - прямой
 prazametak - первичная клетка
-praznbv - пустой
 predgovornik - предшествующий
 predovoljno - более чем достаточно
-predsbblje - передняя
 predsobje - передняя
-predstbjnik - управляющий
 pregradak - отгороженное
 preki - кратчайшая
 prekovremeni - сверхурочная
@@ -4058,7 +3955,6 @@ proletni - весенний
 promrzlina - обмороженное место
 protivtužba - встречная жалоба
 provizija - комиссионное
-prošlbst - минувшее
 prudište - песчаное дно
 prćija - приданое
 psihičko - психическое
@@ -4080,7 +3976,6 @@ razbojništvo - разбой
 razdvojna - разделяющая
 razori - средняя борозда на поле
 ražište - ржаное поле
-rbdoslbv - родословная
 redilja - живая изгородь
 redovača - запой
 redovno - на регулярной основе
@@ -4109,7 +4004,6 @@ sastavjati - кое-как
 satanski - сатанинский
 satelitska - спутниковая
 savezničkr - нический
-sedamdesetina - однасемидесятая
 sedamdesetogodišnjak - семидесятилетний
 sekotina - рубленая
 selendra - захолустная дереве
@@ -4119,11 +4013,9 @@ sečica - текущая линия
 sidrište - якорная стоянка
 sita - мелкая дробь
 sjuže - прямое
-skbtna - беременная
 skrivalica - загадочная картинка
 skrivalište - тайное убежище
 slan - солёный | Slana voda. — Солёная вода.
-slbj - слой
 slepać - холостой патрон
 slovački - словацкий
 složenica - сложное слово
@@ -4180,15 +4072,12 @@ tovarnica - вьючное седло
 tovnjak - толстая кишка
 trbušni - брюшной тиф
 trebežina - раскорчёванное
-trgovina - оптовая тор
-tridesetina - однатридцатая
-trinaestina - однатринадцатая
+trgovina - торговля
 trobojna - трёхцветное знамя
 trošan - ветхий
 trulina - гнилое место
 tupoglav - тупой
 turkmenski - туркменский
-tuđbina - чужая собственность
 tužica - грустная
 tvrd - крепкий сон
 tvrljavski - крепостной
@@ -4221,7 +4110,6 @@ vasejenski - вселенский
 vaseljena - вселенная
 vasiona - вселенная
 vedrik - водное пространство
-veleeajam - международная я
 veleizdaja - государственная
 venerična - венерическая
 vešeraj - прачечная
@@ -4281,7 +4169,6 @@ zvonarnica - литейная
 šanak - буфетная стойка
 šaronja - пегий вол
 šarov - пегая собака
-šbgol - вязкая
 šeboj - левкой
 šetač - гуляющий
 šiklja - лёгкая
@@ -4301,7 +4188,6 @@ zvonarnica - литейная
 
 # Тема: 💬 Наречия
 abeno - плохо
-akcionarsko - акционе
 bedro - бедро
 bespolno - беспо
 bespovratno - безвозвратно
@@ -4313,10 +4199,7 @@ brodarstvo - судоходство
 brvno - бревно
 burgijasvrdao - сверло
 crna / crnica - чернозём
-ctaratejctvo - опекунство
-cvojctvo - свойство
 demanti - опровержение
-deoničarsko - акционе
 detilstvo - детство
 devojaštvo - девичество
 dežurstvo - дежурство
@@ -4344,7 +4227,6 @@ gusarstvo - пиратство
 hmeljarstvo - хмелеводство
 hrišpanstvo - христианство
 idolopoklonstvo - идолопоклонство
-igo - йго
 impresario - импресарио
 industrijsko - технические
 insmena - предписание
@@ -4355,12 +4237,10 @@ izgnanstvo - изгнание
 izraljevina - изделие
 jednostavno - просто
 jednoženstvo - единобрачие
-jorunctvo - упрямство
 judožderstvo - людоедство
 kategorično - категорично
 katoličanstvo - католичество
 kilimandžaro - килиманджаро
-klato - клато
 klepalo - клепало
 kneževstvo - кияжество
 koleto - место
@@ -4385,7 +4265,6 @@ ljudožderstvo - людоедство
 ludo / ludak - безумно
 lugarstvo - лесоводство
 luteranstvo - лютеранство
-mandžo - манджо
 materinstvo - материнство
 merilo - мерило
 ministerstvo - министерство
@@ -4414,8 +4293,6 @@ načelo - начало
 nedejstvo - бездействие
 neimarstvo - зодчество
 nejelo - отсутствие
-nepro - неперехо
-nepromočivo - брезе
 nesavršenstvo - несовершенство
 neto - не то
 novotarstvo - новаторство
@@ -4437,8 +4314,6 @@ otpravništvo - агенство
 ovčarstvo - овцеводство
 ozbiljno - серьезно
 pavedrina - прояснение
-pbtanko - подробно
-pbteško - тяжеловато
 pekmezarstvo - изготовление
 pitomo - ласко
 platilo - пугало
@@ -4456,13 +4331,10 @@ popuna - пополнение
 posmrtnina - пособие
 posredništvo - посредничество
 posumlati - заподо
-potapšati - похло
-potkovičasti - подково
 potkožno - подко
 povereništvo - агентство
 povesmo - пасмо
 povratno - обратно
-pravouglasti - прямоуго
 prazno - пусто
 predohrana - предохранение
 pregrev - перегревание
@@ -4494,7 +4366,6 @@ prošlosti - прошлого
 prutilo - удилище
 prvenaštvo - первенство
 punoletstvo - совершеннолетие
-punomoćstvo - полномощге
 puzavaštvo - подхалимство
 rabo - рукоделие
 ralo - орало
@@ -4505,14 +4376,12 @@ rasturati - распро
 ravnotežni - положение
 razgrana - разветвление
 rbđaštvo - родство
-redovnnštvo - монашество
 rentgenov - рентгеновские
 rezivo - лезвие
 rečno - русло
 rešetati - обстояте
 rešeto / rešetka - решето
 rivalstvo - соперничество
-rraljanctvo - гражданство
 ruglo - посмешище
 rukovo - управление
 sabratstvo - содружество
@@ -4523,8 +4392,6 @@ seljaštvo - крестьянство
 sečevina - лезвие
 slovenstvo - славянство
 složno - согласованно
-smerti - посмрче
-spbrazumno - согласованно
 spletkarstvo - сплетничество
 spoko - спокойствие
 spokojstvo - спокойствие
@@ -4549,7 +4416,7 @@ sveštenodejstvo - священнодействие
 sveštenstvo - духовенство
 svilarstvo - шелководство
 svojedobno - своевременно
-svojstvo - имущество
+svojstvo - свойство
 svrdlo - сверло
 tanko - тонко
 taoštvo - заложничество
@@ -4574,7 +4441,6 @@ umišljajno - преднамеренно
 umna - скудоумие
 uopćeno - обобщённо
 uopšteno - обобщённо
-upalilo - емуповезло
 usko - узко
 utvrdo - накрепко
 vajarstvo - ваяние
@@ -4595,7 +4461,6 @@ zazubno - противно
 zelenaštvo - ростовщичество
 zelenko - серко
 zemljodelstvo - земледелие
-zgbdno - удобно
 zlo / zla - зло
 zlodelo - злодеяние
 zulumćarstvo - насилие
@@ -4604,7 +4469,6 @@ zvučna - благозвучие
 čeličarstvo - сталеварение
 šilo - шило
 šimpanzo - шимпанзе
-šljivarstvo - сливовбдство
 šumsko - лесничество
 žito - жито
 žudno - жадно
@@ -4619,7 +4483,6 @@ abordaž - абордаж
 abortus - аборт
 abrevijatura - аббревиатура
 administracij / administracija - администрация
-administrativna - админи
 administrator - администратор
 admiral - адмирал
 adrapovacu - оборванец
@@ -4658,7 +4521,6 @@ ajdac - уходи
 ajkavac - неряха
 ajtnot - цейтнот
 ajvar - икра
-akademij - академня
 akademik - академик
 akademičar - академик
 akbv - бочонок
@@ -4674,7 +4536,6 @@ akrobatika - акробатика
 aksiom - аксиома
 aktivisti - актив
 akumulacija - накопление
-akumulatorska - аккумуля
 akustika - акустика
 akvarel - акварель
 ala - хорош
@@ -4691,7 +4552,6 @@ alfabet - алфавит
 algebra - алгебра
 alhemičar - алхимик
 aljkavac - неряха
-alka - алка
 alkalije - щёлочи
 alkoholizam - алкоголизм
 alkoholičar - алкоголик
@@ -4745,14 +4605,14 @@ anatomija - анатомия
 anca - всезнайка
 anegdota - анекдот
 aneksija - аннексия
-anestezija - наркоз
+anestezija - анестезия
 angažman - ангажемент
 anglikanin - англиканин
 angrb - оптом
 anilin - анилин
 anis - анис
 ankara - анкара
-anketa - анкета
+anketa - опрос
 anljeo - ангел
 anomalija - аномалия
 anonimno - анонимка
@@ -4780,16 +4640,14 @@ aorta - аорта
 apatija - апатия
 apel - возвание
 apelacija - апелляция
-apeolutna - абсолю
 apetit - аппетит
-aplauz - рукоплескания
+aplauz - аплодисменты
 aplikaciju / aplikacija / aplikacije / aplikacijama - приложение
 apostol - апостол
 apostrof - апостроф
 apotebza - апофеоз
 apotekarstvo - фармацевтика
 apozicija - гран
-apsaccja - тюремщик
 apsolutizam - абсолютизм
 apstrakcija - отвлечение
 apstrakcionizam - абстракционизм
@@ -4829,7 +4687,6 @@ art - искусство
 arterije / arterija - артерии
 arterioskleroza - артериосклероз
 artijerac / artijerija - артиллерия
-artijerijska - артиллери
 artikal - сорт
 artikulacija - артикуляция
 artiljerac / artiljerija - артиллерия
@@ -4875,7 +4732,6 @@ autogram - автограф
 automat - автомат
 automatska - автомат
 automatski - автоматически
-automobilski - автомоби
 autonomija - автономия
 autoportret - автопортрет
 autoput / autoputa / autoputeve - шоссе
@@ -4887,7 +4743,6 @@ avan - ступка
 avangarda - авангард
 avangardizam - авангардизм
 avans - аванс
-avantura - аваююра
 avarija - авария
 avašluk - бесхозяйственность
 averzija - отвращение
@@ -4930,7 +4785,6 @@ baga - мокрец
 bagatela - дешёвка
 bagdad - багдад
 bager - землечерпалка
-bagjjar - пурпур
 baglja - вязанка
 bagra - шайка
 bagrem - акация
@@ -4965,7 +4819,6 @@ balavko - сопливец
 bale - помёт
 balerina - балерина
 balet - балет
-balistika / balistička - баллисти
 baljezgalo - пустомеля
 balotaža - баллотировка
 balvan - бревно
@@ -4996,7 +4849,6 @@ bariton - баритон
 barjak - знамя
 barjaktar - знаменосец
 barjače - флажок
-baroka - парйк
 barometar - барометр
 baronesa - баронесса
 barrikada - баррикада
@@ -5017,7 +4869,7 @@ batinaš - палочник
 batist - батист
 batlija - счастливец
 bauk - привидение
-baza - базис
+baza - база
 bazalo - праздношатающийся
 bazis - базис
 bačac - бомбомёт
@@ -5032,7 +4884,6 @@ bedastoća - дурь
 bedem - оплот
 bednjača - белок
 bedčug - звено цепи
-bedž - бэдж
 begunac - беглец
 bekon - бекон
 bekrija - пьяница
@@ -5043,12 +4894,10 @@ belajela - пихта
 belance - белок
 belančevina - белки
 belača - белача
-belbjka - конопля
 belegija - брусок
 beletristika - беллетристика
 beleška - записка
 beleške - примечания
-beležka - пометка
 beležnik - нотариус
 belina - белизна
 belokrvnbst - белокровие
@@ -5091,7 +4940,6 @@ besuđe - беззаконие
 besvestica - обморок
 bezakole - беззаконие
 bezakonje - беззаконие
-bezalkoholna - безалкого
 bezazlenost - наивность
 bezbol - бейсбол
 bezbolista - бейсболист
@@ -5132,14 +4980,13 @@ biolog / biologija - биолог
 biološki - биологически
 birač - избиратель
 birb - бюро
-biri - пйри
 birokrata / birokratija - бюрократ
 birokratizam - бюрокрюизм
 birokratski - казёнщина
 birtaš - кабатчик
 birtija - трактир
 birza - плесень
-biser - бисер
+biser - жемчуг
 biskup - епископ
 biskupija - епархия
 biskvit - бисквит
@@ -5207,7 +5054,6 @@ bogomojac - богомолец
 bogomoljac - богомолец
 bogomrzac - богоненавистник
 bogorodica - богородица
-bogoslbvlje - богословие
 boje - лучше
 bojim - боюсь
 bojitak - улучшение
@@ -5227,7 +5073,6 @@ bon / bona - бонн
 bora - морщина
 boraks - бура
 boravka - проживания
-borbena - боеспосо
 borili - дрался
 borio - дрался
 borovka - брусника
@@ -5236,7 +5081,6 @@ bosanac - босниец
 bosanlac - босниец
 bosijak - базилик
 bosiljak - базилик
-bostaccja - бахчевник
 bostan - бахча
 bot - маргаритка
 botanika - ботаника
@@ -5291,7 +5135,6 @@ brkalija - усач
 brkaonica - путаница
 brkica - голец
 brko - прост
-brkovez - наусники
 brkčilli - усики
 brl - горец
 brlica - намордник
@@ -5305,14 +5148,12 @@ brodarac - судостроитель
 brodarele - судоплавание
 brodarina - фрахт
 brodogradilišge - верфь
-brodogradilište - судострои
 brodogradla - судостроение
 brodovlasnik - судовладелец
 brodska - снасть
 brodski - трюм
 brojanice - чётки
 brojilac - числитель
-brojjue - подсчёт
 brojn - поголовье
 brojno - численность
 brokat - парча
@@ -5335,8 +5176,6 @@ brvnara - бреве
 brzak - порог
 brzalica - скороговорка
 brzinomer - спидометр
-brzometna - скоростре
-brzopotezna - молниено
 brđanin - горец
 bršjan - плющ
 brže - скорей
@@ -5364,7 +5203,6 @@ bugarka - болгарка
 bugarlin - болгарин
 bugarska - болгария
 bugarštica - бугарштица
-buha - блохя
 buja - задница
 bujica - поток
 bujon - бульон
@@ -5390,7 +5228,6 @@ bunika - белена
 bunilo - бред
 bunjak - сор
 bunjevac - буневец
-buntbvnik - бунтовщик
 buntov - бунтовщик
 buntovnik - бунтарь
 bupkalo - пахталка
@@ -5432,7 +5269,6 @@ cecka - жгут
 ced - сядь против
 cede - посиделки
 cedil - цедило
-ceiak - сеновал
 cej - сеялка
 cejak - мужик
 cel / celica - целина
@@ -5446,14 +5282,12 @@ cenovnik - прейскурант
 cenoća - дешевизна
 centralizacija - централизация
 centralizam - централизм
-centrifugalna - центробе
-centripetalna - центростре
 cepotina - расщеп
 cepčica - заноза
 cerekalo - зубоскал
 ceremonija / ceremonije / ceremoniji - церемония
 cesta - шоссе
-cev - ствол
+cev - труба
 cevovod - трубопровод
 cezva - джезва
 ceđ - щёлок
@@ -5469,7 +5303,6 @@ cijuk - писк
 cikcak - зигзаг
 ciklon - циклон
 ciklus / ciklusa - цикл
-cilindrički - цилиндри
 cilju / ciljeve / ciljeva / ciljevi - цели
 cimbalaš - цимбалист
 cimet - корица
@@ -5484,7 +5317,6 @@ cisterna - цистерна
 citat - цитата
 civilizacije - цивилизация
 cič - стужа
-cjonalazak - нахорка
 ckraćele - сокращение
 club - клуб
 cmarale - надоедание
@@ -5503,7 +5335,6 @@ corporation - корпорация
 covujaga - филин
 creljenoct - упорядоченность
 crep - черепица
-crepar - черепйчник
 crepuljar - горшечник
 creva - кишки
 crevo - кишка
@@ -5526,7 +5357,6 @@ crtač - чертёжник
 crtež - рисунок
 crtica - тире
 crva - червоточина
-crvbjednna - червоточина
 crvenoarmejac - красноармеец
 crvenperka - плотва
 crvi - червячок
@@ -5536,7 +5366,6 @@ ctajaibe - стоянка
 ctaratej - опекун
 ctare - состояние
 ctruja - струя
-ctrujomer - счёгчик
 cubaljka - качалка
 cubok - довесок
 cucla - соска
@@ -5546,7 +5375,6 @@ cvekla - свёкла
 cvetati - цвести
 cvetovlak - мирянин
 cvećar - свечник
-cvećrak - подсвечник
 cviker - пенсне
 cvilik - тик
 cvo - свод
@@ -5672,15 +5500,13 @@ desetoboj - десятиборье
 desetorica - десятеро
 desilo - случилось
 desna / desni - десна
-desni - верно
+desni - десна
 despot - самодур
 despotizam - деспотизм
 destilacija - дистилляция
-destilovana - дистиллиро
 destinacija - место назначения
 detaljno - в деталях
 detao - дятел
-detašman - откомандирова
 detelina - клевер
 detence - дитятко
 detilarija - ребячество
@@ -5709,7 +5535,6 @@ dešlak - правша
 dešpik - лаванда
 diba - парча
 diferencija - различие
-diferencijal - мапи
 dij - алмаз
 dijagonala - диагональ
 dijalektika - диалектика
@@ -5719,7 +5544,6 @@ dijalog - диалог
 dijamant - алмаз
 dijametar - диаметр
 dijapozitiv - диапозитив
-diktat - дикгант
 diktator - диктатор
 diktatura - диктатура
 dilema - дилемма
@@ -5799,7 +5623,6 @@ dodate / dodatak - добавлен
 dodatno - кроме того
 dodavanje / dodavanjem - добавление
 dodejivale - присуждение
-dodeliti - прикомандирова
 dodeljuje - назначает
 dogaljaj - случай
 dogled - вид
@@ -5831,7 +5654,6 @@ domazet - примак
 domašaj - досягаемость
 domena - домен
 dometak - прибавка
-dominantan - доминиру
 dominira - доминирует
 don - дон
 donde - до тех пор
@@ -5896,7 +5718,6 @@ drač - пахарь
 draž - прелесть
 dražba - торги
 dražilo - раздражитель
-drbzak - дрозд
 dreka - крик
 drekavac - горлан
 drem - дрёма
@@ -5983,18 +5804,15 @@ duvak - вуаль
 duvan / duvana - табак
 duvankesa - кисет
 duvare - дутьё
-dućaccja - лавочник
 dućandžija - лавочник
 dušak - вздох
 dušek - матрас
 dušman - враг
 dušogubac - душегубец
-dužica - ирис
+dužica - радужка
 dužnik - должник
 dvadesetogodišnjica - двадцатилетие
-dvadesetogodišrica - двадцатиле
 dvaveka - двухсотлетие
-dvbjstvo - двойственность
 dvestagodišnjica - двухсотлетие
 dvestogodišrica - двухсотлетие
 dvize - двухлеток
@@ -6043,14 +5861,12 @@ egoizam - эгоизм
 egzemplar - экземпляр
 egzistencija - существование
 egzotika - экзотика
-eigurnoeni - предохра
 eirevina - казеин
 eirnik - ватрушка
 ekcem - экзема
 ekipaža - экипаж
 ekološki - относящийся к окружающей среде
 ekonomija / ekonomiju / ekonomije / ekonomiji / ekonomika - экономия
-ekonomska - экономи
 eksces - эксцесс
 ekserče - гвоздик
 ekskavator - экскаватор
@@ -6083,19 +5899,15 @@ elektroinstalater - электромонтёр
 elektrolit - электролит
 elektroliza - электролиз
 elektromagnet - электромагнит
-elektromagnetizam - электромагне
-elektrombtor - электромотор
 elektromotor - электромотор
 elektron / elektrona - электрон
 elektronski - в электронном виде
 elektrotehnika - электротехника
-elektrotehničar - элекгротехник
 elektrozavarivač - электросварщик
 element / elementa / elemenat - элемент
 elevacija - поднятие
 eliksir - эликсир
 eliminiše - устраняет
-elipsa - эллнис
 elisa - пропеллер
 elita - элита
 emajl - эмаль
@@ -6104,7 +5916,7 @@ emblem - эмблема
 emigracija - эмиграция
 emigrant - эмигрант
 emisar - эмиссар
-emisija - эмиссия
+emisija - передача
 emitovanje / emitovanja - вещание
 emitovao - транслировался
 emituje - передачи
@@ -6159,7 +5971,6 @@ etika - этика
 etikecija - этикет
 etiketa - этикет
 etimologija - этимология
-etnbgraf - этнограф
 etnografija - этнография
 eukal - эвкалипт
 eukaliptus - эвкалипт
@@ -6230,7 +6041,6 @@ filharmonija - филармония
 filigran - филигрань
 filijala - филиал
 filjuga - фелюга
-filmskp - кинематографи
 filolog / filologija - филолог
 filozof / filozofija / filozofije - философ
 finac - финн
@@ -6260,7 +6070,7 @@ fiš - абсолют
 fišeklija - патронташ
 flakon - флакон
 flanel - фланель
-flaster - горчичник
+flaster - пластырь
 flauta - флейта
 fleka - пятно
 flert - флирт
@@ -6277,13 +6087,11 @@ fon - фон
 fonal - дратва
 fond / fonda - фонд
 fondacija - фонд
-fontana - онтан
 fortifikacija - фортификация
 fosfat - фосфат
 fosfor - фосфор
 fosforescencija - фосфоресценция
 fota - фант
-fote - креело
 fototipija - фототипия
 fragment - фрагмент
 frak - фрак
@@ -6305,7 +6113,6 @@ front - фронт
 frula - свирель
 frulaš - флейтист
 frčka - волчок
-fudbal - фудбол
 fuka - шелест
 fundament - фундамент
 funkcije / funkcija / funkciju / funkciji - функции
@@ -6316,7 +6123,7 @@ furgon - фургон
 furija - фурия
 furnir - фанера
 furundžinica - пекарня
-futrola - футляр
+futrola - чехол
 gadost - гадость
 gajba - ящик
 gajtan - шнур
@@ -6385,7 +6192,6 @@ gest - жест
 gib - сгиб
 gibanica - гибаница
 gibon - гиббон
-gica - хавро
 gigant - гигант
 giht - подагра
 gimnazijalac - гимназист
@@ -6410,7 +6216,6 @@ glatkoća - гладкость
 glaukom / glaukoma - глаукома
 glavaža - надоедливость
 glavnica - головня
-glavnokomandujući - главнокома
 glavnom - в основном
 glavosek - палач
 glavčina - ступица
@@ -6438,7 +6243,6 @@ gnjilina - гниль
 gnjuranje - дайвинг
 goblen - гобелен
 godinica - годик
-godišlak - ежего
 godišlica - годовщина
 goja - голодранец
 gojaznost - упитанность
@@ -6521,7 +6325,7 @@ gredelj - грядиль
 gredica - грядка
 gredom - мимоходом
 grejalica - грелка
-grejanje - обогрев
+grejanje - отопление
 grejač - грелка
 grejpfrut - грейпфрут
 grepka - скребок
@@ -6548,12 +6352,10 @@ grnac - горшок
 grnalo - гребок
 grnjača - кочерга
 grnčar - гончар
-grobje - кладбише
 grohot - грохот
 grotulja - связка
 group - группа
 groza - ужас
-grozi - мие жутко
 groznica - лихорадка
 grozota - ужас
 groš - грош
@@ -6567,7 +6369,7 @@ grupacija - группировка
 gruzijac - грузин
 gruzijanac - грузин
 grušac - комок
-grč - колики
+grč - спазм
 grčka - греция
 gub - пескарь
 guba - проказа
@@ -6591,7 +6393,7 @@ gurimice - толчком
 gurman - гурман
 gusar - пират
 guslar - гусляр
-gustina - густота
+gustina - плотность
 gustiš - гуща
 gustoća - густота
 gutaperka - гуттаперча
@@ -6648,7 +6450,7 @@ hariš - дергач
 harlekin - арлекин
 harmonija - гармония
 harmonijum - фисгармония
-harmonika - гармонь
+harmonika - аккордеон
 harmonikaš - гармонист
 harpun - гарпун
 haski - хаски
@@ -6658,7 +6460,6 @@ havana - гавана
 hašiš - гашиш
 hbdac - ходок
 hbdža - мулла
-hbhštapler - аферист
 hbrmbn - гормон
 hbtimice - намеренно
 hcra - мулла
@@ -6677,7 +6478,6 @@ hera - хера
 herc - черви
 herceg - герцог
 herceginja - герцогиня
-hercegovac - герцеговйнец
 herkul - геркулес
 hermelin - горностай
 heroin - героин
@@ -6713,10 +6513,9 @@ hipotonija - гипотония
 hir - каприз
 hirosima - хиросима
 histerija - истерия
-hit - удар
+hit - хит
 hitac - пуля
 hiv - вич
-hišohondrija - ипподром
 hladilo - средство для охлаждения
 hladište - ледник
 hladnjak - радиатор
@@ -6726,7 +6525,6 @@ hlađenje - охлаждение
 hlbroform - хлороформ
 hlebar - булочник
 hlor - хлор
-hlzdnjak - беседка
 hme - хмель
 hmej - хмель
 hmel - хмель
@@ -6737,7 +6535,6 @@ hobotnica - каракатица
 hod - ход
 hodi - подисюда
 hodite - подойдите сюда
-hodočaenik - паломник
 hodočasnik - паломник
 hodočašl - паломничество
 hodočašće - паломничество
@@ -6766,7 +6563,6 @@ hranilište - хранилище
 hranionica - хранилище
 hrbat - хребет
 hren - хрен
-hrenbvka - сосиска
 hripavac - коклюш
 hrizantema - хризантема
 hrišl - христианин
@@ -6778,7 +6574,6 @@ hronika - хроника
 hroničar - хроникёр
 hronologija - хронология
 hronometar - хронометр
-hropbtinja - хрипение
 hrpa - ворох
 hrpak - хорёк
 hrpimice - кучками
@@ -6809,13 +6604,11 @@ hvalisavost - хвастливость
 hvat - сажень
 hvatalica - петля
 hvatljika - сажень
-ianuar - янва
 ica - натурщик
 ideal - идеал
 identifikaciju - идентификация
 identifikuje - идентифицирует
 ideologija - идеология
-idi - идик чёрту
 idila - идиллия
 idiom - идиома
 idol - идол
@@ -6847,14 +6640,13 @@ iluzija - иллюзия
 imalac - владелец
 imalo - имел какой-либо
 imam - имам
-imanje - имущество
+imanje - имение
 imela - омела
 imelak - тёзка
 imenite - знаменатель
 imenjak - тёзка
 imenom - по имени
 imenovao - назначен
-imenovati - назнача
 imetak - имущество
 imidž - имидж
 imitacija - имитация
@@ -6893,7 +6685,6 @@ indus - индиец
 induskinja - индианка
 industrija - индустрия
 infekcija / infekcije - инфекция
-inferiorno - второстепен
 infrastrukture - инфраструктура
 inhalator - ингалятор
 ini - имбирь
@@ -6901,7 +6692,6 @@ inianica - кутила
 inianka - кутёж
 inici - начинатель
 iniciativa - инициатива
-inicijativa - инициюива
 inicijator - инициатор
 injandura - пьянчуга
 inkvizicija - инквизиция
@@ -6929,7 +6719,6 @@ interakcija / interakcije / interakciju - взаимодействие
 interfejs - интерфейс
 interfon - домофон
 internacionala - интернационал
-internacionalizam - интернацио
 internista - терапевт
 interpelacija - интерпелляция
 interpunkcija - пунктуация
@@ -6975,7 +6764,6 @@ islanđanin - исландец
 islanđanka - исландка
 islednik - следователь
 isleđenje - следствие
-islrva - сперва
 isparivač - испаритель
 ispeci - подумай
 ispirač - золотоискатель
@@ -7024,7 +6812,6 @@ ivik - ивняк
 ivičnjak - бордюр
 izabrani - заседатель
 izabranik - избранник
-izabrati - единоду
 izaslanik - представитель
 izazivaju - причина
 izazivač - возбудитель
@@ -7034,7 +6821,6 @@ izbegli - сбежал
 izbeglica - беженец
 izbečiti - напасть
 izbirak - остатки
-izborna - сгщсок кандидатов
 izbrežak - пригорок
 izdala - предал
 izdaleka - издалека
@@ -7064,10 +6850,8 @@ izlagač - экспонент
 izlazni - дуло
 izlažele - восход солнца
 izlika - отговорка
-izliv - кровоизлия
 izložak - экспонат
 izložilac - экспонент
-izložiti - подвер
 izmaglica - изморось
 izmel - между двух
 izmena - замена
@@ -7104,7 +6888,6 @@ izv - разведка
 izvadak - извлечение
 izvanjština - наружность
 izvanredno - ништяк
-izvcdnica - разведка
 izvesnost - известность
 izvidnik - разведчик
 izviđaj - осмотр
@@ -7192,18 +6975,14 @@ jecetra - осётр
 jed - жёлчь
 jediak - пищевод
 jedinjenja - соединения
-jedlak - гппцевод
 jednakost - равенство
 jednačele - подравнивание
-jednbplemenik - соплеменник
 jednobožac - монотеист
-jednoglasice - единоглас
 jednoimenik - тёзка
 jednoličke - одновременно
 jednoženac - одножёнец
 jedretina - парусина
 jedrina - упругость
-jedriti - идтина всех
 jegulja - угорь
 jek - звон
 jekavac - ёкавец
@@ -7212,9 +6991,7 @@ jelek - крестья
 jelika - ёлка
 jelka - ёлка
 jelkica - ёлочка
-jelovina - древеси
 jema / jemac - поручитель
-jemctvo - залог
 jemčevina - залог
 jendek - канава
 jerec - ересь
@@ -7227,10 +7004,10 @@ jesetrina - осетрина
 jevanđelje - евангелие
 jevrejin - еврей
 jevtinoća - дешевизна
-jeza - жуть
+jeza - озноб
 jezerce - уменью
 jezeru - к озеру
-jezgro - суть
+jezgro - ядро
 jezuita - иезуит
 ječam - ячмень
 ječmičak - ячмень
@@ -7238,7 +7015,6 @@ jigavac - угорь
 jijan - лилия
 joga - йога
 jogurt - йогурт
-jorgbvan - сирень
 jorrovan - сирень
 jorurt - йогурт
 jovan - джон
@@ -7258,9 +7034,7 @@ jugoistok - юго-восток
 jugoslovena - югослав
 jugozapad - юго-запад
 jujaška - качели
-jujjue - качание
 julu - в июле
-junad - молодня
 junačina - молодчина
 junaštvo - героизм
 junica - тёлка
@@ -7298,7 +7072,7 @@ kadifa - бархат
 kadionica - кадило
 kadrovac - кадровик
 kaduja - шалфей
-kafana - кафе
+kafana - кафана
 kafedžija - содержатель кафе
 kafić - кафе
 kairo - каир
@@ -7307,7 +7081,7 @@ kaišić - ремешок
 kaj - кафель
 kajače - калоши
 kajkavac - кайкавец
-kajmak - сливки
+kajmak - каймак
 kakoje - какделишки
 kaktus - кактус
 kalabaluk - шум
@@ -7323,7 +7097,7 @@ kaljača - калоша
 kaljere - каждение
 kalorija - калория
 kalu - инок
-kalup - колодка
+kalup - форма
 kamara - стог
 kamatnik - ростовщик
 kamelebn - хамелеон
@@ -7342,21 +7116,19 @@ kan - каннибал
 kana - хна
 kanabe - канапе
 kanadi / kanade / kanada - канада
-kanap - верёвка
+kanap - шпагат
 kanarinac / kanarinka - канарейка
 kanađanin - канадец
 kanađanka - канадка
 kancelar - канцлер
 kancelarist - канцелярист
-kandcdat - кандидат
 kandžija - кнут
 kanjon - каньон
 kant - безмен
-kanta - канистра
+kanta - ведро
 kantarl - весовщик
 kantica - маслёнка
 kapara - задаток
-kapbrka - хохлатка
 kapci - ставни
 kapela - капсюль
 kapelan - капеллан
@@ -7367,7 +7139,6 @@ kapidžija - привратник
 kapidžik - калитка
 kapil - привратник
 kapilar - прожилка
-kapisla - капсуль
 kapital / kapitala - капитал
 kapitalisale - капитализация
 kapitalisanje - капитализация
@@ -7394,7 +7165,6 @@ karoserija - кузов
 kartar - картёжник
 kartaš - картёжник
 karteč - картечь
-kartjožnik - тагщовщица
 kartograf / kartografij / kartografija - картограф
 karton - картон
 karua - капля
@@ -7417,10 +7187,8 @@ katarka - мачта
 katedra - кафедра
 kategbrija - категория
 kategoriji / kategorije / kategorija - категория
-kategoričkp - катего
 katolicizam - католицизм
 katolik - католик
-katraccja - смолокур
 kaucija - залог
 kaurin - гяур
 kaurma - каурма
@@ -7432,28 +7200,17 @@ kazah - казах
 kazahinja - казашка
 kazahstan - казахстан
 kazamat - каземат
-kazneno - исправи
 kaćiperka - модница
 kačar - бондарь
 kačara - сарай
 kačkavalj - кашкавал
-kašičica - ложечка
+kašičica - чайная ложка
 kašnjenja - задержки
 kaža - слова
-kblbkvijum - коллоквиум
-kblnica - навес
-kbmbost - солянка
 kbmedija - комедия
-kbmfbr - комфорт
-kbmlbv - закваска
 kbnačno - наконец
-kbngres - конгресс
 kbnoplja - конопля
 kbnopljište - конопляник
-kbnzilijum - консилиум
-kbnzul - консул
-kbnzum - потребление
-kbpija - копия
 kbrenje - прорастание корней
 kbštanje - стоимость
 kec - туз
@@ -7463,7 +7220,7 @@ kedar - кедр
 kedrovina - кедр
 kefa - щётка
 keikalo - плакса
-keks - кекс
+keks - печенье
 kengur - кенгуру
 kepec - карлик
 ker - охотничья собака
@@ -7477,7 +7234,7 @@ kesten - каштан
 kestenovina - каштан
 kečiga - стерлядь
 kicoš - щеголь
-kifla - булочка
+kifla - рогалик
 kikiriki - арахис
 kiklop - циклоп
 kikot - хохот
@@ -7502,7 +7259,7 @@ kisejele - закисание
 kiselina / kiseline / kiselinu - кислота
 kiseljak - щавель
 kiseonik / kiseonika - кислород
-kist - мужские
+kist - кисть
 kita / kitica - букет
 kivi - киви
 kićanka - кисточка
@@ -7534,7 +7291,6 @@ klepet - звон
 klepetuša - колотушка
 kler - клир
 klerikal / klerikalac - клерикал
-klesarski - ремеслокаменотёса
 kletva - клятва
 kleveta - клевета
 klevetnik - клеветник
@@ -7579,7 +7335,6 @@ knežev - посадник
 kneževina - кияжество
 kneževnna - княжество
 knjižar - книготорговец
-knjižsvnik - литератор
 koala - коала
 koalicija - коалиция
 kobac - кобчик
@@ -7613,9 +7368,7 @@ kolac - кол
 kolan - подпруга
 kolanik - всадник
 kolar - каретник
-kolarstvo - ремеслокаретника
 kolbrit - колорит
-kolbtečina - колея
 kolcka - слепень
 kolebale - колебание
 kolegijum - коллегия
@@ -7635,7 +7388,6 @@ količina - умолот
 kolokvijum - коллоквиум
 kololska - одеколон
 kolona / kolonija / kolonije - колонна
-kolonijalno - колониа
 kolonista - колонист
 kolonizacija - колонизация
 kolonizator - колонизатор
@@ -7646,10 +7398,9 @@ kolotečina - колея
 kolovoz - колея
 kolumbija - колумбия
 kolut - круг
-kolušar - котох
 kolušnica - котошня
 komadina - кусище
-komanda - командование
+komanda - команда
 komandir - командир
 komanditor - пайщик
 komarnik - накомарник
@@ -7659,7 +7410,6 @@ kome - кому
 komedija - комедия
 komedijaš - комедиант
 komediograf - комедиограф
-komemorativna - трау
 komentara / komentare - комментарии
 komentator - комментатор
 komercijalno - коммерчески
@@ -7669,7 +7419,6 @@ kometa - комета
 komin - труба
 kominike - коммюнике
 komisija / komisije - комиссия
-komisionar - комиссио
 komitet / komiteta - комитет
 komičar - комик
 komoda - комод
@@ -7696,7 +7445,7 @@ komsomblac - комсомолец
 komuna - коммуна
 komunistkinja - коммунистка
 komunizam - коммунизм
-konac - конец - делу
+konac - нить
 konačar - квартирьер
 koncentracij - конце
 koncentracija / koncentracije - концентрация
@@ -7704,7 +7453,6 @@ koncepcija - концепция
 koncept / koncepta - концепция
 koncern - концерн
 koncesija - уступка
-koncesionar - концессио
 kondenzacija - конденсация
 kondenzator - конденсатор
 kondicija - условие
@@ -7746,7 +7494,6 @@ kontaktirajte - пожалуйста свяжитесь
 kontrabas - контрабас
 kontradikcija - противоречие
 kontrarevolucija - контрреволюция
-kontrarevolucionar - контрреволю
 kontrast - контраст
 kontrnapad - контратака
 kontroler - контролёр
@@ -7773,7 +7520,7 @@ koprena - вуаль
 kopriva - крапива
 koprivnjak - крапивник
 kopun - каплун
-kopča - крючок
+kopča - застёжка
 kor - корпус
 korak - шаг
 koraka / korake - шаги
@@ -7790,12 +7537,10 @@ korektor - корректор
 korektura - корректура
 korele - корни
 korenčić - корешок
-korespondencij - корреспонде
 korespondencija - корреспонденция
 korespondent - корреспондент
 korisni - коэффициент
 korisnica - бенефис
-koričar - переплёгчик
 korišćenje - применение
 korov - сорняк
 korpa - корзина
@@ -7827,7 +7572,6 @@ kotlar - медник
 kotlina - котлонина
 kotlić - котелок
 kotrjale - перекат
-kotrjjue - перекат
 kotur - круг
 kotva - якорь
 kotvište - рейд
@@ -7851,7 +7595,7 @@ kozle - козлёнок
 kozmetika - косметика
 kozmetičar - косметик
 kozmopolit - космополит
-kočija - коляска
+kočija - карета
 kočijaško - облучок
 koš - корзина
 košara - корзина
@@ -7901,7 +7645,6 @@ krasti - красть
 krasuljak - маргаритка
 krater - кратер
 kratica - сокращение
-kratkbća - краткость
 kratkih - короткие
 kratkom - представитель
 kratkoumlje - тупоумие
@@ -7913,7 +7656,6 @@ kravljača - подойник
 krađa - кража
 krbulja - лукошко
 krcanje - хруст
-krcjue - хруст
 krcko - щелкунчик
 kredenac - буфет
 kreiranje - творчество
@@ -7923,7 +7665,7 @@ krepalina - дохлятина
 kresta - гребень
 kret - движение
 kretanja - движения
-kretanje - обойти
+kretanje - движение
 kretare - движение
 kretarica - крейсер
 kreč - известь
@@ -7972,7 +7714,6 @@ krntija - развалина
 krofna - пончик
 krovina - солома
 krovište - стропила
-krovne - строинла
 kroćele - укрощение
 kroćenje - укрощение
 krošla - крона дерева
@@ -8024,7 +7765,6 @@ kubip - кубик
 kubni - кубометр
 kubura - кобура
 kucale - стук
-kucjue - ёкюье
 kucov - собака
 kud - кудаугодно
 kudeja - конопля
@@ -8048,16 +7788,13 @@ kukoj - куколь
 kukol - куколь
 kukrca - крючок
 kuku - горе мне
-kukujica - кагпошон
 kukurek - кукареку
 kukuruz - кукуруза
 kukuta - цикута
 kula - башня
 kule - башни
 kulenica - колбаса
-kulirati - расслабля
 kuljar - мотня
-kuljele - поргщание
 kullica - мазанка
 kulturno - куль
 kum - кум
@@ -8089,7 +7826,7 @@ kurziv - курсив
 kuršum - пуля
 kuskun - подхвостник
 kustos - хранитель
-kutlača - половник
+kutlača - поварёшка
 kuva - готовит еду
 kuvale - варка
 kuvanje - готовка
@@ -8106,13 +7843,12 @@ kvalifikacija - квалификация
 kvar - порча
 kvart - квартал
 kvartet - квартет
-kvasac - закваска
+kvasac - дрожжи
 kveker - квакер
 kvintet - квинтет
 kvit - квит
 kviz - викторина
 kvota - квота
-kvočka - наеедка
 kvržica - бугорок
 labirint - лабиринт
 laborant - лаборант
@@ -8153,7 +7889,7 @@ larve / larva - личинки
 laser - лазер
 laska - лесть
 latinizam - латинизм
-lavabo - раковина
+lavabo - умывальник
 lavež - лай
 lavina - лавина
 lavirint - лабиринт
@@ -8165,14 +7901,10 @@ laštilo - политура
 lažac - лгун
 lažan - лжесвидетель
 lažjivost - лживость
-lbgor - лагерь
 lbkna - локон
-lbkva - лужа
 lbnac - горшок
 lbtra - дробина
 lbzovača - водка
-lbžač - кочегар
-lbžište - топка
 ledenik / ledenica - ледник
 ledina - новь
 ledinak - бугор
@@ -8199,7 +7931,6 @@ lelek - стон
 lelivac - лентяй
 lem - бан
 lemeš - лемех
-lemjele - прниаивание
 lemu - емустало
 lenger - якорь
 lenjinizam - ленинизм
@@ -8217,7 +7948,6 @@ lepra - проказа
 les - лёсс
 leska - орешник
 leskovik - орешник
-lesok - честа
 lestvice - стремянка
 letargija - летаргия
 letač - лётчик
@@ -8226,7 +7956,6 @@ letnjak - челнок
 letovalište - место летнего
 letovanje - проведение лёта
 letovare - проведение лета где
-letćost - обломовщина
 leukemija - белокровие
 levak - воронка
 levač - литейщик
@@ -8239,7 +7968,7 @@ leči - лечит
 lešiak - орешник
 lešinar - стервятник
 leštarka - рябчик
-ležaj - лёжка
+ležaj - лежак
 ležak - лежебока
 ležati - лежа
 ležavkinja - лежебока
@@ -8247,7 +7976,7 @@ leže - лечь
 ležepke - лёжа
 ležnica - ложе
 liban / libanac / libanka - ливан
-libela - ватерпас
+libela - уровень
 liberal - либерал
 liberalizam - либерализм
 licider - пряничник
@@ -8272,7 +8001,6 @@ line - линии
 lingv - лабиализация
 lingvistika - лингвистика
 lingvističar - лингвист
-linij / linija - липия
 linjak - линь
 linoleum - линолеум
 linova - липняк
@@ -8280,7 +8008,6 @@ linuk - линукс
 linč - линчевание
 lion - лион
 lipapur - обл
-lipen - хариуц
 lipik - липняк
 lira - лира
 lirika - лирика
@@ -8299,7 +8026,6 @@ lista - синсок
 listan - паголенок
 liste - списки
 listi - списки
-litografija - литографня
 litva - литва
 litvanac / litvanka - литовец
 liva - поле
@@ -8378,7 +8104,6 @@ lucerka - люцерна
 lud - псих
 ludački - сорвиголова
 lugar - лесник
-luh - тох
 luisa - луиза
 lukavac - хитрец
 lukavost - хитрость
@@ -8400,7 +8125,6 @@ luč - лучина
 luča - луч
 lučele - излучение
 lučki - докер
-lučna - железавнутренней
 luška - морда
 luškojasen - ясень
 luženje - щелочение
@@ -8460,7 +8184,6 @@ malajac - малаец
 malak - недостаток
 maler - несчастье
 malij - мешочек
-malilak - мшшнник
 mališa - малец
 malj - кувалда
 maljce - магия
@@ -8566,8 +8289,6 @@ mašinska - автомат
 maška - лапта
 maškara - маска
 maškarada - маскарад
-mašna - галетук
-mašnamaššica - бант
 mašta - фантазия
 maštarija - грёза
 mažele - баловство
@@ -8601,7 +8322,6 @@ mekoća - мягкость
 meksikanac / meksikanka - мексиканец
 mekušac - слизняк
 mekuštvo - мягкотелость
-mel - междуна
 melanholija - меланхолия
 melanholičar - меланхолик
 melasa - патока
@@ -8610,7 +8330,6 @@ melez - ублюдок
 melioracija - мелиорация
 melja - межа
 meljivača - учредитель
-meljunarodna / meljunarodni - междуна
 meljusobica - междоусобица
 meljusobno - перебранка
 meljusprat - бельэтаж
@@ -8634,7 +8353,6 @@ mermer - мрамор
 merzer - мортира
 mesar - мясник
 mesečeva - новолуние
-mesing - лагунь
 mesna - тушёнка
 mesnati - ляжка
 mesnjača - колбаса
@@ -8732,7 +8450,6 @@ mitologija - мифология
 mitra - пулемёт
 mitrajez - пулемёт
 mitraljez - пулемет
-mitrbvka - хризантема
 mitropolija - митрополия
 mitropolit - митрополит
 mizerija - ничтожество
@@ -8768,9 +8485,7 @@ mlevele - помол
 mlevenje - помол
 mlečanin - венецианец
 mlečika - молочай
-mlečnicapapreiača - груздь
 mlinar - мукомол
-mlinarska - мукомо
 mlitavost - вялость
 mlitonja - мямля
 mnenje - мнение
@@ -8812,7 +8527,6 @@ monden - модник
 mongol / mongolka - монгол
 monografija - монография
 monolit - монолит
-monopblac - монополист
 monopol - монополия
 monotbnija - монотонность
 monstrum - чудовище
@@ -8842,7 +8556,6 @@ motika - кирка
 motivacija - мотивировка
 motka - палка
 moto - девиз
-motorizovana - мото
 motovstvoras - мотовство
 motrele - наблюдение
 mozaik - мозаика
@@ -8854,7 +8567,6 @@ mošus - кабарга
 mrambr - мрамор
 mrase - краснуха
 mravar - муравьед
-mravja - трудоспосо
 mravojed - муравьед
 mračlak - мракобес
 mračnjaštvo - реакционность
@@ -8862,7 +8574,7 @@ mrcina - мертвечина
 mrest - нерест
 mrestište - нерестилище
 mrešćenje - нерест
-mreža - сетка
+mreža - сеть
 mrežica - сеточка
 mrežlača - сетчатка
 mrja - пятно
@@ -8919,7 +8631,6 @@ mustang - мустанг
 mutacija - изменение
 mutež - муть
 mutjag - осадок
-mutla - сгтетни
 mutnja - сплетни
 mutonja - зайка
 muvalo - пройдоха
@@ -8957,12 +8668,10 @@ naboj - набивка
 nabor - сборка
 naceje - жильё
 nacionalist - националист
-nacionalizacija - национализа
 nacionalizam - национализм
 nacionalne / nacionalna / nacionalno - национа
 nacrt - набросок
 nacrtaj - нападение
-nacrtna - начерта
 nadahnjivač - вдохновитель
 nadahnupe - наитие
 nadahnuće - вдохновение
@@ -8973,7 +8682,6 @@ nadev - фарш
 nadgledale - надзор
 nadgradla - надстройка
 nadgradnja - надстройка
-nadgrobni - надгро
 nadležnbst - компетенция
 nadležnost - компетенция
 nadmetale - соревнование
@@ -8998,7 +8706,6 @@ naduv - опухоль
 naduvenko - спесивец
 naduvenost - зазнайство
 nadušak - залпом
-nadvbj - притолока
 nadvojvoda - эрцгерцог
 nadziratej - надзиратель
 nadzirač - надсмотрщик
@@ -9011,7 +8718,7 @@ naftovbd - нефтепровод
 naftovod - нефтепровод
 nagib - клон
 naglas - вслух
-naglasak - акцент
+naglasak - ударение
 naglašava - подчеркивает
 nagnječina - ушиб
 nagodba - соглашение
@@ -9148,7 +8855,6 @@ nasleđe / nasleđa - наследство
 nasloen - адресат
 naslon - опора
 naslov - заголовок
-naspramni - противолежа
 nastanak - возникновение
 nastao / nastaje - возник
 nastava - преподавание
@@ -9201,7 +8907,6 @@ navrtanj - гайка
 navrtka - гайка
 nazadak - упадок
 nazadlak - реакционер
-nazadlački - реакцио
 nazadlaštvo - реакционпость
 nazadnjak - реакционер
 nazadnjaštvo - реакционность
@@ -9217,14 +8922,10 @@ naškoditi - нии
 našto - к чему
 nažalost - к сожалению
 naživeo - вдоволь
-nbj - страус
-nbtar - нотариус
-nbćašnjica - происшествие
 nebesa - небеса
 neborac - нестроевик
 nebrat - недруг
 necreća - несчастие
-nectrruele - негерпение
 nedaća - неудача
 nedblazak - неявка
 nedbnošče - недоносок
@@ -9245,7 +8946,6 @@ negativ - негатив
 negda - некогда
 nege - забота
 neimanje - отсутствие
-neispisan - неустановивш
 neispravnost - неисправность
 nejednakost - неравенство
 nekrolog - некролог
@@ -9311,13 +9011,11 @@ neprijem - непринятие
 neprilika - неприятность
 neprincipijel - беспринципность
 nepristojnost - бесчинство
-nepriznavanje - непризна
 neptun - нептун
 nerad - безделье
 neradnik - лентяй
 neravnina - неровность
 nerazumevanje - непонимание
-neregularna - нерегуля
 nerešeno - вничью
 nerodica - неурожай
 nerv - нерв
@@ -9329,9 +9027,7 @@ nesklad - разлад
 neslana - недосол
 nespavare - бодрствование
 nesporazum - недоразумение
-nesrazmer - несоразмер
 nesrepa - беда
-nesrećjja - несчастье
 nestaje - исчезает
 nestanak - исчезновение
 nestašica - недостаток
@@ -9351,7 +9047,6 @@ neuspeh - неудача
 neutralisale - нейтрализация
 neutralitet - нейтралитет
 neučestvovale - непричастность
-neučestvovanje - непричаст
 neva - баловник
 nevbljnik - бедняга
 neven - ноготки
@@ -9367,7 +9062,6 @@ nevreme - непогода
 nezaboravak - незабудка
 nezakole - беззаконие
 nezakonje - беззаконие
-nezaslužena - незаслуже
 nezavisnost - независимость
 nezavisnosti - независимость
 nezgoda - авария
@@ -9379,7 +9073,6 @@ neznanac - незнакомец
 neznatnost - ничтожество
 nečistoća - нечистота
 nečovek - изверг
-neštedimice - безжалост
 nežeia - холостяк
 nežela - холостяк
 neženja - холостяк
@@ -9388,7 +9081,6 @@ nigeriji - нигерия
 nihilista - нигилист
 nihilizam - нигилизм
 nijanka - попойка
-nijansa - тоанс
 nik - двойник
 nikl / nikal - никель
 nikom / ničice - ничком
@@ -9398,7 +9090,6 @@ nilski - гиппопотам
 nir - ровно
 niska - ожерелье
 niskost - низость
-nitkbv - негодяй
 nitkov - негодяй
 nitkovluk - гадость
 nivelacija - пивелирование
@@ -9473,7 +9164,7 @@ npr - например
 nudija - сиделка
 nujnbst - меланхолия
 nuklearni - атомщик
-nula - нуль
+nula - ноль
 numizmatika - нумизматика
 numizmatičar - нумизмат
 nuzgred - мимоходом
@@ -9491,7 +9182,6 @@ obeda - клевета
 obeleživač - разметчик
 obelisk - обелиск
 obesiti - повис
-obest - разпузданность
 obezbedila - предоставил
 obezbedio - предоставил
 obezbeđivanje - обеспечение
@@ -9513,7 +9203,6 @@ oblac - горошек
 oblaet - область
 oblanda - облатка
 oblastima - области
-oblačetće - облачение
 oblet - полёт вокруг
 obleti - годовщина
 oblica - скалка
@@ -9523,7 +9212,6 @@ obličje - облик
 oblog - примочка
 obloga - обшивка
 oblomak - обломок
-oblomki - комад
 oblutak - валун
 obnos - обношёние
 obnovilac - обнови
@@ -9568,7 +9256,7 @@ obveznica - облигация
 obvoj - обмотка
 obzbrje - кругозор
 ocedina - осадок
-ocena - балл
+ocena - оценка
 ocene - метки
 ocenivač - оценщик
 oceubica - отцеубийца
@@ -9596,13 +9284,12 @@ odeljenju - отделение
 odepa - наряд
 odežda - одеяние
 odgoda - отсрочка
-odgoj - воспнтание
 odgonetka - оладка
 odgovornosti - обязанности
 odir - разоритель
 odiskona - искони
 odista - в самом деле
-odjek - отклик
+odjek - эхо
 odjud - изверг
 odlaganje - отсрочка
 odlevak - литьё
@@ -9636,7 +9323,6 @@ odrlija - ободранец
 odron - обвал
 odrpanac - оборванец
 odrubak - обрубок
-održa - произнестиречь
 održana / održani / održano - держал
 održao - держал
 održava - поддерживает
@@ -9678,7 +9364,7 @@ ogolelbst - оголённость
 ogolelost - оголёпность
 ogorčele - озлобление
 ogorčenje - возмущение
-ograda - ограда
+ograda - забор
 ograničenja / ograničenje - ограничения
 ograničenost - узость
 ogranupe - восход
@@ -9690,7 +9376,6 @@ ogrešiti - погреши
 ogrlica - ожерелье
 ogrlina - хомут
 oholost - спесь
-oiačar - трубочист
 ojedina - потёртость
 okamenjenbst - окаменелость
 okamenotina - окаменелость
@@ -9700,7 +9385,7 @@ okaš - безмен
 oker - охра
 okidač - курок
 oklagij / oklagija - скалка
-oklagija - тулуп
+oklagija - скалка
 oklop - доспехи
 oklopiača - броненосец
 okloplača - броненосец
@@ -9731,7 +9416,6 @@ okupator - оккупант
 okvir / okvira - рамка
 okviru - рамки
 olakšava - делает это проще
-olakšavajuća - смягча
 olakšica - облегчение
 oligarhija - олигархия
 oličele - олицетворение
@@ -9766,7 +9450,6 @@ opat - аббат
 opatija - аббатство
 opažale - наблюдение
 operater - оператор
-operativno - операти
 operator - хирург
 opere / opera - опера
 opereta - оперетта
@@ -9820,9 +9503,7 @@ opticaj - оборот
 optika - оптика
 optimizam - оптимизм
 optičar - оптик
-optuženička - скамьяподсу
 optužitej - обвинитель
-opunomoćenik - упол
 opušak - окурок
 opšav - обшивка
 opšivnica - карниз
@@ -9883,10 +9564,8 @@ oskudica - нужда
 oskvrnitej - осквернитель
 oskvrnitelj - осквернитель
 oslip - хек
-oslobal - избавля
 oslobađanje - освобождение
 oslobodilac - освободитель
-osloboljele - освобожде
 oslobođenje - освобождение
 oslonac - опора
 osmatrač - наблюдатель
@@ -9909,15 +9588,13 @@ ostaci - останки
 ostanak - остаток
 ostao - остались
 ostataka - останки
-ostava - хранение
+ostava - кладовая
 ostavljajući - уход
 ostavština - имущество
 osti - жадность
 ostrag - сзади
 ostrakizam - остракизм
 ostrica - остриё
-ostriga - устргща
-ostruga - гшюра
 ostvarenje - осуществление
 osuda - приговор
 osuđen - осужден
@@ -9934,7 +9611,6 @@ otcrbina - отчизна
 otegnuto - нараспев
 oteklina - опухоль
 otečenost - опухоль
-otežavajuća - усугубля
 otimač - похититель
 otimačina - грабёж
 otisak - оттиск
@@ -9942,7 +9618,6 @@ otkazivanje - отмена
 otkriće - откровение
 otkucaj - стук
 otkucavati - передава
-otmica - похшцение
 otmičar - похититель
 otoman - оттоманка
 otop - плавка
@@ -9955,7 +9630,7 @@ otpadak - остаток
 otpadi - отступничество
 otpadnik - отступник
 otplata - рассрочка
-otpor - отпор
+otpor - сопротивление
 otpornost - сопротивляемость
 otpočetak - начало
 otprava - отправка
@@ -9976,7 +9651,7 @@ otvrdnuće - отвердение
 oval - овал
 ovas - овёс
 ovce - овец
-overa - свидетель
+overa - заверение
 ovlašćele - полномочие
 ovlašćenja - полномочия
 ovlašćennk - уполномочен
@@ -10003,14 +9678,13 @@ očenaš - молитва господня
 očevidac - очевидец
 očevina - имущество
 očinak - корпия
-očitati - отчита
 očuvanje - сохранение
 očvrsnuće - затвердение
 ošijavica - поворот
 oštar - взбучка
 oštećenje - наносить ущерб
 oštrele - оттачивание
-oštrica - остриё
+oštrica - лезвие
 oštrimice - остриём
 oštrina - фокус
 oštripa - лезвие
@@ -10065,7 +9739,6 @@ pametnik - умник
 pamir - памир
 pamtljivost - памятливость
 pamuklija - ватник
-pamćen - памягь
 pan / panj - пень
 panaljur - ярмарка
 panaslednik - наследник наследника
@@ -10104,7 +9777,7 @@ parcelacija - парцелляция
 parenje - спаривание
 parionica - парилка
 paritet - паритет
-parking - автостоянка
+parking - парковка
 parlament / parlamentu - парламент
 parlamentarac - парламентёр
 parlamentarizam - парламента
@@ -10144,7 +9817,6 @@ patisak - прекращение
 patla - страдание
 patnja / patnik / patnica - страдание
 patoka - сивуха
-patolbgija - патология
 patrbla - патруль
 patrijarh - патриарх
 patriot - патриот
@@ -10175,20 +9847,12 @@ pašca - жезл
 pašenog - свояк
 paškanat - пастернак
 pašće - дойдёт до крови
-pbdgbrje - предгорье
-pbdgrađe - пригород
-pbdgrlac - ямка
-pbdsmeh - насмешка
 pbduhvat - затея
 pbjam - понятие
 pbkladnica - покладница
 pbkrajina - область
 pbmorje - приморье
-pbmpa - помпа
 pbset - посещение
-pbslastičar - кондитер
-pbslbvnik - инструкция
-pbslenik - работник
 pbstojanje - существование
 pecajka - удочка
 pecaljka - удочка
@@ -10231,7 +9895,6 @@ perla - жемчужина
 person - персонификация
 persona - персона
 personal - персонал
-personifikacij - персонифика
 perspektiva - перспектива
 perunika - ирис
 perutac - шелушение кожи
@@ -10246,7 +9909,6 @@ pesimizam - пессимизм
 peskaonica - песочница
 pesnica - кулак
 pesništvo - поэзия
-pesnrca - кулак
 petao - петух
 petja - петля
 petjanac / petjancija - путаник
@@ -10334,7 +9996,6 @@ plagijat - плагиат
 plame - пламя
 plamen - пламя
 plamičak - огонёк
-plamjjen - пламя
 planinac - горец
 planinar - горец
 planinkinja - горянка
@@ -10356,11 +10017,9 @@ plaćenik - наёмник
 plačjivac - гтакса
 plačko - плакса
 plašćenje - стогование
-plbvak - поплавок
-plbšta - лужа
 plebejac - плебей
 plebiscit - плебисцит
-pleh - жесть
+pleh - противень
 pleme - племя
 plemenik - родич
 plemenitost - благородство
@@ -10369,11 +10028,10 @@ plemić - дворянин
 plemkinja - дворянка
 plenjenik - пленник
 plenum - пленум
-ples - гтяска
+ples - танец
 plesa - танец
 plesan - плесень
 plesačica - танцовщица
-plesti - интригова
 plet - плетение
 pletara - хижина
 pletarski - ремеслогтеге
@@ -10390,7 +10048,6 @@ plitka - башмак
 plitkost - мелкость
 pliva / plivanje - плавает
 plivale - гтавание
-plivačka - соревнова
 plićak - мель
 pličina - мель
 pliš - плюш
@@ -10419,7 +10076,7 @@ plulina - плевра
 plutac - поплавок
 plutača - буй
 pluton - плутон
-pluća - легкие
+pluća - лёгкие
 plućna - плевра
 pnsac - сценарист
 pobede - побеждает
@@ -10432,21 +10089,18 @@ pobogu - ради бога
 poboljšanje / poboljšanja / poboljšanju - улучшение
 poboljšica - улучшение
 pobornik - поборник
-pobočina - пашйнка
 pobočke - сбоку
-pobratim - побрюим
 pobrežje - побережье
 pobrđe - взгорье
 pobuda - побуждение
 pobulenik - мятежник
 pobuna / pobune - бунт
 pobunjenik - мятежник
-pod - подзаголовок
+pod - под
 podadmiral - вице-адмирал
 podbadač - подстрекатель
 podbačaj - недолёт
 podbijač - подкладка
-podbčje - подглазье
 podela - деление
 podele / podela - разделение
 poderanac - ободранец
@@ -10458,7 +10112,6 @@ podgovarač - подстрекатель
 podgrlac - ямка
 podgušnjak - подгрудок
 podivjalost - одичание
-podjabuka - пашйна
 podjarmljivač - угнета
 podjutila - разбереди
 podlac - подлец
@@ -10581,7 +10234,7 @@ pokajale - покаяние
 pokajnik - кающийся
 poklade - масленица
 poklič - клич
-poklopac - клапан
+poklopac - крышка
 pokojnik - покойник
 pokolenje - поколение
 pokolj - резня
@@ -10614,7 +10267,6 @@ polepke - навзничь
 polet - полёт
 poletarac - птенец
 poleđuške - лёжа на спине
-polgbđe - полугодие
 polica - полка
 policiski - ищейка
 poligon - полигон
@@ -10641,7 +10293,6 @@ poluglas - полушёпот
 poluglasno - вполголоса
 polugodišlica - празднование
 polugodište - полугодне
-polugotovi - полуфабри
 polukrug - полукруг
 polukugla - полушарие
 polulopta - полушарие
@@ -10661,7 +10312,6 @@ polusvet - полусвет
 polutabak - пол-листа
 polutak / polutica - половинка
 polutar - экватор
-poluvbd - полувзвод
 poluvreme - тайм
 poluznale - полузнание
 poluznanje - полузнание
@@ -10685,7 +10335,6 @@ pomopnica - паслён
 pomorac - моряк
 pomorstvo - морские дела
 pomozite - пожалуйста помоги
-pomoćni - вспомога
 pomračele - затмение
 pomrčina - темнота
 pomutla - смятение
@@ -10706,7 +10355,7 @@ ponovac - второгодник
 ponovna - переоценка
 poodavna - давно
 pooslužitej - служитель
-pop - поп
+pop - священник
 popac - сверчок
 popadija - попадья
 popaliti - сжечь
@@ -10714,12 +10363,10 @@ popara - тюря
 popećak - кочерга
 popečak - кусок мяса
 popirača - судомойка
-popisivač - переинсчик
 popita - типун
 popjac - сверчок
 poplet - сплетение
-popravka - починка
-popravni - переэкзамено
+popravka - ремонт
 poprište - поле боя
 poprsje - бюст
 poprug - подпруга
@@ -10732,7 +10379,6 @@ poraba - употребление
 poramak - оплечье
 porast - рост
 poravnale - уравнивание
-porbžje - верёвка
 porcelan - фарфор
 porculan - фарфор
 porebarke - на ребро
@@ -10750,7 +10396,7 @@ porodilja - роженица
 porok - порок
 porsokak - тупик
 portir - швейцар
-porub - рубец
+porub - подол
 poruga - поругание
 poruj - зака
 posada - экипаж
@@ -10777,7 +10423,6 @@ poslovanje - ведение дел
 poslove / poslova / poslovima - рабочие места
 poslovica - пословица
 posluga - прислуга
-poslužavnnk - поднос
 poslužitelj - служитель
 posmatrač - наблюдатель
 posnik - постник
@@ -10786,7 +10431,7 @@ posrednik - посредник
 post / poste - пост
 postament - постамент
 postanak - возникновение
-postava - подбойка
+postava - подкладка
 postavite - место
 postavka - предположение
 postavljen / postavljene / postavljeni - размещен
@@ -10803,7 +10448,7 @@ postojanost - постоянство
 postoje - пьедестал
 postojeće / postojećih - существующие
 postulat - постулат
-postupak - поступок
+postupak - процедура
 posuda - посудина
 posunac - гелиотроп
 posve - совсем
@@ -10818,7 +10463,6 @@ poternik - преследователь
 poteškoća - трудность
 poteškoće - сложности
 potisak - давление снизу вверх
-potiuiata - подмётка
 potiše - немного тише
 potkapak - тюбетейка
 potkaz - донос
@@ -10833,7 +10477,6 @@ potkovica - набойка
 potkradivač - казнокрад
 potkrala - вкралась
 potkralj - вице-король
-potkrbvnica - мансарда
 potkrovje - мансарда
 potlačitelj - угнетатель
 potleuša - хижина
@@ -10860,7 +10503,6 @@ potporučnik - подпоручик
 potprdač - насмехающийся
 potpredsednička - обя
 potprug - подпруга
-potpukbvnik - подполковник
 potpukovnik - подполковник
 potpun - впол
 potpuri - попурри
@@ -10875,7 +10517,7 @@ potrošla - потребление
 potrošnju / potrošnje / potrošnja - потребление
 potutkač - подстрекатель
 potvora - клевета
-potvrda - подтверждение
+potvrda - справка
 potvrđuje - подтверждает
 pouka - поучение
 pouzdanost - надёжность
@@ -10894,7 +10536,6 @@ povlači - уходит
 povod / povodac - повод
 povodanj - паводок
 povoj - пелёнки
-povojne - благоприя
 povorka - процессия
 povrat - возврат
 povratište - возврат
@@ -10913,7 +10554,6 @@ pozamentar - позумент
 pozivati - прив
 pozla - золочение
 pozlata - позолота
-pozlbpce - злонамеренно
 poznaje - знает
 poznati - известен
 poznatost - известность
@@ -10925,7 +10565,6 @@ počeonik - украшение на лбу
 početnik - новичок
 početnom - в начале
 počinitelj - виновник
-počivati - почива
 počnite - начало
 pošijalac - отправитель
 pošijka - отправленние
@@ -10933,7 +10572,6 @@ pošiljalac - отправитель
 pošta - почёт
 pošteda - пощада
 poštovale - почтение
-poštovani - глубокоу
 poštuje - уважает
 požiljak - шрам
 pra - прачка
@@ -10974,7 +10612,6 @@ pravilnik - инструкция
 pravima - права
 pravljenje - изготовление
 pravom - по праву
-pravopisna - орфографи
 praziluk - порей
 prazne - бодяга
 praznina - пустота
@@ -10988,10 +10625,6 @@ prašenje - опорос
 prašionica - песочница
 pražlele - опоражнивание
 pražnjenje - опоражнивание
-prbcrt - копия
-prbpisnik - сборник правил
-prbpusnica - пропуск
-prbvalija - пропасть
 prdaljka - трубочка
 pre - преждевременно
 prebacivač - переключатель
@@ -11011,9 +10644,8 @@ predaka - предки
 predanje - предание
 predavai - лектор
 predavanja - лекции
-predeo - местность
+predeo - край
 predestinacija - предназначение
-predgbrje - предгорье
 predgovbr - предисловие
 predgovor - предисловие
 predgralje - предместье
@@ -11030,7 +10662,6 @@ predradnik - бригадир
 predrasuda - предрассудок
 predračun - смета
 predračunski - расхо
-predsednički - президе
 predsedništvo - президиум
 predslutnja - предчувствие
 predsmrtni - агония
@@ -11078,12 +10709,10 @@ prekup - откуп
 prela - прялка
 prelazi - проходит
 preliv - оттенок
-prelivati - перели
 prelja - пряха
 preljuba - прелюбодеяние
 preljubnik - прелюбодей
 prelo - посиделки
-preludij - прелюдня
 preluk - жилет
 premac - соперник
 premeštaj - перемещение
@@ -11110,7 +10739,6 @@ preokret - переворот
 preopterepenost - перегружен
 preopterećele - перегрузка
 preopterećenje - перегрузка
-preopterećenost - перегру
 preostatak - остаток
 preparat - препарат
 prepelica - перепел
@@ -11138,7 +10766,6 @@ presedan - прецедент
 presedlina - седловина
 presejenik - переселенец
 presek - разрез
-preseljenik - переселе
 presija - давление
 preslica - прялка
 presolac - пересол
@@ -11148,9 +10775,7 @@ prestao - остановился
 prestbnica - столица
 presto - престол
 prestolonasle - престолонаследие
-prestolonaslednik - престолонас
 prestonica - столица
-prestrojavati - перестра
 prestup - нарушение
 prestupak - проступок
 prestupnik - нарушитель
@@ -11173,7 +10798,6 @@ pretplatnik - подписчик
 pretpostavka - предположение
 pretpostavlja - предполагает
 pretprega - подстава
-pretprošla - позапро
 pretres - шмон
 pretrpeo - пострадал
 pretsednik - президент
@@ -11197,7 +10821,6 @@ prevozilac - перевозчик
 prevoženje - перевозка
 prevrat - переворот
 prevrata - прёврата
-prevremeni - преждевре
 prevrtač - турман
 prezbiterijanizam - пресвитерианство
 prezi - перестройка
@@ -11225,7 +10848,6 @@ pridolica - долинка
 pridošlica - пришелец
 pridružili / pridružila - присоединился
 pridružio - присоединился
-priglašat - моба
 prigodnica - стихи
 prigrada - пристройка
 prigreb - бредень
@@ -11249,7 +10871,7 @@ prilaz / prilazak - подход
 prilaženje - приближение
 prilit - спрос
 priliv - прилив
-prilog - приложение
+prilog - гарнир
 priložnik - жертвователь
 prima - получает
 primaja - акушерка
@@ -11257,7 +10879,7 @@ primalac - получатель
 primale - принятие
 primalja - акушерка
 primbrje - приморье
-primedba - примечание
+primedba - замечание
 primene / primenu / primenom - приложения
 primerak - экземпляр
 primesa - примесь
@@ -11267,7 +10889,6 @@ primirje - перемирие
 primitak - получение
 primorje - приморье
 princip / principa / principu - принцип
-prineti - принестив
 prinosje - переносица
 prinuda - принуждение
 pripadati - принадлежа
@@ -11280,7 +10901,6 @@ pripis - приписка
 pripombp - поддержка
 priprega - подстава
 pripreme - приготовления
-pripremni - подготови
 pripremnik - подготавливающийся
 pripust - дозволение
 prirast - прирост
@@ -11302,7 +10922,6 @@ prisustvu - посещаемость
 prisutnost - наличие
 prisvajač - присвойтель
 prisvojilac - присвойтель
-prisvojna - притяжате
 priter - прижала
 pritešlenost - стеснённость
 pritiskom - нажав
@@ -11362,12 +10981,10 @@ procedura - процедура
 procenilac - оценщик
 procenjivač - оценщик
 procenjuje - оценки
-procentualna - процен
 procvat - расцвет
 prodat - продал
 produbak - углубление
 producent - режиссер
-productions - постановки
 produkcije - постановки
 produkcioni - произво
 profan - профан
@@ -11387,7 +11004,7 @@ prokop - канава
 prolazi - теряю охоту
 prolažele - прохождение
 proletariat - пролета
-proliv - расстройство желудка
+proliv - понос
 prolji - брось
 prolog / prolom - пролог
 prolongacija - пролонгация
@@ -11406,7 +11023,7 @@ propalica - негодяй
 propast - гибель
 propeler - пропеллер
 propeće - распятие
-propis - правило
+propis - предписание
 proplanak - поляна
 propljjanak - полянка
 proporcija - пропорция
@@ -11431,7 +11048,7 @@ proslava - празднование
 proslovlje - пролог
 prosperitet - процветание
 prost - простолюдин
-prostak - хам
+prostak - простак
 prostakluk - невежество
 prostaštvo - невежественность
 prostirač - постилка
@@ -11455,12 +11072,10 @@ protest / protesta - протест
 protestant - протестант
 protestantizam - протестантизм
 proteza - протез
-protivavionska / protivavionski - зени
 protivnapad - контратака
 protivnik / protivnika - противник
 protivrečnost - противоречи
 protivrečnrst - противоречи
-protivtenkovski - противота
 protivteža - противовес
 protivudar - контрудар
 protok / protoka - поток
@@ -11480,7 +11095,6 @@ provijuša - кокетка
 proviljele - провидение
 provincij - провинциализм
 provinciji / provincija - провинция
-provizioni - комиссио
 proviđenje - провидение
 provodacija - сват
 provodadžija - сват
@@ -11492,7 +11106,6 @@ proz - перекличка
 proza - проза
 prozaičar - прозаик
 proziv - перекличка
-prozorski - окошшя ста
 pročelje - фасад
 pročulo - стало известно
 prošira - расширение
@@ -11602,16 +11215,12 @@ puščano - пуля
 puž - слизняк
 puža - тропинка
 pvlulevo - пол-оборота налево
-pvška - ружьё
 pčelica - пчёлка
 pčelilak - пасека
-pšbrca - спичка
 pšenica - пшеница
-pšfra - шифр
 rab - ропче
 raba - арба
 rabin - раввин
-rabotah - моба
 rabotar - обл
 raboš - бирка
 racija - облава
@@ -11627,7 +11236,7 @@ radilište - место
 radista - радист
 radiša - работяга
 radna - бригада
-radni - трудящиеся
+radni - рабочий
 radnika / radnici / radnike - рабочие
 radnju / radnje / radnji / radnja - действие
 radoš - добавка
@@ -11643,7 +11252,6 @@ rakija - ракия
 rakijaš - пьяница
 rakita - ракита
 rakja - развилина
-rakčin - ракчин
 ral - рал
 raljale - рождение
 ram - рама
@@ -11666,7 +11274,6 @@ rasadnik - рассадник
 rascep - раскол
 rasek - разрез
 raselina - расселина
-rasgslet - развязка
 rasipnik - мот
 rasista - расист
 rasizam - расизм
@@ -11679,11 +11286,8 @@ raspeće - распятие
 raspikuća - расточитель
 raspiriti - разжечь не
 rasplet - развязка
-rasplinuti - раста
-rasplod - расгшод
 raspodela - распределение
 raspol - раздвоение
-raspolaganjje - распоряжение
 raspoložele - расположение
 raspoloženje - настроение
 rasponu - диапазон
@@ -11705,12 +11309,10 @@ rasrškupa - мот
 rast / rasta - рост
 rastanak - расставание
 rastava - разделение
-rastegjivost - растяжпмость
 rastenje - рост
 rastile - растения
 rastilo - рассадник
 rastop - раствор
-rastopiti - раста
 rastu - растут
 rasturilo - расс
 rastvor - раствор жидкости
@@ -11739,10 +11341,8 @@ razdejenost - разделённость
 razdeo - отдел
 razdor - раздор
 razdvoj - раздвоение
-razgblićenost - обнажённость
 razgled - осмотр
 razgolićenost - обнажённость
-razgranatost - развегвлённость
 razilazak - расхождение
 razilaženje - расхождение
 razilažere - расхождение
@@ -11786,11 +11386,9 @@ razrokost - косоглазие
 razrušilac - разрушитель
 razumevanja / razumevanje - понимание
 razvalina - развалина
-razvaline - разва
 razvalio - развали
 razvaruša - лепёшка
 razvađač - примиритель
-razvijati - проявля
 razvode - водораздел
 razvodna - распределитель
 razvrat - разврат
@@ -11800,17 +11398,14 @@ razvučenbst - растянутость
 razvučenost - растянутость
 računica - арифметика
 računoispitač - конт
-računopolagač - подот
 računovođa - счетовод
 računski - расчётливо
 račva - развилка
 rađanje - рождение
-raširiti - развестируки
 rašičak - василёк
 raž - рожь
 ražal - вертел
 ražulja - рожь
-rbkbt - хрюканье
 rbđaj - рождение
 rcavo - огрех
 reaguje - реагирует
@@ -11832,10 +11427,8 @@ reditej - постановщик
 redosled - очередь
 redu - хорошо
 redukcija - редукция
-refbrma - реформа
 refena - складчина
 refleks / refleksija - рефлекс
-refleksija - отраже
 reflektor - рефлектор
 reforma - реформа
 reformacija - реформация
@@ -11913,7 +11506,6 @@ revnitelj - ревнитель
 revolt - возмущение
 revolucija / revolucije - революция
 revolucioner - револю
-revolucioni - революцио
 reza - засов
 rezanci / rezanac - лапша
 rezač - точилка
@@ -11986,15 +11578,12 @@ rodbina - родня
 rodija - роженица
 rodilja / rodilica - роженица
 roditej - родитель
-rodockvrnavjele - кровосмеше
 rodojub / rodojubac - патриот
 rodoljub / rodoljubac - патриот
 rodoljubnost - патриотизм
 rodopis - генеалогия
 rodoskvrnavljenje - кровосмешение
 rodoskvrnilac - кровосмеситель
-rodoskvrnuće - крово
-rodoslbvlje - генеалогия
 rogatija - подарки
 rogožar - рогожник
 rogožina - циновка
@@ -12042,7 +11631,7 @@ rugač - насмешник
 rugoba - мерзость
 ruina - развалина
 ruja - толпа
-ruka - обма
+ruka - рука
 rukavičar - перчаточник
 rukavnica - пройма
 ruke / rukama - руки
@@ -12143,7 +11732,6 @@ sambuk - самоучка
 samce - записка
 samlevina - мелево
 samodržac - самодержец
-samohodna - самохо
 samohvala - самовосхваление
 samohvalisale - самовосхваление
 samohvalisanje - самовосхваление
@@ -12164,7 +11752,6 @@ samopouzdale - самоуверенность
 samopouzdanje - самоуверенность
 samopoštovale - самоуважение
 samopoštovanje - самоуважение
-samopožrtvovale - самопожертво
 samopožrtvovanje - самопожертвование
 samopreziranje - презрение
 samospoznaja - самопознание
@@ -12189,7 +11776,6 @@ sanovnik - сонник
 saobrapajac - дорожник
 saobraćaj - движение
 saobraćajac - гаишник
-saobraćajna - транспор
 saonik - полоз
 sapatla - общие
 sapfir - сапфир
@@ -12216,10 +11802,8 @@ sasušak - усушка
 satana - сатана
 satara - топор мясника
 satelit - сателлит
-saterati - прижап
 satiričar - сатирик
 satisfakcija - сатисфакция
-satrica - сатрица
 saturn - сатурн
 sauna - сауна
 saučenik - соученик
@@ -12229,7 +11813,6 @@ savez - союз
 saveznik - союзник
 savijutak - изгиб
 savladati - справи
-savladjiva - преодоли
 savremenik - современник
 savremenost - современность
 sazvežlje - созвездие
@@ -12249,8 +11832,6 @@ sebičnbst - эгоизм
 sebičnica / sebičnjak - эгоист
 sebičrak - эгоист
 sedamdesetogbdišnjica - семидесятилетие
-sedamdesetogodišlak - семидес
-sedamdesetogodišlca - семидеся
 sedamnaestina - одна
 sedamnaestogodišlica - семнадца
 sedef - перламутр
@@ -12302,7 +11883,7 @@ seoba - переселение
 separatist - сепарюист
 separatizam - сепарюизм
 sepsa - сепсис
-serija - серия
+serija - сериал
 sertifikat - сертификат
 sesij / sesija / sesije - сессия
 sesti - сесть
@@ -12314,7 +11895,6 @@ seče / sečenje - резка
 sečimice - лезвием
 sečivica - резец
 sfera - сфера
-sferna - сфери
 shema - схема
 shodište - клуб
 shvata - понимает
@@ -12334,13 +11914,11 @@ silos - зернохранилище
 simbolika - символика
 simetrij / simetrija - симметрия
 simfonija - симфония
-simfonijski - симфони
 simpatija - симпатия
 sims - карниз
 simulacija - симуляция
 simulant - симулянт
 sinagoga / sinagoge - синагога
-sinbptičar - синоптик
 sindikata - союз
 sindroma - синдром
 sindžirac - одуванчик
@@ -12356,7 +11934,6 @@ sipisak - ведомость
 sipušnost - мелкость
 sirena - сирена
 sirom - бедняк
-siromappvo - нищета
 siromašak - бедняжка
 sirotan - сирота
 sirotinja - сирота
@@ -12388,12 +11965,11 @@ skandalista - дебошир
 skbrpija - скорпион
 skbrup - сливки
 skeledžija - паромщик
-skelelcja - перевозчик
 skepsa - скепсис
 skepticizam - скептицизм
 skeptik - скептик
 skeptičar - скептик
-skica - набросок
+skica - эскиз
 skika - визг
 skiptar - скипетр
 skitač - скиталец
@@ -12408,12 +11984,10 @@ sklib - гримаса
 sklonište - убежище
 sklonost - склонность
 sklop - состав
-sknptar - скипетр
 skoba - скоба
 skolastika - схоластика
 skolastičar - схоласт
 skončina - кончина
-skorbteča - скороход
 skorbut - цинга
 skordar - тюря
 skorice - недавно
@@ -12440,7 +12014,6 @@ skuter - мопед
 skutonoša - паж
 skuša - скумбрия
 skušač - сборщик
-slaba - неудовлетворитель
 slabina - пах
 slad - солод
 sladokusac - лакомка
@@ -12465,7 +12038,6 @@ slavu - соловей
 slavuj - соловей
 slačica - горчица
 slačičnjak - горчичник
-slbški - согласованно
 sledba - преемственность
 sledbenik - последователь
 sledbeništvo - преемственность
@@ -12478,7 +12050,7 @@ slez - селезёнка
 slezina - селезёнка
 slih - сера
 slik - рифма
-slika - лубок
+slika - картина
 slikarstvo - живопись
 slina - слюна
 slinac - сопля
@@ -12556,12 +12128,9 @@ smutjivac - смутьян
 smutljivac - смутьян
 smuđ - судак
 snabdevare - снабжение
-snaga - власть
+snaga - мощь
 snamerom - преднамеренно
 snažan - молодец
-snbviđenje - сновидение
-snbšaj - связь
-snežna - снежннка
 snežnagrudva - снежок
 sni - сипота
 snimanje / snimanja - запись
@@ -12592,7 +12161,6 @@ sojka - сойка
 sokače - уличка
 soko - сокол
 solana - солеварпя
-solbbuk - вертопрах
 solbjednik - однокашник
 soldateska - воетцина
 solista - солист
@@ -12623,12 +12191,10 @@ spasilac - спаситель
 spasitelj - спаситель
 spasišac - искупитель
 spavalo - соня
-spbjka - завязка
 specifikacija - спецификация
 specijalista - специалист
 specijalitet - специфика
 specijalizacija - специализация
-spektralna - спекграль
 spekulacija - спекуляция
 spev - поэма
 spica - спица
@@ -12645,7 +12211,7 @@ spojašnost - внешность
 spojnica - сцепка
 spolja - снаружи
 spomenak - незабудка
-spona - застёжка
+spona - скоба
 sporedan - привкус
 sporovozna - груз
 sprdalo - насмешник
@@ -12674,8 +12240,7 @@ srebrojubac / srebrojubje - сребролюбец
 srebroljubac - сребролюбец
 srebroljublje - сребролюбие
 sredi - средоточие
-sredina - мякиш
-sredloškolac - учеинк средней
+sredina - середина
 sredloškolski - пре
 srednji / srednjem / srednjeg / srednjim - середина
 srednjih - средние
@@ -12684,7 +12249,6 @@ sreo - встретились
 srepnik - счастливец
 sretnik - счастливец
 srez - уезд
-srećbm - по счастью
 srećković - счастливец
 srećno - удачи
 srećolovac - авантюрист
@@ -12709,7 +12273,7 @@ staj - попечитель
 stajalište - стоянка
 stajanje - стоимость
 stajka - пружина
-staklenik - оранжерея
+staklenik - теплица
 stal - ходунок
 stalak - штатив
 stalež - сословие
@@ -12737,7 +12301,7 @@ status - штат
 statut - статут
 stavka - отставка
 stavlja - ставит
-staza - дорожка
+staza - тропа
 stearin - стеарин
 steg - стяг
 stega - зажим
@@ -12775,7 +12339,6 @@ stoleće - столетие
 stolice - по пятам
 stomatolog - стоматолог
 stopa - стопа
-stostruko - сторица
 stotina - сотня
 stotinak - около ста
 stotinar - сотник
@@ -12818,14 +12381,13 @@ strmost - крутизна
 strnište - жнивьё
 strofa - строфа
 strojopis - машинопись
-strojoslagar - полигр
 strop - строп
 strpjivost - терпеливость
 strug - струг
 struganica - рубанок
 strugotina - стружка
 struk - талия
-struktura - стру
+struktura - структура
 strup - парша
 stručlak - специалист
 stružnica - верстак
@@ -12860,15 +12422,14 @@ subaštinik - сонаследник
 sublimat - сублимат
 subordinacija - субординация
 subvencija - субвенция
-sudija - арбитр
+sudija - судья
 sudije - судьи
-sudopera - судомойка
+sudopera - раковина
 sudopralja - судомойка
 sudska - вердикт
-sudski - судопроизво
 sufiks - суффикс
 sugeriše - предлагает
-sugestija - внушение
+sugestija - предложение
 sugra - согражданин
 sugraljanin - согражданин
 sugrađanin - согражданин
@@ -12894,7 +12455,7 @@ sunizam - суннизм
 sunčane - веснушки
 sunčeve - пятна на солнце
 suočava - лица
-supa - бульон
+supa - суп
 superoksid - перекись
 suposednik - совладелец
 suprotivština - упрямство
@@ -12934,7 +12495,6 @@ sučlan - сочлен
 suša - сушь
 sušele - сушка
 sušica - чахотка
-sušnik - сблако
 suština - суть
 suštini - по сути
 sužal - узник
@@ -12948,7 +12508,6 @@ svalja - рубец
 svastika - своячница
 svat - сват
 svatica - сваха
-svbj - омут
 svemu - ко всему
 sveopšte - всеоб
 svesebice - беспорядочно
@@ -12971,7 +12530,7 @@ svibik - теплица
 svih - из всех
 svilac - корпия
 svilena - шелкопряд
-svinjče - подсвинок
+svinjče - поросёнок
 svirajka - дудка
 svirala - свирель
 sviraljka - дудочка
@@ -12990,7 +12549,7 @@ sčevid - осмотр
 sšmrk - смерч
 tabakera - табакерка
 tabela - таблица
-tabla - табло
+tabla - доска
 tablica - таблица умно
 tabor - лагерь
 tadbina - кража
@@ -13007,7 +12566,6 @@ tajnik - секретарь
 tajništvo - секретариат
 tajnoct - секрет
 tajom - тайно
-tajra - таига
 tak - соперник
 takmac - соперник
 takmičele - соревнование
@@ -13031,7 +12589,6 @@ tamjan - ладан
 tamnik - подкоп
 tamničar - тюремщик
 tamnjenje - потемнение
-tamnrca - темница
 tampon - тампон
 tanac - танец
 tananost - тонкость
@@ -13064,7 +12621,6 @@ tačkica - крап
 tačnost - точность
 taština - тщета
 tblja - крюк
-tbv - откорм
 tecnoća - теснота
 teg / teža - тяжесть
 teget - тёмно-синий
@@ -13080,7 +12636,6 @@ tekućina - жидкость
 telad - телята
 telal - глашатай
 tele - тёлка
-telefonski - телефо
 telegraf - телеграф
 telekomanda - телеуправление
 teletina - телятина
@@ -13091,7 +12646,6 @@ temperament - темперамент
 tempo - темп
 temza - темза
 ten - оборотень
-tenisko - дка
 tenk - танк
 tenkista - танкист
 tenor - тенор
@@ -13108,7 +12662,7 @@ terbr - террор
 teretni / teretnjak - грузовик
 terevenka - попойка
 teritoriju / teritorija / teritoriji / teritorije - территория
-termin - термин
+termin - срок
 terminala - терминал
 terminologija - терминология
 termofor - грелка
@@ -13126,10 +12680,9 @@ testament - завещание
 testator - завещатель
 testiranje / testiranja - тестирование
 tetica - тётушка
-tetiva - тетивалука
+tetiva - сухожилие
 tetjuca - тётушка
 tetkica - тётушка
-tetkov - тетак
 tetreb / tetrebica - тетерев
 tetrivan - паланкин
 teza - тезис
@@ -13180,7 +12733,6 @@ tlu - на землю
 tma - темнота
 tmora - мгла
 tmrca - питомец
-tobalica - бруснйца
 tobl - пушкарь
 tociljačjja - конёк
 tok - течение
@@ -13202,7 +12754,7 @@ topuz - булава
 tor - загон для скота
 toral - башня
 toranj - башня
-torba - сума
+torba - сумка
 torbak - саквояж
 torokuša - сплетница
 torped - торпеда
@@ -13217,7 +12769,7 @@ tragičar - трагик
 trahoma - трахома
 trajala - длился
 trajao - длился
-traka - закладка
+traka - лента
 trakatnica - устрица
 traktor - трактор
 traktorista - тракторист
@@ -13226,7 +12778,6 @@ tramp - бартер
 transakcija - сговор
 transakcije - транзакции
 transformacija - трансформация
-transkripcija - транскригщия
 transmisija - трансмиссия
 transpiracija - потение
 tranzit - транзит
@@ -13248,7 +12799,6 @@ tražilac - истец
 tražla - требование
 tražnja - требование
 trba - прост
-trbgodac - трёхлеток
 trbuhozborac - чревовещатель
 trbušna - брюшина
 trebovanje - запрос
@@ -13275,11 +12825,9 @@ trgu - квадрат
 tribina - трибуна
 tribut - дань
 tridesetica - тридцатка
-tridesetogodišlak / tridesetogodišlica - тридцатиле
 tridesetogodišnjica - тридцатилетие
 trijumf - триумф
 trikotaža - трикотаж
-trilbgija - трилогия
 trilibn - триллион
 trilion - триллион
 trilogija - трилогия
@@ -13380,7 +12928,7 @@ tuđina - чужбина
 tuđinac - чужеземец
 tuđinština - иностранщина
 tuđozemac - иноземец
-tuš - тушь
+tuš - душ
 tužakalo - сутяга
 tužba - жалоба
 tužbu - иск
@@ -13443,9 +12991,6 @@ udvarjue - ухаживание
 udvoje - вдвоём
 ugarak / ugarica - головешка
 ugas - настурция
-ugjenik - углерод
-ugjovodonik - углеводород
-uglavnbm - в основном
 uglavnom - в основном
 ugled - пример
 ugljenik / ugljenika - углерод
@@ -13517,7 +13062,6 @@ umešnost - ловкость
 umijato - лас
 umilje - приветливость
 umimogred - мимоходом
-umirovljenik - пенсио
 umnožavale - умножение
 umnožilac - размножитель
 umrće - смерть
@@ -13585,11 +13129,10 @@ ura - полоз
 uran - уран
 urar - часовщик
 urea - мочевина
-uredba - распоряжение
+uredba - постановление
 uredništvo - редакция
 urez - зарез
 uređivač - устроитель
-urma - иник
 urmašica - урмашица
 urnuće - вогнутость
 urok - сглаз
@@ -13667,7 +13210,6 @@ utvrda - укрепление
 utvrljele - укрепление
 uvalaudojica - ложбина
 uvar - отвар
-uvbjnica - спираль
 uveden - представил
 uveličavale - увеличение
 uvenulbst - вялость
@@ -13768,7 +13310,7 @@ užar - верёвочник
 užba - полнолуние
 uže / uzica - верёвка
 uženje - сужение
-užina - полдник
+užina - перекус
 uživa - наслаждается этим
 uživali - развлекались
 uživjue - услада
@@ -13786,12 +13328,9 @@ vakuf - вакуф
 val - вал
 valenca - валентность
 valobran - волнорез
-vanarmijska - вневойско
 vancaga - негодяй
 vandalizam - вандализм
 vanila - ваниль
-vanmaterična - внема
-vanredni - экстраорди
 vapaj - вопль
 vapnenac - известняк
 vapno / vapnac - известь
@@ -13802,7 +13341,7 @@ varele - варка
 vargal - боровик
 varijacije / varijacija - вариации
 varijanta - вариант
-varjača - весёлка
+varjača - шумовка
 varner - уорнер
 varnica - искра
 varošanin - горожанин
@@ -13819,7 +13358,6 @@ vatikan - ватикан
 vatren - ревнитель
 vatrica - огонёнек
 vatrište - очаг
-vatrogasni - огнетуши
 vatromet - фейерверк
 vatruština - горячка
 vaza - ваза
@@ -13833,8 +13371,6 @@ vašington - вашингтон
 vaški - по-вашему
 važnost - важность
 važnosti - важность
-vbjna - уст война
-vbjvotkinja - герцогиня
 vegetarijanac - вегетарианец
 vej - веялка
 veja - веха
@@ -13855,7 +13391,7 @@ venac - венок
 venera - венера
 venitlacija - вентиляция
 venjak - беседка
-ventil - вентиль
+ventil - клапан
 ventilacija - вентиляция
 ventilator - вентилятор
 venčali - женился
@@ -13863,7 +13399,6 @@ venčanje - венчание
 venčić - венчик
 veo - вуаль
 verbalno - на словах
-vereka - веротер
 verenica - невеста
 verenik - жених
 vergl - шарманка
@@ -13882,7 +13417,6 @@ verovnik - заимодавец
 verozakon - религия
 verska - веротерпимость
 vertikala - вертикаль
-vertikalna - вертика
 veslač - гребец
 vetrenjak - ветреник
 vetreuška - флюгер
@@ -13891,7 +13425,7 @@ vetromer - ветромер
 vetromet - сквозняк
 vetropir - ветреник
 vetrulja - картушка
-vez - вяз
+vez - вышивка
 vezir - визирь
 vezivno - соедини
 vezovina - вяз
@@ -13903,11 +13437,11 @@ veštac - колдун
 veštak - знаток
 veštački - иску
 veštačko - пруд
-veština - искусство
+veština - навык
 vežbalište - плац
 vežbač - упражняющийся
 vibracija - вибрация
-vid - вид
+vid - зрение
 vidar - знахарь
 vidik - кругозор
 vidjivost - видимость
@@ -13929,7 +13463,6 @@ vikinzi - викинги
 vikom - криком крича
 viks - вакса
 viktorija - виктория
-vilbvnjak - чародей
 vilelak - оборотень
 vilen - стрекоза
 vilica - челюсть
@@ -13953,7 +13486,7 @@ visi - висит
 visibaba - подснежник
 visija - плоскогорье
 viskoza - вискоза
-visoravan - плоскогорье
+visoravan - плато
 visoravni - плато
 vitez - витязь
 vitezjunak - витязь
@@ -13982,7 +13515,6 @@ vlasništvu - владение
 vlastela - аристократия
 vlastelin - дворянин
 vlastodavac - доверитель
-vlastodrjžac - правитель
 vlastodržac - правитель
 vlastojubje - властолюбие
 vlastoljubac - властолюбец
@@ -14000,8 +13532,7 @@ vodenični - жёрнов
 vodeća - руко
 vodi - ведет
 vodica - водица
-vodir - бруснйца
-vodič - путеводитель
+vodič - гид
 vodka - водка
 vododelnica - водораздел
 vododerina - промоина
@@ -14025,7 +13556,6 @@ voljere - вождение
 volnički - кашевар
 volničko - камуфляж
 volovsko - златоцвет
-vopeplod - рукт
 vor - запах
 vorčunja - ворчун
 vosak - воск
@@ -14056,7 +13586,6 @@ vračariča - колдунья
 vrbak - ивняк
 vrbica - вербочка
 vrcibina - ворожба
-vrctaja - антоновка
 vrednostima - ценности
 vrele - кипение
 vremena / vremenima - раз
@@ -14128,7 +13657,6 @@ zadebjao - клубень
 zadeva - помеха
 zadevalo - задира
 zadnjica - зад
-zadnrca - попа
 zadovoljni - удовлетворен
 zadribalda - прост
 zadrijaka - прост
@@ -14152,22 +13680,18 @@ zagrevna - поверхность
 zagrevni - топливо
 zagušjivost - удушливость
 zahod - захождение
-zahvalivati - рности
 zainteresovani - заинтересован
 zajam - заём
 zajamnica - ломбард
-zajednica - коллеюив
 zajedničnost - общность
 zajmodavac - заимодавец
 zajubjenost - влюблённость
 zakača / zakačka - крючок
 zakeralo - придира
-zakeratće - придирка
 zakivak - заклёпка
 zakladnik - завещатель
 zaklepak - оплеуха
 zakletva - клятва
-zaklon - засло
 zaklonište - убежище
 zakop - погребение
 zakopano - клад
@@ -14227,7 +13751,6 @@ zaneselaštvo - восторженность
 zanesenjak - энтузиаст
 zanesenjaštvo - энтузиазм
 zanimjiv - курьёз
-zanoktica - ногтевоеложе
 zanos - бред
 zaobilažele - обход
 zaobjenost - закруглённость
@@ -14259,7 +13782,7 @@ zapletenost - запутанность
 zaponac - запонка
 zapor - задвижка
 zaporanj - засов
-zaposleni - персонал
+zaposleni - сотрудник
 zaposlenost - занятость
 zapoved - заповедь
 zapovednik - повелитель
@@ -14267,7 +13790,6 @@ započetak - начало
 zaprega - упряжка
 zapreka - препятствие
 zapruda - водоём
-zaprška - прнирава
 zaptivač - пробка
 zapu - запустение
 zapučak - петля
@@ -14277,7 +13799,6 @@ zar - фата
 zaravan - плоскогорье
 zaraza - зараза
 zarez - зарубка
-zarf - зарф
 zarobjenik - пленник
 zarobjeništvo - плен
 zarobleništvo - плен
@@ -14328,7 +13849,7 @@ zauzvrat - взамен
 zaušnica - оплеуха
 zavera - заговор
 zaverenik - заговорщик
-zavesa - занавес
+zavesa - штора
 zaveslaj - гребок
 zavesti - увлечь
 zavet - завет
@@ -14345,7 +13866,7 @@ zavitak - свёрток
 zavičaj - место рождения
 zavodilac - соблазнитель
 zavodni - соблазнитель
-zavoj - повязка
+zavoj - бинт
 zavojak - завиток
 zavojevač - завоеватель
 zavojnica - спираль
@@ -14361,7 +13882,6 @@ završak - конец
 završetak / završetka - завершение
 završnica - финал
 zazjavalo - ротозей
-zazorilo - началсярассвет
 zaći - сесть
 začepe - зачатие
 začetnik - основоположник
@@ -14372,14 +13892,12 @@ zašećerenost - засахаренность
 zašećeriti - положи
 zašteđevina - сбережения
 zaštitnik - защитник
-zaštitnnk - защитник
 zažmurke - зажмурившись
-zbbrnica - зал для собраний
 zbeg - убежище
 zbežište - прибежище
 zbijare - подшучивание
 zbijenost - уплотнённость
-zbir - итог
+zbir - сумма
 zbirka - коллекция
 zboj - голопузка
 zborno - место сбора
@@ -14453,7 +13971,6 @@ zlosrepnik - несчастливец
 zlosrećnik - несчастливец
 zlostavjale - мучения
 zlostavnik - мучитель
-zloupotreba - злоупотреб
 zloupotrebi - злоупотребление
 zmaj - змей
 zmije - змеи
@@ -14465,7 +13982,6 @@ znale - познание
 znamele - знамение
 značaj / značaja - значение
 značka - значок
-znbj - пот
 znoj - пот
 znojavost - потливость
 zob - овёс
@@ -14569,18 +14085,16 @@ zvučnost - звучность
 čaprag - чепрак
 čaprljaj - царапина
 čaralac - чародей
-čarapa - чулок
+čarapa - носок
 čarapar - чулочник
 čarkalo - кочерга
 čarkač - истопник
 čarobija - колдовство
 čarobnik - чародей
 čarolija - колдовство
-časbvničar - часовщик
 časove - занятия
 časovničar - часовщик
 čat - мазанка
-čatlbv - поперечина
 čatma - плетень
 čaura - патрон
 čavka - галка
@@ -14594,7 +14108,7 @@ zvučnost - звучность
 čeh - чех
 čehinja - чешка
 čekali - ждал
-čekaonica - зал ожидания
+čekaonica - приёмная
 čekinja - щетина
 čekrklija - самопрялка
 čelevlje - фасад
@@ -14607,7 +14121,7 @@ zvučnost - звучность
 čepur - пенёк
 čestar - чаща
 čestitalac - поздравитель
-čestitka - поздравление
+čestitka - открытка
 četina - иголка
 četvorka / četvorica - четверо
 četvoropreg - экипаж для запряжки чет
@@ -14622,13 +14136,11 @@ zvučnost - звучность
 čikov - вьюн
 čikoš - конюх
 čileanac - чилиец
-činbvništvo - чиновники
 činili - делал
 činovnik - чиновник
 činčila - шиншилла
 čipka - кружево
 čipkarka - кружевница
-čir - чйрей
 čirak - подсвечник
 čistunstvo - пуризм
 čitalac - читатель
@@ -14668,7 +14180,7 @@ zvučnost - звучность
 đavolstvo - чертовщина
 đerdan - ожерелье
 đevrek - бублик
-đon - подмётка
+đon - подошва
 đumbir - имбирь
 đurđijanac - грузин
 đuveč - джувеч
@@ -14676,17 +14188,15 @@ zvučnost - звучность
 šafran - шафран
 šafranika - сафлор
 šajak - сукно
-šajivrcja - шутник
 šajka - шлюпка
 šajkača - шайкача
 šajtbv - винт
 šakopis - почерк
-šal - шаль
+šal - шарф
 šalitra - селитра
 šaljivac - шутник
 šalupa - шлюпка
 šamar - пощёчина
-šaondan - послепослезавтра
 šap - ящур
 šapa - лапа
 šapat - шёпот
@@ -14813,7 +14323,7 @@ zvučnost - звучность
 šraf - винт
 šstačica - уборщица
 štab - штаб
-štaka - клюка
+štaka - костыль
 štala - конюшня
 štambilj - штемпель
 štamparija - типография
@@ -14823,7 +14333,7 @@ zvučnost - звучность
 štativ - штатив
 štavlje - щавель
 štedjivost - бережливость
-štednja - бережливость
+štednja - сбережения
 štenara - конура
 štetočina - вредитель
 šteđenje - сбережение
@@ -14901,14 +14411,12 @@ zvučnost - звучность
 žedia - жажда
 žeja - желание
 železničar - железнодорожник
-železnička - железнодоро
 železnički - железно
 ženeva - женева
 ženica - жёнка
 ženka - самка
 ženomrzac - женоненавистник
 ženskar - бабник
-ženskjjbst - женственность
 ženskost - женственность
 žestokost - жестокость
 žetelac - жнец
@@ -14927,14 +14435,12 @@ zvučnost - звучность
 žigavica - крапива
 žil - трещина
 žila - жила
-žilavka - жйлавка
 žioka - дранка
 žirafa - жираф
 žiri - жюри
 žitna - овин
 živac - нерв
 živahan - живчик
-živbtnbst - жизненность
 živina - живность
 živinarnik - птичник
 živomučenik - мученик

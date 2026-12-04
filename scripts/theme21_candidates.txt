@@ -1,0 +1,1696 @@
+svet - мир
+tuga - грусть
+kultura - культура
+muzika - музыка
+filozofija - философия
+religija - религия
+ruka - рука
+oko - глаз
+pluća - лёгкие
+crevo - кишка
+lobanja - череп
+lakat - локоть
+koleno - колено
+obraz - щека
+dah - дыхание
+osmeh - улыбка
+bol - боль
+rana - рана
+ožiljak - шрам
+bakterija - бактерия
+stan - квартира
+kvaka - дверная ручка
+fioka - ящик
+polica - полка
+šolja - чашка
+šerpa - кастрюля
+tiganj - сковорода
+lonac - горшок
+rerna - духовка
+sudopera - раковина
+slavina - кран
+ručak - обед
+piletina - курица
+junetina - говядина
+jagnjetina - баранина
+kobasica - колбаса
+šunka - ветчина
+krompir - картофель
+beli luk - чеснок
+paprika - перец
+tikvica - кабачок
+patlidžan - баклажан
+sočivo - чечевица
+pirinač - рис
+testenina - макароны
+so - соль
+voće - фрукты
+jabuka - яблоко
+kruška - груша
+trešnja - черешня
+višnja - вишня
+narandža - апельсин
+lubenica - арбуз
+dinja - дыня
+čokolada - шоколад
+bombona - конфета
+keks - печенье
+rakija - ракия
+kafić - кафе
+kuvar - повар
+boja - цвет
+tama - тьма
+šuma - лес
+polje - поле
+livada - луг
+visina - высота
+oblak - облако
+grom - гром
+magla - туман
+hladnoća - холод
+zima - зима
+dan - день
+rođendan - день рождения
+sadašnjost - настоящее
+misao - мысль
+pismo - письмо
+pravo - право
+jednakost - равенство
+razlika - разница
+neuspeh - неудача
+izbor - выбор
+iskustvo - опыт
+veština - навык
+mašta - фантазия
+san - сон
+java - явь
+zloba - злоба
+zagrljaj - объятие
+otac - отец
+majka - мать
+sestrić - племянник
+drug - товарищ
+zaposleni - сотрудник
+novac - деньги
+galerija - галерея
+stanica - станция
+drum - шоссе
+saobraćaj - движение
+vatrogasac - пожарный
+spas - спасение
+rođenje - рождение
+sahrana - похороны
+pakao - ад
+molitva - молитва
+pobeda - победа
+puška - ружьё
+tenk - танк
+nezavisnost - независимость
+ministar - министр
+parlament - парламент
+izbori - выборы
+ustav - конституция
+pesnik - поэт
+glumac - актёр
+igra - игра
+gol - гол
+pravilo - правило
+olimpijada - олимпиада
+navijač - болельщик
+jorgan - перина
+posteljina - постельное бельё
+navlaka - наволочка
+ćilim - ковёр
+komoda - комод
+vitrina - витрина
+trosed - диван
+ležaj - лежак
+krevetac - кроватка
+kolevka - колыбель
+kocka - кубик
+slagalica - головоломка
+figura - фигура
+pion - пешка
+skakač - конь
+pešak - пешеход
+prelaz - переход
+semafor - светофор
+tabla - доска
+stub - столб
+ograda - забор
+klupica - скамейка
+fontana - фонтан
+garaža - гараж
+ostava - кладовая
+alat - инструмент
+šraf - винт
+šarka - петля
+konopac - верёвка
+uže - канат
+kanap - шпагат
+konac - нить
+rajsferšlus - молния
+obuća - обувь
+šal - шарф
+nakit - украшение
+ogrlica - ожерелье
+narukvica - браслет
+minđuše - серьги
+naočare - очки
+kišobran - зонт
+ruksak - рюкзак
+aktovka - портфель
+fascikla - папка
+gumica - ластик
+lenjir - линейка
+makaze - ножницы
+lepak - клей
+selotejp - скотч
+udžbenik - учебник
+enciklopedija - энциклопедия
+kreda - мел
+skener - сканер
+tastatura - клавиатура
+baterija - батарея
+sijalica - лампочка
+prekidač - выключатель
+utičnica - розетка
+pumpa - насос
+ventil - клапан
+cev - труба
+crevo - шланг
+burgija - сверло
+brusilica - болгарка
+lopata - лопата
+grabulje - грабли
+kanta - ведро
+četka - щётка
+deterdžent - моющее средство
+češalj - расчёска
+brijač - бритва
+kozmetika - косметика
+puder - пудра
+lak - лак
+turpija - пилочка
+pinceta - пинцет
+zavoj - бинт
+flaster - пластырь
+kapi - капли
+termometar - термометр
+maska - маска
+ordinacija - кабинет врача
+čekaonica - приёмная
+dijabetes - диабет
+astma - астма
+infekcija - инфекция
+epidemija - эпидемия
+pandemija - пандемия
+imunost - иммунитет
+mineral - минерал
+kalcijum - кальций
+gvožđe - железо
+holesterol - холестерин
+dijeta - диета
+glad - голод
+žeđ - жажда
+apetit - аппетит
+dodir - прикосновение
+vid - зрение
+pamćenje - память
+koncentracija - концентрация
+sanjarenje - мечтание
+fobija - фобия
+panika - паника
+smirenje - спокойствие
+odjek - эхо
+glavnoća - громкость
+usporenje - замедление
+ubrzanje - ускорение
+kretanje - движение
+mirovanje - покой
+sila - сила
+snaga - мощь
+masa - масса
+zapremina - объём
+gustina - плотность
+crtež - рисунок
+skica - эскиз
+izložba - выставка
+predstava - спектакль
+serija - сериал
+režiser - режиссёр
+mikrofon - микрофон
+aplauz - аплодисменты
+finale - финал
+polufinale - полуфинал
+žiri - жюри
+oglas - объявление
+emisija - передача
+naslov - заголовок
+tekst - текст
+čitalac - читатель
+izdavač - издатель
+čitaonica - читальня
+registar - реестр
+arhiva - архив
+potpis - подпись
+pečat - печать
+overa - заверение
+original - оригинал
+gramatika - грамматика
+pravopis - правописание
+naglasak - ударение
+slog - слог
+slovo - буква
+cifra - цифра
+nula - ноль
+dvojka - двойка
+trojka - тройка
+četvorka - четвёрка
+desetka - десятка
+četvrtina - четверть
+trećina - треть
+celina - целое
+zbir - сумма
+količnik - частное
+geometrija - геометрия
+trougao - треугольник
+kvadrat - квадрат
+duž - отрезок
+milenijum - тысячелетие
+avantura - приключение
+apartman - апартамент
+recepcija - ресепшн
+rezervacija - бронирование
+vodič - гид
+stjuardesa - стюардесса
+rentakar - прокат автомобилей
+gorivo - топливо
+putarina - плата за дорогу
+auto-put - автомагистраль
+pešački prelaz - пешеходный переход
+biciklistička staza - велодорожка
+parking - парковка
+servis - сервис
+volan - руль
+kvačilo - сцепление
+menjač - коробка передач
+far - фара
+migavac - поворотник
+brisač - дворник
+vazdušni jastuk - подушка безопасности
+gepek - багажник
+dizalica - домкрат
+kanister - канистра
+strujomer - счётчик
+vodomer - водомер
+grejanje - отопление
+ventilator - вентилятор
+radijator - радиатор
+bojler - бойлер
+zamrzivač - морозильник
+usisivač - пылесос
+daska za peglanje - гладильная доска
+česma - кран
+kosilica - газонокосилка
+trimer - триммер
+sekira - топор
+navrtka - гайка
+podloška - шайба
+šrafciger - отвёртка
+libela - уровень
+ugaonik - угольник
+kliješta - плоскогубцы
+kombinirke - пассатижи
+skalpel - скальпель
+oštrica - лезвие
+vaga - весы
+teg - гиря
+merica - мерка
+kutlača - поварёшка
+varjača - шумовка
+rende - тёрка
+cediljka - сито
+sito - сито
+daska za sečenje - разделочная доска
+oklagija - скалка
+kalup - форма
+pleh - противень
+poklopac - крышка
+činija - миска
+flaša - бутылка
+korpa - корзина
+ceger - сумка-сетка
+torbica - сумочка
+futrola - чехол
+etui - футляр
+jastučnica - наволочка
+prekrivač - покрывало
+dušek - матрас
+garderober - гардероб
+zvono - звонок
+interfon - домофон
+terasa - терраса
+roletna - жалюзи
+zavesa - штора
+laminat - ламинат
+malter - раствор
+kreč - известь
+valjak - валик
+lopatica - шпатель
+glet - шпаклёвка
+silikon - силикон
+traka - лента
+naprstak - напёрсток
+pertla - шнурок
+đon - подошва
+štikla - каблук
+čarapa - носок
+kragna - воротник
+postava - подкладка
+porub - подол
+petlja - петля
+vez - вышивка
+šav - шов
+nokat - ноготь
+dlaka - волос
+obrva - бровь
+trepavica - ресница
+kapak - веко
+zenica - зрачок
+dužica - радужка
+nozdrva - ноздря
+desni - десна
+nepce - нёбо
+glasnica - голосовая связка
+slepoočnica - висок
+ključna kost - ключица
+grudna kost - грудина
+kičma - позвоночник
+karlica - таз
+ručni zglob - запястье
+šaka - кисть
+butina - бедро
+potkolenica - голень
+gležanj - лодыжка
+tetiva - сухожилие
+zglob - сустав
+hrskavica - хрящ
+vena - вена
+arterija - артерия
+slezina - селезёнка
+gušterača - поджелудочная железа
+bešika - мочевой пузырь
+nerv - нерв
+kičmena moždina - спинной мозг
+bubuljica - прыщ
+mladež - родинка
+bora - морщина
+rana - ранение
+modrica - синяк
+prelom - перелом
+iščašenje - вывих
+uganuće - растяжение
+grč - спазм
+glavobolja - головная боль
+migrena - мигрень
+vrtoglavica - головокружение
+mučnina - тошнота
+povraćanje - рвота
+proliv - понос
+zatvor - запор
+kašalj - кашель
+kijanje - чихание
+curenje nosa - насморк
+temperatura - жар
+groznica - лихорадка
+jeza - озноб
+umor - усталость
+nesanica - бессонница
+depresija - депрессия
+anksioznost - тревожность
+stres - стресс
+šok - шок
+trauma - травма
+terapija - лечение
+rehabilitacija - реабилитация
+kontrola - осмотр
+pregled - осмотр
+analiza - анализ
+uzorak - образец
+dijagnoza - диагноз
+prognoza - прогноз
+recept - рецепт
+uputstvo - инструкция
+doza - доза
+tableta - таблетка
+kapsula - капсула
+sirup - сироп
+injekcija - инъекция
+infuzija - капельница
+operacija - операция
+anestezija - анестезия
+hirurg - хирург
+medicinska sestra - медсестра
+bolničar - санитар
+sanitet - санитарная часть
+ambulanta - амбулатория
+dom zdravlja - поликлиника
+hitna pomoć - скорая помощь
+vozilo - транспортное средство
+nosila - носилки
+invalidska kolica - инвалидная коляска
+štaka - костыль
+gips - гипс
+zavoj - повязка
+flaster - пластырь
+dezinfekcija - дезинфекция
+sterilizacija - стерилизация
+vakcinacija - вакцинация
+imunitet - иммунитет
+alergija - аллергия
+intolerancija - непереносимость
+dijeta - диета
+vitamin - витамин
+protein - белок
+mast - жир
+ugljeni hidrati - углеводы
+kalorija - калория
+mineral - минерал
+vlakna - клетчатка
+šećer - сахар
+so - соль
+voda - вода
+tečnost - жидкость
+hrana - пища
+obrok - еда
+doručak - завтрак
+užina - перекус
+ručak - обед
+večera - ужин
+desert - десерт
+predjelo - закуска
+glavno jelo - основное блюдо
+prilog - гарнир
+sos - соус
+supa - суп
+čorba - похлёбка
+salata - салат
+sendvič - бутерброд
+pica - пицца
+pasta - паста
+rižoto - ризотто
+gulaš - гуляш
+ćevapi - чевапи
+pljeskavica - плескавица
+sarma - голубцы
+punjena paprika - фаршированный перец
+musaka - мусака
+pita - пирог
+burek - бурек
+kifla - рогалик
+pecivo - выпечка
+hleb - хлеб
+kora - корка
+mrvica - крошка
+brašno - мука
+kvasac - дрожжи
+prašak za pecivo - разрыхлитель
+šećer u prahu - сахарная пудра
+med - мёд
+džem - варенье
+pekmez - повидло
+čokoladni namaz - шоколадная паста
+kikiriki puter - арахисовая паста
+maslac - сливочное масло
+margarin - маргарин
+pavlaka - сливки
+jogurt - йогурт
+kefir - кефир
+sir - сыр
+kajmak - каймак
+jaje - яйцо
+omlet - омлет
+kajgana - яичница
+palačinke - блины
+krofna - пончик
+kolač - пирожное
+torta - торт
+biskvit - бисквит
+krema - крем
+glazura - глазурь
+voćni sok - фруктовый сок
+limunada - лимонад
+mineralna voda - минеральная вода
+kafa - кофе
+čaj - чай
+mleko - молоко
+kakao - какао
+vruća čokolada - горячий шоколад
+pivo - пиво
+vino - вино
+rakija - ракия
+viski - виски
+koktel - коктейль
+čaša - бокал
+flaša - бутылка
+otvarač - открывалка
+vadičep - штопор
+led - лёд
+slamka - соломинка
+salveta - салфетка
+tanjir - тарелка
+escajg - столовые приборы
+viljuška - вилка
+nož - нож
+kašika - ложка
+kašičica - чайная ложка
+poslužavnik - поднос
+sto - стол
+stolica - стул
+klupa - скамья
+restoran - ресторан
+kafana - кафана
+meni - меню
+konobar - официант
+račun - счёт
+bakšiš - чаевые
+rezervacija - резервация
+porudžbina - заказ
+dostava - доставка
+adresa - адрес
+telefon - телефон
+internet - интернет
+veza - связь
+mreža - сеть
+signal - сигнал
+baterija - батарея
+punjač - зарядка
+kabl - кабель
+adapter - адаптер
+produžetak - удлинитель
+prekidač - выключатель
+utičnica - розетка
+sijalica - лампочка
+lampa - лампа
+svetiljka - светильник
+sveća - свеча
+baklja - факел
+baterijska lampa - фонарик
+džepna lampa - фонарь
+osigurač - пробка
+struja - ток
+napon - напряжение
+otpor - сопротивление
+provodnik - проводник
+izolator - изолятор
+magnet - магнит
+kompas - компас
+termometar - термометр
+barometar - барометр
+sat - часы
+budilnik - будильник
+kalendar - календарь
+rokovnik - ежедневник
+notes - блокнот
+olovka - ручка
+gumica - ластик
+lenjir - линейка
+makaze - ножницы
+lepak - клей
+selotejp - скотч
+spajalica - скрепка
+heftalica - степлер
+bušilica - дырокол
+fascikla - папка
+koverta - конверт
+marka - марка
+poštanski sandučić - почтовый ящик
+pošiljka - посылка
+paket - пакет
+adresar - адресная книга
+imenik - телефонный справочник
+rečnik - словарь
+enciklopedija - энциклопедия
+atlas - атлас
+karta - карта
+globus - глобус
+tabla - доска
+kreda - мел
+sunđer - губка
+tepsija - противень
+šerpa - кастрюля
+lonac - кастрюля
+tiganj - сковорода
+cediljka - дуршлаг
+rende - тёрка
+nož za hleb - нож для хлеба
+daska za sečenje - доска разделочная
+valjak za testo - скалка
+kalup za kolače - форма для печенья
+slatkiš - сладость
+bombonjera - коробка конфет
+poklon - подарок
+čestitka - открытка
+balon - шарик
+svećica - свечка
+torta - торт
+sveće - свечи
+proslava - празднование
+zabava - вечеринка
+muzika - музыка
+pesma - песня
+igra - танец
+ples - танец
+plesač - танцор
+muzičar - музыкант
+bend - группа
+gitara - гитара
+klavir - пианино
+violina - скрипка
+bubanj - барабан
+truba - труба
+flauta - флейта
+harmonika - аккордеон
+mikrofon - микрофон
+zvučnik - динамик
+pojačalo - усилитель
+bina - сцена
+publika - публика
+koncert - концерт
+festival - фестиваль
+ulaznica - билет
+program - программа
+izvođač - исполнитель
+hit - хит
+album - альбом
+snimak - запись
+studio - студия
+spot - клип
+kamera - камера
+fotoaparat - фотоаппарат
+objektiv - объектив
+blenda - диафрагма
+osvetljenje - освещение
+pozadina - фон
+portret - портрет
+pejzaž - пейзаж
+izložba - выставка
+galerija - галерея
+muzej - музей
+umetnik - художник
+slika - картина
+skulptura - скульптура
+kip - статуя
+crtež - рисунок
+grafika - гравюра
+platno - холст
+boja - краска
+kist - кисть
+paleta - палитра
+štafelaj - мольберт
+ram - рама
+passepartout - паспарту
+potpis - подпись
+kopija - копия
+original - оригинал
+vrednost - ценность
+aukcija - аукцион
+kolekcionar - коллекционер
+antikvitet - антиквариат
+starina - старина
+retkost - редкость
+dragulj - драгоценность
+dijamant - алмаз
+rubin - рубин
+smaragd - изумруд
+biser - жемчуг
+zlato - золото
+srebro - серебро
+bronza - бронза
+gvožđe - железо
+čelik - сталь
+aluminijum - алюминий
+bakar - медь
+mesing - латунь
+olovo - свинец
+cink - цинк
+kalaj - олово
+živa - ртуть
+platina - платина
+uranijum - уран
+nafta - нефть
+gas - газ
+ugalj - уголь
+drvo - дерево
+papir - бумага
+staklo - стекло
+plastika - пластик
+guma - резина
+koža - кожа
+tekstil - текстиль
+vuna - шерсть
+pamuk - хлопок
+svila - шёлк
+lan - лён
+konoplja - конопля
+juta - джут
+najlon - нейлон
+poliester - полиэстер
+vlakno - волокно
+tkanina - ткань
+nit - нить
+pletivo - вязание
+šav - шов
+vez - вышивка
+čipka - кружево
+traka - лента
+pertla - шнурок
+dugme - пуговица
+rajsferšlus - молния
+kopča - застёжка
+spona - скоба
+prsten - кольцо
+ogrlica - колье
+narukvica - браслет
+minđuše - серёжки
+broš - брошь
+sat - часы
+naočare - очки
+sočivo - линза
+okvir - оправа
+futrola - футляр
+navlaka - чехол
+kišobran - зонт
+šešir - шляпа
+kapa - шапка
+kačket - кепка
+marama - платок
+šal - шарф
+rukavice - перчатки
+kaiš - ремень
+pojas - пояс
+novčanik - кошелёк
+tašna - сумка
+ruksak - рюкзак
+kofer - чемодан
+torba - сумка
+ceger - сетка
+korpa - корзина
+kutija - коробка
+paket - пакет
+kesa - пакет
+tegla - банка
+flaša - бутылка
+konzerva - консервная банка
+limenka - жестянка
+otvarač - открывалка
+vadičep - штопор
+levak - воронка
+merica - мерная чашка
+vaga - весы
+sat - часы
+termometar - градусник
+daljinski - пульт
+tastatura - клавиатура
+miš - мышь
+monitor - монитор
+računar - компьютер
+laptop - ноутбук
+tablet - планшет
+telefon - телефон
+punjač - зарядное устройство
+slušalice - наушники
+zvučnik - колонка
+štampač - принтер
+skener - сканер
+kopir aparat - копир
+projektor - проектор
+platno - экран
+kabinet - кабинет
+kancelarija - офис
+radni sto - рабочий стол
+fotelja - кресло
+stolica - стул
+polica - полка
+ormar - шкаф
+fioka - ящик
+sefica - сейф
+ključ - ключ
+brava - замок
+kvaka - ручка
+zvono - звонок
+interfon - домофон
+lift - лифт
+stepenice - лестница
+hodnik - коридор
+ulaz - вход
+izlaz - выход
+vrata - дверь
+prozor - окно
+zid - стена
+pod - пол
+plafon - потолок
+krov - крыша
+terase - терраса
+balkon - балкон
+dvorište - двор
+ograda - забор
+kapija - ворота
+garaža - гараж
+podrum - подвал
+tavan - чердак
+ostava - кладовая
+radionica - мастерская
+alat - инструмент
+mašina - машина
+motor - двигатель
+pumpa - насос
+crevo - шланг
+ventil - клапан
+cev - труба
+slavina - кран
+česma - кран
+sudopera - раковина
+kada - ванна
+tuš - душ
+lavabo - умывальник
+ogledalo - зеркало
+polica za peškire - полка для полотенец
+peškir - полотенце
+sapun - мыло
+šampon - шампунь
+gel - гель
+pasta za zube - зубная паста
+četkica za zube - зубная щётка
+konac za zube - зубная нить
+voda za usta - ополаскиватель
+brijač - бритва
+pena za brijanje - пена для бритья
+krem - крем
+losion - лосьон
+parfem - духи
+dezodorans - дезодорант
+puder - пудра
+ruž - помада
+maskara - тушь
+senka za oči - тени
+olovka za oči - карандаш для глаз
+lak za nokte - лак для ногтей
+turpija - пилка
+makaze - ножницы
+pinceta - пинцет
+četka za kosu - расчёска
+fen - фен
+figura - фигура
+težina - вес
+visina - рост
+obim - объём
+veličina - размер
+broj - номер
+model - модель
+boja - цвет
+ukus - вкус
+miris - запах
+tekstura - текстура
+kvalitet - качество
+cena - цена
+popust - скидка
+akcija - акция
+garancija - гарантия
+reklamacija - рекламация
+servis - сервис
+popravka - ремонт
+zamena - замена
+povraćaj - возврат
+kupovina - покупка
+prodaja - продажа
+narudžbina - заказ
+dostava - доставка
+plaćanje - оплата
+gotovina - наличные
+kartica - карта
+ček - чек
+račun - счёт
+porez - налог
+pdv - НДС
+cena koštanja - себестоимость
+zarada - заработок
+plata - зарплата
+bonus - бонус
+premija - премия
+penzija - пенсия
+invalidnina - пособие по инвалидности
+socijalna pomoć - социальная помощь
+budžet - бюджет
+štednja - сбережения
+kredit - кредит
+zajam - заём
+kamata - процент
+dug - долг
+rata - взнос
+bankrot - банкротство
+stečaj - банкротство
+investicija - инвестиция
+profit - прибыль
+gubitak - убыток
+prihod - доход
+rashod - расход
+trošak - затрата
+cena - стоимость
+vrednost - ценность
+imovina - имущество
+nasledstvo - наследство
+testament - завещание
+sud - суд
+sudija - судья
+advokat - адвокат
+tužilac - прокурор
+optuženik - обвиняемый
+svedok - свидетель
+porota - присяжные
+presuda - приговор
+kazna - наказание
+zatvor - тюрьма
+uslovna kazna - условный срок
+novčana kazna - штраф
+žalba - жалоба
+apelacija - апелляция
+parnica - тяжба
+spor - спор
+ugovor - договор
+potpis - подпись
+pečat - печать
+overa - заверение
+punomoćje - доверенность
+lička karta - удостоверение личности
+pasoš - паспорт
+viza - виза
+boravak - пребывание
+državljanstvo - гражданство
+matični broj - идентификационный номер
+prijava - заявление
+potvrda - справка
+uverenje - свидетельство
+diploma - диплом
+sertifikat - сертификат
+licenca - лицензия
+dozvola - разрешение
+zabrana - запрет
+pravilo - правило
+zakon - закон
+ustav - конституция
+propis - предписание
+uredba - постановление
+odluka - решение
+rešenje - решение
+naredba - приказ
+zahtev - требование
+predlog - предложение
+molba - просьба
+žalba - жалоба
+primedba - замечание
+sugestija - предложение
+ideja - идея
+plan - план
+projekat - проект
+program - программа
+strategija - стратегия
+cilj - цель
+zadatak - задача
+rok - срок
+faza - фаза
+etapa - этап
+rezultat - результат
+uspeh - успех
+neuspeh - неудача
+greška - ошибка
+ispravka - исправление
+kontrola - контроль
+provera - проверка
+analiza - анализ
+izveštaj - отчёт
+dokument - документ
+arhiva - архив
+baza - база
+podatak - данные
+informacija - информация
+statistika - статистика
+anketa - опрос
+istraživanje - исследование
+eksperiment - эксперимент
+test - тест
+rezultat - результат
+ocena - оценка
+mišljenje - мнение
+komentar - комментарий
+diskusija - дискуссия
+debata - дебаты
+sastanak - встреча
+konferencija - конференция
+prezentacija - презентация
+govor - речь
+izlaganje - выступление
+pitanje - вопрос
+odgovor - ответ
+objašnjenje - объяснение
+definicija - определение
+primer - пример
+dokaz - доказательство
+argument - аргумент
+zaključak - вывод
+hipoteza - гипотеза
+teorija - теория
+metod - метод
+postupak - процедура
+proces - процесс
+sistem - система
+struktura - структура
+funkcija - функция
+forma - форма
+sadržaj - содержание
+kontekst - контекст
+značenje - значение
+smisao - смысл
+pojam - понятие
+termin - термин
+reč - слово
+rečenica - предложение
+tekst - текст
+pasus - абзац
+poglavlje - глава
+naslov - заголовок
+fusnota - сноска
+citat - цитата
+izvor - источник
+referenca - ссылка
+bibliografija - библиография
+indeks - указатель
+sadržaj - оглавление
+korice - обложка
+strana - страница
+red - строка
+slovo - буква
+slog - слог
+naglasak - ударение
+pravopis - орфография
+gramatika - грамматика
+rečnik - словарь
+prevod - перевод
+jezik - язык
+dijalekat - диалект
+izgovor - произношение
+akcenat - акцент
+intonacija - интонация
+ritam - ритм
+melodija - мелодия
+harmonija - гармония
+nota - нота
+instrument - инструмент
+orkestar - оркестр
+hor - хор
+opera - опера
+balet - балет
+pozorište - театр
+predstava - представление
+glumac - актёр
+rola - роль
+scenario - сценарий
+režija - режиссура
+kostim - костюм
+maska - маска
+šminka - грим
+bina - сцена
+kulisa - кулиса
+reflektor - прожектор
+publika - публика
+aplauz - аплодисменты
+ovacija - овация
+pauza - пауза
+intermeco - антракт
+ulaznica - билет
+program - программа
+plakat - плакат
+reklama - реклама
+sponzor - спонсор
+donator - донор
+budžet - бюджет
+trošak - расход
+prihod - доход
+profit - прибыль
+konkurencija - конкуренция
+tržište - рынок
+ponuda - предложение
+potražnja - спрос
+cena - цена
+kvalitet - качество
+kvantitet - количество
+standard - стандарт
+norma - норма
+propis - правило
+kontrola - контроль
+inspekcija - инспекция
+sertifikat - сертификат
+garancija - гарантия
+reklamacija - претензия
+servis - обслуживание
+popravka - ремонт
+održavanje - содержание
+čišćenje - уборка
+pranje - стирка
+peglanje - глажка
+kuhanje - готовка
+pečenje - выпечка
+prženje - жарка
+kuvanje - варка
+sečenje - резка
+mešanje - смешивание
+merenje - измерение
+pakovanje - упаковка
+transport - транспортировка
+skladištenje - хранение
+isporuka - доставка
+prijem - приём
+otprema - отправка
+carina - таможня
+deklaracija - декларация
+faktura - счёт-фактура
+otpremnica - накладная
+potvrda - квитанция
+blagajna - касса
+kasa - касса
+račun - чек
+kartica - карточка
+gotovina - наличные
+kurs - курс
+valuta - валюта
+menjačnica - обменный пункт
+bankomat - банкомат
+banka - банк
+štedionica - сберкасса
+osiguranje - страхование
+polisa - полис
+premija - взнос
+odšteta - компенсация
+rizik - риск
+nesreća - несчастный случай
+havarija - авария
+kvar - поломка
+popravka - починка
+rezervni deo - запчасть
+alat - инструмент
+garancija - гарантия
+uputstvo - инструкция
+montaža - сборка
+instalacija - установка
+priključak - подключение
+kabl - провод
+struja - электричество
+voda - вода
+grejanje - отопление
+klimatizacija - кондиционирование
+ventilacija - вентиляция
+kanalizacija - канализация
+smeće - мусор
+kontejner - контейнер
+reciklaža - переработка
+deponija - свалка
+zagađenje - загрязнение
+zaštita - защита
+ekologija - экология
+priroda - природа
+okolina - окружающая среда
+vazduh - воздух
+zemljište - почва
+šuma - лес
+park - парк
+reka - река
+jezero - озеро
+more - море
+planina - гора
+brdo - холм
+dolina - долина
+polje - поле
+livada - луг
+pašnjak - пастбище
+njiva - пашня
+bašta - сад
+voćnjak - фруктовый сад
+vinograd - виноградник
+plastenik - теплица
+farma - ферма
+seosko domaćinstvo - сельское хозяйство
+seljak - крестьянин
+poljoprivreda - сельское хозяйство
+stočarstvo - животноводство
+ratarstvo - растениеводство
+žetva - урожай
+setva - посев
+oranje - пахота
+đubrenje - удобрение
+navodnjavanje - орошение
+traktor - трактор
+plug - плуг
+drljača - борона
+sejalica - сеялка
+kosačica - косилка
+vršalica - молотилка
+silos - силос
+ambar - амбар
+staja - хлев
+tor - загон
+štala - конюшня
+kokošinjac - курятник
+golubarnik - голубятня
+pčelinjak - пасека
+ribnjak - пруд
+bunar - колодец
+česma - источник
+potok - ручей
+rečica - речка
+vodopad - водопад
+slap - водопад
+izvor - родник
+močvara - болото
+bara - лужа
+lokva - лужа
+blato - грязь
+prašina - пыль
+pesak - песок
+šljunak - гравий
+kamen - камень
+stena - скала
+litica - обрыв
+pećina - пещера
+jama - яма
+provalija - пропасть
+vrh - вершина
+padina - склон
+obronak - склон
+visoravan - плато
+kotlina - котловина
+klisura - ущелье
+dolina - долина
+rečna obala - берег реки
+morska obala - морской берег
+plaža - пляж
+sprud - отмель
+greben - риф
+ostrvo - остров
+poluostrvo - полуостров
+arhipelag - архипелаг
+zaliv - залив
+uvala - бухта
+luka - порт
+pristanište - пристань
+svetionik - маяк
+brod - корабль
+čamac - лодка
+barka - барка
+jahta - яхта
+skela - паром
+trajekt - паром
+platforma - платформа
+dok - док
+vez - причал
+sidro - якорь
+jedro - парус
+kormilo - руль
+paluba - палуба
+kabina - каюта
+trup - корпус
+pramac - нос
+krma - корма
+veslo - весло
+kompas - компас
+karta - карта
+GPS - навигатор
+signal - сигнал
+zastava - флаг
+radio-stanica - рация
+svetlosni signal - световой сигнал
+spasilački pojas - спасательный пояс
+čamac za spasavanje - спасательная шлюпка
+posada - экипаж
+kapetan - капитан
+mornar - моряк
+ribar - рыбак
+brodogradilište - верфь
+luka - гавань
+carinarnica - таможня
+granični prelaz - пограничный переход
+putna isprava - проездной документ
+međunarodna vozačka dozvola - международные права
+zeleni karton - зелёная карта
+osiguranje putovanja - страхование путешествия
+turistička agencija - туристическое агентство
+turistički vodič - экскурсовод
+aranžman - тур
+polazak - отправление
+dolazak - прибытие
+povratak - возвращение
+kašnjenje - опоздание
+otkazivanje - отмена
+presedanje - пересадка
+linija - линия
+red vožnje - расписание
+peron - перрон
+kolosek - путь
+stanica - станция
+stajalište - остановка
+voz - поезд
+autobus - автобус
+tramvaj - трамвай
+trolejbus - троллейбус
+metro - метро
+taksi - такси
+bicikl - велосипед
+motocikl - мотоцикл
+automobil - автомобиль
+kamion - грузовик
+kombi - фургон
+traktor - трактор
+radna mašina - рабочая машина
+vozilo - транспортное средство
+saobraćaj - движение
+gužva - пробка
+raskrsnica - перекрёсток
+kružni tok - круговое движение
+semafor - светофор
+znak - знак
+pešački prelaz - переход
+trotoar - тротуар
+biciklistička staza - велодорожка
+parking - стоянка
+garaža - гараж
+benzinska pumpa - заправка
+punionica - зарядная станция
+servis - автосервис
+pranje automobila - автомойка
+guma - шина
+felna - диск
+volan - руль
+menjač - коробка передач
+kočnica - тормоз
+kvačilo - сцепление
+akumulator - аккумулятор
+motor - двигатель
+auspuh - глушитель
+rezervoar - бак
+gorivo - топливо
+benzin - бензин
+dizel - дизель
+gas - газ
+ulje - масло
+antifriz - антифриз
+brisač - стеклоочиститель
+far - фара
+migavac - поворотник
+retrovizor - зеркало
+vetrobran - лобовое стекло
+gepek - багажник
+hauba - капот
+vrata - дверца
+sedište - сиденье
+pojas - ремень
+vazdušni jastuk - подушка безопасности
+naslon - подголовник
+volan - рулевое колесо
+komandna tabla - приборная панель
+brzinomer - спидометр
+obrtomer - тахометр
+pokazivač - указатель
+temperatura - температура
+pritisak ulja - давление масла
+nivo goriva - уровень топлива
+rezerva - резерв
+dizalica - домкрат
+ključ za točkove - баллонный ключ
+rezervna guma - запасное колесо
+prva pomoć - аптечка
+trougao - треугольник
+prsluk - жилет
+sajla - трос
+lanac - цепь
+kuka - крюк
+prikolica - прицеп
+kamp - кемпинг
+kamp prikolica - автодом
+šator - палатка
+vreća za spavanje - спальный мешок
+ranac - рюкзак
+termos - термос
+svetiljka - фонарь
+kompas - компас
+karta - карта
+planinar - турист
+planinarenje - поход
+staza - тропа
+markacija - маркировка
+vrh - вершина
+uspon - подъём
+spust - спуск
+visina - высота
+nadmorska visina - высота над уровнем моря
+koordinate - координаты
+orijentacija - ориентирование
+signalizacija - сигнализация
+spasilačka služba - спасательная служба
+gorska služba - горноспасательная служба
+vodič - проводник
+ekspedicija - экспедиция
+avantura - приключение
+odmor - отдых
+turizam - туризм
+hotel - гостиница
+motel - мотель
+hostel - хостел
+apartman - апартамент
+soba - номер
+rezervacija - бронь
+recepcija - стойка регистрации
+ključ - ключ
+kartica - карточка
+prtljag - багаж
+sef - сейф
+mini bar - мини-бар
+klima - кондиционер
+terasa - терраса
+pogled - вид
+usluga - услуга
+doručak - завтрак
+polupansion - полупансион
+pansion - пансион
+all inclusive - всё включено
+bazen - бассейн
+plaža - пляж
+ležaljka - лежак
+suncobran - зонт
+peškir - полотенце
+tuš - душ
+kupatilo - ванная
+fen - фен
+telefon - телефон
+televizor - телевизор
+internet - интернет
+wifi - вайфай
+utikač - вилка
+adapter - переходник
+pranje veša - стирка
+pegla - утюг
+usluga u sobi - обслуживание в номере
+konobar - официант
+restoran - ресторан
+bar - бар
+meni - меню
+račun - счёт
+bakšiš - чаевые
+reklamacija - жалоба
+uprava - администрация
+menadžer - менеджер
+osoblje - персонал
+gost - гость
+turista - турист
+posetilac - посетитель
+izletnik - экскурсант
+grupa - группа
+individualno - индивидуально
+aranžman - путешествие
+tura - тур
+obilazak - осмотр
+razgledanje - осмотр достопримечательностей
+znamenitost - достопримечательность
+spomenik - памятник
+muzej - музей
+galerija - галерея
+crkva - церковь
+manastir - монастырь
+tvrđava - крепость
+dvorac - замок
+palata - дворец
+trg - площадь
+fontana - фонтан
+park - парк
+bašta - сад
+zoološki vrt - зоопарк
+botanička bašta - ботанический сад
+akvarijum - аквариум
+pozorište - театр
+opera - опера
+bioskop - кино
+koncertna sala - концертный зал
+stadion - стадион
+sportska hala - спортзал
+bazen - бассейн
+klizalište - каток
+igralište - площадка
+teretana - тренажёрный зал
+fitnes centar - фитнес-центр
+spa centar - спа-центр
+sauna - сауна
+masaža - массаж
+kozmetički salon - салон красоты
+frizerski salon - парикмахерская
+berbernica - барбершоп
+manikir - маникюр
+pedikir - педикюр
+frizura - причёска
+šišanje - стрижка
+brijanje - бритьё
+bojenje - окрашивание
+pramenovi - мелирование
+feniranje - укладка
+lakiranje - покрытие лаком
+tretman - процедура
+nega - уход
+nega lica - уход за лицом
+nega tela - уход за телом
+depilacija - депиляция
+epilacija - эпиляция
+solarijum - солярий
+tetovaža - татуировка
+pirsing - пирсинг
+nakit - украшения
+sat - часы
+aksesoar - аксессуар
+moda - мода
+kolekcija - коллекция
+dizajner - дизайнер
+maneken - манекенщик
+revija - показ мод
+butik - бутик
+prodavnica - магазин
+robna kuća - универмаг
+tržni centar - торговый центр
+pijaca - рынок
+supermarket - супермаркет
+apoteka - аптека
+pekara - пекарня
+mesara - мясная лавка
+ribarnica - рыбный магазин
+zelena pijaca - овощной рынок
+kiosk - киоск
+trafika - газетный киоск
+knjižara - книжный магазин
+prodavnica odeće - магазин одежды
+prodavnica obuće - обувной магазин
+prodavnica sportske opreme - спортивный магазин
+prodavnica elektronike - магазин электроники
+prodavnica nameštaja - мебельный магазин
+prodavnica igračaka - магазин игрушек
+prodavnica cveća - цветочный магазин
+prodavnica kozmetike - магазин косметики
+prodavnica zdrave hrane - магазин здорового питания
+prodavnica kućnih ljubimaca - зоомагазин
+prodavnica alata - магазин инструментов
+prodavnica auto-delova - магазин автозапчастей
+servis - сервис
+radionica - мастерская
+atelje - ателье
+studijo - студия
+kancelarija - офис
+ordinacija - кабинет
+ambulanta - амбулатория
+laboratorija - лаборатория
+apoteka - аптека
+bolnica - больница
+dom zdravlja - поликлиника
+porodilište - роддом
+dečja bolnica - детская больница
+starački dom - дом престарелых
+obdanište - детский сад
+vrtić - детский сад
+osnovna škola - начальная школа
+srednja škola - средняя школа
+gimnazija - гимназия
+stručna škola - профессиональное училище
+fakultet - факультет
+univerzitet - университет
+akademija - академия
+institut - институт
+biblioteka - библиотека
+čitaonica - читальный зал
+arhiv - архив
+muzej - музей
+galerija - галерея
+pozorište - театр
+bioskop - кинотеатр
+dom kulture - дом культуры
+omladinski centar - молодёжный центр
+sportska hala - спортивный зал
+stadion - стадион
+bazen - бассейн
+park - парк
+igralište - детская площадка
+teretana - тренажёрный зал
+fitnes - фитнес
+joga - йога
+pilates - пилатес
+aerobik - аэробика
+ples - танцы
+borilački sport - боевые искусства
+karate - карате
+džudo - дзюдо
+tekvondo - тхэквондо
+boks - бокс
+rvanje - борьба
+mačevanje - фехтование
+streljaštvo - стрельба
+atletika - лёгкая атлетика
+trčanje - бег
+maraton - марафон
+plivanje - плавание
+biciklizam - велоспорт
+planinarenje - туризм
+skijanje - лыжи
+snowboarding - сноуборд
+klizanje - катание на коньках
+hokej - хоккей
+fudbal - футбол
+košarka - баскетбол
+odbojka - волейбол
+rukomet - гандбол
+tenis - теннис
+stoni tenis - настольный теннис
+badminton - бадминтон
+golf - гольф
+plivanje - плавание
+vaterpolo - водное поло
+jedrenje - парусный спорт
+veslanje - гребля
+ribolov - рыбалка
+lov - охота
+jahanje - верховая езда
+streličarstvo - стрельба из лука
+alpinizam - альпинизм
+speleologija - спелеология
+paraglajding - парапланеризм
+padobranstvo - парашютизм
+zmajarstvo - дельтапланеризм
+skydiving - скайдайвинг
+ronjenje - дайвинг
+surfovanje - сёрфинг
+kajaking - каякинг
+rafting - рафтинг
+kitesurfing - кайтсёрфинг
+windsurfing - виндсёрфинг
