@@ -1,0 +1,287 @@
+{
+  "id": "beginner-14",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "nouns",
+  "categoryTitleEn": "Nouns",
+  "categoryTitleRu": "Имена",
+  "titleEn": "Gender of Nouns",
+  "titleSr": "Rod imenica",
+  "titleRu": "Род существительных",
+  "rule": {
+    "summaryRu": "- **Мужской род:** оканчивается на согласный — grad, sto, student, prozor. Есть исключения на -a: tata, sudija.\n- **Женский род:** на **-a** — kuća, knjiga, žena; или на согласный — noć, ljubav, stvar, kost.\n- **Средний род:** на **-o / -e** — selo, more, dete, polje.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Определите род: on (м.р.), ona (ж.р.), ono (ср.р.).",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "t2",
+          "text": "kuća",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "ona"
+        },
+        {
+          "id": "t3",
+          "text": "selo",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "ono"
+        },
+        {
+          "id": "t4",
+          "text": "sto",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "on"
+        },
+        {
+          "id": "t5",
+          "text": "knjiga",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "ona"
+        },
+        {
+          "id": "t6",
+          "text": "more",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "ono"
+        },
+        {
+          "id": "t7",
+          "text": "noć",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "ona"
+        },
+        {
+          "id": "t8",
+          "text": "prozor",
+          "options": [
+            "on",
+            "ona",
+            "ono"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite tabelu ispravnim rodom",
+      "instructionRu": "Определите род существительного: muški rod, ženski rod или srednji rod.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "student — ___",
+          "answer": "muški rod"
+        },
+        {
+          "id": "t2",
+          "text": "žena — ___",
+          "answer": "ženski rod"
+        },
+        {
+          "id": "t3",
+          "text": "dete — ___",
+          "answer": "srednji rod"
+        },
+        {
+          "id": "t4",
+          "text": "grad — ___",
+          "answer": "muški rod"
+        },
+        {
+          "id": "t5",
+          "text": "kuća — ___",
+          "answer": "ženski rod"
+        },
+        {
+          "id": "t6",
+          "text": "selo — ___",
+          "answer": "srednji rod"
+        },
+        {
+          "id": "t7",
+          "text": "noć — ___",
+          "answer": "ženski rod"
+        },
+        {
+          "id": "t8",
+          "text": "more — ___",
+          "answer": "srednji rod"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnom zamenicom",
+      "instructionRu": "Вставьте on, ona или ono.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Grad je velik. ___ je lep.",
+          "answer": "On"
+        },
+        {
+          "id": "t2",
+          "text": "Kuća je velika. ___ je lepa.",
+          "answer": "Ona"
+        },
+        {
+          "id": "t3",
+          "text": "Selo je veliko. ___ je lepo.",
+          "answer": "Ono"
+        },
+        {
+          "id": "t4",
+          "text": "Student je mlad. ___ je dobar.",
+          "answer": "On"
+        },
+        {
+          "id": "t5",
+          "text": "Knjiga je nova. ___ je zanimljiva.",
+          "answer": "Ona"
+        },
+        {
+          "id": "t6",
+          "text": "More je plavo. ___ je toplo.",
+          "answer": "Ono"
+        },
+        {
+          "id": "t7",
+          "text": "Noć je tiha. ___ je lepa.",
+          "answer": "Ona"
+        },
+        {
+          "id": "t8",
+          "text": "Prozor je otvoren. ___ je čist.",
+          "answer": "On"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "short",
+      "titleEn": "Pronađite uljeza",
+      "instructionRu": "Найдите лишнее слово (другой род).",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad, sto, prozor, kuća",
+          "answer": "kuća (ж.р.)"
+        },
+        {
+          "id": "t2",
+          "text": "žena, knjiga, noć, selo",
+          "answer": "selo (ср.р.)"
+        },
+        {
+          "id": "t3",
+          "text": "dete, more, polje, sto",
+          "answer": "sto (м.р.)"
+        },
+        {
+          "id": "t4",
+          "text": "student, tata, sudija, žena",
+          "answer": "žena (ж.р.)"
+        },
+        {
+          "id": "t5",
+          "text": "ljubav, kost, stvar, grad",
+          "answer": "grad (м.р.)"
+        },
+        {
+          "id": "t6",
+          "text": "selo, more, dete, noć",
+          "answer": "noć (ж.р.)"
+        },
+        {
+          "id": "t7",
+          "text": "prozor, sto, kuća, grad",
+          "answer": "kuća (ж.р.)"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Это город.",
+          "answer": "Ovo je grad."
+        },
+        {
+          "id": "t2",
+          "text": "Это женщина.",
+          "answer": "Ovo je žena."
+        },
+        {
+          "id": "t3",
+          "text": "Это село.",
+          "answer": "Ovo je selo."
+        },
+        {
+          "id": "t4",
+          "text": "Это ночь.",
+          "answer": "Ovo je noć."
+        },
+        {
+          "id": "t5",
+          "text": "Это море.",
+          "answer": "Ovo je more."
+        },
+        {
+          "id": "t6",
+          "text": "Это студент.",
+          "answer": "Ovo je student."
+        },
+        {
+          "id": "t7",
+          "text": "Это книга.",
+          "answer": "Ovo je knjiga."
+        }
+      ]
+    }
+  ]
+}

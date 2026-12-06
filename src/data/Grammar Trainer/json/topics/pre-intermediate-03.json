@@ -1,0 +1,288 @@
+{
+  "id": "pre-intermediate-03",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Aorist",
+  "titleSr": "Aorist",
+  "titleRu": "Аорист",
+  "rule": {
+    "summaryRu": "аорист — прошедшее время для завершённого действия, чаще в повествовании и литературе.\nОкончания: **-h, -Ø, -Ø, -smo, -ste, -še**.\n- reći → **rekoh, reče, reče, rekosmo, rekoste, rekoše**\n- doći → **dođoh, dođe, dođe, dođosmo, dođoste, dođoše**\n- biti → **bih, bi, bi, bismo, biste, biše**\n- moći → **mogoh, može, može, mogosmo, mogoste, mogoše**\n- ustati → **ustah, usta, usta, ustasmo, ustaste, ustaše**",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму аориста.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ istinu.",
+          "options": [
+            "rekoh",
+            "reče",
+            "rekosmo"
+          ],
+          "answer": "rekoh"
+        },
+        {
+          "id": "t2",
+          "text": "On ___ ujutru.",
+          "options": [
+            "dođoh",
+            "dođe",
+            "dođoše"
+          ],
+          "answer": "dođe"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ tamo.",
+          "options": [
+            "bismo",
+            "smo",
+            "bih"
+          ],
+          "answer": "bismo"
+        },
+        {
+          "id": "t4",
+          "text": "Ona ___ da dođe.",
+          "options": [
+            "može",
+            "mogne",
+            "mogla je"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t5",
+          "text": "Ja ___ more.",
+          "options": [
+            "videh",
+            "video sam",
+            "vidim"
+          ],
+          "answer": "videh"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ vest.",
+          "options": [
+            "čuše",
+            "čuli su",
+            "čuju"
+          ],
+          "answer": "čuše"
+        },
+        {
+          "id": "t7",
+          "text": "Ti ___ kući.",
+          "options": [
+            "otide",
+            "otišao si",
+            "otideš"
+          ],
+          "answer": "otide"
+        },
+        {
+          "id": "t8",
+          "text": "On ___ rano.",
+          "options": [
+            "usta",
+            "ustao je",
+            "ustane"
+          ],
+          "answer": "usta"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Napišite oblike aorista",
+      "instructionRu": "Запишите форму аориста.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(ja, reći) — ___",
+          "answer": "rekoh"
+        },
+        {
+          "id": "t2",
+          "text": "(ti, doći) — ___",
+          "answer": "dođe"
+        },
+        {
+          "id": "t3",
+          "text": "(on, moći) — ___",
+          "answer": "može"
+        },
+        {
+          "id": "t4",
+          "text": "(mi, biti) — ___",
+          "answer": "bismo"
+        },
+        {
+          "id": "t5",
+          "text": "(vi, videti) — ___",
+          "answer": "videste"
+        },
+        {
+          "id": "t6",
+          "text": "(oni, čuti) — ___",
+          "answer": "čuše"
+        },
+        {
+          "id": "t7",
+          "text": "(ja, ustati) — ___",
+          "answer": "ustah"
+        },
+        {
+          "id": "t8",
+          "text": "(ona, otići) — ___",
+          "answer": "otide"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite tekst aoristom",
+      "instructionRu": "Поставьте глаголы в аорист.",
+      "text": "Marko ___ (1) (ustati) rano, ___ (2) (popiti) kafu i ___ (3) (otići) na posao. Kad ___ (4) (doći) u kancelariju, ___ (5) (videti) da je zaboravio telefon. ___ (6) (reći) kolegi: „Vratiću se.“ ___ (7) (moći) da nađe telefon i ___ (8) (biti) zadovoljan.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(1)",
+          "answer": "usta"
+        },
+        {
+          "id": "t2",
+          "text": "(2)",
+          "answer": "popi"
+        },
+        {
+          "id": "t3",
+          "text": "(3)",
+          "answer": "otide"
+        },
+        {
+          "id": "t4",
+          "text": "(4)",
+          "answer": "dođe"
+        },
+        {
+          "id": "t5",
+          "text": "(5)",
+          "answer": "vide"
+        },
+        {
+          "id": "t6",
+          "text": "(6)",
+          "answer": "reče"
+        },
+        {
+          "id": "t7",
+          "text": "(7)",
+          "answer": "može"
+        },
+        {
+          "id": "t8",
+          "text": "(8)",
+          "answer": "bi"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite u aorist",
+      "instructionRu": "Замените перфекат аористом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ustao sam rano.",
+          "answer": "Ustah rano."
+        },
+        {
+          "id": "t2",
+          "text": "Došao je kući.",
+          "answer": "Dođe kući."
+        },
+        {
+          "id": "t3",
+          "text": "Rekli smo istinu.",
+          "answer": "Rekosmo istinu."
+        },
+        {
+          "id": "t4",
+          "text": "Videli ste more.",
+          "answer": "Videste more."
+        },
+        {
+          "id": "t5",
+          "text": "Otišli su kući.",
+          "answer": "Otidoše kući."
+        },
+        {
+          "id": "t6",
+          "text": "Mogla je da dođe.",
+          "answer": "Može da dođe."
+        },
+        {
+          "id": "t7",
+          "text": "Bili smo tamo.",
+          "answer": "Bismo tamo."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, используя аорист.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я встал рано.",
+          "answer": "Ustah rano."
+        },
+        {
+          "id": "t2",
+          "text": "Он пришёл домой.",
+          "answer": "Dođe kući."
+        },
+        {
+          "id": "t3",
+          "text": "Мы сказали правду.",
+          "answer": "Rekosmo istinu."
+        },
+        {
+          "id": "t4",
+          "text": "Они увидели море.",
+          "answer": "Videše more."
+        },
+        {
+          "id": "t5",
+          "text": "Она смогла прийти.",
+          "answer": "Može da dođe."
+        },
+        {
+          "id": "t6",
+          "text": "Вы ушли домой.",
+          "answer": "Otidoste kući."
+        },
+        {
+          "id": "t7",
+          "text": "Я выпил кофе.",
+          "answer": "Popih kafu."
+        }
+      ]
+    }
+  ]
+}

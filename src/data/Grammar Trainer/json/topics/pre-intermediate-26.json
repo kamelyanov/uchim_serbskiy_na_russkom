@@ -1,0 +1,327 @@
+{
+  "id": "pre-intermediate-26",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "modals",
+  "categoryTitleEn": "Modals",
+  "categoryTitleRu": "Модальные глаголы",
+  "titleEn": "Probability",
+  "titleSr": "Verovatnoća (možda, sigurno)",
+  "titleRu": "Вероятность (možda, sigurno)",
+  "rule": {
+    "summaryRu": "слова и конструкции вероятности.\n- **možda** — может быть, возможно.\n- **verovatno** — вероятно.\n- **sigurno / izvesno** — наверняка, точно.\n- **valjda** — наверное, надеюсь.\n- **mora da** + презенс — должно быть, наверняка.\n- **ne može biti da** — не может быть, чтобы.\n- **trebalo bi** — должно быть, следует.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите подходящее слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ će sutra padati kiša. (вероятно)",
+          "options": [
+            "Verovatno",
+            "Sigurno",
+            "Možda"
+          ],
+          "answer": "Verovatno"
+        },
+        {
+          "id": "t2",
+          "text": "___ je već otišao. (наверняка)",
+          "options": [
+            "Sigurno",
+            "Možda",
+            "Valjda"
+          ],
+          "answer": "Sigurno"
+        },
+        {
+          "id": "t3",
+          "text": "___ dolazi, ali nisam siguran. (может быть)",
+          "options": [
+            "Možda",
+            "Sigurno",
+            "Izvesno"
+          ],
+          "answer": "Možda"
+        },
+        {
+          "id": "t4",
+          "text": "On ___ da je bolestan. (должно быть)",
+          "options": [
+            "mora",
+            "može",
+            "treba"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t5",
+          "text": "___ je zaboravio. (наверное)",
+          "options": [
+            "Valjda",
+            "Sigurno",
+            "Izvesno"
+          ],
+          "answer": "Valjda"
+        },
+        {
+          "id": "t6",
+          "text": "Ne ___ biti da je otišao. (не может быть)",
+          "options": [
+            "može",
+            "mora",
+            "treba"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ da dolazi. (должно быть)",
+          "options": [
+            "mora",
+            "može",
+            "treba"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t8",
+          "text": "___ će doći. (наверняка)",
+          "options": [
+            "Izvesno",
+            "Možda",
+            "Valjda"
+          ],
+          "answer": "Izvesno"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice",
+      "instructionRu": "Вставьте подходящее слово или конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (verovatno) će sutra padati kiša.",
+          "answer": "Verovatno"
+        },
+        {
+          "id": "t2",
+          "text": "___ (sigurno) je već otišao.",
+          "answer": "Sigurno"
+        },
+        {
+          "id": "t3",
+          "text": "___ (možda) dolazi, ali nisam siguran.",
+          "answer": "Možda"
+        },
+        {
+          "id": "t4",
+          "text": "On ___ (morati) da je bolestan.",
+          "answer": "mora"
+        },
+        {
+          "id": "t5",
+          "text": "___ (valjda) je zaboravio.",
+          "answer": "Valjda"
+        },
+        {
+          "id": "t6",
+          "text": "Ne ___ (moći) biti da je otišao.",
+          "answer": "može"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ (morati) da dolazi.",
+          "answer": "mora"
+        },
+        {
+          "id": "t8",
+          "text": "___ (izvesno) će doći.",
+          "answer": "Izvesno"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On ___ da je bolestan. (наверняка)",
+          "options": [
+            "mora",
+            "možda",
+            "treba"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t2",
+          "text": "On ___ dolazi. (может быть)",
+          "options": [
+            "možda",
+            "mora",
+            "sigurno"
+          ],
+          "answer": "možda"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ dolazi. (наверняка)",
+          "options": [
+            "sigurno",
+            "možda",
+            "valjda"
+          ],
+          "answer": "sigurno"
+        },
+        {
+          "id": "t4",
+          "text": "Ne ___ biti da je otišao.",
+          "options": [
+            "može",
+            "mora",
+            "treba"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t5",
+          "text": "___ je zaboravio. (надеюсь)",
+          "options": [
+            "Valjda",
+            "Sigurno",
+            "Izvesno"
+          ],
+          "answer": "Valjda"
+        },
+        {
+          "id": "t6",
+          "text": "___ će doći. (вероятно)",
+          "options": [
+            "Verovatno",
+            "Možda",
+            "Valjda"
+          ],
+          "answer": "Verovatno"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ da dolazi. (должно быть)",
+          "options": [
+            "mora",
+            "može",
+            "treba"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t8",
+          "text": "___ će doći. (наверняка)",
+          "options": [
+            "Izvesno",
+            "Možda",
+            "Valjda"
+          ],
+          "answer": "Izvesno"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Замените слово вероятности по подсказке.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Možda će doći. (наверняка)",
+          "answer": "Sigurno će doći."
+        },
+        {
+          "id": "t2",
+          "text": "Sigurno je otišao. (может быть)",
+          "answer": "Možda je otišao."
+        },
+        {
+          "id": "t3",
+          "text": "Verovatno je bolestan. (должно быть)",
+          "answer": "Mora da je bolestan."
+        },
+        {
+          "id": "t4",
+          "text": "Možda je zaboravio. (наверное)",
+          "answer": "Valjda je zaboravio."
+        },
+        {
+          "id": "t5",
+          "text": "Ne može biti da je otišao. (наверняка не)",
+          "answer": "Sigurno nije otišao."
+        },
+        {
+          "id": "t6",
+          "text": "Možda dolazi. (вероятно)",
+          "answer": "Verovatno dolazi."
+        },
+        {
+          "id": "t7",
+          "text": "Sigurno će doći. (возможно)",
+          "answer": "Možda će doći."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Вероятно, завтра будет дождь.",
+          "answer": "Verovatno će sutra padati kiša."
+        },
+        {
+          "id": "t2",
+          "text": "Он наверняка уже ушёл.",
+          "answer": "Sigurno je već otišao."
+        },
+        {
+          "id": "t3",
+          "text": "Может быть, он придёт.",
+          "answer": "Možda će doći."
+        },
+        {
+          "id": "t4",
+          "text": "Должно быть, он болен.",
+          "answer": "Mora da je bolestan."
+        },
+        {
+          "id": "t5",
+          "text": "Наверное, он забыл.",
+          "answer": "Valjda je zaboravio."
+        },
+        {
+          "id": "t6",
+          "text": "Не может быть, чтобы он ушёл.",
+          "answer": "Ne može biti da je otišao."
+        },
+        {
+          "id": "t7",
+          "text": "Она наверняка придёт.",
+          "answer": "Ona će sigurno doći."
+        }
+      ]
+    }
+  ]
+}

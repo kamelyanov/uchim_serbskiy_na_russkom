@@ -1,0 +1,339 @@
+{
+  "id": "elementary-15",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Adverbs of Place and Time",
+  "titleSr": "Prilozi mesta i vremena",
+  "titleRu": "Наречия места и времени",
+  "rule": {
+    "summaryRu": "- место: ovde, tamo, gore, dole, unutra, napolju, napred, nazad, blizu, daleko\n- время: danas, juče, sutra, sada, rano, kasno, pre, posle",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите подходящее наречие.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(Я здесь.) Ja sam ___ .",
+          "options": [
+            "ovde",
+            "tamo"
+          ],
+          "answer": "ovde"
+        },
+        {
+          "id": "t2",
+          "text": "(Он там.) On je ___ .",
+          "options": [
+            "ovde",
+            "tamo"
+          ],
+          "answer": "tamo"
+        },
+        {
+          "id": "t3",
+          "text": "(Книга наверху.) Knjiga je ___ .",
+          "options": [
+            "gore",
+            "dole"
+          ],
+          "answer": "gore"
+        },
+        {
+          "id": "t4",
+          "text": "(Сумка внизу.) Torba je ___ .",
+          "options": [
+            "gore",
+            "dole"
+          ],
+          "answer": "dole"
+        },
+        {
+          "id": "t5",
+          "text": "(Мы внутри.) Mi smo ___ .",
+          "options": [
+            "unutra",
+            "napolju"
+          ],
+          "answer": "unutra"
+        },
+        {
+          "id": "t6",
+          "text": "(Дети на улице.) Deca su ___ .",
+          "options": [
+            "unutra",
+            "napolju"
+          ],
+          "answer": "napolju"
+        },
+        {
+          "id": "t7",
+          "text": "(Я сегодня дома.) Ja sam ___ kod kuće.",
+          "options": [
+            "danas",
+            "juče"
+          ],
+          "answer": "danas"
+        },
+        {
+          "id": "t8",
+          "text": "(Он приходит завтра.) On dolazi ___ .",
+          "options": [
+            "sutra",
+            "juče"
+          ],
+          "answer": "sutra"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice prilogom",
+      "instructionRu": "Вставьте подходящее наречие.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja sam ___ . (здесь)",
+          "answer": "ovde"
+        },
+        {
+          "id": "t2",
+          "text": "On je ___ . (там)",
+          "answer": "tamo"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga je ___ . (наверху)",
+          "answer": "gore"
+        },
+        {
+          "id": "t4",
+          "text": "Torba je ___ . (внизу)",
+          "answer": "dole"
+        },
+        {
+          "id": "t5",
+          "text": "Mi smo ___ . (внутри)",
+          "answer": "unutra"
+        },
+        {
+          "id": "t6",
+          "text": "Deca su ___ . (на улице)",
+          "answer": "napolju"
+        },
+        {
+          "id": "t7",
+          "text": "___ je ponedeljak. (сегодня)",
+          "answer": "Danas"
+        },
+        {
+          "id": "t8",
+          "text": "___ je utorak. (завтра)",
+          "answer": "Sutra"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите подходящее наречие.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je ___ , u sobi.",
+          "options": [
+            "unutra",
+            "napolju"
+          ],
+          "answer": "unutra"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ , na ulici.",
+          "options": [
+            "unutra",
+            "napolju"
+          ],
+          "answer": "napolju"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga je ___ na polici.",
+          "options": [
+            "gore",
+            "dole"
+          ],
+          "answer": "gore"
+        },
+        {
+          "id": "t4",
+          "text": "Torba je ___ pod stolom.",
+          "options": [
+            "gore",
+            "dole"
+          ],
+          "answer": "dole"
+        },
+        {
+          "id": "t5",
+          "text": "Ja sam ___ , u Beogradu.",
+          "options": [
+            "ovde",
+            "tamo"
+          ],
+          "answer": "ovde"
+        },
+        {
+          "id": "t6",
+          "text": "On je ___ , u Novom Sadu.",
+          "options": [
+            "ovde",
+            "tamo"
+          ],
+          "answer": "tamo"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ponedeljak, a ___ je utorak.",
+          "options": [
+            "juče",
+            "sutra"
+          ],
+          "answer": "sutra"
+        },
+        {
+          "id": "t8",
+          "text": "Juče je bio ponedeljak, a ___ je utorak.",
+          "options": [
+            "danas",
+            "sutra"
+          ],
+          "answer": "danas"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "je",
+            "Marko",
+            "ovde"
+          ],
+          "answer": "Marko je ovde."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "je",
+            "Ona",
+            "tamo"
+          ],
+          "answer": "Ona je tamo."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "su",
+            "Knjige",
+            "gore"
+          ],
+          "answer": "Knjige su gore."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "je",
+            "Torba",
+            "dole"
+          ],
+          "answer": "Torba je dole."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "smo",
+            "Mi",
+            "unutra"
+          ],
+          "answer": "Mi smo unutra."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "su",
+            "Deca",
+            "napolju"
+          ],
+          "answer": "Deca su napolju."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "je",
+            "Danas",
+            "ponedeljak"
+          ],
+          "answer": "Danas je ponedeljak."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я здесь.",
+          "answer": "Ja sam ovde."
+        },
+        {
+          "id": "t2",
+          "text": "Он там.",
+          "answer": "On je tamo."
+        },
+        {
+          "id": "t3",
+          "text": "Книга наверху.",
+          "answer": "Knjiga je gore."
+        },
+        {
+          "id": "t4",
+          "text": "Сумка внизу.",
+          "answer": "Torba je dole."
+        },
+        {
+          "id": "t5",
+          "text": "Мы внутри.",
+          "answer": "Mi smo unutra."
+        },
+        {
+          "id": "t6",
+          "text": "Дети на улице.",
+          "answer": "Deca su napolju."
+        },
+        {
+          "id": "t7",
+          "text": "Сегодня понедельник.",
+          "answer": "Danas je ponedeljak."
+        }
+      ]
+    }
+  ]
+}

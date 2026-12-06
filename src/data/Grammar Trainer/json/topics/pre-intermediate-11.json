@@ -1,0 +1,356 @@
+{
+  "id": "pre-intermediate-11",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "sentences",
+  "categoryTitleEn": "Sentences",
+  "categoryTitleRu": "Предложения",
+  "titleEn": "Temporal Clauses",
+  "titleSr": "Vremenske rečenice",
+  "titleRu": "Придаточные времени",
+  "rule": {
+    "summaryRu": "придаточные времени вводятся союзами **kad, dok, pošto, pre nego što, čim, otkad, sve dok**.\n- *Kad dođem kući, javiću ti.* — будущее после «kad».\n- *Dok čitam, on gleda TV.* — одновременность.\n- *Pošto smo pojeli ručak, izašli smo.* — после того как.\n- *Pre nego što odeš, pozovi me.* — прежде чем.\n- *Čim stigneš, javi mi.* — как только.\n- *Otkad živim ovde, nisam ga video.* — с тех пор как.\n- *Čekaću sve dok ne dođeš.* — пока не.",
+    "examples": [
+      {
+        "sr": "Kad dođem kući, javiću ti.",
+        "ru": ""
+      },
+      {
+        "sr": "Dok čitam, on gleda TV.",
+        "ru": ""
+      },
+      {
+        "sr": "Pošto smo pojeli ručak, izašli smo.",
+        "ru": ""
+      },
+      {
+        "sr": "Pre nego što odeš, pozovi me.",
+        "ru": ""
+      },
+      {
+        "sr": "Čim stigneš, javi mi.",
+        "ru": ""
+      },
+      {
+        "sr": "Otkad živim ovde, nisam ga video.",
+        "ru": ""
+      },
+      {
+        "sr": "Čekaću sve dok ne dođeš.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite odgovarajući veznik",
+      "instructionRu": "Выберите подходящий союз.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ dođem kući, javiću ti.",
+          "options": [
+            "Kad",
+            "Dok",
+            "Pre nego što"
+          ],
+          "answer": "Kad"
+        },
+        {
+          "id": "t2",
+          "text": "___ čitam, on gleda TV.",
+          "options": [
+            "Kad",
+            "Dok",
+            "Čim"
+          ],
+          "answer": "Dok"
+        },
+        {
+          "id": "t3",
+          "text": "___ smo pojeli ručak, izašli smo.",
+          "options": [
+            "Pošto",
+            "Dok",
+            "Čim"
+          ],
+          "answer": "Pošto"
+        },
+        {
+          "id": "t4",
+          "text": "___ odeš, pozovi me.",
+          "options": [
+            "Pre nego što",
+            "Dok",
+            "Otkad"
+          ],
+          "answer": "Pre nego što"
+        },
+        {
+          "id": "t5",
+          "text": "___ stigneš, javi mi.",
+          "options": [
+            "Čim",
+            "Dok",
+            "Pošto"
+          ],
+          "answer": "Čim"
+        },
+        {
+          "id": "t6",
+          "text": "___ živim ovde, nisam ga video.",
+          "options": [
+            "Otkad",
+            "Čim",
+            "Dok"
+          ],
+          "answer": "Otkad"
+        },
+        {
+          "id": "t7",
+          "text": "___ si bio mali, voleo si sladoled.",
+          "options": [
+            "Kad",
+            "Dok",
+            "Čim"
+          ],
+          "answer": "Kad"
+        },
+        {
+          "id": "t8",
+          "text": "Čekaću ___ ne dođeš.",
+          "options": [
+            "sve dok",
+            "čim",
+            "pošto"
+          ],
+          "answer": "sve dok"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice veznikom",
+      "instructionRu": "Вставьте подходящий союз.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (kad) dođem kući, javiću ti.",
+          "answer": "Kad"
+        },
+        {
+          "id": "t2",
+          "text": "___ (dok) čitam, on gleda TV.",
+          "answer": "Dok"
+        },
+        {
+          "id": "t3",
+          "text": "___ (pošto) smo pojeli ručak, izašli smo.",
+          "answer": "Pošto"
+        },
+        {
+          "id": "t4",
+          "text": "___ (pre nego što) odeš, pozovi me.",
+          "answer": "Pre nego što"
+        },
+        {
+          "id": "t5",
+          "text": "___ (čim) stigneš, javi mi.",
+          "answer": "Čim"
+        },
+        {
+          "id": "t6",
+          "text": "___ (otkad) živim ovde, nisam ga video.",
+          "answer": "Otkad"
+        },
+        {
+          "id": "t7",
+          "text": "___ (kad) si bio mali, voleo si sladoled.",
+          "answer": "Kad"
+        },
+        {
+          "id": "t8",
+          "text": "Čekaću ___ (sve dok) ne dođeš.",
+          "answer": "sve dok"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ kući, javiću ti.",
+          "options": [
+            "dođem",
+            "ću doći",
+            "dođoh"
+          ],
+          "answer": "dođem"
+        },
+        {
+          "id": "t2",
+          "text": "Dok ___ , ne uznemiravaj me.",
+          "options": [
+            "radim",
+            "uradim",
+            "ću raditi"
+          ],
+          "answer": "radim"
+        },
+        {
+          "id": "t3",
+          "text": "Pošto ___ ručak, izašli smo.",
+          "options": [
+            "smo pojeli",
+            "smo jeli",
+            "pojedosmo"
+          ],
+          "answer": "smo pojeli"
+        },
+        {
+          "id": "t4",
+          "text": "Pre nego što ___ , pozovi me.",
+          "options": [
+            "odeš",
+            "ćeš otići",
+            "otiđeš"
+          ],
+          "answer": "odeš"
+        },
+        {
+          "id": "t5",
+          "text": "Čim ___ , javi mi.",
+          "options": [
+            "stigneš",
+            "ćeš stići",
+            "stižeš"
+          ],
+          "answer": "stigneš"
+        },
+        {
+          "id": "t6",
+          "text": "Otkad ___ ovde, nisam ga video.",
+          "options": [
+            "živim",
+            "sam živeo",
+            "ću živeti"
+          ],
+          "answer": "živim"
+        },
+        {
+          "id": "t7",
+          "text": "Kad ___ mali, voleo si sladoled.",
+          "options": [
+            "si bio",
+            "budeš bio",
+            "bio si"
+          ],
+          "answer": "si bio"
+        },
+        {
+          "id": "t8",
+          "text": "Čekaću sve dok ne ___ .",
+          "options": [
+            "dođeš",
+            "ćeš doći",
+            "dođi"
+          ],
+          "answer": "dođeš"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice",
+      "instructionRu": "Соедините предложения с помощью союза в скобках.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Doći ću kući. Javiću ti. (kad)",
+          "answer": "Kad dođem kući, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "Ja čitam. On gleda TV. (dok)",
+          "answer": "Dok čitam, on gleda TV."
+        },
+        {
+          "id": "t3",
+          "text": "Pojeli smo ručak. Izašli smo. (pošto)",
+          "answer": "Pošto smo pojeli ručak, izašli smo."
+        },
+        {
+          "id": "t4",
+          "text": "Otići ćeš. Pozovi me. (pre nego što)",
+          "answer": "Pre nego što odeš, pozovi me."
+        },
+        {
+          "id": "t5",
+          "text": "Stigneš. Javi mi. (čim)",
+          "answer": "Čim stigneš, javi mi."
+        },
+        {
+          "id": "t6",
+          "text": "Živim ovde. Nisam ga video. (otkad)",
+          "answer": "Otkad živim ovde, nisam ga video."
+        },
+        {
+          "id": "t7",
+          "text": "Čekaću. Ti ne dođeš. (sve dok)",
+          "answer": "Čekaću sve dok ne dođeš."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Когда я приду домой, я позвоню тебе.",
+          "answer": "Kad dođem kući, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "Пока я читаю, он смотрит телевизор.",
+          "answer": "Dok čitam, on gleda TV."
+        },
+        {
+          "id": "t3",
+          "text": "После того как мы пообедали, мы вышли.",
+          "answer": "Pošto smo pojeli ručak, izašli smo."
+        },
+        {
+          "id": "t4",
+          "text": "Прежде чем уйдёшь, позвони мне.",
+          "answer": "Pre nego što odeš, pozovi me."
+        },
+        {
+          "id": "t5",
+          "text": "Как только приедешь, сообщи мне.",
+          "answer": "Čim stigneš, javi mi."
+        },
+        {
+          "id": "t6",
+          "text": "С тех пор как я живу здесь, я его не видел.",
+          "answer": "Otkad živim ovde, nisam ga video."
+        },
+        {
+          "id": "t7",
+          "text": "Я буду ждать, пока ты не придёшь.",
+          "answer": "Čekaću sve dok ne dođeš."
+        }
+      ]
+    }
+  ]
+}

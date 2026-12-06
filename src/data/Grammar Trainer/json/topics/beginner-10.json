@@ -1,0 +1,316 @@
+{
+  "id": "beginner-10",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "sentences",
+  "categoryTitleEn": "Sentences",
+  "categoryTitleRu": "Предложения",
+  "titleEn": "There is / There are",
+  "titleSr": "Ima / nema",
+  "titleRu": "Конструкция ima / nema (есть / нет)",
+  "rule": {
+    "summaryRu": "**ima** (есть) и **nema** (нет) + родительный падеж.\nIma kafe. Nema mleka. Ima knjiga. Nema problema.\nВопрос: **Ima li…?** *Ima li kafe?*\nОтрицание: **nema** (не «ne ima»).",
+    "examples": [
+      {
+        "sr": "Ima li kafe?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант по смыслу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(В магазине есть кофе?) ___ li kafe?",
+          "options": [
+            "Ima",
+            "Nema"
+          ],
+          "answer": "Ima"
+        },
+        {
+          "id": "t2",
+          "text": "(Молока нет.) ___ mleka.",
+          "options": [
+            "Ima",
+            "Nema"
+          ],
+          "answer": "Nema"
+        },
+        {
+          "id": "t3",
+          "text": "(В городе много людей.) U gradu ___ mnogo ljudi.",
+          "options": [
+            "ima",
+            "nema"
+          ],
+          "answer": "ima"
+        },
+        {
+          "id": "t4",
+          "text": "(Есть проблема?) ___ li problema?",
+          "options": [
+            "Ima",
+            "Nema"
+          ],
+          "answer": "Ima"
+        },
+        {
+          "id": "t5",
+          "text": "(Сегодня нет времени.) Danas ___ vremena.",
+          "options": [
+            "ima",
+            "nema"
+          ],
+          "answer": "nema"
+        },
+        {
+          "id": "t6",
+          "text": "(В комнате есть стулья.) U sobi ___ stolica.",
+          "options": [
+            "ima",
+            "nema"
+          ],
+          "answer": "ima"
+        },
+        {
+          "id": "t7",
+          "text": "(Дома нет хлеба.) ___ hleba u kući.",
+          "options": [
+            "Ima",
+            "Nema"
+          ],
+          "answer": "Nema"
+        },
+        {
+          "id": "t8",
+          "text": "(Есть вода?) ___ li vode?",
+          "options": [
+            "Ima",
+            "Nema"
+          ],
+          "answer": "Ima"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice sa *ima* ili *nema*",
+      "instructionRu": "Вставьте ima или nema по смыслу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ li kafe? (есть?)",
+          "answer": "Ima"
+        },
+        {
+          "id": "t2",
+          "text": "Ne, ___ kafe. (нет)",
+          "answer": "nema"
+        },
+        {
+          "id": "t3",
+          "text": "U gradu ___ mnogo ljudi. (есть)",
+          "answer": "ima"
+        },
+        {
+          "id": "t4",
+          "text": "Danas ___ vremena. (нет)",
+          "answer": "nema"
+        },
+        {
+          "id": "t5",
+          "text": "___ li problema? (есть?)",
+          "answer": "Ima"
+        },
+        {
+          "id": "t6",
+          "text": "Ne, ___ problema. (нет)",
+          "answer": "nema"
+        },
+        {
+          "id": "t7",
+          "text": "U sobi ___ stolica. (есть)",
+          "answer": "ima"
+        },
+        {
+          "id": "t8",
+          "text": "___ hleba u kući. (нет)",
+          "answer": "Nema"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Izaberite ispravan oblik imenice",
+      "instructionRu": "Выберите правильную форму существительного.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ima ___ .",
+          "options": [
+            "kafa",
+            "kafe"
+          ],
+          "answer": "kafe"
+        },
+        {
+          "id": "t2",
+          "text": "Nema ___ .",
+          "options": [
+            "voda",
+            "vode"
+          ],
+          "answer": "vode"
+        },
+        {
+          "id": "t3",
+          "text": "Ima ___ .",
+          "options": [
+            "hleb",
+            "hleba"
+          ],
+          "answer": "hleba"
+        },
+        {
+          "id": "t4",
+          "text": "Nema ___ .",
+          "options": [
+            "mleko",
+            "mleka"
+          ],
+          "answer": "mleka"
+        },
+        {
+          "id": "t5",
+          "text": "Ima ___ .",
+          "options": [
+            "knjiga",
+            "knjige"
+          ],
+          "answer": "knjiga"
+        },
+        {
+          "id": "t6",
+          "text": "Nema ___ .",
+          "options": [
+            "jabuka",
+            "jabuke"
+          ],
+          "answer": "jabuka"
+        },
+        {
+          "id": "t7",
+          "text": "Ima ___ .",
+          "options": [
+            "ljudi",
+            "ljude"
+          ],
+          "answer": "ljudi"
+        },
+        {
+          "id": "t8",
+          "text": "Nema ___ .",
+          "options": [
+            "vreme",
+            "vremena"
+          ],
+          "answer": "vremena"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Замените «ima» на «nema».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ima kafe.",
+          "answer": "Nema kafe."
+        },
+        {
+          "id": "t2",
+          "text": "Ima hleba.",
+          "answer": "Nema hleba."
+        },
+        {
+          "id": "t3",
+          "text": "Ima mleka.",
+          "answer": "Nema mleka."
+        },
+        {
+          "id": "t4",
+          "text": "Ima vode.",
+          "answer": "Nema vode."
+        },
+        {
+          "id": "t5",
+          "text": "Ima knjiga.",
+          "answer": "Nema knjiga."
+        },
+        {
+          "id": "t6",
+          "text": "Ima jabuka.",
+          "answer": "Nema jabuka."
+        },
+        {
+          "id": "t7",
+          "text": "Ima ljudi.",
+          "answer": "Nema ljudi."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Есть кофе?",
+          "answer": "Ima li kafe?"
+        },
+        {
+          "id": "t2",
+          "text": "Нет молока.",
+          "answer": "Nema mleka."
+        },
+        {
+          "id": "t3",
+          "text": "В городе много людей.",
+          "answer": "U gradu ima mnogo ljudi."
+        },
+        {
+          "id": "t4",
+          "text": "Сегодня нет времени.",
+          "answer": "Danas nema vremena."
+        },
+        {
+          "id": "t5",
+          "text": "В комнате есть стулья.",
+          "answer": "U sobi ima stolica."
+        },
+        {
+          "id": "t6",
+          "text": "Нет хлеба.",
+          "answer": "Nema hleba."
+        },
+        {
+          "id": "t7",
+          "text": "Есть вода?",
+          "answer": "Ima li vode?"
+        }
+      ]
+    }
+  ]
+}

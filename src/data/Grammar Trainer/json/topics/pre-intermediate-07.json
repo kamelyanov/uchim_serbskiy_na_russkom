@@ -1,0 +1,344 @@
+{
+  "id": "pre-intermediate-07",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Conditional: Real and Unreal",
+  "titleSr": "Kondicional: realno/irrealno",
+  "titleRu": "Кондиционал: реальное и нереальное условие",
+  "rule": {
+    "summaryRu": "- **Реальное условие:** *ako* + презенс/футур I. — *Ako budeš učio, položičeš ispit.*\n- **Нереальное настоящее/будущее:** *da* + презенс + **kondicional** (bih, bi…). — *Da imam vremena, putovao bih.*\n- **Нереальное прошедшее:** *da* + перфекат/плюсквамперфект + **kondicional**. — *Da si učio, položio bi ispit.*\n- *Kad bih imao novac, kupio bih auto.* — потенциальное условие.",
+    "examples": [
+      {
+        "sr": "ako",
+        "ru": ""
+      },
+      {
+        "sr": "Ako budeš učio, položičeš ispit.",
+        "ru": ""
+      },
+      {
+        "sr": "da",
+        "ru": ""
+      },
+      {
+        "sr": "Da imam vremena, putovao bih.",
+        "ru": ""
+      },
+      {
+        "sr": "Da si učio, položio bi ispit.",
+        "ru": ""
+      },
+      {
+        "sr": "Kad bih imao novac, kupio bih auto.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ako ___ vreme, ići ćemo u park.",
+          "options": [
+            "budeš imao",
+            "bi imao",
+            "imaš"
+          ],
+          "answer": "budeš imao"
+        },
+        {
+          "id": "t2",
+          "text": "Da imam vremena, ___ u park.",
+          "options": [
+            "išao bih",
+            "idem",
+            "ću ići"
+          ],
+          "answer": "išao bih"
+        },
+        {
+          "id": "t3",
+          "text": "Da sam na tvom mestu, ___ ga.",
+          "options": [
+            "bih pozvao",
+            "pozovem",
+            "ću pozvati"
+          ],
+          "answer": "bih pozvao"
+        },
+        {
+          "id": "t4",
+          "text": "Ako ___ kiša, ostaćemo kod kuće.",
+          "options": [
+            "pada",
+            "bi padala",
+            "bi pala"
+          ],
+          "answer": "pada"
+        },
+        {
+          "id": "t5",
+          "text": "Kad bih ___ novac, kupio bih auto.",
+          "options": [
+            "imao",
+            "imam",
+            "budem imao"
+          ],
+          "answer": "imao"
+        },
+        {
+          "id": "t6",
+          "text": "Da si učio, ___ ispit.",
+          "options": [
+            "položio bi",
+            "polažeš",
+            "ćeš položiti"
+          ],
+          "answer": "položio bi"
+        },
+        {
+          "id": "t7",
+          "text": "Ako ___ , javi mi.",
+          "options": [
+            "dođeš",
+            "bi došao",
+            "došao si"
+          ],
+          "answer": "dođeš"
+        },
+        {
+          "id": "t8",
+          "text": "Da smo krenuli ranije, ___ na vreme.",
+          "options": [
+            "bismo stigli",
+            "stižemo",
+            "ćemo stići"
+          ],
+          "answer": "bismo stigli"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в нужную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ako ___ (učiti), položičeš ispit.",
+          "answer": "budeš učio"
+        },
+        {
+          "id": "t2",
+          "text": "Da imam vremena, ___ (putovati) po svetu.",
+          "answer": "putovao bih"
+        },
+        {
+          "id": "t3",
+          "text": "Da sam na tvom mestu, ___ (pozvati) ga.",
+          "answer": "bih pozvao"
+        },
+        {
+          "id": "t4",
+          "text": "Ako ___ (padati) kiša, ostaćemo kod kuće.",
+          "answer": "bude padala"
+        },
+        {
+          "id": "t5",
+          "text": "Kad bih ___ (imati) novac, kupio bih auto.",
+          "answer": "imao"
+        },
+        {
+          "id": "t6",
+          "text": "Da si ___ (učiti), položio bi ispit.",
+          "answer": "učio"
+        },
+        {
+          "id": "t7",
+          "text": "Ako ___ (doći), javi mi.",
+          "answer": "dođeš"
+        },
+        {
+          "id": "t8",
+          "text": "Da smo ___ (krenuti) ranije, stigli bismo na vreme.",
+          "answer": "krenuli"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите реальное или нереальное условие.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ako sutra ___ kiša, nećemo ići.",
+          "options": [
+            "bude padala",
+            "bi padala"
+          ],
+          "answer": "bude padala"
+        },
+        {
+          "id": "t2",
+          "text": "Da sutra ___ kiša, ne bismo išli.",
+          "options": [
+            "bude padala",
+            "bi padala"
+          ],
+          "answer": "bi padala"
+        },
+        {
+          "id": "t3",
+          "text": "Ako ___ vremena, dođi.",
+          "options": [
+            "budeš imao",
+            "bi imao"
+          ],
+          "answer": "budeš imao"
+        },
+        {
+          "id": "t4",
+          "text": "Da ___ vremena, došao bih.",
+          "options": [
+            "imam",
+            "sam imao"
+          ],
+          "answer": "imam"
+        },
+        {
+          "id": "t5",
+          "text": "Da si ___ , ne bi propustio voz.",
+          "options": [
+            "požurio",
+            "se žurio"
+          ],
+          "answer": "požurio"
+        },
+        {
+          "id": "t6",
+          "text": "Ako se ___ , stići ćemo na vreme.",
+          "options": [
+            "požurimo",
+            "bismo požurili"
+          ],
+          "answer": "požurimo"
+        },
+        {
+          "id": "t7",
+          "text": "Kad bih ___ milion evra, kupio bih kuću.",
+          "options": [
+            "dobio",
+            "dobijem"
+          ],
+          "answer": "dobio"
+        },
+        {
+          "id": "t8",
+          "text": "Ako ___ milion evra, kupiću kuću.",
+          "options": [
+            "dobijem",
+            "bih dobio"
+          ],
+          "answer": "dobijem"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite realno u irealno",
+      "instructionRu": "Замените реальное условие нереальным.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ako imam vremena, doći ću.",
+          "answer": "Da imam vremena, došao bih."
+        },
+        {
+          "id": "t2",
+          "text": "Ako budeš učio, položičeš ispit.",
+          "answer": "Da učiš, položio bi ispit."
+        },
+        {
+          "id": "t3",
+          "text": "Ako dobijem novac, kupiću auto.",
+          "answer": "Da dobijem novac, kupio bih auto."
+        },
+        {
+          "id": "t4",
+          "text": "Ako padne kiša, ostaćemo kod kuće.",
+          "answer": "Da padne kiša, ostali bismo kod kuće."
+        },
+        {
+          "id": "t5",
+          "text": "Ako se požurimo, stići ćemo.",
+          "answer": "Da se požurimo, stigli bismo."
+        },
+        {
+          "id": "t6",
+          "text": "Ako on dođe, reći ću mu.",
+          "answer": "Da on dođe, rekao bih mu."
+        },
+        {
+          "id": "t7",
+          "text": "Ako dođeš, javi mi.",
+          "answer": "Da dođeš, javio bi mi."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Если будет время, я приду.",
+          "answer": "Ako bude vremena, doći ću."
+        },
+        {
+          "id": "t2",
+          "text": "Если бы у меня было время, я бы пришёл.",
+          "answer": "Da imam vremena, došao bih."
+        },
+        {
+          "id": "t3",
+          "text": "Если бы я был на твоём месте, я бы его пригласил.",
+          "answer": "Da sam na tvom mestu, pozvao bih ga."
+        },
+        {
+          "id": "t4",
+          "text": "Если пойдёт дождь, мы останемся дома.",
+          "answer": "Ako bude padala kiša, ostaćemo kod kuće."
+        },
+        {
+          "id": "t5",
+          "text": "Если бы пошёл дождь, мы бы остались дома.",
+          "answer": "Da je padala kiša, ostali bismo kod kuće."
+        },
+        {
+          "id": "t6",
+          "text": "Если бы ты учил, ты бы сдал экзамен.",
+          "answer": "Da si učio, položio bi ispit."
+        },
+        {
+          "id": "t7",
+          "text": "Если мы поторопимся, мы успеем.",
+          "answer": "Ako se požurimo, stići ćemo."
+        }
+      ]
+    }
+  ]
+}

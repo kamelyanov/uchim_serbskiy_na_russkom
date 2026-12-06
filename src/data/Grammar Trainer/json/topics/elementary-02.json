@@ -1,0 +1,332 @@
+{
+  "id": "elementary-02",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Future: negatives and questions",
+  "titleSr": "Futur I: negacija i pitanja",
+  "titleRu": "Футур I: отрицание и вопросы",
+  "rule": {
+    "summaryRu": "**neću / nećeš / neće / nećemo / nećete / neće** + инфинитив.\n*Ja neću raditi. Ona neće doći.*\nВопрос: **Da li ćeš…?**",
+    "examples": [
+      {
+        "sr": "Ja neću raditi. Ona neće doći.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную отрицательную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ raditi.",
+          "options": [
+            "neću",
+            "nećeš",
+            "neće"
+          ],
+          "answer": "neću"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ doći.",
+          "options": [
+            "neću",
+            "nećeš",
+            "neće"
+          ],
+          "answer": "nećeš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ putovati.",
+          "options": [
+            "neću",
+            "nećeš",
+            "neće"
+          ],
+          "answer": "neće"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ gledati film.",
+          "options": [
+            "nećemo",
+            "nećete",
+            "neće"
+          ],
+          "answer": "nećemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ učiti.",
+          "options": [
+            "nećemo",
+            "nećete",
+            "neće"
+          ],
+          "answer": "nećete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ igrati.",
+          "options": [
+            "nećemo",
+            "nećete",
+            "neće"
+          ],
+          "answer": "neće"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ kupiti hleb.",
+          "options": [
+            "neću",
+            "nećeš",
+            "neće"
+          ],
+          "answer": "neće"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ doći.",
+          "options": [
+            "nećemo",
+            "nećete",
+            "neće"
+          ],
+          "answer": "nećemo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice odričnim futurom",
+      "instructionRu": "Поставьте глагол в отрицательную форму будущего времени.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (raditi) sutra.",
+          "answer": "neću raditi"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (doći) večeras.",
+          "answer": "nećeš doći"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ (putovati) u Beograd.",
+          "answer": "neće putovati"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (gledati) film.",
+          "answer": "nećemo gledati"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (učiti) srpski.",
+          "answer": "nećete učiti"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (igrati) fudbal.",
+          "answer": "neće igrati"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ (kupiti) auto.",
+          "answer": "neće kupiti"
+        },
+        {
+          "id": "t8",
+          "text": "Ana ___ (pisati) pismo.",
+          "answer": "neće pisati"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ sutra u školu.",
+          "options": [
+            "neću ići",
+            "nećeš ići",
+            "neće ići"
+          ],
+          "answer": "neću ići"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ knjigu.",
+          "options": [
+            "neću čitati",
+            "nećeš čitati",
+            "neće čitati"
+          ],
+          "answer": "nećeš čitati"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ kafu.",
+          "options": [
+            "neću popiti",
+            "nećeš popiti",
+            "neće popiti"
+          ],
+          "answer": "neće popiti"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ film.",
+          "options": [
+            "nećemo gledati",
+            "nećete gledati",
+            "neće gledati"
+          ],
+          "answer": "nećemo gledati"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ u Beogradu.",
+          "options": [
+            "nećemo živeti",
+            "nećete živeti",
+            "neće živeti"
+          ],
+          "answer": "nećete živeti"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ u park.",
+          "options": [
+            "nećemo ići",
+            "nećete ići",
+            "neće ići"
+          ],
+          "answer": "neće ići"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ pismo.",
+          "options": [
+            "neću napisati",
+            "nećeš napisati",
+            "neće napisati"
+          ],
+          "answer": "neće napisati"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ ručati.",
+          "options": [
+            "nećemo ručati",
+            "nećete ručati",
+            "neće ručati"
+          ],
+          "answer": "nećemo ručati"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы, начиная с «Da li».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti ćeš doći.",
+          "answer": "Da li ćeš doći?"
+        },
+        {
+          "id": "t2",
+          "text": "Ona će putovati.",
+          "answer": "Da li će ona putovati?"
+        },
+        {
+          "id": "t3",
+          "text": "Vi ćete raditi.",
+          "answer": "Da li ćete raditi?"
+        },
+        {
+          "id": "t4",
+          "text": "Oni će gledati film.",
+          "answer": "Da li će oni gledati film?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi ćemo učiti.",
+          "answer": "Da li ćemo učiti?"
+        },
+        {
+          "id": "t6",
+          "text": "Marko će kupiti hleb.",
+          "answer": "Da li će Marko kupiti hleb?"
+        },
+        {
+          "id": "t7",
+          "text": "Ana će pisati pismo.",
+          "answer": "Da li će Ana pisati pismo?"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я не буду работать.",
+          "answer": "Neću raditi."
+        },
+        {
+          "id": "t2",
+          "text": "Ты не придёшь.",
+          "answer": "Nećeš doći."
+        },
+        {
+          "id": "t3",
+          "text": "Она не поедет.",
+          "answer": "Neće putovati."
+        },
+        {
+          "id": "t4",
+          "text": "Мы не будем смотреть фильм.",
+          "answer": "Nećemo gledati film."
+        },
+        {
+          "id": "t5",
+          "text": "Вы не будете учить.",
+          "answer": "Nećete učiti."
+        },
+        {
+          "id": "t6",
+          "text": "Они не будут играть.",
+          "answer": "Neće igrati."
+        },
+        {
+          "id": "t7",
+          "text": "Марко не купит хлеб.",
+          "answer": "Marko neće kupiti hleb."
+        }
+      ]
+    }
+  ]
+}

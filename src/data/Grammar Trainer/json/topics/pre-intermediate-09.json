@@ -1,0 +1,332 @@
+{
+  "id": "pre-intermediate-09",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "sentences",
+  "categoryTitleEn": "Sentences",
+  "categoryTitleRu": "Предложения",
+  "titleEn": "Relative Clauses with koji",
+  "titleSr": "Odnosne rečenice (koji)",
+  "titleRu": "Относительные придаточные (koji)",
+  "rule": {
+    "summaryRu": "**koji** согласуется с существительным-антецедентом в роде и числе, а падеж зависит от роли в придаточном.\n- Čovek **koji** stoji tamo… (N)\n- Knjiga **koju** čitam… (A)\n- Grad u **kojem** živim… (L)\n- Devojka **kojoj** sam dao knjigu… (D)\n- Prijatelj s **kojim** sam išao… (I)\n- Deca **koja** se igraju… (N ср. мн.)",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму «koji».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Čovek ___ stoji tamo je moj brat.",
+          "options": [
+            "koji",
+            "koju",
+            "kojem"
+          ],
+          "answer": "koji"
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga ___ čitam je zanimljiva.",
+          "options": [
+            "koji",
+            "koju",
+            "koje"
+          ],
+          "answer": "koju"
+        },
+        {
+          "id": "t3",
+          "text": "Grad u ___ živim je velik.",
+          "options": [
+            "koji",
+            "kojem",
+            "koju"
+          ],
+          "answer": "kojem"
+        },
+        {
+          "id": "t4",
+          "text": "Devojka ___ sam dao knjigu je Ana.",
+          "options": [
+            "koja",
+            "koju",
+            "kojoj"
+          ],
+          "answer": "kojoj"
+        },
+        {
+          "id": "t5",
+          "text": "Prijatelj s ___ sam išao je Marko.",
+          "options": [
+            "koji",
+            "kojim",
+            "kojem"
+          ],
+          "answer": "kojim"
+        },
+        {
+          "id": "t6",
+          "text": "Deca ___ se igraju su moja.",
+          "options": [
+            "koja",
+            "koji",
+            "koje"
+          ],
+          "answer": "koja"
+        },
+        {
+          "id": "t7",
+          "text": "Žene ___ rade ovde su nastavnice.",
+          "options": [
+            "koje",
+            "koji",
+            "kojih"
+          ],
+          "answer": "koje"
+        },
+        {
+          "id": "t8",
+          "text": "Auto ___ sam kupio je nov.",
+          "options": [
+            "koji",
+            "koju",
+            "kojeg"
+          ],
+          "answer": "koji"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom reči koji",
+      "instructionRu": "Поставьте «koji» в нужную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Čovek ___ (koji) stoji tamo je moj brat.",
+          "answer": "koji"
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga ___ (koji) čitam je zanimljiva.",
+          "answer": "koju"
+        },
+        {
+          "id": "t3",
+          "text": "Grad u ___ (koji) živim je velik.",
+          "answer": "kojem"
+        },
+        {
+          "id": "t4",
+          "text": "Devojka ___ (koji) sam dao knjigu je Ana.",
+          "answer": "kojoj"
+        },
+        {
+          "id": "t5",
+          "text": "Prijatelj s ___ (koji) sam išao je Marko.",
+          "answer": "kojim"
+        },
+        {
+          "id": "t6",
+          "text": "Deca ___ (koji) se igraju su moja.",
+          "answer": "koja"
+        },
+        {
+          "id": "t7",
+          "text": "Žene ___ (koji) rade ovde su nastavnice.",
+          "answer": "koje"
+        },
+        {
+          "id": "t8",
+          "text": "Auto ___ (koji) sam kupio je nov.",
+          "answer": "koji"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice",
+      "instructionRu": "Соедините предложения с помощью «koji».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "To je čovek. On stoji tamo.",
+          "answer": "To je čovek koji stoji tamo."
+        },
+        {
+          "id": "t2",
+          "text": "To je knjiga. Ja čitam knjigu.",
+          "answer": "To je knjiga koju čitam."
+        },
+        {
+          "id": "t3",
+          "text": "To je grad. Ja živim u gradu.",
+          "answer": "To je grad u kojem živim."
+        },
+        {
+          "id": "t4",
+          "text": "To je devojka. Ja sam dao knjigu devojci.",
+          "answer": "To je devojka kojoj sam dao knjigu."
+        },
+        {
+          "id": "t5",
+          "text": "To je prijatelj. Ja sam išao s prijateljem.",
+          "answer": "To je prijatelj s kojim sam išao."
+        },
+        {
+          "id": "t6",
+          "text": "To su deca. Deca se igraju u parku.",
+          "answer": "To su deca koja se igraju u parku."
+        },
+        {
+          "id": "t7",
+          "text": "To su žene. Žene rade ovde.",
+          "answer": "To su žene koje rade ovde."
+        },
+        {
+          "id": "t8",
+          "text": "To je auto. Ja sam kupio auto.",
+          "answer": "To je auto koji sam kupio."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму с предлогом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Grad ___ živim je velik.",
+          "options": [
+            "u kojem",
+            "koji",
+            "kojim"
+          ],
+          "answer": "u kojem"
+        },
+        {
+          "id": "t2",
+          "text": "Prijatelj ___ sam išao je Marko.",
+          "options": [
+            "s kojim",
+            "koji",
+            "kojem"
+          ],
+          "answer": "s kojim"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga ___ sam govorio je zanimljiva.",
+          "options": [
+            "o kojoj",
+            "koju",
+            "koja"
+          ],
+          "answer": "o kojoj"
+        },
+        {
+          "id": "t4",
+          "text": "Devojka ___ sam dao knjigu je Ana.",
+          "options": [
+            "kojoj",
+            "koju",
+            "koja"
+          ],
+          "answer": "kojoj"
+        },
+        {
+          "id": "t5",
+          "text": "Sto ___ je knjiga je nov.",
+          "options": [
+            "na kojem",
+            "koji",
+            "kojim"
+          ],
+          "answer": "na kojem"
+        },
+        {
+          "id": "t6",
+          "text": "Čovek ___ sam se javio je moj šef.",
+          "options": [
+            "kojem",
+            "koji",
+            "koju"
+          ],
+          "answer": "kojem"
+        },
+        {
+          "id": "t7",
+          "text": "Ulica ___ živim je mirna.",
+          "options": [
+            "u kojoj",
+            "koju",
+            "koja"
+          ],
+          "answer": "u kojoj"
+        },
+        {
+          "id": "t8",
+          "text": "Film ___ smo gledali je dobar.",
+          "options": [
+            "koji",
+            "koju",
+            "kojem"
+          ],
+          "answer": "koji"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Человек, который стоит там, — мой брат.",
+          "answer": "Čovek koji stoji tamo je moj brat."
+        },
+        {
+          "id": "t2",
+          "text": "Книга, которую я читаю, интересная.",
+          "answer": "Knjiga koju čitam je zanimljiva."
+        },
+        {
+          "id": "t3",
+          "text": "Город, в котором я живу, большой.",
+          "answer": "Grad u kojem živim je velik."
+        },
+        {
+          "id": "t4",
+          "text": "Девушка, которой я дал книгу, — Анна.",
+          "answer": "Devojka kojoj sam dao knjigu je Ana."
+        },
+        {
+          "id": "t5",
+          "text": "Друг, с которым я шёл, — Марко.",
+          "answer": "Prijatelj s kojim sam išao je Marko."
+        },
+        {
+          "id": "t6",
+          "text": "Дети, которые играют, — мои.",
+          "answer": "Deca koja se igraju su moja."
+        },
+        {
+          "id": "t7",
+          "text": "Машина, которую я купил, новая.",
+          "answer": "Auto koji sam kupio je nov."
+        }
+      ]
+    }
+  ]
+}

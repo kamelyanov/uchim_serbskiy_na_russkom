@@ -1,0 +1,344 @@
+{
+  "id": "pre-intermediate-25",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "modals",
+  "categoryTitleEn": "Modals",
+  "categoryTitleRu": "Модальные глаголы",
+  "titleEn": "Should / Could",
+  "titleSr": "Trebalo bi / mogao bi",
+  "titleRu": "Trebalo bi / mogao bi (следует / мог бы)",
+  "rule": {
+    "summaryRu": "- **trebalo bi da** + презенс — следует, стоит (для всех лиц): *Trebalo bi da učiš.*\n- **trebalo je da** + презенс — следовало (но не сделал): *Trebalo je da učiš.*\n- **mogao bi / mogla bi / mogli bi** + **da** + презенс — мог бы: *On bi mogao da pomogne.*\n- **bilo bi dobro da** + презенс — было бы хорошо, если бы: *Bilo bi dobro da krenemo.*",
+    "examples": [
+      {
+        "sr": "Trebalo bi da učiš.",
+        "ru": ""
+      },
+      {
+        "sr": "Trebalo je da učiš.",
+        "ru": ""
+      },
+      {
+        "sr": "On bi mogao da pomogne.",
+        "ru": ""
+      },
+      {
+        "sr": "Bilo bi dobro da krenemo.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ da učiš.",
+          "options": [
+            "Trebalo bi",
+            "Trebalo je",
+            "Mora"
+          ],
+          "answer": "Trebalo bi"
+        },
+        {
+          "id": "t2",
+          "text": "___ da dođeš ranije.",
+          "options": [
+            "Trebalo bi",
+            "Trebalo je",
+            "Može"
+          ],
+          "answer": "Trebalo bi"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ da pomogne.",
+          "options": [
+            "bi mogao",
+            "je mogao",
+            "može"
+          ],
+          "answer": "bi mogao"
+        },
+        {
+          "id": "t4",
+          "text": "___ bi bilo dobro da krenemo.",
+          "options": [
+            "Bilo",
+            "Bilo je",
+            "Bi"
+          ],
+          "answer": "Bilo"
+        },
+        {
+          "id": "t5",
+          "text": "Trebalo ___ da pozoveš Anu.",
+          "options": [
+            "bi",
+            "je",
+            "se"
+          ],
+          "answer": "bi"
+        },
+        {
+          "id": "t6",
+          "text": "Trebalo ___ da dođeš ranije. (следовало)",
+          "options": [
+            "je",
+            "bi",
+            "se"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ da ostane.",
+          "options": [
+            "bi mogla",
+            "je mogla",
+            "može"
+          ],
+          "answer": "bi mogla"
+        },
+        {
+          "id": "t8",
+          "text": "Mi ___ da krenemo.",
+          "options": [
+            "bismo mogli",
+            "smo mogli",
+            "možemo"
+          ],
+          "answer": "bismo mogli"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice",
+      "instructionRu": "Дополните предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (trebalo bi) da učiš.",
+          "answer": "Trebalo bi"
+        },
+        {
+          "id": "t2",
+          "text": "___ (trebalo bi) da dođeš ranije.",
+          "answer": "Trebalo bi"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ (moći) da pomogne.",
+          "answer": "bi mogao"
+        },
+        {
+          "id": "t4",
+          "text": "___ (bilo bi) dobro da krenemo.",
+          "answer": "Bilo bi"
+        },
+        {
+          "id": "t5",
+          "text": "Trebalo ___ (bi) da pozoveš Anu.",
+          "answer": "bi"
+        },
+        {
+          "id": "t6",
+          "text": "Trebalo ___ (je) da dođeš ranije.",
+          "answer": "je"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ (moći) da ostane.",
+          "answer": "bi mogla"
+        },
+        {
+          "id": "t8",
+          "text": "Mi ___ (moći) da krenemo.",
+          "answer": "bismo mogli"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите подходящую конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ da učiš svakog dana.",
+          "options": [
+            "Trebalo bi",
+            "Trebalo je",
+            "Mogao bi"
+          ],
+          "answer": "Trebalo bi"
+        },
+        {
+          "id": "t2",
+          "text": "___ da si učio svakog dana. (но ты не учился)",
+          "options": [
+            "Trebalo je",
+            "Trebalo bi",
+            "Mogao bi"
+          ],
+          "answer": "Trebalo je"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ da pomogne.",
+          "options": [
+            "bi mogao",
+            "trebalo je",
+            "mora"
+          ],
+          "answer": "bi mogao"
+        },
+        {
+          "id": "t4",
+          "text": "___ bi bilo dobro da krenemo.",
+          "options": [
+            "Bilo",
+            "Bilo je",
+            "Bi"
+          ],
+          "answer": "Bilo"
+        },
+        {
+          "id": "t5",
+          "text": "Trebalo ___ da pozoveš Anu.",
+          "options": [
+            "bi",
+            "je",
+            "se"
+          ],
+          "answer": "bi"
+        },
+        {
+          "id": "t6",
+          "text": "Trebalo ___ da dođeš ranije. (следовало)",
+          "options": [
+            "je",
+            "bi",
+            "se"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ da ostane.",
+          "options": [
+            "bi mogla",
+            "je mogla",
+            "može"
+          ],
+          "answer": "bi mogla"
+        },
+        {
+          "id": "t8",
+          "text": "Mi ___ da krenemo.",
+          "options": [
+            "bismo mogli",
+            "smo mogli",
+            "možemo"
+          ],
+          "answer": "bismo mogli"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Замените «morati» на более мягкую конструкцию по подсказке.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Moraš da učiš. (следует)",
+          "answer": "Trebalo bi da učiš."
+        },
+        {
+          "id": "t2",
+          "text": "Moraš da dođeš ranije. (следует)",
+          "answer": "Trebalo bi da dođeš ranije."
+        },
+        {
+          "id": "t3",
+          "text": "On mora da pomogne. (мог бы)",
+          "answer": "On bi mogao da pomogne."
+        },
+        {
+          "id": "t4",
+          "text": "Ona mora da ostane. (могла бы)",
+          "answer": "Ona bi mogla da ostane."
+        },
+        {
+          "id": "t5",
+          "text": "Mi moramo da krenemo. (могли бы)",
+          "answer": "Mi bismo mogli da krenemo."
+        },
+        {
+          "id": "t6",
+          "text": "Moraš da pozoveš Anu. (следовало)",
+          "answer": "Trebalo je da pozoveš Anu."
+        },
+        {
+          "id": "t7",
+          "text": "Treba da učiš. (следовало)",
+          "answer": "Trebalo je da učiš."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Тебе следует учиться.",
+          "answer": "Trebalo bi da učiš."
+        },
+        {
+          "id": "t2",
+          "text": "Тебе следовало учиться.",
+          "answer": "Trebalo je da učiš."
+        },
+        {
+          "id": "t3",
+          "text": "Он мог бы помочь.",
+          "answer": "On bi mogao da pomogne."
+        },
+        {
+          "id": "t4",
+          "text": "Она могла бы остаться.",
+          "answer": "Ona bi mogla da ostane."
+        },
+        {
+          "id": "t5",
+          "text": "Мы могли бы пойти.",
+          "answer": "Mi bismo mogli da krenemo."
+        },
+        {
+          "id": "t6",
+          "text": "Было бы хорошо, если бы мы пошли.",
+          "answer": "Bilo bi dobro da krenemo."
+        },
+        {
+          "id": "t7",
+          "text": "Тебе следовало бы позвонить Анне.",
+          "answer": "Trebalo bi da pozoveš Anu."
+        }
+      ]
+    }
+  ]
+}

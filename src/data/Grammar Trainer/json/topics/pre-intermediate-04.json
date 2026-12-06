@@ -1,0 +1,319 @@
+{
+  "id": "pre-intermediate-04",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Imperfect",
+  "titleSr": "Imperfekat",
+  "titleRu": "Имперфект",
+  "rule": {
+    "summaryRu": "имперфект — прошедшее время для длительного, повторяющегося или описательного действия; книжная форма.\nОкончания: **-ah, -aše, -aše, -asmo, -aste, -ahu**.\n- raditi → **rađah, rađaše, rađaše, rađasmo, rađaste, rađahu**\n- pisati → **pisah, pisaše, pisaše, pisasmo, pisaste, pisahu**\n- biti → **bejah, bejaše, bejaše, bejasmo, bejaste, bejahu**\n- ići → **iđah, iđaše, iđaše, iđasmo, iđaste, iđahu**\n- moći → **mogah, mogaše, mogaše, mogasmo, mogaste, mogahu**",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму имперфекта.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ u fabrici.",
+          "options": [
+            "rađah",
+            "radio sam",
+            "radim"
+          ],
+          "answer": "rađah"
+        },
+        {
+          "id": "t2",
+          "text": "On ___ pisma.",
+          "options": [
+            "pisaše",
+            "napisa",
+            "piše"
+          ],
+          "answer": "pisaše"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ mlada.",
+          "options": [
+            "bejaše",
+            "bila je",
+            "bi"
+          ],
+          "answer": "bejaše"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ u školu peške.",
+          "options": [
+            "iđasmo",
+            "išli smo",
+            "idemo"
+          ],
+          "answer": "iđasmo"
+        },
+        {
+          "id": "t5",
+          "text": "Oni ___ da pomognu.",
+          "options": [
+            "mogahu",
+            "mogli su",
+            "mogu"
+          ],
+          "answer": "mogahu"
+        },
+        {
+          "id": "t6",
+          "text": "Ti ___ more.",
+          "options": [
+            "gledaše",
+            "gledao si",
+            "gledaš"
+          ],
+          "answer": "gledaše"
+        },
+        {
+          "id": "t7",
+          "text": "Ja ___ autobus.",
+          "options": [
+            "čekah",
+            "čekao sam",
+            "čekam"
+          ],
+          "answer": "čekah"
+        },
+        {
+          "id": "t8",
+          "text": "Vi ___ tiho.",
+          "options": [
+            "govoraste",
+            "govorili ste",
+            "govorite"
+          ],
+          "answer": "govoraste"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice imperfektom",
+      "instructionRu": "Поставьте глагол в имперфект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (raditi) u fabrici.",
+          "answer": "rađah"
+        },
+        {
+          "id": "t2",
+          "text": "On ___ (pisati) pisma.",
+          "answer": "pisaše"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ (biti) mlada.",
+          "answer": "bejaše"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (ići) u školu peške.",
+          "answer": "iđasmo"
+        },
+        {
+          "id": "t5",
+          "text": "Oni ___ (moći) da pomognu.",
+          "answer": "mogahu"
+        },
+        {
+          "id": "t6",
+          "text": "Ti ___ (gledati) more.",
+          "answer": "gledaše"
+        },
+        {
+          "id": "t7",
+          "text": "Ja ___ (čekati) autobus.",
+          "answer": "čekah"
+        },
+        {
+          "id": "t8",
+          "text": "Vi ___ (govoriti) tiho.",
+          "answer": "govoraste"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите имперфект или перфекат по смыслу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dok sam ___ knjigu, on je ušao.",
+          "options": [
+            "čitao",
+            "pročitao"
+          ],
+          "answer": "čitao"
+        },
+        {
+          "id": "t2",
+          "text": "Svakog leta ___ smo na more.",
+          "options": [
+            "išli",
+            "otišli"
+          ],
+          "answer": "išli"
+        },
+        {
+          "id": "t3",
+          "text": "Juče ___ knjigu do kraja.",
+          "options": [
+            "sam čitao",
+            "sam pročitao"
+          ],
+          "answer": "sam pročitao"
+        },
+        {
+          "id": "t4",
+          "text": "Kad je bio mlad, ___ je u fabrici.",
+          "options": [
+            "radio",
+            "uradio"
+          ],
+          "answer": "radio"
+        },
+        {
+          "id": "t5",
+          "text": "Te večeri ___ je pismo i otišao.",
+          "options": [
+            "pisao",
+            "napisao"
+          ],
+          "answer": "napisao"
+        },
+        {
+          "id": "t6",
+          "text": "Dok je ___ , počistio sam sobu.",
+          "options": [
+            "spavao",
+            "zaspao"
+          ],
+          "answer": "spavao"
+        },
+        {
+          "id": "t7",
+          "text": "Prošle godine ___ smo kuću.",
+          "options": [
+            "gradili",
+            "izgradili"
+          ],
+          "answer": "izgradili"
+        },
+        {
+          "id": "t8",
+          "text": "Celog dana ___ smo kuću.",
+          "options": [
+            "gradili",
+            "izgradili"
+          ],
+          "answer": "gradili"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite u imperfekat",
+      "instructionRu": "Замените перфекат имперфектом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Išao sam u školu.",
+          "answer": "Iđah u školu."
+        },
+        {
+          "id": "t2",
+          "text": "Pisao je pisma.",
+          "answer": "Pisaše pisma."
+        },
+        {
+          "id": "t3",
+          "text": "Bila je mlada.",
+          "answer": "Bejaše mlada."
+        },
+        {
+          "id": "t4",
+          "text": "Radili smo u fabrici.",
+          "answer": "Rađasmo u fabrici."
+        },
+        {
+          "id": "t5",
+          "text": "Gledali ste more.",
+          "answer": "Gledaste more."
+        },
+        {
+          "id": "t6",
+          "text": "Mogli su da pomognu.",
+          "answer": "Mogahu da pomognu."
+        },
+        {
+          "id": "t7",
+          "text": "Čekala je autobus.",
+          "answer": "Čekaše autobus."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, используя имперфект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я работал на фабрике.",
+          "answer": "Rađah u fabrici."
+        },
+        {
+          "id": "t2",
+          "text": "Он писал письма.",
+          "answer": "Pisaše pisma."
+        },
+        {
+          "id": "t3",
+          "text": "Она была молодой.",
+          "answer": "Bejaše mlada."
+        },
+        {
+          "id": "t4",
+          "text": "Мы ходили в школу пешком.",
+          "answer": "Iđasmo u školu peške."
+        },
+        {
+          "id": "t5",
+          "text": "Они могли помочь.",
+          "answer": "Mogahu da pomognu."
+        },
+        {
+          "id": "t6",
+          "text": "Ты смотрел море.",
+          "answer": "Gledaše more."
+        },
+        {
+          "id": "t7",
+          "text": "Я ждал автобус.",
+          "answer": "Čekah autobus."
+        }
+      ]
+    }
+  ]
+}

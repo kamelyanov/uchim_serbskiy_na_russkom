@@ -18,6 +18,7 @@ import {
   Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw, ChevronRight,
   Download, Upload,
   BookMarked, Library,
+  Dumbbell,
   Volume2, Type, Beaker,
   type LucideIcon,
 } from 'lucide-react';
@@ -67,9 +68,10 @@ interface Props {
   onOpenVocab: () => void;
   onOpenReading: () => void;
   onOpenLab: () => void;
+  onOpenTrainer: () => void;
 }
 
-export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab }: Props) {
+export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab, onOpenTrainer }: Props) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
 
@@ -160,6 +162,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           {[
             { onClick: onOpenVocab, icon: BookMarked, label: 'Слова' },
             { onClick: onOpenGrammar, icon: Library, label: 'Грамматика' },
+            { onClick: onOpenTrainer, icon: Dumbbell, label: 'Тренажёр' },
             { onClick: onOpenReading, icon: Newspaper, label: 'Чтение' },
             { onClick: onOpenLab, icon: Beaker, label: 'Лаборатория' },
           ].map(({ onClick, icon: TabIcon, label }) => (

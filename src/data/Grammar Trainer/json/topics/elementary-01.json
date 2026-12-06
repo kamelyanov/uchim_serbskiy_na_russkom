@@ -1,0 +1,376 @@
+{
+  "id": "elementary-01",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Past Simple: negatives and questions",
+  "titleSr": "Perfekat: negacija i pitanja",
+  "titleRu": "Перфекат: отрицание и вопросы",
+  "rule": {
+    "summaryRu": "**nisam / nisi / nije / nismo / niste / nisu** + причастие.\n*Ja nisam bio. Ona nije čitala. Oni nisu došli.*\nВопрос: **Da li si…?** / **Jesi li…?**; **Da li je…?** / **Je li…?**",
+    "examples": [
+      {
+        "sr": "Ja nisam bio. Ona nije čitala. Oni nisu došli.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную отрицательную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ bio u školi.",
+          "options": [
+            "nisam",
+            "nije",
+            "nismo"
+          ],
+          "answer": "nisam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ čitao knjigu.",
+          "options": [
+            "nisam",
+            "nisi",
+            "nije"
+          ],
+          "answer": "nisi"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ radila juče.",
+          "options": [
+            "nisam",
+            "nisi",
+            "nije"
+          ],
+          "answer": "nije"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ gledali film.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "nismo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ govorili srpski.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "niste"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ došli.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "nisu"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ kupio hleb.",
+          "options": [
+            "nisam",
+            "nisi",
+            "nije"
+          ],
+          "answer": "nije"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ putovali.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "nismo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice odričnim oblikom",
+      "instructionRu": "Поставьте глагол в отрицательную форму прошедшего времени.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko ___ (doći) juče.",
+          "answer": "nije došao"
+        },
+        {
+          "id": "t2",
+          "text": "Ana ___ (čitati) knjigu.",
+          "answer": "nije čitala"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ (gledati) film.",
+          "answer": "nismo gledali"
+        },
+        {
+          "id": "t4",
+          "text": "Vi ___ (govoriti) srpski.",
+          "answer": "niste govorili"
+        },
+        {
+          "id": "t5",
+          "text": "Oni ___ (raditi) subotom.",
+          "answer": "nisu radili"
+        },
+        {
+          "id": "t6",
+          "text": "Ja ___ (kupiti) hleb. *(м. — kupio, ж. — kupila)*",
+          "answer": "nisam kupio",
+          "alternatives": [
+            "nisam kupio",
+            "nisam kupila"
+          ]
+        },
+        {
+          "id": "t7",
+          "text": "Ti ___ (pisati) pismo.",
+          "answer": "nisi pisao",
+          "alternatives": [
+            "nisi pisao",
+            "nisi pisala"
+          ]
+        },
+        {
+          "id": "t8",
+          "text": "Deca ___ (spavati) u sobi.",
+          "answer": "nisu spavala"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ bio u bioskopu.",
+          "options": [
+            "nisam",
+            "nije",
+            "nismo"
+          ],
+          "answer": "nisam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ čitao knjigu.",
+          "options": [
+            "nisam",
+            "nisi",
+            "nije"
+          ],
+          "answer": "nisi"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ došla.",
+          "options": [
+            "nisam",
+            "nisi",
+            "nije"
+          ],
+          "answer": "nije"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ gledali film.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "nismo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ radili juče.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "niste"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ putovali.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "nisu"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ kupio auto.",
+          "options": [
+            "nisam",
+            "nisi",
+            "nije"
+          ],
+          "answer": "nije"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ pisali.",
+          "options": [
+            "nismo",
+            "niste",
+            "nisu"
+          ],
+          "answer": "nismo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы. Используйте «Da li…?» или краткую форму «Jesi li…?».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti nisi bio u školi.",
+          "answer": "Da li si bio u školi?",
+          "alternatives": [
+            "Da li si bio u školi?",
+            "Jesi li bio u školi?"
+          ]
+        },
+        {
+          "id": "t2",
+          "text": "Ona nije čitala knjigu.",
+          "answer": "Da li je ona čitala knjigu?",
+          "alternatives": [
+            "Da li je ona čitala knjigu?",
+            "Je li ona čitala knjigu?"
+          ]
+        },
+        {
+          "id": "t3",
+          "text": "Vi niste gledali film.",
+          "answer": "Da li ste gledali film?",
+          "alternatives": [
+            "Da li ste gledali film?",
+            "Jeste li gledali film?"
+          ]
+        },
+        {
+          "id": "t4",
+          "text": "Oni nisu radili juče.",
+          "answer": "Da li su oni radili juče?",
+          "alternatives": [
+            "Da li su oni radili juče?",
+            "Jesu li oni radili juče?"
+          ]
+        },
+        {
+          "id": "t5",
+          "text": "Mi nismo govorili srpski.",
+          "answer": "Da li smo govorili srpski?",
+          "alternatives": [
+            "Da li smo govorili srpski?",
+            "Jesmo li govorili srpski?"
+          ]
+        },
+        {
+          "id": "t6",
+          "text": "Marko nije kupio hleb.",
+          "answer": "Da li je Marko kupio hleb?",
+          "alternatives": [
+            "Da li je Marko kupio hleb?",
+            "Je li Marko kupio hleb?"
+          ]
+        },
+        {
+          "id": "t7",
+          "text": "Ana nije pisala pismo.",
+          "answer": "Da li je Ana pisala pismo?",
+          "alternatives": [
+            "Da li je Ana pisala pismo?",
+            "Je li Ana pisala pismo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я не был в школе.",
+          "answer": "Nisam bio u školi.",
+          "alternatives": [
+            "Nisam bio u školi.",
+            "Nisam bila u školi."
+          ]
+        },
+        {
+          "id": "t2",
+          "text": "Она не читала книгу.",
+          "answer": "Ona nije čitala knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Мы не смотрели фильм.",
+          "answer": "Nismo gledali film."
+        },
+        {
+          "id": "t4",
+          "text": "Вы не говорили по-сербски.",
+          "answer": "Niste govorili srpski."
+        },
+        {
+          "id": "t5",
+          "text": "Они не работали вчера.",
+          "answer": "Nisu radili juče."
+        },
+        {
+          "id": "t6",
+          "text": "Марко не купил хлеб.",
+          "answer": "Marko nije kupio hleb."
+        },
+        {
+          "id": "t7",
+          "text": "Я не писал письмо.",
+          "answer": "Nisam pisao pismo.",
+          "alternatives": [
+            "Nisam pisao pismo.",
+            "Nisam pisala pismo."
+          ]
+        }
+      ]
+    }
+  ]
+}

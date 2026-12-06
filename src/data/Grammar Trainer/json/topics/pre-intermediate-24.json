@@ -1,0 +1,350 @@
+{
+  "id": "pre-intermediate-24",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "word-formation",
+  "categoryTitleEn": "Word formation",
+  "categoryTitleRu": "Словообразование",
+  "titleEn": "Suffixes",
+  "titleSr": "Sufiksi",
+  "titleRu": "Суффиксы",
+  "rule": {
+    "summaryRu": "суффиксы образуют существительные и прилагательные.\n- **-ost** — качество: mlad → mladost, hrabar → hrabrost\n- **-stvo** — собирательность/абстракция: prijatelj → prijateljstvo, dete → detinjstvo\n- **-telj** — лицо: učiti → učitelj, roditi → roditelj\n- **-ica** — лицо женского пола: učitelj → učiteljica, radnik → radnica\n- **-anje / -enje** — действие: pisati → pisanje, učiti → učenje\n- **-ina** — качество/предмет: dubok → dubina, brz → brzina\n- **-ski** — отношение: grad → gradski, student → studentski\n- **-ljiv** — способность/склонность: videti → vidljiv, osetiti → osetljiv\n- **-ast** — оттенок: plav → plavkast",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "fill",
+      "titleEn": "Obrazujte imenicu pomoću sufiksa",
+      "instructionRu": "Образуйте существительное с помощью суффикса.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "mlad → ___ (молодость)",
+          "answer": "mladost"
+        },
+        {
+          "id": "t2",
+          "text": "prijatelj → ___ (дружба)",
+          "answer": "prijateljstvo"
+        },
+        {
+          "id": "t3",
+          "text": "učiti → ___ (учение)",
+          "answer": "učenje"
+        },
+        {
+          "id": "t4",
+          "text": "pisati → ___ (писание)",
+          "answer": "pisanje"
+        },
+        {
+          "id": "t5",
+          "text": "čitati → ___ (чтение)",
+          "answer": "čitanje"
+        },
+        {
+          "id": "t6",
+          "text": "praviti → ___ (приготовление)",
+          "answer": "pravljenje"
+        },
+        {
+          "id": "t7",
+          "text": "lep → ___ (красота)",
+          "answer": "lepota"
+        },
+        {
+          "id": "t8",
+          "text": "dubok → ___ (глубина)",
+          "answer": "dubina"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Obrazujte pridev pomoću sufiksa",
+      "instructionRu": "Образуйте прилагательное с помощью суффикса.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad → ___ (городской)",
+          "answer": "gradski"
+        },
+        {
+          "id": "t2",
+          "text": "Srbija → ___ (сербский)",
+          "answer": "srpski"
+        },
+        {
+          "id": "t3",
+          "text": "student → ___ (студенческий)",
+          "answer": "studentski"
+        },
+        {
+          "id": "t4",
+          "text": "videti → ___ (видимый)",
+          "answer": "vidljiv"
+        },
+        {
+          "id": "t5",
+          "text": "osetiti → ___ (чувствительный)",
+          "answer": "osetljiv"
+        },
+        {
+          "id": "t6",
+          "text": "mir → ___ (спокойный)",
+          "answer": "miran"
+        },
+        {
+          "id": "t7",
+          "text": "plav → ___ (голубоватый)",
+          "answer": "plavkast"
+        },
+        {
+          "id": "t8",
+          "text": "Marko → ___ (Марков)",
+          "answer": "Markov"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильное производное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je dobar ___ . (учитель)",
+          "options": [
+            "učitelj",
+            "učiteljica",
+            "učenje"
+          ],
+          "answer": "učitelj"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ . (учительница)",
+          "options": [
+            "učitelj",
+            "učiteljica",
+            "učenje"
+          ],
+          "answer": "učiteljica"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ kuća. (городской)",
+          "options": [
+            "gradski",
+            "grad",
+            "gradstvo"
+          ],
+          "answer": "gradski"
+        },
+        {
+          "id": "t4",
+          "text": "Njegova ___ je velika. (храбрость)",
+          "options": [
+            "hrabrost",
+            "hrabar",
+            "hrabriti"
+          ],
+          "answer": "hrabrost"
+        },
+        {
+          "id": "t5",
+          "text": "___ srpskog jezika je teško. (изучение)",
+          "options": [
+            "Učenje",
+            "Učitelj",
+            "Učenik"
+          ],
+          "answer": "Učenje"
+        },
+        {
+          "id": "t6",
+          "text": "On je ___ čovek. (спокойный)",
+          "options": [
+            "miran",
+            "mir",
+            "mirno"
+          ],
+          "answer": "miran"
+        },
+        {
+          "id": "t7",
+          "text": "Ova boja je ___ . (голубоватая)",
+          "options": [
+            "plavkasta",
+            "plava",
+            "plavost"
+          ],
+          "answer": "plavkasta"
+        },
+        {
+          "id": "t8",
+          "text": "To je ___ knjiga. (студенческая)",
+          "options": [
+            "studentska",
+            "student",
+            "studentstvo"
+          ],
+          "answer": "studentska"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "match",
+      "titleEn": "Povežite sufiks sa njegovom funkcijom",
+      "instructionRu": "Соедините суффикс с его функцией.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "-ost",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "качество"
+        },
+        {
+          "id": "t2",
+          "text": "-stvo",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "собирательность"
+        },
+        {
+          "id": "t3",
+          "text": "-telj",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "лицо"
+        },
+        {
+          "id": "t4",
+          "text": "-ica",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "лицо женского пола"
+        },
+        {
+          "id": "t5",
+          "text": "-anje / -enje",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "действие"
+        },
+        {
+          "id": "t6",
+          "text": "-ski",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "отношение"
+        },
+        {
+          "id": "t7",
+          "text": "-ljiv",
+          "options": [
+            "качество",
+            "собирательность",
+            "лицо",
+            "лицо женского пола",
+            "действие",
+            "отношение",
+            "склонность"
+          ],
+          "answer": "склонность"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Молодость прекрасна.",
+          "answer": "Mladost je lepa."
+        },
+        {
+          "id": "t2",
+          "text": "Дружба важна.",
+          "answer": "Prijateljstvo je važno."
+        },
+        {
+          "id": "t3",
+          "text": "Учение — это труд.",
+          "answer": "Učenje je rad."
+        },
+        {
+          "id": "t4",
+          "text": "Он городской житель.",
+          "answer": "On je gradski stanovnik."
+        },
+        {
+          "id": "t5",
+          "text": "Она учительница.",
+          "answer": "Ona je učiteljica."
+        },
+        {
+          "id": "t6",
+          "text": "Это студенческая книга.",
+          "answer": "To je studentska knjiga."
+        },
+        {
+          "id": "t7",
+          "text": "Он спокойный человек.",
+          "answer": "On je miran čovek."
+        }
+      ]
+    }
+  ]
+}

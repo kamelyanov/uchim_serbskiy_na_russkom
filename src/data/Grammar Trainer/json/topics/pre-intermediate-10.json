@@ -1,0 +1,304 @@
+{
+  "id": "pre-intermediate-10",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "sentences",
+  "categoryTitleEn": "Sentences",
+  "categoryTitleRu": "Предложения",
+  "titleEn": "Reported Speech",
+  "titleSr": "Neupravni govor",
+  "titleRu": "Косвенная речь",
+  "rule": {
+    "summaryRu": "в косвенной речи используем **da** (утверждение), **da li** (общий вопрос), вопросительное слово (специальный вопрос).\n- «Idem kući.» → *Rekao je da ide kući.*\n- «Dođi!» → *Rekao mi je da dođem.*\n- «Gde živiš?» → *Pitao me je gde živim.*\n- «Da li si gladan?» → *Pitao me je da li sam gladan.*\nМеняются местоимения и обстоятельства: sada → tada, danas → tog dana, sutra → sledećeg dana, juče → prethodnog dana, ovde → tamo.",
+    "examples": [
+      {
+        "sr": "Rekao je da ide kući.",
+        "ru": ""
+      },
+      {
+        "sr": "Rekao mi je da dođem.",
+        "ru": ""
+      },
+      {
+        "sr": "Pitao me je gde živim.",
+        "ru": ""
+      },
+      {
+        "sr": "Pitao me je da li sam gladan.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму косвенной речи.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "«Idem kući.» → Rekao je da ___ kući.",
+          "options": [
+            "ide",
+            "idem",
+            "ići"
+          ],
+          "answer": "ide"
+        },
+        {
+          "id": "t2",
+          "text": "«Ti si dobar.» → Rekao mi je da ___ dobar.",
+          "options": [
+            "sam",
+            "je",
+            "si"
+          ],
+          "answer": "sam"
+        },
+        {
+          "id": "t3",
+          "text": "«Dođi!» → Rekao mi je da ___ .",
+          "options": [
+            "dođem",
+            "dođi",
+            "dolazim"
+          ],
+          "answer": "dođem"
+        },
+        {
+          "id": "t4",
+          "text": "«Gde živiš?» → Pitao me je gde ___ .",
+          "options": [
+            "živim",
+            "živiš",
+            "živi"
+          ],
+          "answer": "živim"
+        },
+        {
+          "id": "t5",
+          "text": "«Da li si gladan?» → Pitao me je da li ___ gladan.",
+          "options": [
+            "sam",
+            "si",
+            "je"
+          ],
+          "answer": "sam"
+        },
+        {
+          "id": "t6",
+          "text": "«Sutra idem u Beograd.» → Rekao je da ___ u Beograd.",
+          "options": [
+            "sledećeg dana ide",
+            "sutra ide",
+            "ide sutra"
+          ],
+          "answer": "sledećeg dana ide"
+        },
+        {
+          "id": "t7",
+          "text": "«Ovde je lepo.» → Rekao je da je ___ lepo.",
+          "options": [
+            "tamo",
+            "ovde",
+            "tu"
+          ],
+          "answer": "tamo"
+        },
+        {
+          "id": "t8",
+          "text": "«Danas radim.» → Rekao je da ___ radi.",
+          "options": [
+            "tog dana",
+            "danas",
+            "sutra"
+          ],
+          "answer": "tog dana"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice u neupravnom govoru",
+      "instructionRu": "Дополните косвенную речь.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "«Idem kući.» → Rekao je da ___ (ići) kući.",
+          "answer": "ide"
+        },
+        {
+          "id": "t2",
+          "text": "«Ti si dobar.» → Rekao mi je da ___ (biti) dobar.",
+          "answer": "sam"
+        },
+        {
+          "id": "t3",
+          "text": "«Dođi!» → Rekao mi je da ___ (doći).",
+          "answer": "dođem"
+        },
+        {
+          "id": "t4",
+          "text": "«Gde živiš?» → Pitao me je gde ___ (živeti).",
+          "answer": "živim"
+        },
+        {
+          "id": "t5",
+          "text": "«Da li si gladan?» → Pitao me je da li ___ (biti) gladan.",
+          "answer": "sam"
+        },
+        {
+          "id": "t6",
+          "text": "«Sutra idem u Beograd.» → Rekao je da ___ (ići) u Beograd sledećeg dana.",
+          "answer": "ide"
+        },
+        {
+          "id": "t7",
+          "text": "«Ovde je lepo.» → Rekao je da je ___ (tamo) lepo.",
+          "answer": "tamo"
+        },
+        {
+          "id": "t8",
+          "text": "«Danas radim.» → Rekao je da tog dana ___ (raditi).",
+          "answer": "radi"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite u neupravni govor",
+      "instructionRu": "Переведите прямую речь в косвенную.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "«Ja sam student.»",
+          "answer": "Rekao je da je student."
+        },
+        {
+          "id": "t2",
+          "text": "«Idem u školu.»",
+          "answer": "Rekao je da ide u školu."
+        },
+        {
+          "id": "t3",
+          "text": "«Ti si dobar prijatelj.»",
+          "answer": "Rekao mi je da sam dobar prijatelj."
+        },
+        {
+          "id": "t4",
+          "text": "«Sutra putujem.»",
+          "answer": "Rekao je da sledećeg dana putuje."
+        },
+        {
+          "id": "t5",
+          "text": "«Ovde je hladno.»",
+          "answer": "Rekao je da je tamo hladno."
+        },
+        {
+          "id": "t6",
+          "text": "«Danas radim.»",
+          "answer": "Rekao je da tog dana radi."
+        },
+        {
+          "id": "t7",
+          "text": "«Mi smo spremni.»",
+          "answer": "Rekao je da su spremni."
+        },
+        {
+          "id": "t8",
+          "text": "«Ona dolazi kasnije.»",
+          "answer": "Rekao je da ona dolazi kasnije."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite pitanja",
+      "instructionRu": "Переведите вопросы в косвенную речь.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "«Gde živiš?»",
+          "answer": "Pitao me je gde živim."
+        },
+        {
+          "id": "t2",
+          "text": "«Šta radiš?»",
+          "answer": "Pitao me je šta radim."
+        },
+        {
+          "id": "t3",
+          "text": "«Da li si gladan?»",
+          "answer": "Pitao me je da li sam gladan."
+        },
+        {
+          "id": "t4",
+          "text": "«Kada dolaziš?»",
+          "answer": "Pitao me je kada dolazim."
+        },
+        {
+          "id": "t5",
+          "text": "«Zašto plačeš?»",
+          "answer": "Pitao me je zašto plačem."
+        },
+        {
+          "id": "t6",
+          "text": "«Koliko imaš godina?»",
+          "answer": "Pitao me je koliko imam godina."
+        },
+        {
+          "id": "t7",
+          "text": "«Da li voliš kafu?»",
+          "answer": "Pitao me je da li volim kafu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он сказал, что идёт домой.",
+          "answer": "Rekao je da ide kući."
+        },
+        {
+          "id": "t2",
+          "text": "Она сказала, что я хороший друг.",
+          "answer": "Rekla mi je da sam dobar prijatelj."
+        },
+        {
+          "id": "t3",
+          "text": "Он спросил, где я живу.",
+          "answer": "Pitao me je gde živim."
+        },
+        {
+          "id": "t4",
+          "text": "Она спросила, голоден ли я.",
+          "answer": "Pitala me je da li sam gladan."
+        },
+        {
+          "id": "t5",
+          "text": "Он сказал, что завтра поедет в Белград.",
+          "answer": "Rekao je da sledećeg dana ide u Beograd."
+        },
+        {
+          "id": "t6",
+          "text": "Он сказал, что здесь холодно.",
+          "answer": "Rekao je da je tamo hladno."
+        },
+        {
+          "id": "t7",
+          "text": "Она спросила, что я делаю.",
+          "answer": "Pitala me je šta radim."
+        }
+      ]
+    }
+  ]
+}

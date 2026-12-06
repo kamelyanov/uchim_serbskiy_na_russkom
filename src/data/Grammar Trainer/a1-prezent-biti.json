@@ -1,0 +1,93 @@
+{
+  "id": "a1.tenses.prezent-biti",
+  "level": "beginner",
+  "category": "tenses",
+  "titleEn": "Present Tense. To be",
+  "titleRu": "Настоящее время. Глагол biti",
+  "titleSr": "Prezent glagola biti",
+  "rule": {
+    "summaryRu": "ja sam · ti si · on/ona/ono je · mi smo · vi ste · oni/one/ona su. Отрицание: nisam, nisi, nije, nismo, niste, nisu. Вопрос: Da li si…? / Jesi li…?",
+    "examples": [
+      { "sr": "Ja sam student.", "ru": "Я студент." },
+      { "sr": "Oni su kod kuće.", "ru": "Они дома." },
+      { "sr": "Ona nije umorna.", "ru": "Она не устала." }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "instructionRu": "Выберите правильный вариант",
+      "tasks": [
+        { "id": "t1", "text": "Ja ___ student.", "options": ["sam", "si", "je"], "answer": "sam", "explain": "ja → sam" },
+        { "id": "t2", "text": "Ti ___ iz Rusije.", "options": ["sam", "si", "je"], "answer": "si", "explain": "ti → si" },
+        { "id": "t3", "text": "Ona ___ nastavnica.", "options": ["sam", "si", "je"], "answer": "je", "explain": "ona → je" },
+        { "id": "t4", "text": "Mi ___ u Beogradu.", "options": ["smo", "ste", "su"], "answer": "smo", "explain": "mi → smo" },
+        { "id": "t5", "text": "Vi ___ umorni.", "options": ["smo", "ste", "su"], "answer": "ste", "explain": "vi → ste" },
+        { "id": "t6", "text": "Oni ___ kod kuće.", "options": ["smo", "ste", "su"], "answer": "su", "explain": "oni → su" },
+        { "id": "t7", "text": "Marko ___ moj brat.", "options": ["sam", "si", "je"], "answer": "je", "explain": "Marko (on) → je" },
+        { "id": "t8", "text": "Ja i Ana ___ prijatelji.", "options": ["smo", "ste", "su"], "answer": "smo", "explain": "ja i Ana (mi) → smo" }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "instructionRu": "Вставьте правильную форму глагола biti",
+      "tasks": [
+        { "id": "t1", "text": "Ja ___ iz Moskve.", "answer": ["sam"] },
+        { "id": "t2", "text": "Ana ___ moja sestra.", "answer": ["je"] },
+        { "id": "t3", "text": "Mi ___ studenti.", "answer": ["smo"] },
+        { "id": "t4", "text": "Ti ___ dobar prijatelj.", "answer": ["si"] },
+        { "id": "t5", "text": "Vi ___ u školi.", "answer": ["ste"] },
+        { "id": "t6", "text": "Marko i Petar ___ braća.", "answer": ["su"] },
+        { "id": "t7", "text": "Ona ___ lekar.", "answer": ["je"] },
+        { "id": "t8", "text": "Ja i ti ___ u parku.", "answer": ["smo"] }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "instructionRu": "Напишите отрицательные предложения",
+      "tasks": [
+        { "id": "t1", "text": "Ja sam student.", "answer": ["Ja nisam student."] },
+        { "id": "t2", "text": "Ona je umorna.", "answer": ["Ona nije umorna."] },
+        { "id": "t3", "text": "Mi smo kod kuće.", "answer": ["Mi nismo kod kuće."] },
+        { "id": "t4", "text": "Ti si gladan.", "answer": ["Ti nisi gladan."] },
+        { "id": "t5", "text": "Oni su u školi.", "answer": ["Oni nisu u školi."] },
+        { "id": "t6", "text": "Vi ste nastavnici.", "answer": ["Vi niste nastavnici."] },
+        { "id": "t7", "text": "Marko je lekar.", "answer": ["Marko nije lekar."] }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "instructionRu": "Напишите вопросы. Используйте «Da li…?» или краткую форму «Jesi li…?»",
+      "tasks": [
+        { "id": "t1", "text": "Ti si student.", "answer": ["Da li si student?", "Jesi li student?"] },
+        { "id": "t2", "text": "Ona je iz Srbije.", "answer": ["Da li je ona iz Srbije?", "Je li ona iz Srbije?"] },
+        { "id": "t3", "text": "Vi ste umorni.", "answer": ["Da li ste umorni?", "Jeste li umorni?"] },
+        { "id": "t4", "text": "Oni su kod kuće.", "answer": ["Da li su oni kod kuće?", "Jesu li oni kod kuće?"] },
+        { "id": "t5", "text": "Mi smo u školi.", "answer": ["Da li smo u školi?", "Jesmo li u školi?"] },
+        { "id": "t6", "text": "Ja sam dobar student.", "answer": ["Da li sam dobar student?", "Jesam li dobar student?"] },
+        { "id": "t7", "text": "Ana je lekar.", "answer": ["Da li je Ana lekar?", "Je li Ana lekar?"] }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "choice",
+      "instructionRu": "Заполните пропуски, выбирая правильную форму",
+      "text": "Marko i Ana ___ (1) iz Srbije. Oni ___ (2) studenti. Njihov grad ___ (3) Novi Sad. Marko ___ (4) dobar student, a Ana ___ (5) odlična studentkinja. Oni ___ (6) zadovoljni. Njihovi roditelji ___ (7) u Beogradu. Mi ___ (8) njihovi prijatelji.",
+      "options": ["sam", "si", "je", "smo", "ste", "su"],
+      "tasks": [
+        { "id": "t1", "text": "(1)", "answer": "su", "explain": "Marko i Ana (oni) → su" },
+        { "id": "t2", "text": "(2)", "answer": "su", "explain": "Oni → su" },
+        { "id": "t3", "text": "(3)", "answer": "je", "explain": "Njihov grad (on) → je" },
+        { "id": "t4", "text": "(4)", "answer": "je", "explain": "Marko (on) → je" },
+        { "id": "t5", "text": "(5)", "answer": "je", "explain": "Ana (ona) → je" },
+        { "id": "t6", "text": "(6)", "answer": "su", "explain": "Oni → su" },
+        { "id": "t7", "text": "(7)", "answer": "su", "explain": "Njihovi roditelji (oni) → su" },
+        { "id": "t8", "text": "(8)", "answer": "smo", "explain": "Mi → smo" }
+      ]
+    }
+  ]
+}

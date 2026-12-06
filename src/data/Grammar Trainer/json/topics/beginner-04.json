@@ -1,0 +1,327 @@
+{
+  "id": "beginner-04",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Be going to / will",
+  "titleSr": "Futur I",
+  "titleRu": "Будущее время (футур I)",
+  "rule": {
+    "summaryRu": "**ću / ćeš / će / ćemo / ćete / će** + инфинитив.\nJa ću raditi. Ti ćeš doći. Ona će putovati.\nОтрицание: **neću / nećeš / neće / nećemo / nećete / neće** + инфинитив.\nВопрос: **Da li ćeš…?**",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ sutra raditi.",
+          "options": [
+            "ću",
+            "ćeš",
+            "će"
+          ],
+          "answer": "ću"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ doći.",
+          "options": [
+            "ću",
+            "ćeš",
+            "će"
+          ],
+          "answer": "ćeš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ putovati.",
+          "options": [
+            "ću",
+            "ćeš",
+            "će"
+          ],
+          "answer": "će"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ učiti.",
+          "options": [
+            "ćemo",
+            "ćete",
+            "će"
+          ],
+          "answer": "ćemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ gledati film.",
+          "options": [
+            "ćemo",
+            "ćete",
+            "će"
+          ],
+          "answer": "ćete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ igrati fudbal.",
+          "options": [
+            "ćemo",
+            "ćete",
+            "će"
+          ],
+          "answer": "će"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ kupiti hleb.",
+          "options": [
+            "ću",
+            "ćeš",
+            "će"
+          ],
+          "answer": "će"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ doći.",
+          "options": [
+            "ćemo",
+            "ćete",
+            "će"
+          ],
+          "answer": "ćemo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom futura",
+      "instructionRu": "Поставьте глагол в будущее время.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (putovati) u Beograd.",
+          "answer": "ću putovati"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (učiti) srpski.",
+          "answer": "ćeš učiti"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ (doći) sutra.",
+          "answer": "će doći"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (gledati) film.",
+          "answer": "ćemo gledati"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (raditi) u ponedeljak.",
+          "answer": "ćete raditi"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (igrati) fudbal.",
+          "answer": "će igrati"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ (kupiti) hleb.",
+          "answer": "će kupiti"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ (pisati) pismo.",
+          "answer": "ćemo pisati"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja sutra ___ u školu.",
+          "options": [
+            "ću ići",
+            "ćeš ići",
+            "će ići"
+          ],
+          "answer": "ću ići"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ knjigu.",
+          "options": [
+            "ću čitati",
+            "ćeš čitati",
+            "će čitati"
+          ],
+          "answer": "ćeš čitati"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ kafu.",
+          "options": [
+            "ću popiti",
+            "ćeš popiti",
+            "će popiti"
+          ],
+          "answer": "će popiti"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ film.",
+          "options": [
+            "ćemo gledati",
+            "ćete gledati",
+            "će gledati"
+          ],
+          "answer": "ćemo gledati"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ u Beogradu.",
+          "options": [
+            "ćemo živeti",
+            "ćete živeti",
+            "će živeti"
+          ],
+          "answer": "ćete živeti"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ u park.",
+          "options": [
+            "ćemo ići",
+            "ćete ići",
+            "će ići"
+          ],
+          "answer": "će ići"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ pismo.",
+          "options": [
+            "ću napisati",
+            "ćeš napisati",
+            "će napisati"
+          ],
+          "answer": "će napisati"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ ručati.",
+          "options": [
+            "ćemo ručati",
+            "ćete ručati",
+            "će ručati"
+          ],
+          "answer": "ćemo ručati"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ću raditi.",
+          "answer": "Ja neću raditi."
+        },
+        {
+          "id": "t2",
+          "text": "Ti ćeš doći.",
+          "answer": "Ti nećeš doći."
+        },
+        {
+          "id": "t3",
+          "text": "Ona će putovati.",
+          "answer": "Ona neće putovati."
+        },
+        {
+          "id": "t4",
+          "text": "Mi ćemo gledati film.",
+          "answer": "Mi nećemo gledati film."
+        },
+        {
+          "id": "t5",
+          "text": "Vi ćete učiti.",
+          "answer": "Vi nećete učiti."
+        },
+        {
+          "id": "t6",
+          "text": "Oni će igrati.",
+          "answer": "Oni neće igrati."
+        },
+        {
+          "id": "t7",
+          "text": "Marko će kupiti hleb.",
+          "answer": "Marko neće kupiti hleb."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы, начиная с «Da li».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti ćeš doći.",
+          "answer": "Da li ćeš doći?"
+        },
+        {
+          "id": "t2",
+          "text": "Ona će putovati.",
+          "answer": "Da li će ona putovati?"
+        },
+        {
+          "id": "t3",
+          "text": "Vi ćete raditi.",
+          "answer": "Da li ćete raditi?"
+        },
+        {
+          "id": "t4",
+          "text": "Oni će gledati film.",
+          "answer": "Da li će oni gledati film?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi ćemo učiti.",
+          "answer": "Da li ćemo učiti?"
+        },
+        {
+          "id": "t6",
+          "text": "Marko će kupiti hleb.",
+          "answer": "Da li će Marko kupiti hleb?"
+        },
+        {
+          "id": "t7",
+          "text": "Ana će pisati pismo.",
+          "answer": "Da li će Ana pisati pismo?"
+        }
+      ]
+    }
+  ]
+}

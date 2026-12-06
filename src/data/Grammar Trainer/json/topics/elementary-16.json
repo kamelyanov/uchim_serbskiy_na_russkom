@@ -1,0 +1,327 @@
+{
+  "id": "elementary-16",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Demonstrative Pronouns",
+  "titleSr": "Pokazne zamenice",
+  "titleRu": "Указательные местоимения",
+  "rule": {
+    "summaryRu": "**ovaj / taj / onaj** согласуются с существительным.\n| | м.р. | ж.р. | ср.р. | мн.ч. |\n|---|---|---|---|---|\n| ovaj | ovaj grad | ova kuća | ovo selo | ovi / ove / ova |\n| taj | taj grad | ta kuća | to selo | ti / te / ta |\n| onaj | onaj grad | ona kuća | ono selo | oni / one / ona |",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ grad je velik.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ovaj"
+        },
+        {
+          "id": "t2",
+          "text": "___ kuća je nova.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ova"
+        },
+        {
+          "id": "t3",
+          "text": "___ selo je malo.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ovo"
+        },
+        {
+          "id": "t4",
+          "text": "___ gradovi su veliki.",
+          "options": [
+            "Ovi",
+            "Ove",
+            "Ova"
+          ],
+          "answer": "Ovi"
+        },
+        {
+          "id": "t5",
+          "text": "___ kuće su nove.",
+          "options": [
+            "Ovi",
+            "Ove",
+            "Ova"
+          ],
+          "answer": "Ove"
+        },
+        {
+          "id": "t6",
+          "text": "___ sela su mala.",
+          "options": [
+            "Ovi",
+            "Ove",
+            "Ova"
+          ],
+          "answer": "Ova"
+        },
+        {
+          "id": "t7",
+          "text": "___ knjiga je moja.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ova"
+        },
+        {
+          "id": "t8",
+          "text": "___ more je plavo.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ovo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте указательное местоимение в нужную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (ovaj) grad je velik.",
+          "answer": "Ovaj"
+        },
+        {
+          "id": "t2",
+          "text": "___ (ovaj) kuća je nova.",
+          "answer": "Ova"
+        },
+        {
+          "id": "t3",
+          "text": "___ (ovaj) selo je malo.",
+          "answer": "Ovo"
+        },
+        {
+          "id": "t4",
+          "text": "___ (ovaj) gradovi su veliki.",
+          "answer": "Ovi"
+        },
+        {
+          "id": "t5",
+          "text": "___ (ovaj) kuće su nove.",
+          "answer": "Ove"
+        },
+        {
+          "id": "t6",
+          "text": "___ (ovaj) sela su mala.",
+          "answer": "Ova"
+        },
+        {
+          "id": "t7",
+          "text": "___ (taj) knjiga je moja.",
+          "answer": "Ta"
+        },
+        {
+          "id": "t8",
+          "text": "___ (onaj) more je plavo.",
+          "answer": "Ono"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ čovek je moj brat.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ovaj"
+        },
+        {
+          "id": "t2",
+          "text": "___ žena je moja sestra.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ova"
+        },
+        {
+          "id": "t3",
+          "text": "___ dete je moj sin.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ovo"
+        },
+        {
+          "id": "t4",
+          "text": "___ ljudi su moji prijatelji.",
+          "options": [
+            "Ovi",
+            "Ove",
+            "Ova"
+          ],
+          "answer": "Ovi"
+        },
+        {
+          "id": "t5",
+          "text": "___ žene su moje sestre.",
+          "options": [
+            "Ovi",
+            "Ove",
+            "Ova"
+          ],
+          "answer": "Ove"
+        },
+        {
+          "id": "t6",
+          "text": "___ deca su moja.",
+          "options": [
+            "Ovi",
+            "Ove",
+            "Ova"
+          ],
+          "answer": "Ova"
+        },
+        {
+          "id": "t7",
+          "text": "___ knjiga je zanimljiva.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ova"
+        },
+        {
+          "id": "t8",
+          "text": "___ more je toplo.",
+          "options": [
+            "Ovaj",
+            "Ova",
+            "Ovo"
+          ],
+          "answer": "Ovo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Zamenite «neki» sa «ovaj»",
+      "instructionRu": "Замените неопределённое местоимение указательным.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "To je neki grad.",
+          "answer": "To je ovaj grad."
+        },
+        {
+          "id": "t2",
+          "text": "To je neka kuća.",
+          "answer": "To je ova kuća."
+        },
+        {
+          "id": "t3",
+          "text": "To je neko selo.",
+          "answer": "To je ovo selo."
+        },
+        {
+          "id": "t4",
+          "text": "To su neki gradovi.",
+          "answer": "To su ovi gradovi."
+        },
+        {
+          "id": "t5",
+          "text": "To su neke kuće.",
+          "answer": "To su ove kuće."
+        },
+        {
+          "id": "t6",
+          "text": "To su neka sela.",
+          "answer": "To su ova sela."
+        },
+        {
+          "id": "t7",
+          "text": "To je neka knjiga.",
+          "answer": "To je ova knjiga."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Этот город большой.",
+          "answer": "Ovaj grad je velik."
+        },
+        {
+          "id": "t2",
+          "text": "Эта книга новая.",
+          "answer": "Ova knjiga je nova."
+        },
+        {
+          "id": "t3",
+          "text": "Это село маленькое.",
+          "answer": "Ovo selo je malo."
+        },
+        {
+          "id": "t4",
+          "text": "Эти дома большие.",
+          "answer": "Ove kuće su velike."
+        },
+        {
+          "id": "t5",
+          "text": "Эти люди — мои друзья.",
+          "answer": "Ovi ljudi su moji prijatelji."
+        },
+        {
+          "id": "t6",
+          "text": "Та книга моя.",
+          "answer": "Ta knjiga je moja."
+        },
+        {
+          "id": "t7",
+          "text": "То море синее.",
+          "answer": "Ono more je plavo."
+        }
+      ]
+    }
+  ]
+}

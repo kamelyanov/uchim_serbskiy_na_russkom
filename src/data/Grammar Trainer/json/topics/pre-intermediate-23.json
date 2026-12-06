@@ -1,0 +1,327 @@
+{
+  "id": "pre-intermediate-23",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "word-formation",
+  "categoryTitleEn": "Word formation",
+  "categoryTitleRu": "Словообразование",
+  "titleEn": "Prefixes",
+  "titleSr": "Prefiksi",
+  "titleRu": "Приставки",
+  "rule": {
+    "summaryRu": "приставки меняют направление, результат или характер действия.\n- **do-** — прибытие, добавление: doći, doleteti, dopisati\n- **od-** — удаление: otići, odleteti, odgovoriti\n- **pre-** — через, пере-: preći, preleteti, prepisati\n- **po-** — начало, завершение: poleteti, pojesti, popiti\n- **iz-** — из, наружу: izaći, izgraditi, izvaditi\n- **u-** — внутрь: ući, uneti, uraditi\n- **raz-** — разделение: razbiti, razgovarati, razumeti\n- **s-** — с, вниз, вместе: sići, skupiti, sastaviti\n- **za-** — начало, запереть: započeti, zaključati, zaraditi",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite odgovarajuće značenje",
+      "instructionRu": "Выберите значение приставки.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "doći",
+          "options": [
+            "прибыть",
+            "уйти",
+            "перейти"
+          ],
+          "answer": "прибыть"
+        },
+        {
+          "id": "t2",
+          "text": "otići",
+          "options": [
+            "прибыть",
+            "уйти",
+            "войти"
+          ],
+          "answer": "уйти"
+        },
+        {
+          "id": "t3",
+          "text": "preleteti",
+          "options": [
+            "перелететь",
+            "улететь",
+            "взлететь"
+          ],
+          "answer": "перелететь"
+        },
+        {
+          "id": "t4",
+          "text": "ući",
+          "options": [
+            "войти",
+            "выйти",
+            "уйти"
+          ],
+          "answer": "войти"
+        },
+        {
+          "id": "t5",
+          "text": "izaći",
+          "options": [
+            "войти",
+            "выйти",
+            "прийти"
+          ],
+          "answer": "выйти"
+        },
+        {
+          "id": "t6",
+          "text": "razbiti",
+          "options": [
+            "разбить",
+            "собрать",
+            "запереть"
+          ],
+          "answer": "разбить"
+        },
+        {
+          "id": "t7",
+          "text": "zaključati",
+          "options": [
+            "запереть",
+            "открыть",
+            "выйти"
+          ],
+          "answer": "запереть"
+        },
+        {
+          "id": "t8",
+          "text": "sastaviti",
+          "options": [
+            "разбить",
+            "собрать",
+            "уйти"
+          ],
+          "answer": "собрать"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dodajte ispravan prefiks",
+      "instructionRu": "Добавьте приставку по значению.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (ići) kući. (уйти)",
+          "answer": "otići"
+        },
+        {
+          "id": "t2",
+          "text": "___ (leteti) na jug. (улететь)",
+          "answer": "odleteti"
+        },
+        {
+          "id": "t3",
+          "text": "___ (leteti) preko mora. (перелететь)",
+          "answer": "preleteti"
+        },
+        {
+          "id": "t4",
+          "text": "___ (leteti) iz Beograda. (взлететь)",
+          "answer": "poleteti"
+        },
+        {
+          "id": "t5",
+          "text": "___ (pisati) pismo. (написать)",
+          "answer": "napisati"
+        },
+        {
+          "id": "t6",
+          "text": "___ (čitati) knjigu. (прочитать)",
+          "answer": "pročitati"
+        },
+        {
+          "id": "t7",
+          "text": "___ (raditi) zadatak. (сделать)",
+          "answer": "uraditi"
+        },
+        {
+          "id": "t8",
+          "text": "___ (graditi) kuću. (построить)",
+          "answer": "izgraditi"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите глагол с подходящей приставкой.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Molim te, ___ ovo pismo. (перепиши)",
+          "options": [
+            "prepiši",
+            "napiši",
+            "dopiši"
+          ],
+          "answer": "prepiši"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ knjigu. (прочитала)",
+          "options": [
+            "pročitala",
+            "napisala",
+            "prepisala"
+          ],
+          "answer": "pročitala"
+        },
+        {
+          "id": "t3",
+          "text": "Marko je ___ zadatak. (сделал)",
+          "options": [
+            "uradio",
+            "zaradio",
+            "odradio"
+          ],
+          "answer": "uradio"
+        },
+        {
+          "id": "t4",
+          "text": "Ptice su ___ na jug. (улетели)",
+          "options": [
+            "odletele",
+            "doletele",
+            "preletele"
+          ],
+          "answer": "odletele"
+        },
+        {
+          "id": "t5",
+          "text": "Avion je ___ iz Beograda. (взлетел)",
+          "options": [
+            "poleteo",
+            "doleteo",
+            "preleteo"
+          ],
+          "answer": "poleteo"
+        },
+        {
+          "id": "t6",
+          "text": "On je ___ kući. (пришёл)",
+          "options": [
+            "došao",
+            "otišao",
+            "ušao"
+          ],
+          "answer": "došao"
+        },
+        {
+          "id": "t7",
+          "text": "Deca su ___ kolač. (съели)",
+          "options": [
+            "pojela",
+            "najela",
+            "izjela"
+          ],
+          "answer": "pojela"
+        },
+        {
+          "id": "t8",
+          "text": "Ja sam ___ kafu. (выпил)",
+          "options": [
+            "popio",
+            "napio",
+            "prepio"
+          ],
+          "answer": "popio"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в приставке.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je otišao u kancelariju u pet sati. (пришёл)",
+          "answer": "On je došao u kancelariju u pet sati."
+        },
+        {
+          "id": "t2",
+          "text": "Ptice su doletele na jug.",
+          "answer": "Ptice su odletele na jug."
+        },
+        {
+          "id": "t3",
+          "text": "Ana je napisala knjigu. (прочитала)",
+          "answer": "Ana je pročitala knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Marko je uradio zadatak ceo dan. (делал)",
+          "answer": "Marko je radio zadatak ceo dan."
+        },
+        {
+          "id": "t5",
+          "text": "Ja sam pio kafu do kraja.",
+          "answer": "Ja sam popio kafu do kraja."
+        },
+        {
+          "id": "t6",
+          "text": "Ona je gledala film do kraja.",
+          "answer": "Ona je pogledala film do kraja."
+        },
+        {
+          "id": "t7",
+          "text": "Deca su izjela kolač.",
+          "answer": "Deca su pojela kolač."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я переписал письмо.",
+          "answer": "Prepisao sam pismo."
+        },
+        {
+          "id": "t2",
+          "text": "Она прочитала книгу.",
+          "answer": "Pročitala je knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Мы построили дом.",
+          "answer": "Izgradili smo kuću."
+        },
+        {
+          "id": "t4",
+          "text": "Самолёт взлетел.",
+          "answer": "Avion je poleteo."
+        },
+        {
+          "id": "t5",
+          "text": "Птицы улетели на юг.",
+          "answer": "Ptice su odletele na jug."
+        },
+        {
+          "id": "t6",
+          "text": "Он пришёл домой.",
+          "answer": "Došao je kući."
+        },
+        {
+          "id": "t7",
+          "text": "Я выпил кофе.",
+          "answer": "Popio sam kafu."
+        }
+      ]
+    }
+  ]
+}

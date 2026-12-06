@@ -1,0 +1,380 @@
+{
+  "id": "beginner-03",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Past Simple",
+  "titleSr": "Perfekat (prošlo vreme)",
+  "titleRu": "Прошедшее время (перфекат)",
+  "rule": {
+    "summaryRu": "**sam / si / je / smo / ste / su** + причастие.\nПричастие: *-o* (м.р.), *-la* (ж.р.), *-lo* (ср.р.), *-li* (мн. м.), *-le* (мн. ж.).\nraditi → radio, radila, radilo, radili, radile\nОтрицание: **nisam / nisi / nije / nismo / niste / nisu** + причастие.\nВопрос: **Da li si…?** / **Jesi li…?**",
+    "examples": [
+      {
+        "sr": "-o",
+        "ru": ""
+      },
+      {
+        "sr": "-la",
+        "ru": ""
+      },
+      {
+        "sr": "-lo",
+        "ru": ""
+      },
+      {
+        "sr": "-li",
+        "ru": ""
+      },
+      {
+        "sr": "-le",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ juče u parku.",
+          "options": [
+            "sam bio",
+            "si bio",
+            "je bio"
+          ],
+          "answer": "sam bio"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ knjigu.",
+          "options": [
+            "sam čitao",
+            "si čitao",
+            "je čitao"
+          ],
+          "answer": "si čitao"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ u školi.",
+          "options": [
+            "sam radila",
+            "si radila",
+            "je radila"
+          ],
+          "answer": "je radila"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ film.",
+          "options": [
+            "smo gledali",
+            "ste gledali",
+            "su gledali"
+          ],
+          "answer": "smo gledali"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ u Beogradu.",
+          "options": [
+            "smo živeli",
+            "ste živeli",
+            "su živeli"
+          ],
+          "answer": "ste živeli"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ kafu.",
+          "options": [
+            "smo pili",
+            "ste pili",
+            "su pili"
+          ],
+          "answer": "su pili"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ pismo.",
+          "options": [
+            "sam napisala",
+            "si napisala",
+            "je napisala"
+          ],
+          "answer": "je napisala"
+        },
+        {
+          "id": "t8",
+          "text": "Marko i ja ___ u bioskop.",
+          "options": [
+            "smo išli",
+            "ste išli",
+            "su išli"
+          ],
+          "answer": "smo išli"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom glagola",
+      "instructionRu": "Поставьте глагол в скобках в форму прошедшего времени.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko ___ (raditi) juče.",
+          "answer": "je radio"
+        },
+        {
+          "id": "t2",
+          "text": "Ana ___ (čitati) knjigu.",
+          "answer": "je čitala"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ (gledati) film.",
+          "answer": "smo gledali"
+        },
+        {
+          "id": "t4",
+          "text": "Vi ___ (govoriti) srpski.",
+          "answer": "ste govorili"
+        },
+        {
+          "id": "t5",
+          "text": "Oni ___ (nositi) torbe.",
+          "answer": "su nosili"
+        },
+        {
+          "id": "t6",
+          "text": "Ja ___ (kupiti) hleb. *(м. — kupio, ж. — kupila)*",
+          "answer": "sam kupio",
+          "alternatives": [
+            "sam kupio",
+            "sam kupila"
+          ]
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ (pisati) pismo.",
+          "answer": "je pisala"
+        },
+        {
+          "id": "t8",
+          "text": "Marko i Petar ___ (igrati) fudbal.",
+          "answer": "su igrali"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ u bioskop.",
+          "options": [
+            "sam išao",
+            "si išao",
+            "je išao"
+          ],
+          "answer": "sam išao"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ knjigu.",
+          "options": [
+            "sam čitao",
+            "si čitao",
+            "je čitao"
+          ],
+          "answer": "si čitao"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ u restoranu.",
+          "options": [
+            "sam radila",
+            "si radila",
+            "je radila"
+          ],
+          "answer": "je radila"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ film.",
+          "options": [
+            "smo gledali",
+            "ste gledali",
+            "su gledali"
+          ],
+          "answer": "smo gledali"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ u Novom Sadu.",
+          "options": [
+            "smo živeli",
+            "ste živeli",
+            "su živeli"
+          ],
+          "answer": "ste živeli"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ kafu.",
+          "options": [
+            "smo pili",
+            "ste pili",
+            "su pili"
+          ],
+          "answer": "su pili"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ pismo.",
+          "options": [
+            "sam napisao",
+            "si napisao",
+            "je napisao"
+          ],
+          "answer": "je napisao"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ u park.",
+          "options": [
+            "smo išli",
+            "ste išli",
+            "su išli"
+          ],
+          "answer": "smo išli"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja sam bio u školi.",
+          "answer": "Ja nisam bio u školi."
+        },
+        {
+          "id": "t2",
+          "text": "Ona je čitala knjigu.",
+          "answer": "Ona nije čitala knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Mi smo gledali film.",
+          "answer": "Mi nismo gledali film."
+        },
+        {
+          "id": "t4",
+          "text": "Ti si pisao pismo.",
+          "answer": "Ti nisi pisao pismo."
+        },
+        {
+          "id": "t5",
+          "text": "Oni su radili juče.",
+          "answer": "Oni nisu radili juče."
+        },
+        {
+          "id": "t6",
+          "text": "Vi ste govorili srpski.",
+          "answer": "Vi niste govorili srpski."
+        },
+        {
+          "id": "t7",
+          "text": "Marko je kupio hleb.",
+          "answer": "Marko nije kupio hleb."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы. Используйте «Da li…?» или краткую форму «Jesi li…?».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti si bio u školi.",
+          "answer": "Da li si bio u školi?",
+          "alternatives": [
+            "Da li si bio u školi?",
+            "Jesi li bio u školi?"
+          ]
+        },
+        {
+          "id": "t2",
+          "text": "Ona je čitala knjigu.",
+          "answer": "Da li je ona čitala knjigu?",
+          "alternatives": [
+            "Da li je ona čitala knjigu?",
+            "Je li ona čitala knjigu?"
+          ]
+        },
+        {
+          "id": "t3",
+          "text": "Vi ste gledali film.",
+          "answer": "Da li ste gledali film?",
+          "alternatives": [
+            "Da li ste gledali film?",
+            "Jeste li gledali film?"
+          ]
+        },
+        {
+          "id": "t4",
+          "text": "Oni su radili juče.",
+          "answer": "Da li su oni radili juče?",
+          "alternatives": [
+            "Da li su oni radili juče?",
+            "Jesu li oni radili juče?"
+          ]
+        },
+        {
+          "id": "t5",
+          "text": "Mi smo govorili srpski.",
+          "answer": "Da li smo govorili srpski?",
+          "alternatives": [
+            "Da li smo govorili srpski?",
+            "Jesmo li govorili srpski?"
+          ]
+        },
+        {
+          "id": "t6",
+          "text": "Marko je kupio hleb.",
+          "answer": "Da li je Marko kupio hleb?",
+          "alternatives": [
+            "Da li je Marko kupio hleb?",
+            "Je li Marko kupio hleb?"
+          ]
+        },
+        {
+          "id": "t7",
+          "text": "Ana je pisala pismo.",
+          "answer": "Da li je Ana pisala pismo?",
+          "alternatives": [
+            "Da li je Ana pisala pismo?",
+            "Je li Ana pisala pismo?"
+          ]
+        }
+      ]
+    }
+  ]
+}

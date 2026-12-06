@@ -1,0 +1,327 @@
+{
+  "id": "elementary-11",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Vocative",
+  "titleSr": "Vokativ",
+  "titleRu": "Звательный падеж (вокатив)",
+  "rule": {
+    "summaryRu": "обращение.\n- м.р. на согласный: Ivan → **Ivane**, brat → **brate**, prijatelj → **prijatelju**, gospodin → **gospodine**\n- м.р. на -o: Marko → **Marko**\n- ж.р. -a → -o: Ana → **Ano**, mama → **mamo**\n- ср.р. = номинатив: selo → **selo**\n- мн.ч. = номинатив мн.: drugovi → **drugovi**",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму обращения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ , kako si?",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marko"
+        },
+        {
+          "id": "t2",
+          "text": "___ , gde si?",
+          "options": [
+            "Ana",
+            "Ane",
+            "Ano"
+          ],
+          "answer": "Ano"
+        },
+        {
+          "id": "t3",
+          "text": "___ , dođi!",
+          "options": [
+            "Ivan",
+            "Ivana",
+            "Ivane"
+          ],
+          "answer": "Ivane"
+        },
+        {
+          "id": "t4",
+          "text": "___ , pomozi mi!",
+          "options": [
+            "brat",
+            "brata",
+            "brate"
+          ],
+          "answer": "brate"
+        },
+        {
+          "id": "t5",
+          "text": "___ , sedi!",
+          "options": [
+            "gospodin",
+            "gospodina",
+            "gospodine"
+          ],
+          "answer": "gospodine"
+        },
+        {
+          "id": "t6",
+          "text": "___ , čekaj!",
+          "options": [
+            "mama",
+            "mame",
+            "mamo"
+          ],
+          "answer": "mamo"
+        },
+        {
+          "id": "t7",
+          "text": "___ , gde je knjiga?",
+          "options": [
+            "prijatelj",
+            "prijatelja",
+            "prijatelju"
+          ],
+          "answer": "prijatelju"
+        },
+        {
+          "id": "t8",
+          "text": "___ , dobrodošli!",
+          "options": [
+            "drugovi",
+            "drugova",
+            "drugovima"
+          ],
+          "answer": "drugovi"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice vokativom",
+      "instructionRu": "Поставьте слово в форму обращения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (Marko), kako si?",
+          "answer": "Marko"
+        },
+        {
+          "id": "t2",
+          "text": "___ (Ana), gde si?",
+          "answer": "Ano"
+        },
+        {
+          "id": "t3",
+          "text": "___ (Ivan), dođi!",
+          "answer": "Ivane"
+        },
+        {
+          "id": "t4",
+          "text": "___ (brat), pomozi mi!",
+          "answer": "brate"
+        },
+        {
+          "id": "t5",
+          "text": "___ (gospodin), sedi!",
+          "answer": "gospodine"
+        },
+        {
+          "id": "t6",
+          "text": "___ (mama), čekaj!",
+          "answer": "mamo"
+        },
+        {
+          "id": "t7",
+          "text": "___ (prijatelj), gde je knjiga?",
+          "answer": "prijatelju"
+        },
+        {
+          "id": "t8",
+          "text": "___ (drugovi), dobrodošli!",
+          "answer": "drugovi"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ , kako si?",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marko"
+        },
+        {
+          "id": "t2",
+          "text": "___ , gde si?",
+          "options": [
+            "Ana",
+            "Ane",
+            "Ano"
+          ],
+          "answer": "Ano"
+        },
+        {
+          "id": "t3",
+          "text": "___ , dođi!",
+          "options": [
+            "Ivan",
+            "Ivana",
+            "Ivane"
+          ],
+          "answer": "Ivane"
+        },
+        {
+          "id": "t4",
+          "text": "___ , pomozi mi!",
+          "options": [
+            "brat",
+            "brata",
+            "brate"
+          ],
+          "answer": "brate"
+        },
+        {
+          "id": "t5",
+          "text": "___ , sedi!",
+          "options": [
+            "gospodin",
+            "gospodina",
+            "gospodine"
+          ],
+          "answer": "gospodine"
+        },
+        {
+          "id": "t6",
+          "text": "___ , čekaj!",
+          "options": [
+            "mama",
+            "mame",
+            "mamo"
+          ],
+          "answer": "mamo"
+        },
+        {
+          "id": "t7",
+          "text": "___ , gde je knjiga?",
+          "options": [
+            "prijatelj",
+            "prijatelja",
+            "prijatelju"
+          ],
+          "answer": "prijatelju"
+        },
+        {
+          "id": "t8",
+          "text": "___ , dobrodošli!",
+          "options": [
+            "drugovi",
+            "drugova",
+            "drugovima"
+          ],
+          "answer": "drugovi"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Obratite se osobi",
+      "instructionRu": "Составьте обращение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko → ___ , kako si?",
+          "answer": "Marko, kako si?"
+        },
+        {
+          "id": "t2",
+          "text": "Ana → ___ , gde si?",
+          "answer": "Ano, gde si?"
+        },
+        {
+          "id": "t3",
+          "text": "Ivan → ___ , dođi!",
+          "answer": "Ivane, dođi!"
+        },
+        {
+          "id": "t4",
+          "text": "brat → ___ , pomozi mi!",
+          "answer": "Brate, pomozi mi!"
+        },
+        {
+          "id": "t5",
+          "text": "mama → ___ , čekaj!",
+          "answer": "Mamo, čekaj!"
+        },
+        {
+          "id": "t6",
+          "text": "prijatelj → ___ , gde je knjiga?",
+          "answer": "Prijatelju, gde je knjiga?"
+        },
+        {
+          "id": "t7",
+          "text": "drugovi → ___ , dobrodošli!",
+          "answer": "Drugovi, dobrodošli!"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко, как ты?",
+          "answer": "Marko, kako si?"
+        },
+        {
+          "id": "t2",
+          "text": "Анна, где ты?",
+          "answer": "Ano, gde si?"
+        },
+        {
+          "id": "t3",
+          "text": "Иван, иди сюда!",
+          "answer": "Ivane, dođi ovamo!"
+        },
+        {
+          "id": "t4",
+          "text": "Брат, помоги мне!",
+          "answer": "Brate, pomozi mi!"
+        },
+        {
+          "id": "t5",
+          "text": "Мама, подожди!",
+          "answer": "Mamo, čekaj!"
+        },
+        {
+          "id": "t6",
+          "text": "Друг, где книга?",
+          "answer": "Prijatelju, gde je knjiga?"
+        },
+        {
+          "id": "t7",
+          "text": "Друзья, добро пожаловать!",
+          "answer": "Drugovi, dobrodošli!"
+        }
+      ]
+    }
+  ]
+}

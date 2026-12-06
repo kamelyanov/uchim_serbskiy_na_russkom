@@ -1,0 +1,332 @@
+{
+  "id": "pre-intermediate-15",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "word-order",
+  "categoryTitleEn": "Word order",
+  "categoryTitleRu": "Порядок слов",
+  "titleEn": "Short Pronouns",
+  "titleSr": "Kratke zamenice",
+  "titleRu": "Краткие формы местоимений",
+  "rule": {
+    "summaryRu": "краткие формы местоимений.\n- **Аккузатив/генитив:** me, te, ga, je, nas, vas, ih\n- **Датив:** mi, ti, mu, joj, nam, vam, im\n- **Возвратное:** se, si\nПосле предлогов употребляются полные формы: **na mene, kod tebe, s njim, o njoj**.\n- *Vidim ga.* *Dajem mu knjigu.* *Govorim o njemu.* *Idem s njom.*",
+    "examples": [
+      {
+        "sr": "Vidim ga.",
+        "ru": ""
+      },
+      {
+        "sr": "Dajem mu knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Govorim o njemu.",
+        "ru": ""
+      },
+      {
+        "sr": "Idem s njom.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму местоимения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Vidiš ___ ? (ja)",
+          "options": [
+            "me",
+            "mene",
+            "mi"
+          ],
+          "answer": "me"
+        },
+        {
+          "id": "t2",
+          "text": "On ide kod ___ . (ti)",
+          "options": [
+            "tebe",
+            "te",
+            "ti"
+          ],
+          "answer": "tebe"
+        },
+        {
+          "id": "t3",
+          "text": "Daj ___ knjigu. (ja)",
+          "options": [
+            "mi",
+            "me",
+            "meni"
+          ],
+          "answer": "mi"
+        },
+        {
+          "id": "t4",
+          "text": "Govorim o ___ . (on)",
+          "options": [
+            "njemu",
+            "mu",
+            "ga"
+          ],
+          "answer": "njemu"
+        },
+        {
+          "id": "t5",
+          "text": "Čekam ___ . (oni)",
+          "options": [
+            "ih",
+            "njih",
+            "im"
+          ],
+          "answer": "ih"
+        },
+        {
+          "id": "t6",
+          "text": "Idem s ___ . (ona)",
+          "options": [
+            "njom",
+            "je",
+            "joj"
+          ],
+          "answer": "njom"
+        },
+        {
+          "id": "t7",
+          "text": "Reci ___ . (mi)",
+          "options": [
+            "nam",
+            "nas",
+            "nama"
+          ],
+          "answer": "nam"
+        },
+        {
+          "id": "t8",
+          "text": "Vidim ___ . (vi)",
+          "options": [
+            "vas",
+            "vam",
+            "vi"
+          ],
+          "answer": "vas"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnom zamenicom",
+      "instructionRu": "Вставьте нужную форму местоимения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Vidiš ___ ? (ja)",
+          "answer": "me"
+        },
+        {
+          "id": "t2",
+          "text": "On ide kod ___ . (ti)",
+          "answer": "tebe"
+        },
+        {
+          "id": "t3",
+          "text": "Daj ___ knjigu. (ja)",
+          "answer": "mi"
+        },
+        {
+          "id": "t4",
+          "text": "Govorim o ___ . (on)",
+          "answer": "njemu"
+        },
+        {
+          "id": "t5",
+          "text": "Čekam ___ . (oni)",
+          "answer": "ih"
+        },
+        {
+          "id": "t6",
+          "text": "Idem s ___ . (ona)",
+          "answer": "njom"
+        },
+        {
+          "id": "t7",
+          "text": "Reci ___ . (mi)",
+          "answer": "nam"
+        },
+        {
+          "id": "t8",
+          "text": "Vidim ___ . (vi)",
+          "answer": "vas"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Zamenite imenicu zamenicom",
+      "instructionRu": "Замените существительное местоимением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Vidim Marka.",
+          "answer": "Vidim ga."
+        },
+        {
+          "id": "t2",
+          "text": "Vidim Anu.",
+          "answer": "Vidim je."
+        },
+        {
+          "id": "t3",
+          "text": "Dajem knjigu Marku.",
+          "answer": "Dajem mu knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Dajem knjigu Ani.",
+          "answer": "Dajem joj knjigu."
+        },
+        {
+          "id": "t5",
+          "text": "Čekam decu.",
+          "answer": "Čekam ih."
+        },
+        {
+          "id": "t6",
+          "text": "Govorim o Marku.",
+          "answer": "Govorim o njemu."
+        },
+        {
+          "id": "t7",
+          "text": "Idem s Anom.",
+          "answer": "Idem s njom."
+        },
+        {
+          "id": "t8",
+          "text": "Pišem pismo Mariji.",
+          "answer": "Pišem joj pismo."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "ga",
+            "Vidim"
+          ],
+          "answer": "Vidim ga."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "joj",
+            "Dajem",
+            "knjigu"
+          ],
+          "answer": "Dajem joj knjigu."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "mi",
+            "Rekao",
+            "je"
+          ],
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "ih",
+            "Čekam"
+          ],
+          "answer": "Čekam ih."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "sam",
+            "ga",
+            "Video"
+          ],
+          "answer": "Video sam ga."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "mu",
+            "ga",
+            "Dao",
+            "sam"
+          ],
+          "answer": "Dao sam mu ga."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "se",
+            "Oni",
+            "su",
+            "igrali"
+          ],
+          "answer": "Oni su se igrali."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я вижу его.",
+          "answer": "Vidim ga."
+        },
+        {
+          "id": "t2",
+          "text": "Я вижу её.",
+          "answer": "Vidim je."
+        },
+        {
+          "id": "t3",
+          "text": "Я даю ему книгу.",
+          "answer": "Dajem mu knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Я даю ей книгу.",
+          "answer": "Dajem joj knjigu."
+        },
+        {
+          "id": "t5",
+          "text": "Я жду их.",
+          "answer": "Čekam ih."
+        },
+        {
+          "id": "t6",
+          "text": "Я говорю о нём.",
+          "answer": "Govorim o njemu."
+        },
+        {
+          "id": "t7",
+          "text": "Я иду с ней.",
+          "answer": "Idem s njom."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "id": "pre-intermediate-16",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "word-order",
+  "categoryTitleEn": "Word order",
+  "categoryTitleRu": "Порядок слов",
+  "titleEn": "Word Order: Focus",
+  "titleSr": "Red reči: fokus",
+  "titleRu": "Порядок слов: фокус",
+  "rule": {
+    "summaryRu": "нейтральный порядок — **подлежащее + сказуемое + дополнение**.\nДля фокуса нужный элемент выносится в конец или начало:\n- *Marko je kupio knjigu.* — нейтрально.\n- *Knjigu je kupio Marko.* — фокус на «Marko».\n- *Marko je knjigu kupio.* — фокус на действии.\nЭнклитики при этом остаются на втором месте.",
+    "examples": [
+      {
+        "sr": "Marko je kupio knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Knjigu je kupio Marko.",
+        "ru": ""
+      },
+      {
+        "sr": "Marko je knjigu kupio.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "fill",
+      "titleEn": "Izaberite neutralan red reči",
+      "instructionRu": "Выберите предложение с нейтральным порядком слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "a) Marko je kupio knjigu.  b) Marko kupio je knjigu.  c) Je Marko kupio knjigu.",
+          "answer": "a"
+        },
+        {
+          "id": "t2",
+          "text": "a) Ja sam juče išao u školu.  b) Ja juče sam išao u školu.  c) Ja sam išao juče u školu.",
+          "answer": "a"
+        },
+        {
+          "id": "t3",
+          "text": "a) Ona mi je dala knjigu.  b) Ona je mi dala knjigu.  c) Ona mi dala je knjigu.",
+          "answer": "a"
+        },
+        {
+          "id": "t4",
+          "text": "a) Da li si video Marka?  b) Da li video si Marka?  c) Da li si Marka video?",
+          "answer": "a"
+        },
+        {
+          "id": "t5",
+          "text": "a) Knjigu je kupio Marko.  b) Knjigu kupio je Marko.  c) Je knjigu kupio Marko.",
+          "answer": "a"
+        },
+        {
+          "id": "t6",
+          "text": "a) Juče smo išli u bioskop.  b) Juče smo u bioskop išli.  c) Smo juče išli u bioskop.",
+          "answer": "a"
+        },
+        {
+          "id": "t7",
+          "text": "a) On je uvek pio kafu ujutru.  b) On uvek je pio kafu ujutru.  c) On je pio uvek kafu ujutru.",
+          "answer": "a"
+        },
+        {
+          "id": "t8",
+          "text": "a) Ana je rekla da dolazi sutra.  b) Ana rekla je da dolazi sutra.  c) Ana je rekla da sutra dolazi.",
+          "answer": "a"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "je",
+            "Marko",
+            "kupio",
+            "knjigu"
+          ],
+          "answer": "Marko je kupio knjigu."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "sam",
+            "Ja",
+            "išao",
+            "u",
+            "školu"
+          ],
+          "answer": "Ja sam išao u školu."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "mi",
+            "Ona",
+            "je",
+            "dala",
+            "knjigu"
+          ],
+          "answer": "Ona mi je dala knjigu."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "si",
+            "Da li",
+            "video",
+            "Marka"
+          ],
+          "answer": "Da li si video Marka?"
+        },
+        {
+          "id": "t5",
+          "words": [
+            "je",
+            "Knjigu",
+            "kupio",
+            "Marko"
+          ],
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "smo",
+            "Juče",
+            "išli",
+            "u",
+            "bioskop"
+          ],
+          "answer": "Juče smo išli u bioskop."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "je",
+            "On",
+            "uvek",
+            "pio",
+            "kafu",
+            "ujutru"
+          ],
+          "answer": "On je uvek pio kafu ujutru."
+        },
+        {
+          "id": "t8",
+          "words": [
+            "je",
+            "Ana",
+            "rekla",
+            "da",
+            "dolazi",
+            "sutra"
+          ],
+          "answer": "Ana je rekla da dolazi sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Izaberite odgovor sa ispravnim fokusom",
+      "instructionRu": "Выберите ответ, в котором логическое ударение падает на нужное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ko je kupio knjigu?",
+          "options": [
+            "Knjigu je kupio Marko.",
+            "Marko je kupio knjigu.",
+            "Marko je knjigu kupio."
+          ],
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t2",
+          "text": "Šta je Marko kupio?",
+          "options": [
+            "Marko je kupio knjigu.",
+            "Knjigu je kupio Marko.",
+            "Marko je knjigu kupio."
+          ],
+          "answer": "Marko je kupio knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Šta je Marko uradio?",
+          "options": [
+            "Marko je knjigu kupio.",
+            "Marko je kupio knjigu.",
+            "Knjigu je kupio Marko."
+          ],
+          "answer": "Marko je knjigu kupio."
+        },
+        {
+          "id": "t4",
+          "text": "Kada si išao u školu?",
+          "options": [
+            "Juče sam išao u školu.",
+            "Išao sam juče u školu.",
+            "U školu sam išao juče."
+          ],
+          "answer": "Juče sam išao u školu."
+        },
+        {
+          "id": "t5",
+          "text": "Gde si išao juče?",
+          "options": [
+            "Juče sam išao u školu.",
+            "U školu sam išao juče.",
+            "Išao sam juče u školu."
+          ],
+          "answer": "Juče sam išao u školu."
+        },
+        {
+          "id": "t6",
+          "text": "Ko je došao?",
+          "options": [
+            "Došao je Marko.",
+            "Marko je došao.",
+            "Marko došao je."
+          ],
+          "answer": "Došao je Marko."
+        },
+        {
+          "id": "t7",
+          "text": "Šta si video?",
+          "options": [
+            "Video sam film.",
+            "Film sam video.",
+            "Ja sam video film."
+          ],
+          "answer": "Video sam film."
+        },
+        {
+          "id": "t8",
+          "text": "Kome si dao knjigu?",
+          "options": [
+            "Dao sam knjigu Ani.",
+            "Ani sam dao knjigu.",
+            "Knjigu sam dao Ani."
+          ],
+          "answer": "Dao sam knjigu Ani."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite pitanja za istaknutu reč",
+      "instructionRu": "Напишите вопрос к выделенному слову.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "**Marko** je kupio knjigu.",
+          "answer": "Ko je kupio knjigu?"
+        },
+        {
+          "id": "t2",
+          "text": "Marko je kupio **knjigu**.",
+          "answer": "Šta je Marko kupio?"
+        },
+        {
+          "id": "t3",
+          "text": "Ana je došla **juče**.",
+          "answer": "Kada je Ana došla?"
+        },
+        {
+          "id": "t4",
+          "text": "On je rekao **istinu**.",
+          "answer": "Šta je on rekao?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi smo išli **u park**.",
+          "answer": "Gde ste išli?"
+        },
+        {
+          "id": "t6",
+          "text": "Ona je dala knjigu **Ani**.",
+          "answer": "Kome je ona dala knjigu?"
+        },
+        {
+          "id": "t7",
+          "text": "Video sam **film**.",
+          "answer": "Šta si video?"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко купил книгу.",
+          "answer": "Marko je kupio knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Книгу купил Марко.",
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t3",
+          "text": "Вчера мы пошли в кино.",
+          "answer": "Juče smo išli u bioskop."
+        },
+        {
+          "id": "t4",
+          "text": "Кто купил книгу?",
+          "answer": "Ko je kupio knjigu?"
+        },
+        {
+          "id": "t5",
+          "text": "Что купил Марко?",
+          "answer": "Šta je Marko kupio?"
+        },
+        {
+          "id": "t6",
+          "text": "Где ты был вчера?",
+          "answer": "Gde si bio juče?"
+        },
+        {
+          "id": "t7",
+          "text": "Я дал книгу Анне.",
+          "answer": "Dao sam knjigu Ani."
+        }
+      ]
+    }
+  ]
+}

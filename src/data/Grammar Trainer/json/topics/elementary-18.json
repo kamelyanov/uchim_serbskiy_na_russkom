@@ -1,0 +1,332 @@
+{
+  "id": "elementary-18",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Indefinite Pronouns",
+  "titleSr": "Neodređene zamenice",
+  "titleRu": "Неопределённые местоимения",
+  "rule": {
+    "summaryRu": "**neko, nešto, negde, nekad**; отрицательные: **niko, ništa, nigde, nikad**.\nС отрицательными обязательно второе отрицание: *Niko ne dolazi. Ništa ne znam.*\n**Bilo ko, bilo šta** — «любой, что угодно».",
+    "examples": [
+      {
+        "sr": "Niko ne dolazi. Ništa ne znam.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильное местоимение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je u sobi.",
+          "options": [
+            "Neko",
+            "Ništa",
+            "Nigde"
+          ],
+          "answer": "Neko"
+        },
+        {
+          "id": "t2",
+          "text": "___ se čuje.",
+          "options": [
+            "Nešto",
+            "Niko",
+            "Nigde"
+          ],
+          "answer": "Nešto"
+        },
+        {
+          "id": "t3",
+          "text": "___ ne znam.",
+          "options": [
+            "Ništa",
+            "Nešto",
+            "Neko"
+          ],
+          "answer": "Ništa"
+        },
+        {
+          "id": "t4",
+          "text": "___ ne dolazi.",
+          "options": [
+            "Niko",
+            "Nešto",
+            "Nigde"
+          ],
+          "answer": "Niko"
+        },
+        {
+          "id": "t5",
+          "text": "Ne vidim ___ .",
+          "options": [
+            "nikoga",
+            "nešto",
+            "nekoga"
+          ],
+          "answer": "nikoga"
+        },
+        {
+          "id": "t6",
+          "text": "Ima li ___ kod kuće?",
+          "options": [
+            "nekoga",
+            "ništa",
+            "nigde"
+          ],
+          "answer": "nekoga"
+        },
+        {
+          "id": "t7",
+          "text": "___ može da dođe.",
+          "options": [
+            "Bilo ko",
+            "Ništa",
+            "Nigde"
+          ],
+          "answer": "Bilo ko"
+        },
+        {
+          "id": "t8",
+          "text": "Reci mi ___ zanimljivo.",
+          "options": [
+            "nešto",
+            "niko",
+            "nigde"
+          ],
+          "answer": "nešto"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnom zamenicom",
+      "instructionRu": "Вставьте подходящее местоимение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je u sobi. (кто-то)",
+          "answer": "Neko"
+        },
+        {
+          "id": "t2",
+          "text": "___ se čuje. (что-то)",
+          "answer": "Nešto"
+        },
+        {
+          "id": "t3",
+          "text": "___ ne znam. (ничего)",
+          "answer": "Ništa"
+        },
+        {
+          "id": "t4",
+          "text": "___ ne dolazi. (никто)",
+          "answer": "Niko"
+        },
+        {
+          "id": "t5",
+          "text": "Ne vidim ___ . (никого)",
+          "answer": "nikoga"
+        },
+        {
+          "id": "t6",
+          "text": "Ima li ___ kod kuće? (кого-нибудь)",
+          "answer": "nekoga"
+        },
+        {
+          "id": "t7",
+          "text": "___ može da dođe. (любой)",
+          "answer": "Bilo ko"
+        },
+        {
+          "id": "t8",
+          "text": "Reci mi ___ zanimljivo. (что-нибудь)",
+          "answer": "nešto"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je u sobi.",
+          "options": [
+            "Neko",
+            "Ništa",
+            "Nigde"
+          ],
+          "answer": "Neko"
+        },
+        {
+          "id": "t2",
+          "text": "___ se čuje.",
+          "options": [
+            "Nešto",
+            "Niko",
+            "Nigde"
+          ],
+          "answer": "Nešto"
+        },
+        {
+          "id": "t3",
+          "text": "___ ne znam.",
+          "options": [
+            "Ništa",
+            "Nešto",
+            "Neko"
+          ],
+          "answer": "Ništa"
+        },
+        {
+          "id": "t4",
+          "text": "___ ne dolazi.",
+          "options": [
+            "Niko",
+            "Nešto",
+            "Nigde"
+          ],
+          "answer": "Niko"
+        },
+        {
+          "id": "t5",
+          "text": "Ne vidim ___ .",
+          "options": [
+            "nikoga",
+            "nešto",
+            "nekoga"
+          ],
+          "answer": "nikoga"
+        },
+        {
+          "id": "t6",
+          "text": "Ima li ___ kod kuće?",
+          "options": [
+            "nekoga",
+            "ništa",
+            "nigde"
+          ],
+          "answer": "nekoga"
+        },
+        {
+          "id": "t7",
+          "text": "___ može da dođe.",
+          "options": [
+            "Bilo ko",
+            "Ništa",
+            "Nigde"
+          ],
+          "answer": "Bilo ko"
+        },
+        {
+          "id": "t8",
+          "text": "Reci mi ___ zanimljivo.",
+          "options": [
+            "nešto",
+            "niko",
+            "nigde"
+          ],
+          "answer": "nešto"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napravite rečenice odričnim",
+      "instructionRu": "Сделайте предложения отрицательными.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Neko je u sobi.",
+          "answer": "Niko nije u sobi."
+        },
+        {
+          "id": "t2",
+          "text": "Nešto se čuje.",
+          "answer": "Ništa se ne čuje."
+        },
+        {
+          "id": "t3",
+          "text": "Nekoga vidim.",
+          "answer": "Nikoga ne vidim."
+        },
+        {
+          "id": "t4",
+          "text": "Nešto znam.",
+          "answer": "Ništa ne znam."
+        },
+        {
+          "id": "t5",
+          "text": "Neko dolazi.",
+          "answer": "Niko ne dolazi."
+        },
+        {
+          "id": "t6",
+          "text": "Negde idem.",
+          "answer": "Nigde ne idem."
+        },
+        {
+          "id": "t7",
+          "text": "Nekad idem tamo.",
+          "answer": "Nikad ne idem tamo."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Кто-то в комнате.",
+          "answer": "Neko je u sobi."
+        },
+        {
+          "id": "t2",
+          "text": "Что-то слышно.",
+          "answer": "Nešto se čuje."
+        },
+        {
+          "id": "t3",
+          "text": "Я ничего не знаю.",
+          "answer": "Ništa ne znam."
+        },
+        {
+          "id": "t4",
+          "text": "Никто не приходит.",
+          "answer": "Niko ne dolazi."
+        },
+        {
+          "id": "t5",
+          "text": "Я никого не вижу.",
+          "answer": "Nikoga ne vidim."
+        },
+        {
+          "id": "t6",
+          "text": "Любой может прийти.",
+          "answer": "Bilo ko može da dođe."
+        },
+        {
+          "id": "t7",
+          "text": "Скажи мне что-нибудь интересное.",
+          "answer": "Reci mi nešto zanimljivo."
+        }
+      ]
+    }
+  ]
+}

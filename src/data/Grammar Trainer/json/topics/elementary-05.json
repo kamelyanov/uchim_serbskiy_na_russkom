@@ -1,0 +1,327 @@
+{
+  "id": "elementary-05",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Nominative",
+  "titleSr": "Nominativ",
+  "titleRu": "Именительный падеж (номинатив)",
+  "rule": {
+    "summaryRu": "номинатив — словарная форма и подлежащее. Вопросы: **ko? šta?**\n- м.р.: grad, student\n- ж.р.: kuća, knjiga\n- ср.р.: selo, more\n- мн.ч.: gradovi, kuće, sela",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму номинатива.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je student.",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marko"
+        },
+        {
+          "id": "t2",
+          "text": "___ je lepa.",
+          "options": [
+            "Ana",
+            "Anu",
+            "Ane"
+          ],
+          "answer": "Ana"
+        },
+        {
+          "id": "t3",
+          "text": "___ je veliko.",
+          "options": [
+            "Selo",
+            "Sela",
+            "Selu"
+          ],
+          "answer": "Selo"
+        },
+        {
+          "id": "t4",
+          "text": "___ su studenti.",
+          "options": [
+            "Oni",
+            "Njih",
+            "Im"
+          ],
+          "answer": "Oni"
+        },
+        {
+          "id": "t5",
+          "text": "___ je nov.",
+          "options": [
+            "Grad",
+            "Grada",
+            "Gradu"
+          ],
+          "answer": "Grad"
+        },
+        {
+          "id": "t6",
+          "text": "___ je otvorena.",
+          "options": [
+            "Knjiga",
+            "Knjige",
+            "Knjizi"
+          ],
+          "answer": "Knjiga"
+        },
+        {
+          "id": "t7",
+          "text": "___ je toplo.",
+          "options": [
+            "More",
+            "Mora",
+            "Moru"
+          ],
+          "answer": "More"
+        },
+        {
+          "id": "t8",
+          "text": "___ su u parku.",
+          "options": [
+            "Deca",
+            "Dece",
+            "Deci"
+          ],
+          "answer": "Deca"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice nominativom",
+      "instructionRu": "Поставьте существительное в именительный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (Marko) je student.",
+          "answer": "Marko"
+        },
+        {
+          "id": "t2",
+          "text": "___ (Ana) je nastavnica.",
+          "answer": "Ana"
+        },
+        {
+          "id": "t3",
+          "text": "___ (selo) je malo.",
+          "answer": "Selo"
+        },
+        {
+          "id": "t4",
+          "text": "___ (grad) je velik.",
+          "answer": "Grad"
+        },
+        {
+          "id": "t5",
+          "text": "___ (knjiga) je nova.",
+          "answer": "Knjiga"
+        },
+        {
+          "id": "t6",
+          "text": "___ (more) je plavo.",
+          "answer": "More"
+        },
+        {
+          "id": "t7",
+          "text": "___ (deca) su u parku.",
+          "answer": "Deca"
+        },
+        {
+          "id": "t8",
+          "text": "___ (oni) su studenti.",
+          "answer": "Oni"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Moj brat ___ student.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t2",
+          "text": "Moja sestra ___ lekar.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t3",
+          "text": "Moji roditelji ___ u Beogradu.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t4",
+          "text": "Deca ___ u parku.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t5",
+          "text": "Grad ___ velik.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t6",
+          "text": "Knjige ___ nove.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t7",
+          "text": "More ___ plavo.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t8",
+          "text": "Mi ___ studenti.",
+          "options": [
+            "je",
+            "su",
+            "smo"
+          ],
+          "answer": "smo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "short",
+      "titleEn": "Pronađite subjekat",
+      "instructionRu": "Выпишите подлежащее.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko čita knjigu.",
+          "answer": "Marko"
+        },
+        {
+          "id": "t2",
+          "text": "Ana piše pismo.",
+          "answer": "Ana"
+        },
+        {
+          "id": "t3",
+          "text": "Deca se igraju u parku.",
+          "answer": "Deca"
+        },
+        {
+          "id": "t4",
+          "text": "Grad je velik.",
+          "answer": "Grad"
+        },
+        {
+          "id": "t5",
+          "text": "Knjige su nove.",
+          "answer": "Knjige"
+        },
+        {
+          "id": "t6",
+          "text": "Mi učimo srpski.",
+          "answer": "Mi"
+        },
+        {
+          "id": "t7",
+          "text": "More je plavo.",
+          "answer": "More"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко — студент.",
+          "answer": "Marko je student."
+        },
+        {
+          "id": "t2",
+          "text": "Анна — учительница.",
+          "answer": "Ana je nastavnica."
+        },
+        {
+          "id": "t3",
+          "text": "Город большой.",
+          "answer": "Grad je velik."
+        },
+        {
+          "id": "t4",
+          "text": "Книга новая.",
+          "answer": "Knjiga je nova."
+        },
+        {
+          "id": "t5",
+          "text": "Дети в парке.",
+          "answer": "Deca su u parku."
+        },
+        {
+          "id": "t6",
+          "text": "Море синее.",
+          "answer": "More je plavo."
+        },
+        {
+          "id": "t7",
+          "text": "Мы — студенты.",
+          "answer": "Mi smo studenti."
+        }
+      ]
+    }
+  ]
+}

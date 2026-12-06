@@ -1,0 +1,327 @@
+{
+  "id": "elementary-09",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Locative",
+  "titleSr": "Lokativ",
+  "titleRu": "Предложный падеж (локатив)",
+  "rule": {
+    "summaryRu": "место; предлоги **u, na, o, po**.\n- м.р. +u: grad → gradu, sto → stolu\n- ж.р. -i: škola → školi, kuća → kući\n- ср.р. +u: selo → selu, more → moru\n- мн.ч. -ima: gradovima, kućama, selima",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Živim u ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "gradu"
+        },
+        {
+          "id": "t2",
+          "text": "Učim u ___ .",
+          "options": [
+            "škola",
+            "škole",
+            "školi"
+          ],
+          "answer": "školi"
+        },
+        {
+          "id": "t3",
+          "text": "Sedim na ___ .",
+          "options": [
+            "sto",
+            "stola",
+            "stolu"
+          ],
+          "answer": "stolu"
+        },
+        {
+          "id": "t4",
+          "text": "Govorim o ___ .",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marku"
+        },
+        {
+          "id": "t5",
+          "text": "Živim u ___ .",
+          "options": [
+            "selo",
+            "sela",
+            "selu"
+          ],
+          "answer": "selu"
+        },
+        {
+          "id": "t6",
+          "text": "Knjiga je na ___ .",
+          "options": [
+            "sto",
+            "stola",
+            "stolu"
+          ],
+          "answer": "stolu"
+        },
+        {
+          "id": "t7",
+          "text": "Razmišljam o ___ .",
+          "options": [
+            "Ana",
+            "Ane",
+            "Ani"
+          ],
+          "answer": "Ani"
+        },
+        {
+          "id": "t8",
+          "text": "Deca su u ___ .",
+          "options": [
+            "park",
+            "parka",
+            "parku"
+          ],
+          "answer": "parku"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice lokativom",
+      "instructionRu": "Поставьте существительное в предложный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Živim u ___ (grad).",
+          "answer": "gradu"
+        },
+        {
+          "id": "t2",
+          "text": "Učim u ___ (škola).",
+          "answer": "školi"
+        },
+        {
+          "id": "t3",
+          "text": "Sedim na ___ (sto).",
+          "answer": "stolu"
+        },
+        {
+          "id": "t4",
+          "text": "Govorim o ___ (Marko).",
+          "answer": "Marku"
+        },
+        {
+          "id": "t5",
+          "text": "Živim u ___ (selo).",
+          "answer": "selu"
+        },
+        {
+          "id": "t6",
+          "text": "Knjiga je na ___ (sto).",
+          "answer": "stolu"
+        },
+        {
+          "id": "t7",
+          "text": "Razmišljam o ___ (Ana).",
+          "answer": "Ani"
+        },
+        {
+          "id": "t8",
+          "text": "Deca su u ___ (park).",
+          "answer": "parku"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Živim u ___ .",
+          "options": [
+            "Beograd",
+            "Beograda",
+            "Beogradu"
+          ],
+          "answer": "Beogradu"
+        },
+        {
+          "id": "t2",
+          "text": "Učim u ___ .",
+          "options": [
+            "škola",
+            "škole",
+            "školi"
+          ],
+          "answer": "školi"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga je na ___ .",
+          "options": [
+            "sto",
+            "stola",
+            "stolu"
+          ],
+          "answer": "stolu"
+        },
+        {
+          "id": "t4",
+          "text": "Govorim o ___ .",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "poslu"
+        },
+        {
+          "id": "t5",
+          "text": "Letujem na ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "moru"
+        },
+        {
+          "id": "t6",
+          "text": "Živim u ___ .",
+          "options": [
+            "selo",
+            "sela",
+            "selu"
+          ],
+          "answer": "selu"
+        },
+        {
+          "id": "t7",
+          "text": "Razmišljam o ___ .",
+          "options": [
+            "Ana",
+            "Ane",
+            "Ani"
+          ],
+          "answer": "Ani"
+        },
+        {
+          "id": "t8",
+          "text": "Deca su u ___ .",
+          "options": [
+            "park",
+            "parka",
+            "parku"
+          ],
+          "answer": "parku"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice",
+      "instructionRu": "Составьте предложения по образцу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad → Živim u ___ .",
+          "answer": "Živim u gradu."
+        },
+        {
+          "id": "t2",
+          "text": "Beograd → Živim u ___ .",
+          "answer": "Živim u Beogradu."
+        },
+        {
+          "id": "t3",
+          "text": "selo → Živim u ___ .",
+          "answer": "Živim u selu."
+        },
+        {
+          "id": "t4",
+          "text": "Novi Sad → Živim u ___ .",
+          "answer": "Živim u Novom Sadu."
+        },
+        {
+          "id": "t5",
+          "text": "škola → Učim u ___ .",
+          "answer": "Učim u školi."
+        },
+        {
+          "id": "t6",
+          "text": "more → Letujem na ___ .",
+          "answer": "Letujem na moru."
+        },
+        {
+          "id": "t7",
+          "text": "park → Deca su u ___ .",
+          "answer": "Deca su u parku."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я живу в городе.",
+          "answer": "Živim u gradu."
+        },
+        {
+          "id": "t2",
+          "text": "Я учусь в школе.",
+          "answer": "Učim u školi."
+        },
+        {
+          "id": "t3",
+          "text": "Книга на столе.",
+          "answer": "Knjiga je na stolu."
+        },
+        {
+          "id": "t4",
+          "text": "Я говорю о Марко.",
+          "answer": "Govorim o Marku."
+        },
+        {
+          "id": "t5",
+          "text": "Я живу в селе.",
+          "answer": "Živim u selu."
+        },
+        {
+          "id": "t6",
+          "text": "Мы на море.",
+          "answer": "Mi smo na moru."
+        },
+        {
+          "id": "t7",
+          "text": "Дети в парке.",
+          "answer": "Deca su u parku."
+        }
+      ]
+    }
+  ]
+}

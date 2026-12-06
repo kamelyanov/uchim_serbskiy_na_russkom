@@ -1,0 +1,332 @@
+{
+  "id": "elementary-22",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "prepositions",
+  "categoryTitleEn": "Prepositions",
+  "categoryTitleRu": "Предлоги",
+  "titleEn": "Prepositions with Genitive",
+  "titleSr": "Predlozi + genitiv",
+  "titleRu": "Предлоги с родительным падежом",
+  "rule": {
+    "summaryRu": "**od, iz, bez, do, kod, posle, pre, zbog, umesto, ispred, iza, pored, blizu** + родительный падеж.\n*iz škole, od Marka, bez šećera, do grada, kod Ane, posle ručka, pre posla, zbog kiše.*",
+    "examples": [
+      {
+        "sr": "iz škole, od Marka, bez šećera, do grada, kod Ane, posle ručka, pre posla, zbog kiše.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite odgovarajući predlog",
+      "instructionRu": "Выберите правильный предлог.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem ___ škole.",
+          "options": [
+            "iz",
+            "u",
+            "na"
+          ],
+          "answer": "iz"
+        },
+        {
+          "id": "t2",
+          "text": "Dolazim ___ Marka.",
+          "options": [
+            "od",
+            "u",
+            "na"
+          ],
+          "answer": "od"
+        },
+        {
+          "id": "t3",
+          "text": "Kafa je ___ šećera.",
+          "options": [
+            "bez",
+            "sa",
+            "u"
+          ],
+          "answer": "bez"
+        },
+        {
+          "id": "t4",
+          "text": "Idem ___ grada.",
+          "options": [
+            "do",
+            "u",
+            "na"
+          ],
+          "answer": "do"
+        },
+        {
+          "id": "t5",
+          "text": "Sedim ___ Ane.",
+          "options": [
+            "kod",
+            "u",
+            "na"
+          ],
+          "answer": "kod"
+        },
+        {
+          "id": "t6",
+          "text": "___ ručka idem kući.",
+          "options": [
+            "Posle",
+            "Pre",
+            "U"
+          ],
+          "answer": "Posle"
+        },
+        {
+          "id": "t7",
+          "text": "___ posla pijem kafu.",
+          "options": [
+            "Pre",
+            "U",
+            "Na"
+          ],
+          "answer": "Pre"
+        },
+        {
+          "id": "t8",
+          "text": "Ne idem ___ kiše.",
+          "options": [
+            "zbog",
+            "u",
+            "na"
+          ],
+          "answer": "zbog"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite genitivom",
+      "instructionRu": "Поставьте слово после предлога в родительный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem iz ___ (škola).",
+          "answer": "škole"
+        },
+        {
+          "id": "t2",
+          "text": "Dolazim od ___ (Marko).",
+          "answer": "Marka"
+        },
+        {
+          "id": "t3",
+          "text": "Kafa je bez ___ (šećer).",
+          "answer": "šećera"
+        },
+        {
+          "id": "t4",
+          "text": "Idem do ___ (grad).",
+          "answer": "grada"
+        },
+        {
+          "id": "t5",
+          "text": "Sedim kod ___ (Ana).",
+          "answer": "Ane"
+        },
+        {
+          "id": "t6",
+          "text": "Posle ___ (ručak) idem kući.",
+          "answer": "ručka"
+        },
+        {
+          "id": "t7",
+          "text": "Pre ___ (posao) pijem kafu.",
+          "answer": "posla"
+        },
+        {
+          "id": "t8",
+          "text": "Ne idem zbog ___ (kiša).",
+          "answer": "kiše"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильный предлог.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem ___ škole.",
+          "options": [
+            "iz",
+            "u",
+            "na"
+          ],
+          "answer": "iz"
+        },
+        {
+          "id": "t2",
+          "text": "Dolazim ___ Marka.",
+          "options": [
+            "od",
+            "u",
+            "na"
+          ],
+          "answer": "od"
+        },
+        {
+          "id": "t3",
+          "text": "Kafa je ___ šećera.",
+          "options": [
+            "bez",
+            "sa",
+            "u"
+          ],
+          "answer": "bez"
+        },
+        {
+          "id": "t4",
+          "text": "Idem ___ grada.",
+          "options": [
+            "do",
+            "u",
+            "na"
+          ],
+          "answer": "do"
+        },
+        {
+          "id": "t5",
+          "text": "Sedim ___ Ane.",
+          "options": [
+            "kod",
+            "u",
+            "na"
+          ],
+          "answer": "kod"
+        },
+        {
+          "id": "t6",
+          "text": "___ ručka idem kući.",
+          "options": [
+            "Posle",
+            "Pre",
+            "U"
+          ],
+          "answer": "Posle"
+        },
+        {
+          "id": "t7",
+          "text": "___ posla pijem kafu.",
+          "options": [
+            "Pre",
+            "U",
+            "Na"
+          ],
+          "answer": "Pre"
+        },
+        {
+          "id": "t8",
+          "text": "Ne idem ___ kiše.",
+          "options": [
+            "zbog",
+            "u",
+            "na"
+          ],
+          "answer": "zbog"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem iz školu.",
+          "answer": "Idem iz škole."
+        },
+        {
+          "id": "t2",
+          "text": "Dolazim od Marko.",
+          "answer": "Dolazim od Marka."
+        },
+        {
+          "id": "t3",
+          "text": "Kafa je bez šećer.",
+          "answer": "Kafa je bez šećera."
+        },
+        {
+          "id": "t4",
+          "text": "Idem do grad.",
+          "answer": "Idem do grada."
+        },
+        {
+          "id": "t5",
+          "text": "Sedim kod Ana.",
+          "answer": "Sedim kod Ane."
+        },
+        {
+          "id": "t6",
+          "text": "Posle ručak idem kući.",
+          "answer": "Posle ručka idem kući."
+        },
+        {
+          "id": "t7",
+          "text": "Ne idem zbog kiša.",
+          "answer": "Ne idem zbog kiše."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я иду из школы.",
+          "answer": "Idem iz škole."
+        },
+        {
+          "id": "t2",
+          "text": "Я прихожу от Марко.",
+          "answer": "Dolazim od Marka."
+        },
+        {
+          "id": "t3",
+          "text": "Кофе без сахара.",
+          "answer": "Kafa bez šećera."
+        },
+        {
+          "id": "t4",
+          "text": "Я иду до города.",
+          "answer": "Idem do grada."
+        },
+        {
+          "id": "t5",
+          "text": "Я сижу у Анны.",
+          "answer": "Sedim kod Ane."
+        },
+        {
+          "id": "t6",
+          "text": "После обеда я иду домой.",
+          "answer": "Posle ručka idem kući."
+        },
+        {
+          "id": "t7",
+          "text": "Я не иду из-за дождя.",
+          "answer": "Ne idem zbog kiše."
+        }
+      ]
+    }
+  ]
+}

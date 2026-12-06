@@ -1,0 +1,357 @@
+{
+  "id": "beginner-06",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Adverbs of Frequency",
+  "titleSr": "Prilozi za učestalost",
+  "titleRu": "Наречия частотности",
+  "rule": {
+    "summaryRu": "**uvek** (всегда) → **skoro uvek** → **često** (часто) → **obično** (обычно) → **ponekad** (иногда) → **retko** (редко) → **nikad / nikada** (никогда).\nМесто: перед глаголом. *Ja uvek pijem kafu.*\nС «nikad» отрицание обязательно: *Ja nikad ne pijem kafu.*",
+    "examples": [
+      {
+        "sr": "Ja uvek pijem kafu.",
+        "ru": ""
+      },
+      {
+        "sr": "Ja nikad ne pijem kafu.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите подходящее наречие по смыслу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(Я всегда пью кофе утром.) Ja ___ pijem kafu ujutru.",
+          "options": [
+            "uvek",
+            "nikad"
+          ],
+          "answer": "uvek"
+        },
+        {
+          "id": "t2",
+          "text": "(Она никогда не ест мясо.) Ona ___ jede meso.",
+          "options": [
+            "nikad",
+            "uvek"
+          ],
+          "answer": "nikad"
+        },
+        {
+          "id": "t3",
+          "text": "(Мы иногда ходим в кино.) Mi ___ idemo u bioskop.",
+          "options": [
+            "ponekad",
+            "uvek"
+          ],
+          "answer": "ponekad"
+        },
+        {
+          "id": "t4",
+          "text": "(Он всегда работает по воскресеньям.) On ___ radi nedeljom.",
+          "options": [
+            "uvek",
+            "nikad"
+          ],
+          "answer": "uvek"
+        },
+        {
+          "id": "t5",
+          "text": "(Ана никогда не опаздывает.) Ana ___ kasni.",
+          "options": [
+            "nikad",
+            "često"
+          ],
+          "answer": "nikad"
+        },
+        {
+          "id": "t6",
+          "text": "(Я часто читаю книги.) Ja ___ čitam knjige.",
+          "options": [
+            "često",
+            "retko"
+          ],
+          "answer": "često"
+        },
+        {
+          "id": "t7",
+          "text": "(Они редко путешествуют.) Oni ___ putuju.",
+          "options": [
+            "retko",
+            "uvek"
+          ],
+          "answer": "retko"
+        },
+        {
+          "id": "t8",
+          "text": "(Ты всегда смотришь телевизор вечером.) Ti ___ gledaš televiziju.",
+          "options": [
+            "uvek",
+            "nikad"
+          ],
+          "answer": "uvek"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice prilogom u zagradi",
+      "instructionRu": "Вставьте наречие из скобок в правильное место.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (uvek) pijem kafu.",
+          "answer": "Ja uvek pijem kafu."
+        },
+        {
+          "id": "t2",
+          "text": "Ona ___ (obično) dolazi na vreme.",
+          "answer": "Ona obično dolazi na vreme."
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ (retko) idemo u pozorište.",
+          "answer": "Mi retko idemo u pozorište."
+        },
+        {
+          "id": "t4",
+          "text": "Oni ___ (nikad) ne rade subotom.",
+          "answer": "Oni nikad ne rade subotom."
+        },
+        {
+          "id": "t5",
+          "text": "Ti ___ (često) čitaš uveče.",
+          "answer": "Ti često čitaš uveče."
+        },
+        {
+          "id": "t6",
+          "text": "Marko ___ (obično) ustaje u sedam.",
+          "answer": "Marko obično ustaje u sedam."
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ (ponekad) zaboravi ključ.",
+          "answer": "Ana ponekad zaboravi ključ."
+        },
+        {
+          "id": "t8",
+          "text": "Vi ___ (uvek) putujete leti.",
+          "answer": "Vi uvek putujete leti."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильное наречие.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko ___ ustaje u sedam.",
+          "options": [
+            "obično",
+            "nikad"
+          ],
+          "answer": "obično"
+        },
+        {
+          "id": "t2",
+          "text": "Ona ___ ne pije kafu.",
+          "options": [
+            "nikad",
+            "uvek"
+          ],
+          "answer": "nikad"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ idemo u bioskop, jednom mesečno.",
+          "options": [
+            "ponekad",
+            "uvek"
+          ],
+          "answer": "ponekad"
+        },
+        {
+          "id": "t4",
+          "text": "Oni ___ dolaze na vreme, uvek u osam.",
+          "options": [
+            "uvek",
+            "retko"
+          ],
+          "answer": "uvek"
+        },
+        {
+          "id": "t5",
+          "text": "Ti ___ kasniš, ali danas si došao ranije.",
+          "options": [
+            "često",
+            "nikad"
+          ],
+          "answer": "često"
+        },
+        {
+          "id": "t6",
+          "text": "Ana ___ čita knjige, ali ne svaki dan.",
+          "options": [
+            "ponekad",
+            "uvek"
+          ],
+          "answer": "ponekad"
+        },
+        {
+          "id": "t7",
+          "text": "Ja ___ putujem, samo jednom godišnje.",
+          "options": [
+            "retko",
+            "često"
+          ],
+          "answer": "retko"
+        },
+        {
+          "id": "t8",
+          "text": "Vi ___ radite nedeljom.",
+          "options": [
+            "nikad",
+            "uvek"
+          ],
+          "answer": "nikad"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "uvek",
+            "Ja",
+            "kafu",
+            "pijem",
+            "ujutru"
+          ],
+          "answer": "Ja uvek pijem kafu ujutru."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "nikad",
+            "Ona",
+            "ne",
+            "kasni"
+          ],
+          "answer": "Ona nikad ne kasni."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "često",
+            "Mi",
+            "gledamo",
+            "filmove"
+          ],
+          "answer": "Mi često gledamo filmove."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "ponekad",
+            "Ti",
+            "čitaš",
+            "uveče"
+          ],
+          "answer": "Ti ponekad čitaš uveče."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "retko",
+            "Oni",
+            "idu",
+            "u pozorište"
+          ],
+          "answer": "Oni retko idu u pozorište."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "uvek",
+            "Vi",
+            "dolazite",
+            "na vreme"
+          ],
+          "answer": "Vi uvek dolazite na vreme."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "nikad",
+            "Ja",
+            "ne",
+            "pijem",
+            "kafu"
+          ],
+          "answer": "Ja nikad ne pijem kafu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я всегда пью кофе утром.",
+          "answer": "Ja uvek pijem kafu ujutru."
+        },
+        {
+          "id": "t2",
+          "text": "Она никогда не опаздывает.",
+          "answer": "Ona nikad ne kasni."
+        },
+        {
+          "id": "t3",
+          "text": "Мы часто смотрим фильмы.",
+          "answer": "Mi često gledamo filmove."
+        },
+        {
+          "id": "t4",
+          "text": "Он иногда читает вечером.",
+          "answer": "On ponekad čita uveče."
+        },
+        {
+          "id": "t5",
+          "text": "Они редко ходят в театр.",
+          "answer": "Oni retko idu u pozorište."
+        },
+        {
+          "id": "t6",
+          "text": "Вы всегда приходите вовремя.",
+          "answer": "Vi uvek dolazite na vreme."
+        },
+        {
+          "id": "t7",
+          "text": "Я никогда не пью кофе.",
+          "answer": "Ja nikad ne pijem kafu."
+        }
+      ]
+    }
+  ]
+}

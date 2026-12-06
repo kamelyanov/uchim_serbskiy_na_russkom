@@ -1,0 +1,327 @@
+{
+  "id": "beginner-07",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Personal Pronouns (subject and object)",
+  "titleSr": "Lične zamenice",
+  "titleRu": "Личные местоимения",
+  "rule": {
+    "summaryRu": "| Лицо | Именительный | Винительный (краткая форма) |\n|---|---|---|\n| ja | ja | me |\n| ti | ti | te |\n| on | on | ga |\n| ona | ona | je |\n| ono | ono | ga |\n| mi | mi | nas |\n| vi | vi | vas |\n| oni/one/ona | oni/one/ona | ih |",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильное местоимение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ sam student.",
+          "options": [
+            "Ja",
+            "Me",
+            "Mi"
+          ],
+          "answer": "Ja"
+        },
+        {
+          "id": "t2",
+          "text": "___ si iz Rusije.",
+          "options": [
+            "Ti",
+            "Te",
+            "Vi"
+          ],
+          "answer": "Ti"
+        },
+        {
+          "id": "t3",
+          "text": "___ je nastavnica.",
+          "options": [
+            "Ona",
+            "Je",
+            "Nju"
+          ],
+          "answer": "Ona"
+        },
+        {
+          "id": "t4",
+          "text": "___ smo u školi.",
+          "options": [
+            "Mi",
+            "Nas",
+            "Nam"
+          ],
+          "answer": "Mi"
+        },
+        {
+          "id": "t5",
+          "text": "___ ste umorni.",
+          "options": [
+            "Vi",
+            "Vas",
+            "Vam"
+          ],
+          "answer": "Vi"
+        },
+        {
+          "id": "t6",
+          "text": "___ su kod kuće.",
+          "options": [
+            "Oni",
+            "Ih",
+            "Im"
+          ],
+          "answer": "Oni"
+        },
+        {
+          "id": "t7",
+          "text": "Marko je moj brat. ___ je student.",
+          "options": [
+            "On",
+            "Ga",
+            "Mu"
+          ],
+          "answer": "On"
+        },
+        {
+          "id": "t8",
+          "text": "Ana je moja sestra. ___ je lekar.",
+          "options": [
+            "Ona",
+            "Je",
+            "Nju"
+          ],
+          "answer": "Ona"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnom zamenicom objekta",
+      "instructionRu": "Вставьте правильное местоимение в винительном падеже.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je tu. Vidiš li ___?",
+          "answer": "ga"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je tu. Vidiš li ___?",
+          "answer": "je"
+        },
+        {
+          "id": "t3",
+          "text": "Roditelji su tu. Vidiš li ___?",
+          "answer": "ih"
+        },
+        {
+          "id": "t4",
+          "text": "Ja sam tu. Vidiš li ___?",
+          "answer": "me"
+        },
+        {
+          "id": "t5",
+          "text": "Mi smo tu. Vidiš li ___?",
+          "answer": "nas"
+        },
+        {
+          "id": "t6",
+          "text": "Vi ste tu. Vidiš li ___?",
+          "answer": "vas"
+        },
+        {
+          "id": "t7",
+          "text": "Deca su tu. Vidiš li ___?",
+          "answer": "ih"
+        },
+        {
+          "id": "t8",
+          "text": "On je tu. Vidiš li ___?",
+          "answer": "ga"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Zamenite imenicu zamenicom",
+      "instructionRu": "Замените дополнение местоимением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Vidim Marka.",
+          "answer": "Vidim ga."
+        },
+        {
+          "id": "t2",
+          "text": "Vidim Anu.",
+          "answer": "Vidim je."
+        },
+        {
+          "id": "t3",
+          "text": "Volim roditelje.",
+          "answer": "Volim ih."
+        },
+        {
+          "id": "t4",
+          "text": "Čekam tebe.",
+          "answer": "Čekam te."
+        },
+        {
+          "id": "t5",
+          "text": "Poznajem Mariju.",
+          "answer": "Poznajem je."
+        },
+        {
+          "id": "t6",
+          "text": "Gledam film.",
+          "answer": "Gledam ga."
+        },
+        {
+          "id": "t7",
+          "text": "Kupujem knjige.",
+          "answer": "Kupujem ih."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильное местоимение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je moj prijatelj. Ja ___ volim.",
+          "options": [
+            "ga",
+            "je",
+            "ih"
+          ],
+          "answer": "ga"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je moja sestra. Ja ___ volim.",
+          "options": [
+            "ga",
+            "je",
+            "ih"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t3",
+          "text": "Knjige su nove. Ja ___ čitam.",
+          "options": [
+            "ga",
+            "je",
+            "ih"
+          ],
+          "answer": "ih"
+        },
+        {
+          "id": "t4",
+          "text": "Ti si dobar student. Ja ___ znam.",
+          "options": [
+            "te",
+            "vas",
+            "ga"
+          ],
+          "answer": "te"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ste moji prijatelji. Ja ___ volim.",
+          "options": [
+            "te",
+            "vas",
+            "ih"
+          ],
+          "answer": "vas"
+        },
+        {
+          "id": "t6",
+          "text": "Mi smo studenti. Profesor ___ zna.",
+          "options": [
+            "nas",
+            "vas",
+            "ih"
+          ],
+          "answer": "nas"
+        },
+        {
+          "id": "t7",
+          "text": "Oni su deca. Ja ___ čuvam.",
+          "options": [
+            "ga",
+            "je",
+            "ih"
+          ],
+          "answer": "ih"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je lekar. Ja ___ poznajem.",
+          "options": [
+            "ga",
+            "je",
+            "ih"
+          ],
+          "answer": "je"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я вижу Марко.",
+          "answer": "Vidim Marka."
+        },
+        {
+          "id": "t2",
+          "text": "Я вижу его.",
+          "answer": "Vidim ga."
+        },
+        {
+          "id": "t3",
+          "text": "Я вижу её.",
+          "answer": "Vidim je."
+        },
+        {
+          "id": "t4",
+          "text": "Я вижу их.",
+          "answer": "Vidim ih."
+        },
+        {
+          "id": "t5",
+          "text": "Ты меня знаешь?",
+          "answer": "Da li me znaš?"
+        },
+        {
+          "id": "t6",
+          "text": "Мы вас ждём.",
+          "answer": "Čekamo vas."
+        },
+        {
+          "id": "t7",
+          "text": "Он нас знает.",
+          "answer": "On nas zna."
+        }
+      ]
+    }
+  ]
+}

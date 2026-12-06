@@ -1,0 +1,340 @@
+{
+  "id": "elementary-21",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "modals",
+  "categoryTitleEn": "Modals",
+  "categoryTitleRu": "Модальные глаголы",
+  "titleEn": "Must / Should",
+  "titleSr": "Morati / trebati",
+  "titleRu": "Morati / trebati (должен / нужно)",
+  "rule": {
+    "summaryRu": "- **morati:** moram, moraš, mora, moramo, morate, moraju + **da** + глагол.\n- **trebati:** **treba da** + глагол (безлично, для всех лиц).\n*Moram da radim.* *Treba da radim.*\nОтрицание: *Ne moram da radim.* (не обязан)",
+    "examples": [
+      {
+        "sr": "Moram da radim.",
+        "ru": ""
+      },
+      {
+        "sr": "Treba da radim.",
+        "ru": ""
+      },
+      {
+        "sr": "Ne moram da radim.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ da radim.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "moram"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ da učiš.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "moraš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ da ide.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ da gledamo.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "moramo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ da čitate.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "morate"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ da igraju.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "moraju"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ da kupi hleb.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ da idemo.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "moramo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (morati) da radim.",
+          "answer": "moram"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (morati) da učiš.",
+          "answer": "moraš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ (morati) da ide.",
+          "answer": "mora"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (morati) da gledamo.",
+          "answer": "moramo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (morati) da čitate.",
+          "answer": "morate"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (morati) da igraju.",
+          "answer": "moraju"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ (morati) da kupi hleb.",
+          "answer": "mora"
+        },
+        {
+          "id": "t8",
+          "text": "Ja ___ (trebati) da idem.",
+          "answer": "treba"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ da radim.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "moram"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ da učiš.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "moraš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ da ide.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ da gledamo.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "moramo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ da čitate.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "morate"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ da igraju.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "moraju"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ da kupi hleb.",
+          "options": [
+            "moram",
+            "moraš",
+            "mora"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ da idemo.",
+          "options": [
+            "moramo",
+            "morate",
+            "moraju"
+          ],
+          "answer": "moramo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja moram da radim.",
+          "answer": "Ja ne moram da radim."
+        },
+        {
+          "id": "t2",
+          "text": "Ti moraš da učiš.",
+          "answer": "Ti ne moraš da učiš."
+        },
+        {
+          "id": "t3",
+          "text": "Ona mora da ide.",
+          "answer": "Ona ne mora da ide."
+        },
+        {
+          "id": "t4",
+          "text": "Mi moramo da gledamo.",
+          "answer": "Mi ne moramo da gledamo."
+        },
+        {
+          "id": "t5",
+          "text": "Vi morate da čitate.",
+          "answer": "Vi ne morate da čitate."
+        },
+        {
+          "id": "t6",
+          "text": "Oni moraju da igraju.",
+          "answer": "Oni ne moraju da igraju."
+        },
+        {
+          "id": "t7",
+          "text": "Marko mora da kupi hleb.",
+          "answer": "Marko ne mora da kupi hleb."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я должен работать.",
+          "answer": "Moram da radim."
+        },
+        {
+          "id": "t2",
+          "text": "Ты должен учиться.",
+          "answer": "Moraš da učiš."
+        },
+        {
+          "id": "t3",
+          "text": "Она должна идти.",
+          "answer": "Ona mora da ide."
+        },
+        {
+          "id": "t4",
+          "text": "Мы должны смотреть.",
+          "answer": "Moramo da gledamo."
+        },
+        {
+          "id": "t5",
+          "text": "Вы должны читать.",
+          "answer": "Morate da čitate."
+        },
+        {
+          "id": "t6",
+          "text": "Они должны играть.",
+          "answer": "Moraju da igraju."
+        },
+        {
+          "id": "t7",
+          "text": "Марко должен купить хлеб.",
+          "answer": "Marko mora da kupi hleb."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "id": "pre-intermediate-12",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "sentences",
+  "categoryTitleEn": "Sentences",
+  "categoryTitleRu": "Предложения",
+  "titleEn": "Causal and Purpose Clauses",
+  "titleSr": "Uzročne i namerne rečenice",
+  "titleRu": "Придаточные причины и цели",
+  "rule": {
+    "summaryRu": "- **Причина:** **jer, zato što, pošto, budući da** + изъявительное наклонение.\n- **Цель:** **da bi + причастие**, **kako bi + причастие**, **da + презенс**.\n- *Nisam došao jer sam bio bolestan.*\n- *Učim da bih položio ispit.*\n- *Došao je da vidi Anu.*\n- *Ostavio sam poruku da je nađe.*",
+    "examples": [
+      {
+        "sr": "Nisam došao jer sam bio bolestan.",
+        "ru": ""
+      },
+      {
+        "sr": "Učim da bih položio ispit.",
+        "ru": ""
+      },
+      {
+        "sr": "Došao je da vidi Anu.",
+        "ru": ""
+      },
+      {
+        "sr": "Ostavio sam poruku da je nađe.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite odgovarajući veznik",
+      "instructionRu": "Выберите подходящий союз.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nisam došao ___ sam bio bolestan.",
+          "options": [
+            "jer",
+            "da bi",
+            "kako bi"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t2",
+          "text": "Učim ___ položio ispit.",
+          "options": [
+            "da bih",
+            "jer",
+            "zato što"
+          ],
+          "answer": "da bih"
+        },
+        {
+          "id": "t3",
+          "text": "Došao je ___ vidi Anu.",
+          "options": [
+            "da",
+            "da bi",
+            "jer"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t4",
+          "text": "___ je padala kiša, ostali smo kod kuće.",
+          "options": [
+            "Pošto",
+            "Da bi",
+            "Kako bi"
+          ],
+          "answer": "Pošto"
+        },
+        {
+          "id": "t5",
+          "text": "Rekao sam ti to ___ ti pomogao.",
+          "options": [
+            "da bih",
+            "jer",
+            "zato što"
+          ],
+          "answer": "da bih"
+        },
+        {
+          "id": "t6",
+          "text": "Nije došla ___ je bila bolesna.",
+          "options": [
+            "jer",
+            "da bi",
+            "kako bi"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t7",
+          "text": "Ostavio sam poruku ___ je nađe.",
+          "options": [
+            "da",
+            "da bi",
+            "jer"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t8",
+          "text": "___ nisam imao vremena, nisam došao.",
+          "options": [
+            "Budući da",
+            "Da bi",
+            "Kako bi"
+          ],
+          "answer": "Budući da"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice veznikom",
+      "instructionRu": "Вставьте подходящий союз.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nisam došao ___ (jer) sam bio bolestan.",
+          "answer": "jer"
+        },
+        {
+          "id": "t2",
+          "text": "Učim ___ (da bi) položio ispit.",
+          "answer": "da bih"
+        },
+        {
+          "id": "t3",
+          "text": "Došao je ___ (da) vidi Anu.",
+          "answer": "da"
+        },
+        {
+          "id": "t4",
+          "text": "___ (pošto) je padala kiša, ostali smo kod kuće.",
+          "answer": "Pošto"
+        },
+        {
+          "id": "t5",
+          "text": "Rekao sam ti to ___ (da bi) ti pomogao.",
+          "answer": "da bih"
+        },
+        {
+          "id": "t6",
+          "text": "Nije došla ___ (jer) je bila bolesna.",
+          "answer": "jer"
+        },
+        {
+          "id": "t7",
+          "text": "Ostavio sam poruku ___ (da) je nađe.",
+          "answer": "da"
+        },
+        {
+          "id": "t8",
+          "text": "___ (budući da) nisam imao vremena, nisam došao.",
+          "answer": "Budući da"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Učim ___ položio ispit.",
+          "options": [
+            "da bih",
+            "da",
+            "jer"
+          ],
+          "answer": "da bih"
+        },
+        {
+          "id": "t2",
+          "text": "Došao je ___ vidi Anu.",
+          "options": [
+            "da",
+            "da bi",
+            "jer"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t3",
+          "text": "Nisam došao ___ sam bio bolestan.",
+          "options": [
+            "jer",
+            "da bih",
+            "da"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t4",
+          "text": "Ostavio sam poruku ___ je nađe.",
+          "options": [
+            "da",
+            "da bi",
+            "jer"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t5",
+          "text": "Rekao sam ti to ___ ti pomogao.",
+          "options": [
+            "da bih",
+            "da",
+            "jer"
+          ],
+          "answer": "da bih"
+        },
+        {
+          "id": "t6",
+          "text": "___ je padala kiša, ostali smo.",
+          "options": [
+            "Pošto",
+            "Da bi",
+            "Kako bi"
+          ],
+          "answer": "Pošto"
+        },
+        {
+          "id": "t7",
+          "text": "Nije došla ___ je bila bolesna.",
+          "options": [
+            "jer",
+            "da bi",
+            "da"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t8",
+          "text": "___ nisam imao vremena, nisam došao.",
+          "options": [
+            "Budući da",
+            "Da bih",
+            "Kako bih"
+          ],
+          "answer": "Budući da"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice",
+      "instructionRu": "Соедините предложения с помощью союза в скобках.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nisam došao. Bio sam bolestan. (jer)",
+          "answer": "Nisam došao jer sam bio bolestan."
+        },
+        {
+          "id": "t2",
+          "text": "Učim. Hoću da položim ispit. (da bih)",
+          "answer": "Učim da bih položio ispit."
+        },
+        {
+          "id": "t3",
+          "text": "Došao je. Hteo je da vidi Anu. (da)",
+          "answer": "Došao je da vidi Anu."
+        },
+        {
+          "id": "t4",
+          "text": "Padala je kiša. Ostali smo kod kuće. (pošto)",
+          "answer": "Pošto je padala kiša, ostali smo kod kuće."
+        },
+        {
+          "id": "t5",
+          "text": "Ostavio sam poruku. Hteo sam da je nađe. (da)",
+          "answer": "Ostavio sam poruku da je nađe."
+        },
+        {
+          "id": "t6",
+          "text": "Nije došla. Bila je bolesna. (jer)",
+          "answer": "Nije došla jer je bila bolesna."
+        },
+        {
+          "id": "t7",
+          "text": "Nisam imao vremena. Nisam došao. (budući da)",
+          "answer": "Budući da nisam imao vremena, nisam došao."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я не пришёл, потому что был болен.",
+          "answer": "Nisam došao jer sam bio bolestan."
+        },
+        {
+          "id": "t2",
+          "text": "Я учусь, чтобы сдать экзамен.",
+          "answer": "Učim da bih položio ispit."
+        },
+        {
+          "id": "t3",
+          "text": "Он пришёл, чтобы увидеть Анну.",
+          "answer": "Došao je da vidi Anu."
+        },
+        {
+          "id": "t4",
+          "text": "Так как шёл дождь, мы остались дома.",
+          "answer": "Pošto je padala kiša, ostali smo kod kuće."
+        },
+        {
+          "id": "t5",
+          "text": "Я оставил записку, чтобы она её нашла.",
+          "answer": "Ostavio sam poruku da je nađe."
+        },
+        {
+          "id": "t6",
+          "text": "Она не пришла, потому что была больна.",
+          "answer": "Nije došla jer je bila bolesna."
+        },
+        {
+          "id": "t7",
+          "text": "Поскольку у меня не было времени, я не пришёл.",
+          "answer": "Budući da nisam imao vremena, nisam došao."
+        }
+      ]
+    }
+  ]
+}

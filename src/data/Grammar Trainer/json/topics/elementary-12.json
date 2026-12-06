@@ -1,0 +1,327 @@
+{
+  "id": "elementary-12",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Plural: all cases",
+  "titleSr": "Množina: svi padeži",
+  "titleRu": "Множественное число: все падежи",
+  "rule": {
+    "summaryRu": "| Падеж | м.р. | ж.р. | ср.р. |\n|---|---|---|---|\n| N | gradovi | kuće | sela |\n| G | gradova | kuća | sela |\n| D | gradovima | kućama | selima |\n| A | gradove | kuće | sela |\n| I | gradovima | kućama | selima |\n| L | gradovima | kućama | selima |",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "fill",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму номинатива мн. числа.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad → a) gradi  b) gradovi  c) gradima",
+          "answer": "gradovi"
+        },
+        {
+          "id": "t2",
+          "text": "student → a) studenti  b) studenata  c) studentima",
+          "answer": "studenti"
+        },
+        {
+          "id": "t3",
+          "text": "kuća → a) kuće  b) kuća  c) kućama",
+          "answer": "kuće"
+        },
+        {
+          "id": "t4",
+          "text": "knjiga → a) knjige  b) knjiga  c) knjigama",
+          "answer": "knjige"
+        },
+        {
+          "id": "t5",
+          "text": "selo → a) sela  b) selima  c) selom",
+          "answer": "sela"
+        },
+        {
+          "id": "t6",
+          "text": "more → a) mora  b) morima  c) morem",
+          "answer": "mora"
+        },
+        {
+          "id": "t7",
+          "text": "noć → a) noći  b) noća  c) noćima",
+          "answer": "noći"
+        },
+        {
+          "id": "t8",
+          "text": "dete → a) deca  b) dece  c) decom",
+          "answer": "deca"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "choice",
+      "titleEn": "Izaberite ispravan genitiv množine",
+      "instructionRu": "Выберите правильную форму родительного падежа мн. числа.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nema ___ .",
+          "options": [
+            "gradovi",
+            "gradova",
+            "gradima"
+          ],
+          "answer": "gradova"
+        },
+        {
+          "id": "t2",
+          "text": "Nema ___ .",
+          "options": [
+            "studenti",
+            "studenata",
+            "studentima"
+          ],
+          "answer": "studenata"
+        },
+        {
+          "id": "t3",
+          "text": "Nema ___ .",
+          "options": [
+            "kuće",
+            "kuća",
+            "kućama"
+          ],
+          "answer": "kuća"
+        },
+        {
+          "id": "t4",
+          "text": "Nema ___ .",
+          "options": [
+            "knjige",
+            "knjiga",
+            "knjigama"
+          ],
+          "answer": "knjiga"
+        },
+        {
+          "id": "t5",
+          "text": "Nema ___ .",
+          "options": [
+            "sela",
+            "selima",
+            "selom"
+          ],
+          "answer": "sela"
+        },
+        {
+          "id": "t6",
+          "text": "Nema ___ .",
+          "options": [
+            "mora",
+            "morima",
+            "morem"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t7",
+          "text": "Nema ___ .",
+          "options": [
+            "noći",
+            "noća",
+            "noćima"
+          ],
+          "answer": "noći"
+        },
+        {
+          "id": "t8",
+          "text": "Nema ___ .",
+          "options": [
+            "deca",
+            "dece",
+            "decom"
+          ],
+          "answer": "dece"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem ka ___ .",
+          "options": [
+            "gradovi",
+            "gradovima",
+            "gradova"
+          ],
+          "answer": "gradovima"
+        },
+        {
+          "id": "t2",
+          "text": "Živim u ___ .",
+          "options": [
+            "gradovi",
+            "gradovima",
+            "gradova"
+          ],
+          "answer": "gradovima"
+        },
+        {
+          "id": "t3",
+          "text": "Idem sa ___ .",
+          "options": [
+            "prijatelji",
+            "prijateljima",
+            "prijatelja"
+          ],
+          "answer": "prijateljima"
+        },
+        {
+          "id": "t4",
+          "text": "Dajem knjige ___ .",
+          "options": [
+            "deca",
+            "deci",
+            "decom"
+          ],
+          "answer": "deci"
+        },
+        {
+          "id": "t5",
+          "text": "Govorim o ___ .",
+          "options": [
+            "kuće",
+            "kućama",
+            "kuća"
+          ],
+          "answer": "kućama"
+        },
+        {
+          "id": "t6",
+          "text": "Sedim na ___ .",
+          "options": [
+            "stolice",
+            "stolicama",
+            "stolica"
+          ],
+          "answer": "stolicama"
+        },
+        {
+          "id": "t7",
+          "text": "Putujem sa ___ .",
+          "options": [
+            "drugovi",
+            "drugovima",
+            "drugova"
+          ],
+          "answer": "drugovima"
+        },
+        {
+          "id": "t8",
+          "text": "Živim u ___ .",
+          "options": [
+            "sela",
+            "selima",
+            "selom"
+          ],
+          "answer": "selima"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Stavite rečenicu u množinu",
+      "instructionRu": "Поставьте предложение во множественное число.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Živim u gradu.",
+          "answer": "Živim u gradovima."
+        },
+        {
+          "id": "t2",
+          "text": "Idem sa prijateljem.",
+          "answer": "Idem sa prijateljima."
+        },
+        {
+          "id": "t3",
+          "text": "Nema knjige.",
+          "answer": "Nema knjiga."
+        },
+        {
+          "id": "t4",
+          "text": "Dajem knjigu studentu.",
+          "answer": "Dajem knjige studentima."
+        },
+        {
+          "id": "t5",
+          "text": "Govorim o kući.",
+          "answer": "Govorim o kućama."
+        },
+        {
+          "id": "t6",
+          "text": "Sedim na stolici.",
+          "answer": "Sedim na stolicama."
+        },
+        {
+          "id": "t7",
+          "text": "Putujem sa drugom.",
+          "answer": "Putujem sa drugovima."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "В городах.",
+          "answer": "U gradovima."
+        },
+        {
+          "id": "t2",
+          "text": "С друзьями.",
+          "answer": "Sa prijateljima."
+        },
+        {
+          "id": "t3",
+          "text": "Нет книг.",
+          "answer": "Nema knjiga."
+        },
+        {
+          "id": "t4",
+          "text": "Детям.",
+          "answer": "Deci."
+        },
+        {
+          "id": "t5",
+          "text": "О домах.",
+          "answer": "O kućama."
+        },
+        {
+          "id": "t6",
+          "text": "На стульях.",
+          "answer": "Na stolicama."
+        },
+        {
+          "id": "t7",
+          "text": "В сёлах.",
+          "answer": "U selima."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "id": "beginner-01",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Present Tense. To be",
+  "titleSr": "Prezent glagola biti",
+  "titleRu": "Настоящее время: глагол biti",
+  "rule": {
+    "summaryRu": "**ja sam · ti si · on/ona/ono je · mi smo · vi ste · oni/one/ona su**\nОтрицание: **nisam · nisi · nije · nismo · niste · nisu**\nВопрос: **Da li si…?** / **Jesi li…?**",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "fill",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ student.",
+          "answer": "sam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ iz Rusije.",
+          "answer": "si"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ nastavnica.",
+          "answer": "je"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ u Beogradu.",
+          "answer": "smo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ umorni.",
+          "answer": "ste"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ kod kuće.",
+          "answer": "su"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ moj brat.",
+          "answer": "je"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ prijatelji.",
+          "answer": "smo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom glagola *biti*",
+      "instructionRu": "Вставьте правильную форму глагола biti.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ iz Moskve.",
+          "answer": "sam"
+        },
+        {
+          "id": "t2",
+          "text": "Ana ___ moja sestra.",
+          "answer": "je"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ studenti.",
+          "answer": "smo"
+        },
+        {
+          "id": "t4",
+          "text": "Ti ___ dobar prijatelj.",
+          "answer": "si"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ u školi.",
+          "answer": "ste"
+        },
+        {
+          "id": "t6",
+          "text": "Marko i Petar ___ braća.",
+          "answer": "su"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ lekar.",
+          "answer": "je"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i ti ___ u parku.",
+          "answer": "smo"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja sam student.",
+          "answer": "Ja nisam student."
+        },
+        {
+          "id": "t2",
+          "text": "Ona je umorna.",
+          "answer": "Ona nije umorna."
+        },
+        {
+          "id": "t3",
+          "text": "Mi smo kod kuće.",
+          "answer": "Mi nismo kod kuće."
+        },
+        {
+          "id": "t4",
+          "text": "Ti si gladan.",
+          "answer": "Ti nisi gladan."
+        },
+        {
+          "id": "t5",
+          "text": "Oni su u školi.",
+          "answer": "Oni nisu u školi."
+        },
+        {
+          "id": "t6",
+          "text": "Vi ste nastavnici.",
+          "answer": "Vi niste nastavnici."
+        },
+        {
+          "id": "t7",
+          "text": "Marko je lekar.",
+          "answer": "Marko nije lekar."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы. Используйте «Da li…?» или краткую форму «Jesi li…?».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti si student.",
+          "answer": "Da li si student?",
+          "alternatives": [
+            "Da li si student?",
+            "Jesi li student?"
+          ]
+        },
+        {
+          "id": "t2",
+          "text": "Ona je iz Srbije.",
+          "answer": "Da li je ona iz Srbije?",
+          "alternatives": [
+            "Da li je ona iz Srbije?",
+            "Je li ona iz Srbije?"
+          ]
+        },
+        {
+          "id": "t3",
+          "text": "Vi ste umorni.",
+          "answer": "Da li ste umorni?",
+          "alternatives": [
+            "Da li ste umorni?",
+            "Jeste li umorni?"
+          ]
+        },
+        {
+          "id": "t4",
+          "text": "Oni su kod kuće.",
+          "answer": "Da li su oni kod kuće?",
+          "alternatives": [
+            "Da li su oni kod kuće?",
+            "Jesu li oni kod kuće?"
+          ]
+        },
+        {
+          "id": "t5",
+          "text": "Mi smo u školi.",
+          "answer": "Da li smo u školi?",
+          "alternatives": [
+            "Da li smo u školi?",
+            "Jesmo li u školi?"
+          ]
+        },
+        {
+          "id": "t6",
+          "text": "Ja sam dobar student.",
+          "answer": "Da li sam dobar student?",
+          "alternatives": [
+            "Da li sam dobar student?",
+            "Jesam li dobar student?"
+          ]
+        },
+        {
+          "id": "t7",
+          "text": "Ana je lekar.",
+          "answer": "Da li je Ana lekar?",
+          "alternatives": [
+            "Da li je Ana lekar?",
+            "Je li Ana lekar?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "choice",
+      "titleEn": "Dopunite tekst izborom ispravne opcije",
+      "instructionRu": "Заполните пропуски, выбирая правильную форму.",
+      "text": "Marko i Ana ___ (1) iz Srbije. Oni ___ (2) studenti. Njihov grad ___ (3) Novi Sad. Marko ___ (4) dobar student, a Ana ___ (5) odlična studentkinja. Oni ___ (6) zadovoljni. Njihovi roditelji ___ (7) u Beogradu. Mi ___ (8) njihovi prijatelji.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(1)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t2",
+          "text": "(2)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t3",
+          "text": "(3)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t4",
+          "text": "(4)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t5",
+          "text": "(5)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t6",
+          "text": "(6)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t7",
+          "text": "(7)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t8",
+          "text": "(8)",
+          "options": [
+            "sam",
+            "si",
+            "je",
+            "smo",
+            "ste",
+            "su"
+          ],
+          "answer": "smo"
+        }
+      ]
+    }
+  ]
+}

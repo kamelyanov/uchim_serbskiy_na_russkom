@@ -1,0 +1,327 @@
+{
+  "id": "elementary-06",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Accusative",
+  "titleSr": "Akuzativ",
+  "titleRu": "Винительный падеж (аккузатив)",
+  "rule": {
+    "summaryRu": "прямой объект и направление (u/na + A). Вопросы: **koga? šta?**\n- м.р. неодуш. = N: film → film; одуш. +a: Marko → Marka\n- ж.р. -a → -u: kuća → kuću\n- ср.р. = N: more → more\n- мн.ч.: deca → decu",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Vidim ___ .",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marka"
+        },
+        {
+          "id": "t2",
+          "text": "Vidim ___ .",
+          "options": [
+            "Ana",
+            "Anu",
+            "Ane"
+          ],
+          "answer": "Anu"
+        },
+        {
+          "id": "t3",
+          "text": "Čitam ___ .",
+          "options": [
+            "knjiga",
+            "knjigu",
+            "knjige"
+          ],
+          "answer": "knjigu"
+        },
+        {
+          "id": "t4",
+          "text": "Gledam ___ .",
+          "options": [
+            "film",
+            "filma",
+            "filmu"
+          ],
+          "answer": "film"
+        },
+        {
+          "id": "t5",
+          "text": "Kupujem ___ .",
+          "options": [
+            "hleb",
+            "hleba",
+            "hlebu"
+          ],
+          "answer": "hleb"
+        },
+        {
+          "id": "t6",
+          "text": "Volim ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "more"
+        },
+        {
+          "id": "t7",
+          "text": "Čekam ___ .",
+          "options": [
+            "deca",
+            "decu",
+            "dece"
+          ],
+          "answer": "decu"
+        },
+        {
+          "id": "t8",
+          "text": "Pijem ___ .",
+          "options": [
+            "voda",
+            "vodu",
+            "vode"
+          ],
+          "answer": "vodu"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice akuzativom",
+      "instructionRu": "Поставьте существительное в винительный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Vidim ___ (Marko).",
+          "answer": "Marka"
+        },
+        {
+          "id": "t2",
+          "text": "Vidim ___ (Ana).",
+          "answer": "Anu"
+        },
+        {
+          "id": "t3",
+          "text": "Čitam ___ (knjiga).",
+          "answer": "knjigu"
+        },
+        {
+          "id": "t4",
+          "text": "Gledam ___ (film).",
+          "answer": "film"
+        },
+        {
+          "id": "t5",
+          "text": "Kupujem ___ (hleb).",
+          "answer": "hleb"
+        },
+        {
+          "id": "t6",
+          "text": "Volim ___ (more).",
+          "answer": "more"
+        },
+        {
+          "id": "t7",
+          "text": "Čekam ___ (deca).",
+          "answer": "decu"
+        },
+        {
+          "id": "t8",
+          "text": "Pijem ___ (voda).",
+          "answer": "vodu"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem u ___ .",
+          "options": [
+            "škola",
+            "školu",
+            "škole"
+          ],
+          "answer": "školu"
+        },
+        {
+          "id": "t2",
+          "text": "Idem na ___ .",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "posao"
+        },
+        {
+          "id": "t3",
+          "text": "Gledam ___ .",
+          "options": [
+            "televizija",
+            "televiziju",
+            "televizije"
+          ],
+          "answer": "televiziju"
+        },
+        {
+          "id": "t4",
+          "text": "Čitam ___ .",
+          "options": [
+            "knjiga",
+            "knjigu",
+            "knjige"
+          ],
+          "answer": "knjigu"
+        },
+        {
+          "id": "t5",
+          "text": "Kupujem ___ .",
+          "options": [
+            "hleb",
+            "hleba",
+            "hlebu"
+          ],
+          "answer": "hleb"
+        },
+        {
+          "id": "t6",
+          "text": "Volim ___ .",
+          "options": [
+            "muzika",
+            "muziku",
+            "muzike"
+          ],
+          "answer": "muziku"
+        },
+        {
+          "id": "t7",
+          "text": "Čekam ___ .",
+          "options": [
+            "autobus",
+            "autobusa",
+            "autobusu"
+          ],
+          "answer": "autobus"
+        },
+        {
+          "id": "t8",
+          "text": "Pijem ___ .",
+          "options": [
+            "kafa",
+            "kafu",
+            "kafe"
+          ],
+          "answer": "kafu"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice sa «Vidim»",
+      "instructionRu": "Составьте предложения: «Vidim» + объект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko",
+          "answer": "Vidim Marka."
+        },
+        {
+          "id": "t2",
+          "text": "Ana",
+          "answer": "Vidim Anu."
+        },
+        {
+          "id": "t3",
+          "text": "knjiga",
+          "answer": "Vidim knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "film",
+          "answer": "Vidim film."
+        },
+        {
+          "id": "t5",
+          "text": "deca",
+          "answer": "Vidim decu."
+        },
+        {
+          "id": "t6",
+          "text": "more",
+          "answer": "Vidim more."
+        },
+        {
+          "id": "t7",
+          "text": "kuća",
+          "answer": "Vidim kuću."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я вижу Марко.",
+          "answer": "Vidim Marka."
+        },
+        {
+          "id": "t2",
+          "text": "Я вижу Анну.",
+          "answer": "Vidim Anu."
+        },
+        {
+          "id": "t3",
+          "text": "Я читаю книгу.",
+          "answer": "Čitam knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Я смотрю фильм.",
+          "answer": "Gledam film."
+        },
+        {
+          "id": "t5",
+          "text": "Я покупаю хлеб.",
+          "answer": "Kupujem hleb."
+        },
+        {
+          "id": "t6",
+          "text": "Я люблю музыку.",
+          "answer": "Volim muziku."
+        },
+        {
+          "id": "t7",
+          "text": "Я пью воду.",
+          "answer": "Pijem vodu."
+        }
+      ]
+    }
+  ]
+}

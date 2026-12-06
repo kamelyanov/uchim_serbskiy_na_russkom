@@ -1,0 +1,315 @@
+{
+  "id": "beginner-12",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "verbs",
+  "categoryTitleEn": "Verbs",
+  "categoryTitleRu": "Глаголы",
+  "titleEn": "Reflexive Verbs",
+  "titleSr": "Povratni glagoli (se)",
+  "titleRu": "Возвратные глаголы (se)",
+  "rule": {
+    "summaryRu": "частица **se** стоит после глагола (в начале предложения — после первого слова).\nzvati se: **zovem se, zoveš se, zove se, zovemo se, zovete se, zovu se**\numivati se, oblačiti se, igrati se, radovati se.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ zovem Ana.",
+          "options": [
+            "se",
+            "me"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t2",
+          "text": "Kako ___ zoveš?",
+          "options": [
+            "se",
+            "te"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ zove Marko.",
+          "options": [
+            "se",
+            "ga"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ zovemo Petrovi.",
+          "options": [
+            "se",
+            "nas"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t5",
+          "text": "Ona ___ umiva.",
+          "options": [
+            "se",
+            "je"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t6",
+          "text": "Deca ___ igraju.",
+          "options": [
+            "se",
+            "ih"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t7",
+          "text": "Ti ___ oblačiš.",
+          "options": [
+            "se",
+            "te"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t8",
+          "text": "Oni ___ raduju.",
+          "options": [
+            "se",
+            "ih"
+          ],
+          "answer": "se"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom povratnog glagola",
+      "instructionRu": "Поставьте возвратный глагол в правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (zvati se) Ana.",
+          "answer": "se zovem"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (zvati se) Marko.",
+          "answer": "se zoveš"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ (zvati se) Petar.",
+          "answer": "se zove"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (zvati se) Ana i Marko.",
+          "answer": "se zovemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (zvati se) Petar i Ana.",
+          "answer": "se zovete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (zvati se) Marko i Ana.",
+          "answer": "se zovu"
+        },
+        {
+          "id": "t7",
+          "text": "Ona ___ (umivati se) ujutru.",
+          "answer": "se umiva"
+        },
+        {
+          "id": "t8",
+          "text": "Deca ___ (igrati se) u parku.",
+          "answer": "se igraju"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite tekst ispravnim oblicima",
+      "instructionRu": "Заполните пропуски правильными формами возвратных глаголов.",
+      "text": "Moja porodica i ja ___ (1) zovemo Petrovi. Ja ___ (2) zovem Ana. Moj brat ___ (3) zove Marko. Ujutru ja ___ (4) umivam, a Marko ___ (5) oblači. Posle škole mi ___ (6) igramo u parku. Mama ___ (7) raduje kada dođemo kući. Ona ___ (8) zove Marija.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(1)",
+          "answer": "se zovemo"
+        },
+        {
+          "id": "t2",
+          "text": "(2)",
+          "answer": "se zovem"
+        },
+        {
+          "id": "t3",
+          "text": "(3)",
+          "answer": "se zove"
+        },
+        {
+          "id": "t4",
+          "text": "(4)",
+          "answer": "se umivam"
+        },
+        {
+          "id": "t5",
+          "text": "(5)",
+          "answer": "se oblači"
+        },
+        {
+          "id": "t6",
+          "text": "(6)",
+          "answer": "se igramo"
+        },
+        {
+          "id": "t7",
+          "text": "(7)",
+          "answer": "se raduje"
+        },
+        {
+          "id": "t8",
+          "text": "(8)",
+          "answer": "se zove"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "se",
+            "Ja",
+            "zovem",
+            "Ana"
+          ],
+          "answer": "Ja se zovem Ana."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "se",
+            "Kako",
+            "zoveš",
+            "?"
+          ],
+          "answer": "Kako se zoveš?"
+        },
+        {
+          "id": "t3",
+          "words": [
+            "se",
+            "On",
+            "zove",
+            "Marko"
+          ],
+          "answer": "On se zove Marko."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "se",
+            "Mi",
+            "zovemo",
+            "Petrovi"
+          ],
+          "answer": "Mi se zovemo Petrovi."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "se",
+            "Deca",
+            "igraju",
+            "u parku"
+          ],
+          "answer": "Deca se igraju u parku."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "se",
+            "Ona",
+            "umiva",
+            "ujutru"
+          ],
+          "answer": "Ona se umiva ujutru."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "se",
+            "Oni",
+            "raduju",
+            "poklonu"
+          ],
+          "answer": "Oni se raduju poklonu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Как тебя зовут?",
+          "answer": "Kako se zoveš?"
+        },
+        {
+          "id": "t2",
+          "text": "Меня зовут Анна.",
+          "answer": "Ja se zovem Ana."
+        },
+        {
+          "id": "t3",
+          "text": "Его зовут Марко.",
+          "answer": "On se zove Marko."
+        },
+        {
+          "id": "t4",
+          "text": "Мы — Петровичи.",
+          "answer": "Mi se zovemo Petrovi."
+        },
+        {
+          "id": "t5",
+          "text": "Дети играют в парке.",
+          "answer": "Deca se igraju u parku."
+        },
+        {
+          "id": "t6",
+          "text": "Она умывается утром.",
+          "answer": "Ona se umiva ujutru."
+        },
+        {
+          "id": "t7",
+          "text": "Они радуются подарку.",
+          "answer": "Oni se raduju poklonu."
+        }
+      ]
+    }
+  ]
+}

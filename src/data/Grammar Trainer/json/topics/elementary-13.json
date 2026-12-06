@@ -1,0 +1,336 @@
+{
+  "id": "elementary-13",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Comparatives",
+  "titleSr": "Komparativ",
+  "titleRu": "Сравнительная степень",
+  "rule": {
+    "summaryRu": "сравнительная степень + **od** + родительный падеж.\n- -ši / -ji / -iji: lep → lepši, brz → brži, nov → noviji\n- исключения: dobar → bolji, velik → veći, mali → manji, star → stariji\n*Marko je viši od Ane.* *Danas je toplije nego juče.*",
+    "examples": [
+      {
+        "sr": "Marko je viši od Ane.",
+        "ru": ""
+      },
+      {
+        "sr": "Danas je toplije nego juče.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je ___ od Ane.",
+          "options": [
+            "viši",
+            "visok",
+            "najviši"
+          ],
+          "answer": "viši"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ od Marka.",
+          "options": [
+            "mlađa",
+            "mlad",
+            "najmlađa"
+          ],
+          "answer": "mlađa"
+        },
+        {
+          "id": "t3",
+          "text": "Ovaj grad je ___ od onog.",
+          "options": [
+            "veći",
+            "velik",
+            "najveći"
+          ],
+          "answer": "veći"
+        },
+        {
+          "id": "t4",
+          "text": "Moja knjiga je ___ od tvoje.",
+          "options": [
+            "novija",
+            "nova",
+            "najnovija"
+          ],
+          "answer": "novija"
+        },
+        {
+          "id": "t5",
+          "text": "Ovaj auto je ___ od onog.",
+          "options": [
+            "brži",
+            "brz",
+            "najbrži"
+          ],
+          "answer": "brži"
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je ___ od kolača.",
+          "options": [
+            "jeftiniji",
+            "jeftin",
+            "najjeftiniji"
+          ],
+          "answer": "jeftiniji"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ___ nego juče.",
+          "options": [
+            "toplije",
+            "toplo",
+            "najtoplije"
+          ],
+          "answer": "toplije"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je ___ od sestre.",
+          "options": [
+            "lepša",
+            "lepa",
+            "najlepša"
+          ],
+          "answer": "lepša"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice komparativom",
+      "instructionRu": "Поставьте прилагательное в сравнительную степень.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je ___ (visok) od Ane.",
+          "answer": "viši"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ (mlad) od Marka.",
+          "answer": "mlađa"
+        },
+        {
+          "id": "t3",
+          "text": "Ovaj grad je ___ (velik) od onog.",
+          "answer": "veći"
+        },
+        {
+          "id": "t4",
+          "text": "Moja knjiga je ___ (nov) od tvoje.",
+          "answer": "novija"
+        },
+        {
+          "id": "t5",
+          "text": "Ovaj auto je ___ (brz) od onog.",
+          "answer": "brži"
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je ___ (jeftin) od kolača.",
+          "answer": "jeftiniji"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ___ (topao) nego juče.",
+          "answer": "toplije"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je ___ (lep) od sestre.",
+          "answer": "lepša"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Beograd je ___ od Novog Sada.",
+          "options": [
+            "veći",
+            "velik",
+            "najveći"
+          ],
+          "answer": "veći"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ od Marka.",
+          "options": [
+            "mlađa",
+            "mlad",
+            "najmlađa"
+          ],
+          "answer": "mlađa"
+        },
+        {
+          "id": "t3",
+          "text": "Ova knjiga je ___ od one.",
+          "options": [
+            "zanimljivija",
+            "zanimljiva",
+            "najzanimljivija"
+          ],
+          "answer": "zanimljivija"
+        },
+        {
+          "id": "t4",
+          "text": "Moj telefon je ___ od tvog.",
+          "options": [
+            "skuplji",
+            "skup",
+            "najskuplji"
+          ],
+          "answer": "skuplji"
+        },
+        {
+          "id": "t5",
+          "text": "Zima je ___ od leta.",
+          "options": [
+            "hladnija",
+            "hladna",
+            "najhladnija"
+          ],
+          "answer": "hladnija"
+        },
+        {
+          "id": "t6",
+          "text": "Ovaj put je ___ od onog.",
+          "options": [
+            "duži",
+            "dug",
+            "najduži"
+          ],
+          "answer": "duži"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ___ nego juče.",
+          "options": [
+            "toplije",
+            "toplo",
+            "najtoplije"
+          ],
+          "answer": "toplije"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je ___ od sestre.",
+          "options": [
+            "lepša",
+            "lepa",
+            "najlepša"
+          ],
+          "answer": "lepša"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice sa komparativom",
+      "instructionRu": "Составьте предложения со сравнительной степенью и «od».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je visok. Ana je niska.",
+          "answer": "Marko je viši od Ane."
+        },
+        {
+          "id": "t2",
+          "text": "Ana je mlada. Marko je star.",
+          "answer": "Ana je mlađa od Marka."
+        },
+        {
+          "id": "t3",
+          "text": "Grad je velik. Selo je malo.",
+          "answer": "Grad je veći od sela."
+        },
+        {
+          "id": "t4",
+          "text": "Knjiga je nova. Sveska je stara.",
+          "answer": "Knjiga je novija od sveske."
+        },
+        {
+          "id": "t5",
+          "text": "Auto je brz. Bicikl je spor.",
+          "answer": "Auto je brži od bicikla."
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je jeftin. Kolač je skup.",
+          "answer": "Hleb je jeftiniji od kolača."
+        },
+        {
+          "id": "t7",
+          "text": "Danas je toplo. Juče je hladno.",
+          "answer": "Danas je toplije nego juče."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко выше Анны.",
+          "answer": "Marko je viši od Ane."
+        },
+        {
+          "id": "t2",
+          "text": "Анна моложе Марко.",
+          "answer": "Ana je mlađa od Marka."
+        },
+        {
+          "id": "t3",
+          "text": "Этот город больше того.",
+          "answer": "Ovaj grad je veći od onog."
+        },
+        {
+          "id": "t4",
+          "text": "Моя книга новее твоей.",
+          "answer": "Moja knjiga je novija od tvoje."
+        },
+        {
+          "id": "t5",
+          "text": "Эта машина быстрее той.",
+          "answer": "Ovaj auto je brži od onog."
+        },
+        {
+          "id": "t6",
+          "text": "Хлеб дешевле пирога.",
+          "answer": "Hleb je jeftiniji od kolača."
+        },
+        {
+          "id": "t7",
+          "text": "Сегодня теплее, чем вчера.",
+          "answer": "Danas je toplije nego juče."
+        }
+      ]
+    }
+  ]
+}

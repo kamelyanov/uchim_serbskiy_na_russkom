@@ -1,0 +1,336 @@
+{
+  "id": "pre-intermediate-21",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Comparative Adverbs",
+  "titleSr": "Komparativ priloga",
+  "titleRu": "Сравнительная степень наречий",
+  "rule": {
+    "summaryRu": "сравнительная степень наречий.\n- brzo → **brže**\n- dobro → **bolje**\n- loše → **gore**\n- mnogo → **više**\n- malo → **manje**\n- lako → **lakše**\n- teško → **teže**\n- daleko → **dalje**\n- blizu → **bliže**\n- rano → **ranije**\n- kasno → **kasnije**\n\nКонструкция: *Ana trči brže od Marka.* *Što više učiš, to više znaš.*",
+    "examples": [
+      {
+        "sr": "Ana trči brže od Marka.",
+        "ru": ""
+      },
+      {
+        "sr": "Što više učiš, to više znaš.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную сравнительную форму наречия.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "brzo",
+          "options": [
+            "brže",
+            "bržije",
+            "najbrže"
+          ],
+          "answer": "brže"
+        },
+        {
+          "id": "t2",
+          "text": "dobro",
+          "options": [
+            "bolje",
+            "dobro",
+            "najbolje"
+          ],
+          "answer": "bolje"
+        },
+        {
+          "id": "t3",
+          "text": "loše",
+          "options": [
+            "gore",
+            "lošije",
+            "najgore"
+          ],
+          "answer": "gore"
+        },
+        {
+          "id": "t4",
+          "text": "mnogo",
+          "options": [
+            "više",
+            "mnogo",
+            "najviše"
+          ],
+          "answer": "više"
+        },
+        {
+          "id": "t5",
+          "text": "malo",
+          "options": [
+            "manje",
+            "malije",
+            "najmanje"
+          ],
+          "answer": "manje"
+        },
+        {
+          "id": "t6",
+          "text": "lako",
+          "options": [
+            "lakše",
+            "lakije",
+            "najlakše"
+          ],
+          "answer": "lakše"
+        },
+        {
+          "id": "t7",
+          "text": "teško",
+          "options": [
+            "teže",
+            "teškije",
+            "najteže"
+          ],
+          "answer": "teže"
+        },
+        {
+          "id": "t8",
+          "text": "daleko",
+          "options": [
+            "dalje",
+            "daljije",
+            "najdalje"
+          ],
+          "answer": "dalje"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice komparativom",
+      "instructionRu": "Поставьте наречие в сравнительную степень.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ana trči ___ (brzo) od Marka.",
+          "answer": "brže"
+        },
+        {
+          "id": "t2",
+          "text": "On govori ___ (dobro) od mene.",
+          "answer": "bolje"
+        },
+        {
+          "id": "t3",
+          "text": "Danas se osećam ___ (loše) nego juče.",
+          "answer": "gore"
+        },
+        {
+          "id": "t4",
+          "text": "Treba ___ (mnogo) da učim.",
+          "answer": "više"
+        },
+        {
+          "id": "t5",
+          "text": "Imam ___ (malo) vremena nego ti.",
+          "answer": "manje"
+        },
+        {
+          "id": "t6",
+          "text": "Ovaj zadatak se radi ___ (lako) od onog.",
+          "answer": "lakše"
+        },
+        {
+          "id": "t7",
+          "text": "Ova knjiga se čita ___ (teško) od one.",
+          "answer": "teže"
+        },
+        {
+          "id": "t8",
+          "text": "Živim ___ (daleko) od centra.",
+          "answer": "dalje"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ana trči ___ od Marka.",
+          "options": [
+            "brže",
+            "brzo",
+            "najbrže"
+          ],
+          "answer": "brže"
+        },
+        {
+          "id": "t2",
+          "text": "On govori ___ od mene.",
+          "options": [
+            "bolje",
+            "dobro",
+            "najbolje"
+          ],
+          "answer": "bolje"
+        },
+        {
+          "id": "t3",
+          "text": "Danas mi je ___ nego juče.",
+          "options": [
+            "gore",
+            "loše",
+            "najgore"
+          ],
+          "answer": "gore"
+        },
+        {
+          "id": "t4",
+          "text": "Treba ___ da učim.",
+          "options": [
+            "više",
+            "mnogo",
+            "najviše"
+          ],
+          "answer": "više"
+        },
+        {
+          "id": "t5",
+          "text": "Imam ___ vremena nego ti.",
+          "options": [
+            "manje",
+            "malo",
+            "najmanje"
+          ],
+          "answer": "manje"
+        },
+        {
+          "id": "t6",
+          "text": "Ovaj zadatak se radi ___ od onog.",
+          "options": [
+            "lakše",
+            "lako",
+            "najlakše"
+          ],
+          "answer": "lakše"
+        },
+        {
+          "id": "t7",
+          "text": "Ova knjiga se čita ___ od one.",
+          "options": [
+            "teže",
+            "teško",
+            "najteže"
+          ],
+          "answer": "teže"
+        },
+        {
+          "id": "t8",
+          "text": "Živim ___ od centra.",
+          "options": [
+            "dalje",
+            "daleko",
+            "najdalje"
+          ],
+          "answer": "dalje"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice sa komparativom",
+      "instructionRu": "Составьте предложения со сравнительной степенью наречия.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ana trči brzo. Marko trči brzo. (Ana)",
+          "answer": "Ana trči brže od Marka."
+        },
+        {
+          "id": "t2",
+          "text": "On govori dobro. Ja govorim dobro. (on)",
+          "answer": "On govori bolje od mene."
+        },
+        {
+          "id": "t3",
+          "text": "Danas je loše. Juče je bilo loše. (danas)",
+          "answer": "Danas je gore nego juče."
+        },
+        {
+          "id": "t4",
+          "text": "Ja mnogo učim. Ti mnogo učiš. (ja)",
+          "answer": "Ja učim više od tebe."
+        },
+        {
+          "id": "t5",
+          "text": "Imam malo vremena. Ti imaš malo vremena. (ja)",
+          "answer": "Imam manje vremena od tebe."
+        },
+        {
+          "id": "t6",
+          "text": "Ovaj zadatak se radi lako. Onaj se radi lako. (ovaj)",
+          "answer": "Ovaj zadatak se radi lakše od onog."
+        },
+        {
+          "id": "t7",
+          "text": "Živim daleko. Ti živiš daleko. (ja)",
+          "answer": "Živim dalje od tebe."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Анна бегает быстрее Марко.",
+          "answer": "Ana trči brže od Marka."
+        },
+        {
+          "id": "t2",
+          "text": "Он говорит лучше меня.",
+          "answer": "On govori bolje od mene."
+        },
+        {
+          "id": "t3",
+          "text": "Сегодня мне хуже, чем вчера.",
+          "answer": "Danas mi je gore nego juče."
+        },
+        {
+          "id": "t4",
+          "text": "Мне нужно больше учиться.",
+          "answer": "Treba više da učim."
+        },
+        {
+          "id": "t5",
+          "text": "У меня меньше времени, чем у тебя.",
+          "answer": "Imam manje vremena nego ti."
+        },
+        {
+          "id": "t6",
+          "text": "Этот текст читается легче.",
+          "answer": "Ovaj tekst se čita lakše."
+        },
+        {
+          "id": "t7",
+          "text": "Я живу дальше от центра.",
+          "answer": "Živim dalje od centra."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "id": "elementary-20",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "verbs",
+  "categoryTitleEn": "Verbs",
+  "categoryTitleRu": "Глаголы",
+  "titleEn": "Verbs of Movement",
+  "titleSr": "Glagoli kretanja (ići, doći)",
+  "titleRu": "Глаголы движения (ići, doći)",
+  "rule": {
+    "summaryRu": "- **ići:** idem, ideš, ide, idemo, idete, idu; прош. išao / išla / išli\n- **doći:** dođem, dođeš, dođe, dođemo, dođete, dođu; прош. došao / došla / došli\n- направление: **u / na** + A; домой — **kući**; из — **iz** + G",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ u školu.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "idem"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ kući.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "ideš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ u park.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "ide"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ u bioskop.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ na posao.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ u Beograd.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idu"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ kući.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "ide"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ u školu.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idemo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (ići) u školu.",
+          "answer": "idem"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (ići) kući.",
+          "answer": "ideš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ (ići) u park.",
+          "answer": "ide"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (ići) u bioskop.",
+          "answer": "idemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (ići) na posao.",
+          "answer": "idete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (ići) u Beograd.",
+          "answer": "idu"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ (doći) juče.",
+          "answer": "je došao"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ (ići) u školu.",
+          "answer": "idemo"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ u školu.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "idem"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ kući.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "ideš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ u park.",
+          "options": [
+            "idem",
+            "ideš",
+            "ide"
+          ],
+          "answer": "ide"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ u bioskop.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ na posao.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ u Beograd.",
+          "options": [
+            "idemo",
+            "idete",
+            "idu"
+          ],
+          "answer": "idu"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ juče.",
+          "options": [
+            "je došao",
+            "je došla",
+            "su došli"
+          ],
+          "answer": "je došao"
+        },
+        {
+          "id": "t8",
+          "text": "Ana ___ juče.",
+          "options": [
+            "je došao",
+            "je došla",
+            "su došli"
+          ],
+          "answer": "je došla"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Stavite rečenice u prošlost",
+      "instructionRu": "Поставьте предложения в прошедшее время.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem u školu.",
+          "answer": "Išao sam u školu.",
+          "alternatives": [
+            "Išao sam u školu.",
+            "Išla sam u školu."
+          ]
+        },
+        {
+          "id": "t2",
+          "text": "Ideš kući.",
+          "answer": "Išao si kući.",
+          "alternatives": [
+            "Išao si kući.",
+            "Išla si kući."
+          ]
+        },
+        {
+          "id": "t3",
+          "text": "Ona ide u park.",
+          "answer": "Ona je išla u park."
+        },
+        {
+          "id": "t4",
+          "text": "Idemo u bioskop.",
+          "answer": "Išli smo u bioskop."
+        },
+        {
+          "id": "t5",
+          "text": "Idete na posao.",
+          "answer": "Išli ste na posao."
+        },
+        {
+          "id": "t6",
+          "text": "Oni idu u Beograd.",
+          "answer": "Oni su išli u Beograd."
+        },
+        {
+          "id": "t7",
+          "text": "Marko dolazi.",
+          "answer": "Marko je došao."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я иду в школу.",
+          "answer": "Idem u školu."
+        },
+        {
+          "id": "t2",
+          "text": "Ты идёшь домой.",
+          "answer": "Ideš kući."
+        },
+        {
+          "id": "t3",
+          "text": "Она идёт в парк.",
+          "answer": "Ona ide u park."
+        },
+        {
+          "id": "t4",
+          "text": "Мы идём в кино.",
+          "answer": "Idemo u bioskop."
+        },
+        {
+          "id": "t5",
+          "text": "Вы идёте на работу.",
+          "answer": "Idete na posao."
+        },
+        {
+          "id": "t6",
+          "text": "Они едут в Белград.",
+          "answer": "Oni idu u Beograd."
+        },
+        {
+          "id": "t7",
+          "text": "Марко пришёл вчера.",
+          "answer": "Marko je došao juče."
+        }
+      ]
+    }
+  ]
+}

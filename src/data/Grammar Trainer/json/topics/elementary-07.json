@@ -1,0 +1,327 @@
+{
+  "id": "elementary-07",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Genitive",
+  "titleSr": "Genitiv",
+  "titleRu": "Родительный падеж (генитив)",
+  "rule": {
+    "summaryRu": "принадлежность, отсутствие, количество; предлоги **od, iz, bez, do, kod, posle, pre, zbog**.\n- м.р. +a: grad → grada, Marko → Marka\n- ж.р. -e: kuća → kuće; noć → noći\n- ср.р. +a: selo → sela\n- мн.ч.: gradova, kuća, sela",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nema ___ .",
+          "options": [
+            "hleb",
+            "hleba",
+            "hlebu"
+          ],
+          "answer": "hleba"
+        },
+        {
+          "id": "t2",
+          "text": "Nema ___ .",
+          "options": [
+            "voda",
+            "vode",
+            "vodu"
+          ],
+          "answer": "vode"
+        },
+        {
+          "id": "t3",
+          "text": "Idem iz ___ .",
+          "options": [
+            "škola",
+            "škole",
+            "školu"
+          ],
+          "answer": "škole"
+        },
+        {
+          "id": "t4",
+          "text": "Dolazim od ___ .",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marka"
+        },
+        {
+          "id": "t5",
+          "text": "Bez ___ .",
+          "options": [
+            "šećer",
+            "šećera",
+            "šećeru"
+          ],
+          "answer": "šećera"
+        },
+        {
+          "id": "t6",
+          "text": "Do ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "grada"
+        },
+        {
+          "id": "t7",
+          "text": "Posle ___ .",
+          "options": [
+            "ručak",
+            "ručka",
+            "ručku"
+          ],
+          "answer": "ručka"
+        },
+        {
+          "id": "t8",
+          "text": "Kod ___ .",
+          "options": [
+            "Ana",
+            "Ane",
+            "Anu"
+          ],
+          "answer": "Ane"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice genitivom",
+      "instructionRu": "Поставьте существительное в родительный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nema ___ (hleb).",
+          "answer": "hleba"
+        },
+        {
+          "id": "t2",
+          "text": "Nema ___ (voda).",
+          "answer": "vode"
+        },
+        {
+          "id": "t3",
+          "text": "Idem iz ___ (škola).",
+          "answer": "škole"
+        },
+        {
+          "id": "t4",
+          "text": "Dolazim od ___ (Marko).",
+          "answer": "Marka"
+        },
+        {
+          "id": "t5",
+          "text": "Bez ___ (šećer).",
+          "answer": "šećera"
+        },
+        {
+          "id": "t6",
+          "text": "Do ___ (grad).",
+          "answer": "grada"
+        },
+        {
+          "id": "t7",
+          "text": "Posle ___ (ručak).",
+          "answer": "ručka"
+        },
+        {
+          "id": "t8",
+          "text": "Kod ___ (Ana).",
+          "answer": "Ane"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Nema ___ u frižideru.",
+          "options": [
+            "mleko",
+            "mleka",
+            "mleku"
+          ],
+          "answer": "mleka"
+        },
+        {
+          "id": "t2",
+          "text": "Idem u školu bez ___ .",
+          "options": [
+            "torba",
+            "torbe",
+            "torbu"
+          ],
+          "answer": "torbe"
+        },
+        {
+          "id": "t3",
+          "text": "Dolazim iz ___ .",
+          "options": [
+            "Beograd",
+            "Beograda",
+            "Beogradu"
+          ],
+          "answer": "Beograda"
+        },
+        {
+          "id": "t4",
+          "text": "Do ___ ima pet minuta.",
+          "options": [
+            "stanica",
+            "stanice",
+            "stanicu"
+          ],
+          "answer": "stanice"
+        },
+        {
+          "id": "t5",
+          "text": "Posle ___ idem kući.",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "posla"
+        },
+        {
+          "id": "t6",
+          "text": "Kod ___ je toplo.",
+          "options": [
+            "kuća",
+            "kuće",
+            "kuću"
+          ],
+          "answer": "kuće"
+        },
+        {
+          "id": "t7",
+          "text": "Idem od ___ do škole.",
+          "options": [
+            "kuća",
+            "kuće",
+            "kuću"
+          ],
+          "answer": "kuće"
+        },
+        {
+          "id": "t8",
+          "text": "Pre ___ pijem kafu.",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "posla"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napravite rečenice odričnim sa «Nema»",
+      "instructionRu": "Замените «Ima» на «Nema».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ima hleba.",
+          "answer": "Nema hleba."
+        },
+        {
+          "id": "t2",
+          "text": "Ima mleka.",
+          "answer": "Nema mleka."
+        },
+        {
+          "id": "t3",
+          "text": "Ima vode.",
+          "answer": "Nema vode."
+        },
+        {
+          "id": "t4",
+          "text": "Ima knjiga.",
+          "answer": "Nema knjiga."
+        },
+        {
+          "id": "t5",
+          "text": "Ima jabuka.",
+          "answer": "Nema jabuka."
+        },
+        {
+          "id": "t6",
+          "text": "Ima vremena.",
+          "answer": "Nema vremena."
+        },
+        {
+          "id": "t7",
+          "text": "Ima ljudi.",
+          "answer": "Nema ljudi."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Нет хлеба.",
+          "answer": "Nema hleba."
+        },
+        {
+          "id": "t2",
+          "text": "Я иду из школы.",
+          "answer": "Idem iz škole."
+        },
+        {
+          "id": "t3",
+          "text": "Я прихожу от Марко.",
+          "answer": "Dolazim od Marka."
+        },
+        {
+          "id": "t4",
+          "text": "Без сахара.",
+          "answer": "Bez šećera."
+        },
+        {
+          "id": "t5",
+          "text": "До города.",
+          "answer": "Do grada."
+        },
+        {
+          "id": "t6",
+          "text": "После обеда.",
+          "answer": "Posle ručka."
+        },
+        {
+          "id": "t7",
+          "text": "У Анны.",
+          "answer": "Kod Ane."
+        }
+      ]
+    }
+  ]
+}

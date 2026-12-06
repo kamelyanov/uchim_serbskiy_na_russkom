@@ -1,0 +1,362 @@
+{
+  "id": "pre-intermediate-17",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "word-order",
+  "categoryTitleEn": "Word order",
+  "categoryTitleRu": "Порядок слов",
+  "titleEn": "Impersonal Sentences",
+  "titleSr": "Bezlične rečenice",
+  "titleRu": "Безличные предложения",
+  "rule": {
+    "summaryRu": "безличные конструкции не имеют подлежащего.\n- **se + 3-е лицо ед. ч.:** *Ovde se govori srpski.* *Kaže se da…*\n- **3-е лицо мн. ч.:** *Kažu da…* *Govore da…*\n- **модальные безличные:** *Treba raditi.* *Može se ući.* *Ne sme se pušiti.*\n- **погода:** *Kiši.* *Pada sneg.* *Hladno je.*\n- **nema + генитив:** *Nema vremena.*",
+    "examples": [
+      {
+        "sr": "Ovde se govori srpski.",
+        "ru": ""
+      },
+      {
+        "sr": "Kaže se da…",
+        "ru": ""
+      },
+      {
+        "sr": "Kažu da…",
+        "ru": ""
+      },
+      {
+        "sr": "Govore da…",
+        "ru": ""
+      },
+      {
+        "sr": "Treba raditi.",
+        "ru": ""
+      },
+      {
+        "sr": "Može se ući.",
+        "ru": ""
+      },
+      {
+        "sr": "Ne sme se pušiti.",
+        "ru": ""
+      },
+      {
+        "sr": "Kiši.",
+        "ru": ""
+      },
+      {
+        "sr": "Pada sneg.",
+        "ru": ""
+      },
+      {
+        "sr": "Hladno je.",
+        "ru": ""
+      },
+      {
+        "sr": "Nema vremena.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную безличную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovde ___ govori srpski.",
+          "options": [
+            "se",
+            "je",
+            "su"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t2",
+          "text": "___ da će sutra padati kiša.",
+          "options": [
+            "Kažu",
+            "Kaže",
+            "Kažemo"
+          ],
+          "answer": "Kažu"
+        },
+        {
+          "id": "t3",
+          "text": "___ se ne sme pušiti.",
+          "options": [
+            "Ovde",
+            "Ovo",
+            "Ova"
+          ],
+          "answer": "Ovde"
+        },
+        {
+          "id": "t4",
+          "text": "Zimi ___ hladno.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t5",
+          "text": "Napolju ___ kiša.",
+          "options": [
+            "pada",
+            "padaju",
+            "se pada"
+          ],
+          "answer": "pada"
+        },
+        {
+          "id": "t6",
+          "text": "___ treba učiti svakog dana.",
+          "options": [
+            "Treba",
+            "Se",
+            "Je"
+          ],
+          "answer": "Treba"
+        },
+        {
+          "id": "t7",
+          "text": "U ovoj sobi se ___ sme jesti.",
+          "options": [
+            "ne",
+            "ni",
+            "—"
+          ],
+          "answer": "ne"
+        },
+        {
+          "id": "t8",
+          "text": "___ se da je Marko otišao.",
+          "options": [
+            "Kaže",
+            "Kažu",
+            "Kažemo"
+          ],
+          "answer": "Kaže"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite bezlične rečenice",
+      "instructionRu": "Дополните безличные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovde ___ (govoriti) srpski.",
+          "answer": "se govori"
+        },
+        {
+          "id": "t2",
+          "text": "___ (kazati) da će sutra padati kiša.",
+          "answer": "Kažu"
+        },
+        {
+          "id": "t3",
+          "text": "U ovoj zgradi ___ (ne smeti) pušiti.",
+          "answer": "se ne sme"
+        },
+        {
+          "id": "t4",
+          "text": "Zimi ___ (biti) hladno.",
+          "answer": "je"
+        },
+        {
+          "id": "t5",
+          "text": "Napolju ___ (padati) kiša.",
+          "answer": "pada"
+        },
+        {
+          "id": "t6",
+          "text": "___ (trebati) učiti svakog dana.",
+          "answer": "Treba"
+        },
+        {
+          "id": "t7",
+          "text": "U ovoj sobi se ___ (ne smeti) jesti.",
+          "answer": "ne sme"
+        },
+        {
+          "id": "t8",
+          "text": "___ (kazati) se da je Marko otišao.",
+          "answer": "Kaže"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite u bezlične rečenice",
+      "instructionRu": "Замените личные предложения безличными.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ljudi govore srpski.",
+          "answer": "Govori se srpski."
+        },
+        {
+          "id": "t2",
+          "text": "Ljudi kažu da će padati kiša.",
+          "answer": "Kaže se da će padati kiša."
+        },
+        {
+          "id": "t3",
+          "text": "Ne smemo pušiti ovde.",
+          "answer": "Ovde se ne sme pušiti."
+        },
+        {
+          "id": "t4",
+          "text": "Ne smemo jesti u ovoj sobi.",
+          "answer": "U ovoj sobi se ne sme jesti."
+        },
+        {
+          "id": "t5",
+          "text": "Ljudi prodaju knjige ovde.",
+          "answer": "Ovde se prodaju knjige."
+        },
+        {
+          "id": "t6",
+          "text": "Ljudi grade kuću.",
+          "answer": "Kuća se gradi."
+        },
+        {
+          "id": "t7",
+          "text": "Ljudi govore da je Marko otišao.",
+          "answer": "Govori se da je Marko otišao."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovde se ___ srpski.",
+          "options": [
+            "govori",
+            "govore",
+            "govorimo"
+          ],
+          "answer": "govori"
+        },
+        {
+          "id": "t2",
+          "text": "U prodavnici se ___ knjige.",
+          "options": [
+            "prodaju",
+            "prodaje",
+            "prodajemo"
+          ],
+          "answer": "prodaju"
+        },
+        {
+          "id": "t3",
+          "text": "Zimi je ___ .",
+          "options": [
+            "hladno",
+            "hladan",
+            "hladna"
+          ],
+          "answer": "hladno"
+        },
+        {
+          "id": "t4",
+          "text": "Napolju ___ kiša.",
+          "options": [
+            "pada",
+            "padaju",
+            "se pada"
+          ],
+          "answer": "pada"
+        },
+        {
+          "id": "t5",
+          "text": "___ se ne sme pušiti.",
+          "options": [
+            "Ovde",
+            "Ovo",
+            "Ova"
+          ],
+          "answer": "Ovde"
+        },
+        {
+          "id": "t6",
+          "text": "___ da je Marko otišao.",
+          "options": [
+            "Kaže se",
+            "Kažu se",
+            "Kažemo se"
+          ],
+          "answer": "Kaže se"
+        },
+        {
+          "id": "t7",
+          "text": "Treba ___ svakog dana.",
+          "options": [
+            "učiti",
+            "učim",
+            "učimo"
+          ],
+          "answer": "učiti"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Здесь говорят по-сербски.",
+          "answer": "Ovde se govori srpski."
+        },
+        {
+          "id": "t2",
+          "text": "Говорят, что завтра будет дождь.",
+          "answer": "Kažu da će sutra padati kiša."
+        },
+        {
+          "id": "t3",
+          "text": "Здесь нельзя курить.",
+          "answer": "Ovde se ne sme pušiti."
+        },
+        {
+          "id": "t4",
+          "text": "Зимой холодно.",
+          "answer": "Zimi je hladno."
+        },
+        {
+          "id": "t5",
+          "text": "На улице идёт дождь.",
+          "answer": "Napolju pada kiša."
+        },
+        {
+          "id": "t6",
+          "text": "Нужно учиться каждый день.",
+          "answer": "Treba učiti svakog dana."
+        },
+        {
+          "id": "t7",
+          "text": "В этой комнате нельзя есть.",
+          "answer": "U ovoj sobi se ne sme jesti."
+        }
+      ]
+    }
+  ]
+}

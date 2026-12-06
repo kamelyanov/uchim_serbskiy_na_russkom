@@ -1,0 +1,336 @@
+{
+  "id": "elementary-17",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Question and Relative Pronouns",
+  "titleSr": "Upitne i odnosne zamenice",
+  "titleRu": "Вопросительные и относительные местоимения",
+  "rule": {
+    "summaryRu": "**ko, šta, koji, čiji, kakav, koliki**.\nОтносительное **koji** согласуется с существительным:\n*Čovek koji stoji tamo…* *Knjiga koju čitam…*",
+    "examples": [
+      {
+        "sr": "Čovek koji stoji tamo…",
+        "ru": ""
+      },
+      {
+        "sr": "Knjiga koju čitam…",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильное местоимение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je to?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Koji"
+          ],
+          "answer": "Ko"
+        },
+        {
+          "id": "t2",
+          "text": "___ je to?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Koji"
+          ],
+          "answer": "Šta"
+        },
+        {
+          "id": "t3",
+          "text": "___ knjigu čitaš?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Koju"
+          ],
+          "answer": "Koju"
+        },
+        {
+          "id": "t4",
+          "text": "___ si?",
+          "options": [
+            "Kakav",
+            "Koji",
+            "Ko"
+          ],
+          "answer": "Kakav"
+        },
+        {
+          "id": "t5",
+          "text": "___ je ovo knjiga?",
+          "options": [
+            "Čija",
+            "Čiji",
+            "Čije"
+          ],
+          "answer": "Čija"
+        },
+        {
+          "id": "t6",
+          "text": "___ je grad?",
+          "options": [
+            "Koliki",
+            "Kakav",
+            "Koji"
+          ],
+          "answer": "Koliki"
+        },
+        {
+          "id": "t7",
+          "text": "Čovek ___ stoji tamo je moj brat.",
+          "options": [
+            "koji",
+            "koja",
+            "koje"
+          ],
+          "answer": "koji"
+        },
+        {
+          "id": "t8",
+          "text": "Knjiga ___ čitam je zanimljiva.",
+          "options": [
+            "koji",
+            "koju",
+            "koje"
+          ],
+          "answer": "koju"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite pitanja ispravnom zamenicom",
+      "instructionRu": "Вставьте правильное местоимение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je to? (человек)",
+          "answer": "Ko"
+        },
+        {
+          "id": "t2",
+          "text": "___ radiš?",
+          "answer": "Šta"
+        },
+        {
+          "id": "t3",
+          "text": "___ knjigu čitaš?",
+          "answer": "Koju"
+        },
+        {
+          "id": "t4",
+          "text": "___ je ovo knjiga?",
+          "answer": "Čija"
+        },
+        {
+          "id": "t5",
+          "text": "___ je tvoj grad?",
+          "answer": "Koliki"
+        },
+        {
+          "id": "t6",
+          "text": "___ je vreme danas?",
+          "answer": "Kakvo"
+        },
+        {
+          "id": "t7",
+          "text": "Čovek ___ sedi tamo je moj otac.",
+          "answer": "koji"
+        },
+        {
+          "id": "t8",
+          "text": "Knjiga ___ čitam je nova.",
+          "answer": "koju"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ je to?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Koji"
+          ],
+          "answer": "Ko"
+        },
+        {
+          "id": "t2",
+          "text": "___ je to?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Koji"
+          ],
+          "answer": "Šta"
+        },
+        {
+          "id": "t3",
+          "text": "___ knjigu čitaš?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Koju"
+          ],
+          "answer": "Koju"
+        },
+        {
+          "id": "t4",
+          "text": "___ je ovo knjiga?",
+          "options": [
+            "Čija",
+            "Čiji",
+            "Čije"
+          ],
+          "answer": "Čija"
+        },
+        {
+          "id": "t5",
+          "text": "___ je tvoj grad?",
+          "options": [
+            "Koliki",
+            "Kakav",
+            "Koji"
+          ],
+          "answer": "Koliki"
+        },
+        {
+          "id": "t6",
+          "text": "___ je vreme danas?",
+          "options": [
+            "Kakvo",
+            "Koje",
+            "Koliko"
+          ],
+          "answer": "Kakvo"
+        },
+        {
+          "id": "t7",
+          "text": "Čovek ___ stoji tamo je moj brat.",
+          "options": [
+            "koji",
+            "koja",
+            "koje"
+          ],
+          "answer": "koji"
+        },
+        {
+          "id": "t8",
+          "text": "Knjiga ___ čitam je zanimljiva.",
+          "options": [
+            "koji",
+            "koju",
+            "koje"
+          ],
+          "answer": "koju"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice sa «koji»",
+      "instructionRu": "Соедините предложения с помощью «koji».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "To je čovek. On stoji tamo.",
+          "answer": "To je čovek koji stoji tamo."
+        },
+        {
+          "id": "t2",
+          "text": "To je knjiga. Ja čitam knjigu.",
+          "answer": "To je knjiga koju čitam."
+        },
+        {
+          "id": "t3",
+          "text": "To je žena. Ona radi u školi.",
+          "answer": "To je žena koja radi u školi."
+        },
+        {
+          "id": "t4",
+          "text": "To je dete. Ono se igra u parku.",
+          "answer": "To je dete koje se igra u parku."
+        },
+        {
+          "id": "t5",
+          "text": "To su ljudi. Oni žive u Beogradu.",
+          "answer": "To su ljudi koji žive u Beogradu."
+        },
+        {
+          "id": "t6",
+          "text": "To je auto. Ja kupujem auto.",
+          "answer": "To je auto koji kupujem."
+        },
+        {
+          "id": "t7",
+          "text": "To je grad. Ja volim grad.",
+          "answer": "To je grad koji volim."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Кто это?",
+          "answer": "Ko je to?"
+        },
+        {
+          "id": "t2",
+          "text": "Что это?",
+          "answer": "Šta je to?"
+        },
+        {
+          "id": "t3",
+          "text": "Какую книгу ты читаешь?",
+          "answer": "Koju knjigu čitaš?"
+        },
+        {
+          "id": "t4",
+          "text": "Чья это книга?",
+          "answer": "Čija je ovo knjiga?"
+        },
+        {
+          "id": "t5",
+          "text": "Какой у тебя автомобиль?",
+          "answer": "Kakav auto imaš?"
+        },
+        {
+          "id": "t6",
+          "text": "Человек, который стоит там, — мой брат.",
+          "answer": "Čovek koji stoji tamo je moj brat."
+        },
+        {
+          "id": "t7",
+          "text": "Книга, которую я читаю, интересная.",
+          "answer": "Knjiga koju čitam je zanimljiva."
+        }
+      ]
+    }
+  ]
+}

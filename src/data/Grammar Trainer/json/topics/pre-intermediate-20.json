@@ -1,0 +1,316 @@
+{
+  "id": "pre-intermediate-20",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Reflexive Pronouns (sebe / svoj)",
+  "titleSr": "Povratna zamenica (sebe/svoj)",
+  "titleRu": "Возвратное местоимение (sebe/svoj)",
+  "rule": {
+    "summaryRu": "- **sebe** — себя (аккузатив/генитив): *Volim sebe.* *Ponosan sam na sebe.*\n- **sebi** — себе (датив/локатив): *Dajem sebi knjigu.* *Govorim o sebi.*\n- **sobom** — собой (творительный): *Idem sa sobom.*\n- **svoj / svoja / svoje** — свой, принадлежащий подлежащему: *Marko voli svoju kuću.*\n- Если предмет принадлежит другому — **njegov / njen / njihov**: *Marko voli njegovu kuću.*",
+    "examples": [
+      {
+        "sr": "Volim sebe.",
+        "ru": ""
+      },
+      {
+        "sr": "Ponosan sam na sebe.",
+        "ru": ""
+      },
+      {
+        "sr": "Dajem sebi knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Govorim o sebi.",
+        "ru": ""
+      },
+      {
+        "sr": "Idem sa sobom.",
+        "ru": ""
+      },
+      {
+        "sr": "Marko voli svoju kuću.",
+        "ru": ""
+      },
+      {
+        "sr": "Marko voli njegovu kuću.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму возвратного местоимения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Volim ___ .",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebe"
+        },
+        {
+          "id": "t2",
+          "text": "Dajem ___ knjigu.",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebi"
+        },
+        {
+          "id": "t3",
+          "text": "Govorim o ___ .",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebi"
+        },
+        {
+          "id": "t4",
+          "text": "Idem sa ___ .",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sobom"
+        },
+        {
+          "id": "t5",
+          "text": "Kupio sam ___ auto.",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebi"
+        },
+        {
+          "id": "t6",
+          "text": "Gledam ___ u ogledalu.",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebe"
+        },
+        {
+          "id": "t7",
+          "text": "Verujem ___ .",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebi"
+        },
+        {
+          "id": "t8",
+          "text": "Ponosan sam na ___ .",
+          "options": [
+            "sebe",
+            "sebi",
+            "sobom"
+          ],
+          "answer": "sebe"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужную форму возвратного местоимения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Volim ___ .",
+          "answer": "sebe"
+        },
+        {
+          "id": "t2",
+          "text": "Dajem ___ knjigu.",
+          "answer": "sebi"
+        },
+        {
+          "id": "t3",
+          "text": "Govorim o ___ .",
+          "answer": "sebi"
+        },
+        {
+          "id": "t4",
+          "text": "Idem sa ___ .",
+          "answer": "sobom"
+        },
+        {
+          "id": "t5",
+          "text": "Kupio sam ___ auto.",
+          "answer": "sebi"
+        },
+        {
+          "id": "t6",
+          "text": "Gledam ___ u ogledalu.",
+          "answer": "sebe"
+        },
+        {
+          "id": "t7",
+          "text": "Verujem ___ .",
+          "answer": "sebi"
+        },
+        {
+          "id": "t8",
+          "text": "Ponosan sam na ___ .",
+          "answer": "sebe"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Izaberite svoj ili posesiv drugog lica",
+      "instructionRu": "Выберите «svoj» или притяжательное местоимение другого лица.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko voli ___ kuću. (свою)",
+          "answer": "svoju"
+        },
+        {
+          "id": "t2",
+          "text": "Marko voli ___ kuću. (его, чужую)",
+          "answer": "njegovu"
+        },
+        {
+          "id": "t3",
+          "text": "Ana voli ___ brata. (своего)",
+          "answer": "svog"
+        },
+        {
+          "id": "t4",
+          "text": "Ana voli ___ brata. (её, чужого)",
+          "answer": "njenog"
+        },
+        {
+          "id": "t5",
+          "text": "Mi volimo ___ grad. (свой)",
+          "answer": "svoj"
+        },
+        {
+          "id": "t6",
+          "text": "Oni vole ___ grad. (их, чужой)",
+          "answer": "njihov"
+        },
+        {
+          "id": "t7",
+          "text": "Ti voliš ___ posao. (свою)",
+          "answer": "svoj"
+        },
+        {
+          "id": "t8",
+          "text": "Vi volite ___ posao. (вашу, чужую)",
+          "answer": "vaš"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Замените повторяющееся существительное возвратным местоимением или «svoj».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko voli Marka.",
+          "answer": "Marko voli sebe."
+        },
+        {
+          "id": "t2",
+          "text": "Ana daje Ani knjigu.",
+          "answer": "Ana daje sebi knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "On govori o onome.",
+          "answer": "On govori o sebi."
+        },
+        {
+          "id": "t4",
+          "text": "Ja idem sa mnom.",
+          "answer": "Ja idem sa sobom."
+        },
+        {
+          "id": "t5",
+          "text": "Marko voli Markovu kuću.",
+          "answer": "Marko voli svoju kuću."
+        },
+        {
+          "id": "t6",
+          "text": "Ana voli Aninog brata.",
+          "answer": "Ana voli svog brata."
+        },
+        {
+          "id": "t7",
+          "text": "Mi volimo naš grad.",
+          "answer": "Mi volimo svoj grad."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я люблю себя.",
+          "answer": "Volim sebe."
+        },
+        {
+          "id": "t2",
+          "text": "Я даю себе книгу.",
+          "answer": "Dajem sebi knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Он говорит о себе.",
+          "answer": "On govori o sebi."
+        },
+        {
+          "id": "t4",
+          "text": "Он идёт с собой.",
+          "answer": "On ide sa sobom."
+        },
+        {
+          "id": "t5",
+          "text": "Марко любит свой дом.",
+          "answer": "Marko voli svoju kuću."
+        },
+        {
+          "id": "t6",
+          "text": "Анна любит своего брата.",
+          "answer": "Ana voli svog brata."
+        },
+        {
+          "id": "t7",
+          "text": "Мы любим свой город.",
+          "answer": "Mi volimo svoj grad."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "elementary-23",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "prepositions",
+  "categoryTitleEn": "Prepositions",
+  "categoryTitleRu": "Предлоги",
+  "titleEn": "Prepositions: Direction vs Location",
+  "titleSr": "Predlozi + akuzativ/lokativ",
+  "titleRu": "Предлоги с винительным/предложным падежом",
+  "rule": {
+    "summaryRu": "- **u / na + A** — направление: *Idem u školu. Idem na posao.*\n- **u / na + L** — место: *Sam u školi. Sam na poslu.*\n- **u grad / u gradu**, **na more / na moru**.",
+    "examples": [
+      {
+        "sr": "Idem u školu. Idem na posao.",
+        "ru": ""
+      },
+      {
+        "sr": "Sam u školi. Sam na poslu.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem u ___ .",
+          "options": [
+            "škola",
+            "školu",
+            "školi"
+          ],
+          "answer": "školu"
+        },
+        {
+          "id": "t2",
+          "text": "Sam u ___ .",
+          "options": [
+            "škola",
+            "školu",
+            "školi"
+          ],
+          "answer": "školi"
+        },
+        {
+          "id": "t3",
+          "text": "Idem na ___ .",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "posao"
+        },
+        {
+          "id": "t4",
+          "text": "Sam na ___ .",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "poslu"
+        },
+        {
+          "id": "t5",
+          "text": "Idem u ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "grad"
+        },
+        {
+          "id": "t6",
+          "text": "Živim u ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "gradu"
+        },
+        {
+          "id": "t7",
+          "text": "Idem na ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "more"
+        },
+        {
+          "id": "t8",
+          "text": "Letujem na ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "moru"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite ispravnim padežom",
+      "instructionRu": "Поставьте слово в нужный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem u ___ (škola).",
+          "answer": "školu"
+        },
+        {
+          "id": "t2",
+          "text": "Sam u ___ (škola).",
+          "answer": "školi"
+        },
+        {
+          "id": "t3",
+          "text": "Idem na ___ (posao).",
+          "answer": "posao"
+        },
+        {
+          "id": "t4",
+          "text": "Sam na ___ (posao).",
+          "answer": "poslu"
+        },
+        {
+          "id": "t5",
+          "text": "Idem u ___ (grad).",
+          "answer": "grad"
+        },
+        {
+          "id": "t6",
+          "text": "Živim u ___ (grad).",
+          "answer": "gradu"
+        },
+        {
+          "id": "t7",
+          "text": "Idem na ___ (more).",
+          "answer": "more"
+        },
+        {
+          "id": "t8",
+          "text": "Letujem na ___ (more).",
+          "answer": "moru"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem u ___ .",
+          "options": [
+            "škola",
+            "školu",
+            "školi"
+          ],
+          "answer": "školu"
+        },
+        {
+          "id": "t2",
+          "text": "Sam u ___ .",
+          "options": [
+            "škola",
+            "školu",
+            "školi"
+          ],
+          "answer": "školi"
+        },
+        {
+          "id": "t3",
+          "text": "Idem na ___ .",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "posao"
+        },
+        {
+          "id": "t4",
+          "text": "Sam na ___ .",
+          "options": [
+            "posao",
+            "posla",
+            "poslu"
+          ],
+          "answer": "poslu"
+        },
+        {
+          "id": "t5",
+          "text": "Idem u ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "grad"
+        },
+        {
+          "id": "t6",
+          "text": "Živim u ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "gradu"
+        },
+        {
+          "id": "t7",
+          "text": "Idem na ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "more"
+        },
+        {
+          "id": "t8",
+          "text": "Letujem na ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "moru"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Promenite smer u mesto",
+      "instructionRu": "Замените направление на место.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem u školu.",
+          "answer": "Sam u školi."
+        },
+        {
+          "id": "t2",
+          "text": "Idem na posao.",
+          "answer": "Sam na poslu."
+        },
+        {
+          "id": "t3",
+          "text": "Idem u grad.",
+          "answer": "Sam u gradu."
+        },
+        {
+          "id": "t4",
+          "text": "Idem na more.",
+          "answer": "Sam na moru."
+        },
+        {
+          "id": "t5",
+          "text": "Idem u park.",
+          "answer": "Sam u parku."
+        },
+        {
+          "id": "t6",
+          "text": "Idem u bioskop.",
+          "answer": "Sam u bioskopu."
+        },
+        {
+          "id": "t7",
+          "text": "Idem na fakultet.",
+          "answer": "Sam na fakultetu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я иду в школу.",
+          "answer": "Idem u školu."
+        },
+        {
+          "id": "t2",
+          "text": "Я в школе.",
+          "answer": "Ja sam u školi."
+        },
+        {
+          "id": "t3",
+          "text": "Я иду на работу.",
+          "answer": "Idem na posao."
+        },
+        {
+          "id": "t4",
+          "text": "Я на работе.",
+          "answer": "Ja sam na poslu."
+        },
+        {
+          "id": "t5",
+          "text": "Я живу в городе.",
+          "answer": "Živim u gradu."
+        },
+        {
+          "id": "t6",
+          "text": "Я еду на море.",
+          "answer": "Idem na more."
+        },
+        {
+          "id": "t7",
+          "text": "Я на море.",
+          "answer": "Ja sam na moru."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "pre-intermediate-02",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Aspect in Tenses",
+  "titleSr": "Vid u vremenima",
+  "titleRu": "Вид глагола во временах",
+  "rule": {
+    "summaryRu": "вид работает во всех временах.\n- **Несовершенный** — процесс, повтор, длительность: *Juče sam čitao ceo dan.* *Svakog dana pijem kafu.*\n- **Совершенный** — результат, однократность: *Juče sam pročitao knjigu.* *Popio sam kafu.*\n- В придаточных о будущем после **kad, ako, čim, pre nego što** совершенный презенс часто означает будущее: *Kad dođem kući, javiću ti.*\n- **Dok** + несовершенный презенс — одновременность: *Dok čitam, on gleda TV.*",
+    "examples": [
+      {
+        "sr": "Juče sam čitao ceo dan.",
+        "ru": ""
+      },
+      {
+        "sr": "Svakog dana pijem kafu.",
+        "ru": ""
+      },
+      {
+        "sr": "Juče sam pročitao knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Popio sam kafu.",
+        "ru": ""
+      },
+      {
+        "sr": "Kad dođem kući, javiću ti.",
+        "ru": ""
+      },
+      {
+        "sr": "Dok čitam, on gleda TV.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вид глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Juče sam ___ knjigu od početka do kraja.",
+          "options": [
+            "čitao",
+            "pročitao"
+          ],
+          "answer": "pročitao"
+        },
+        {
+          "id": "t2",
+          "text": "Juče sam ___ knjigu ceo dan.",
+          "options": [
+            "čitao",
+            "pročitao"
+          ],
+          "answer": "čitao"
+        },
+        {
+          "id": "t3",
+          "text": "Kad ___ kući, javiću ti.",
+          "options": [
+            "dođem",
+            "dolazim"
+          ],
+          "answer": "dođem"
+        },
+        {
+          "id": "t4",
+          "text": "Dok ___ večeru, slušam muziku.",
+          "options": [
+            "spremam",
+            "spremim"
+          ],
+          "answer": "spremam"
+        },
+        {
+          "id": "t5",
+          "text": "Sutra ___ ceo dan.",
+          "options": [
+            "ću raditi",
+            "ću uraditi"
+          ],
+          "answer": "ću raditi"
+        },
+        {
+          "id": "t6",
+          "text": "Sutra ___ zadatak.",
+          "options": [
+            "ću raditi",
+            "ću uraditi"
+          ],
+          "answer": "ću uraditi"
+        },
+        {
+          "id": "t7",
+          "text": "Svakog dana ___ kafu ujutru.",
+          "options": [
+            "pijem",
+            "popijem"
+          ],
+          "answer": "pijem"
+        },
+        {
+          "id": "t8",
+          "text": "___ sam kafu i izašao.",
+          "options": [
+            "Pio",
+            "Popio"
+          ],
+          "answer": "Popio"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim vidom",
+      "instructionRu": "Поставьте глагол в нужном виде.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Juče sam ___ (čitati / pročitati) knjigu ceo dan.",
+          "answer": "čitao"
+        },
+        {
+          "id": "t2",
+          "text": "Juče sam ___ (čitati / pročitati) knjigu do kraja.",
+          "answer": "pročitao"
+        },
+        {
+          "id": "t3",
+          "text": "Kad ___ (doći / dolaziti) kući, javiću ti.",
+          "answer": "dođem"
+        },
+        {
+          "id": "t4",
+          "text": "Dok ___ (kuvati / skuvati) ručak, slušam radio.",
+          "answer": "kuvam"
+        },
+        {
+          "id": "t5",
+          "text": "Sutra ___ (raditi / uraditi) ceo dan.",
+          "answer": "ću raditi"
+        },
+        {
+          "id": "t6",
+          "text": "Sutra ___ (raditi / uraditi) zadatak.",
+          "answer": "ću uraditi"
+        },
+        {
+          "id": "t7",
+          "text": "Svakog dana ___ (piti / popiti) kafu.",
+          "answer": "pijem"
+        },
+        {
+          "id": "t8",
+          "text": "___ (piti / popiti) sam kafu i otišao.",
+          "answer": "Popio"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму в придаточном предложении.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ako ___ vreme, ići ćemo u park.",
+          "options": [
+            "bude",
+            "je"
+          ],
+          "answer": "bude"
+        },
+        {
+          "id": "t2",
+          "text": "Dok ___ , ne uznemiravaj me.",
+          "options": [
+            "radim",
+            "uradim"
+          ],
+          "answer": "radim"
+        },
+        {
+          "id": "t3",
+          "text": "Kad ___ pismo, poslaću ga.",
+          "options": [
+            "napišem",
+            "pišem"
+          ],
+          "answer": "napišem"
+        },
+        {
+          "id": "t4",
+          "text": "Pošto ___ ručak, otišli smo.",
+          "options": [
+            "smo jeli",
+            "smo pojeli"
+          ],
+          "answer": "smo pojeli"
+        },
+        {
+          "id": "t5",
+          "text": "Pre nego što ___ , pozovi me.",
+          "options": [
+            "dođeš",
+            "dolaziš"
+          ],
+          "answer": "dođeš"
+        },
+        {
+          "id": "t6",
+          "text": "Čim ___ , javi mi.",
+          "options": [
+            "stigneš",
+            "stižeš"
+          ],
+          "answer": "stigneš"
+        },
+        {
+          "id": "t7",
+          "text": "Dok je ___ , počistio sam sobu.",
+          "options": [
+            "spavao",
+            "zaspao"
+          ],
+          "answer": "spavao"
+        },
+        {
+          "id": "t8",
+          "text": "Kad se ___ , ustao je.",
+          "options": [
+            "probudio",
+            "budio"
+          ],
+          "answer": "probudio"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Promenite vid",
+      "instructionRu": "Замените вид глагола по подсказке: «результат» или «процесс».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Čitao sam knjigu. (результат)",
+          "answer": "Pročitao sam knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Pročitao sam knjigu. (процесс)",
+          "answer": "Čitao sam knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Pio sam kafu. (результат)",
+          "answer": "Popio sam kafu."
+        },
+        {
+          "id": "t4",
+          "text": "Jeo sam ručak. (результат)",
+          "answer": "Pojeo sam ručak."
+        },
+        {
+          "id": "t5",
+          "text": "Gledao sam film. (результат)",
+          "answer": "Pogledao sam film."
+        },
+        {
+          "id": "t6",
+          "text": "Pisao sam pismo. (результат)",
+          "answer": "Napisao sam pismo."
+        },
+        {
+          "id": "t7",
+          "text": "Učio sam lekciju. (результат)",
+          "answer": "Naučio sam lekciju."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Вчера я читал книгу весь день.",
+          "answer": "Juče sam čitao knjigu ceo dan."
+        },
+        {
+          "id": "t2",
+          "text": "Вчера я прочитал книгу.",
+          "answer": "Juče sam pročitao knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Когда я приду домой, я позвоню тебе.",
+          "answer": "Kad dođem kući, javiću ti."
+        },
+        {
+          "id": "t4",
+          "text": "Пока я готовлю ужин, я слушаю музыку.",
+          "answer": "Dok spremam večeru, slušam muziku."
+        },
+        {
+          "id": "t5",
+          "text": "Завтра я буду работать весь день.",
+          "answer": "Sutra ću raditi ceo dan."
+        },
+        {
+          "id": "t6",
+          "text": "Завтра я сделаю задание.",
+          "answer": "Sutra ću uraditi zadatak."
+        },
+        {
+          "id": "t7",
+          "text": "Я выпил кофе и вышел.",
+          "answer": "Popio sam kafu i izašao."
+        }
+      ]
+    }
+  ]
+}

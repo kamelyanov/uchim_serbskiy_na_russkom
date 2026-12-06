@@ -1,0 +1,361 @@
+{
+  "id": "beginner-13",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "modals",
+  "categoryTitleEn": "Modals",
+  "categoryTitleRu": "Модальные глаголы",
+  "titleEn": "Can / Can't",
+  "titleSr": "Moći / ne moći",
+  "titleRu": "Moći / ne moći (мочь / не мочь)",
+  "rule": {
+    "summaryRu": "**mogu, možeš, može, možemo, možete, mogu**.\nОтрицание: **ne mogu, ne možeš, ne može, ne možemo, ne možete, ne mogu**.\nКонструкция: **moći + da + глагол** (*Mogu da radim.*) или **moći + инфинитив** (*Mogu raditi.*).",
+    "examples": [
+      {
+        "sr": "Mogu da radim.",
+        "ru": ""
+      },
+      {
+        "sr": "Mogu raditi.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ da radim.",
+          "options": [
+            "mogu",
+            "možeš",
+            "može"
+          ],
+          "answer": "mogu"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ da dođeš.",
+          "options": [
+            "mogu",
+            "možeš",
+            "može"
+          ],
+          "answer": "možeš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ da govori srpski.",
+          "options": [
+            "mogu",
+            "možeš",
+            "može"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ da idemo.",
+          "options": [
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "možemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ da čitate.",
+          "options": [
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "možete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ da igraju.",
+          "options": [
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "mogu"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ da pliva.",
+          "options": [
+            "mogu",
+            "možeš",
+            "može"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ da putujemo.",
+          "options": [
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "možemo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom glagola *moći*",
+      "instructionRu": "Поставьте глагол moći в правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ da dođem.",
+          "answer": "mogu"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ da pomogneš.",
+          "answer": "možeš"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ da govori srpski.",
+          "answer": "može"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ da radimo.",
+          "answer": "možemo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ da čitate.",
+          "answer": "možete"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ da igraju.",
+          "answer": "mogu"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ da pliva.",
+          "answer": "može"
+        },
+        {
+          "id": "t8",
+          "text": "Ja ___ da putujem.",
+          "answer": "mogu"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite tekst izborom ispravne opcije",
+      "instructionRu": "Заполните пропуски правильной формой глагола moći.",
+      "text": "Marko ___ (1) da govori srpski i engleski. Ana ___ (2) da igra tenis. Mi ___ (3) da idemo u bioskop. Vi ___ (4) da dođete sutra. Oni ___ (5) da rade. Ja ___ (6) da pomognem. Ti ___ (7) da čitaš. Ona ___ (8) da pliva.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "(1)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t2",
+          "text": "(2)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "može"
+        },
+        {
+          "id": "t3",
+          "text": "(3)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "možemo"
+        },
+        {
+          "id": "t4",
+          "text": "(4)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "možete"
+        },
+        {
+          "id": "t5",
+          "text": "(5)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "mogu"
+        },
+        {
+          "id": "t6",
+          "text": "(6)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "mogu"
+        },
+        {
+          "id": "t7",
+          "text": "(7)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "možeš"
+        },
+        {
+          "id": "t8",
+          "text": "(8)",
+          "options": [
+            "mogu",
+            "možeš",
+            "može",
+            "možemo",
+            "možete",
+            "mogu"
+          ],
+          "answer": "može"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja mogu da radim.",
+          "answer": "Ja ne mogu da radim."
+        },
+        {
+          "id": "t2",
+          "text": "Ti možeš da dođeš.",
+          "answer": "Ti ne možeš da dođeš."
+        },
+        {
+          "id": "t3",
+          "text": "Ona može da govori.",
+          "answer": "Ona ne može da govori."
+        },
+        {
+          "id": "t4",
+          "text": "Mi možemo da idemo.",
+          "answer": "Mi ne možemo da idemo."
+        },
+        {
+          "id": "t5",
+          "text": "Vi možete da čitate.",
+          "answer": "Vi ne možete da čitate."
+        },
+        {
+          "id": "t6",
+          "text": "Oni mogu da igraju.",
+          "answer": "Oni ne mogu da igraju."
+        },
+        {
+          "id": "t7",
+          "text": "Marko može da pliva.",
+          "answer": "Marko ne može da pliva."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы, начиная с «Da li».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti možeš da dođeš.",
+          "answer": "Da li možeš da dođeš?"
+        },
+        {
+          "id": "t2",
+          "text": "Ona može da govori srpski.",
+          "answer": "Da li ona može da govori srpski?"
+        },
+        {
+          "id": "t3",
+          "text": "Vi možete da radite.",
+          "answer": "Da li možete da radite?"
+        },
+        {
+          "id": "t4",
+          "text": "Oni mogu da igraju.",
+          "answer": "Da li oni mogu da igraju?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi možemo da idemo.",
+          "answer": "Da li možemo da idemo?"
+        },
+        {
+          "id": "t6",
+          "text": "Marko može da pliva.",
+          "answer": "Da li Marko može da pliva?"
+        },
+        {
+          "id": "t7",
+          "text": "Ana može da čita.",
+          "answer": "Da li Ana može da čita?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "id": "beginner-05",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Adjectives: gender and number",
+  "titleSr": "Pridevi: rod i broj",
+  "titleRu": "Прилагательные: род и число",
+  "rule": {
+    "summaryRu": "прилагательное согласуется с существительным.\n| | м.р. | ж.р. | ср.р. |\n|---|---|---|---|\n| ед.ч. | nov grad | nova kuća | novo selo |\n| мн.ч. | novi gradovi | nove kuće | nova sela |\n\ndobar → dobra, dobro; dobri, dobre, dobra",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ grad.",
+          "options": [
+            "nov",
+            "nova",
+            "novo"
+          ],
+          "answer": "nov"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ kuća.",
+          "options": [
+            "nov",
+            "nova",
+            "novo"
+          ],
+          "answer": "nova"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ selo.",
+          "options": [
+            "nov",
+            "nova",
+            "novo"
+          ],
+          "answer": "novo"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo su ___ gradovi.",
+          "options": [
+            "nov",
+            "novi",
+            "nove"
+          ],
+          "answer": "novi"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo su ___ kuće.",
+          "options": [
+            "nov",
+            "novi",
+            "nove"
+          ],
+          "answer": "nove"
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su ___ sela.",
+          "options": [
+            "nov",
+            "novi",
+            "nova"
+          ],
+          "answer": "nova"
+        },
+        {
+          "id": "t7",
+          "text": "Marko je ___ student.",
+          "options": [
+            "dobar",
+            "dobra",
+            "dobro"
+          ],
+          "answer": "dobar"
+        },
+        {
+          "id": "t8",
+          "text": "Ana je ___ studentkinja.",
+          "options": [
+            "dobar",
+            "dobra",
+            "dobro"
+          ],
+          "answer": "dobra"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom prideva",
+      "instructionRu": "Поставьте прилагательное в скобках в нужную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ (star) grad.",
+          "answer": "star"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ (star) kuća.",
+          "answer": "stara"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ (star) selo.",
+          "answer": "staro"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo su ___ (star) gradovi.",
+          "answer": "stari"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo su ___ (star) kuće.",
+          "answer": "stare"
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su ___ (star) sela.",
+          "answer": "stara"
+        },
+        {
+          "id": "t7",
+          "text": "Marko je ___ (mlad) čovek.",
+          "answer": "mlad"
+        },
+        {
+          "id": "t8",
+          "text": "Ana je ___ (mlad) devojka.",
+          "answer": "mlada"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму прилагательного.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Beograd je ___ grad.",
+          "options": [
+            "velik",
+            "velika",
+            "veliko"
+          ],
+          "answer": "velik"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ kuća.",
+          "options": [
+            "velik",
+            "velika",
+            "veliko"
+          ],
+          "answer": "velika"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ selo.",
+          "options": [
+            "velik",
+            "velika",
+            "veliko"
+          ],
+          "answer": "veliko"
+        },
+        {
+          "id": "t4",
+          "text": "To su ___ automobili.",
+          "options": [
+            "brz",
+            "brzi",
+            "brze"
+          ],
+          "answer": "brzi"
+        },
+        {
+          "id": "t5",
+          "text": "To su ___ devojke.",
+          "options": [
+            "mlad",
+            "mladi",
+            "mlade"
+          ],
+          "answer": "mlade"
+        },
+        {
+          "id": "t6",
+          "text": "To su ___ deca.",
+          "options": [
+            "malen",
+            "mali",
+            "mala"
+          ],
+          "answer": "mala"
+        },
+        {
+          "id": "t7",
+          "text": "Anina kosa je ___.",
+          "options": [
+            "dug",
+            "duga",
+            "dugo"
+          ],
+          "answer": "duga"
+        },
+        {
+          "id": "t8",
+          "text": "Ovo je ___ more.",
+          "options": [
+            "plav",
+            "plava",
+            "plavo"
+          ],
+          "answer": "plavo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "match",
+      "titleEn": "Povežite suprotnosti",
+      "instructionRu": "Соедините прилагательные с противоположными по смыслу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "dobar",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "loš"
+        },
+        {
+          "id": "t2",
+          "text": "velik",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "mali"
+        },
+        {
+          "id": "t3",
+          "text": "nov",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "star"
+        },
+        {
+          "id": "t4",
+          "text": "lep",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "ružan"
+        },
+        {
+          "id": "t5",
+          "text": "topao",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "hladan"
+        },
+        {
+          "id": "t6",
+          "text": "brz",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "spor"
+        },
+        {
+          "id": "t7",
+          "text": "skup",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "jeftin"
+        },
+        {
+          "id": "t8",
+          "text": "visok",
+          "options": [
+            "mali",
+            "loš",
+            "star",
+            "ružan",
+            "hladan",
+            "spor",
+            "jeftin",
+            "nizak"
+          ],
+          "answer": "nizak"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Это новый город.",
+          "answer": "Ovo je nov grad."
+        },
+        {
+          "id": "t2",
+          "text": "Это новая книга.",
+          "answer": "Ovo je nova knjiga."
+        },
+        {
+          "id": "t3",
+          "text": "Это новое село.",
+          "answer": "Ovo je novo selo."
+        },
+        {
+          "id": "t4",
+          "text": "Это новые книги.",
+          "answer": "Ovo su nove knjige."
+        },
+        {
+          "id": "t5",
+          "text": "Марко — хороший студент.",
+          "answer": "Marko je dobar student."
+        },
+        {
+          "id": "t6",
+          "text": "Анна — красивая девушка.",
+          "answer": "Ana je lepa devojka."
+        },
+        {
+          "id": "t7",
+          "text": "Это большой город.",
+          "answer": "Ovo je velik grad."
+        }
+      ]
+    }
+  ]
+}

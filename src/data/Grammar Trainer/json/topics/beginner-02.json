@@ -1,0 +1,327 @@
+{
+  "id": "beginner-02",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Present Simple (regular verbs)",
+  "titleSr": "Prezent pravilnih glagola",
+  "titleRu": "Настоящее время: правильные глаголы",
+  "rule": {
+    "summaryRu": "три типа спряжения.\n- **I (–am):** čitati → čitam, čitaš, čita, čitamo, čitate, čitaju\n- **II (–em):** pisati → pišem, pišeš, piše, pišemo, pišete, pišu\n- **III (–im):** raditi → radim, radiš, radi, radimo, radite, rade\nОтрицание: **ne** + глагол (ne čitam). Вопрос: **Da li** + глагол.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ knjigu.",
+          "options": [
+            "čitam",
+            "čitaš",
+            "čita"
+          ],
+          "answer": "čitam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ pismo.",
+          "options": [
+            "pišem",
+            "pišeš",
+            "piše"
+          ],
+          "answer": "pišeš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ u školi.",
+          "options": [
+            "radim",
+            "radiš",
+            "radi"
+          ],
+          "answer": "radi"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ film.",
+          "options": [
+            "gledam",
+            "gledamo",
+            "gledaju"
+          ],
+          "answer": "gledamo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ srpski.",
+          "options": [
+            "govorim",
+            "govorite",
+            "govore"
+          ],
+          "answer": "govorite"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ u parku.",
+          "options": [
+            "trčim",
+            "trčite",
+            "trče"
+          ],
+          "answer": "trče"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ vodu.",
+          "options": [
+            "pijem",
+            "piješ",
+            "pije"
+          ],
+          "answer": "pije"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ u Beogradu.",
+          "options": [
+            "živim",
+            "živimo",
+            "žive"
+          ],
+          "answer": "živimo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom glagola",
+      "instructionRu": "Поставьте глагол в скобках в правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (čitati) knjigu.",
+          "answer": "čitam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (pisati) pismo.",
+          "answer": "pišeš"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ (raditi) u školi.",
+          "answer": "radi"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (gledati) film.",
+          "answer": "gledamo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (govoriti) srpski.",
+          "answer": "govorite"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (nositi) torbe.",
+          "answer": "nose"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ (voleti) muziku.",
+          "answer": "voli"
+        },
+        {
+          "id": "t8",
+          "text": "Ja ___ (želeti) kafu.",
+          "answer": "želim"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Moj brat ___ u Beogradu.",
+          "options": [
+            "živi",
+            "živim",
+            "živite"
+          ],
+          "answer": "živi"
+        },
+        {
+          "id": "t2",
+          "text": "Ja ___ kafu ujutru.",
+          "options": [
+            "pijem",
+            "pije",
+            "pijete"
+          ],
+          "answer": "pijem"
+        },
+        {
+          "id": "t3",
+          "text": "Ana i Marko ___ film.",
+          "options": [
+            "gledamo",
+            "gledaju",
+            "gledaš"
+          ],
+          "answer": "gledaju"
+        },
+        {
+          "id": "t4",
+          "text": "Ti ___ srpski?",
+          "options": [
+            "govoriš",
+            "govorim",
+            "govore"
+          ],
+          "answer": "govoriš"
+        },
+        {
+          "id": "t5",
+          "text": "Mi ___ u restoranu.",
+          "options": [
+            "radim",
+            "radimo",
+            "rade"
+          ],
+          "answer": "radimo"
+        },
+        {
+          "id": "t6",
+          "text": "Vi ___ knjigu.",
+          "options": [
+            "čitam",
+            "čitate",
+            "čitaju"
+          ],
+          "answer": "čitate"
+        },
+        {
+          "id": "t7",
+          "text": "On ___ pismo.",
+          "options": [
+            "pišem",
+            "pišeš",
+            "piše"
+          ],
+          "answer": "piše"
+        },
+        {
+          "id": "t8",
+          "text": "One ___ u parku.",
+          "options": [
+            "trčim",
+            "trčite",
+            "trče"
+          ],
+          "answer": "trče"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja čitam knjigu.",
+          "answer": "Ja ne čitam knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Ti pišeš pismo.",
+          "answer": "Ti ne pišeš pismo."
+        },
+        {
+          "id": "t3",
+          "text": "Ona radi u školi.",
+          "answer": "Ona ne radi u školi."
+        },
+        {
+          "id": "t4",
+          "text": "Mi gledamo film.",
+          "answer": "Mi ne gledamo film."
+        },
+        {
+          "id": "t5",
+          "text": "Vi govorite srpski.",
+          "answer": "Vi ne govorite srpski."
+        },
+        {
+          "id": "t6",
+          "text": "Oni nose torbe.",
+          "answer": "Oni ne nose torbe."
+        },
+        {
+          "id": "t7",
+          "text": "Ana voli kafu.",
+          "answer": "Ana ne voli kafu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы, начиная с «Da li».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti čitaš knjigu.",
+          "answer": "Da li čitaš knjigu?"
+        },
+        {
+          "id": "t2",
+          "text": "Ona piše pismo.",
+          "answer": "Da li ona piše pismo?"
+        },
+        {
+          "id": "t3",
+          "text": "Vi radite u školi.",
+          "answer": "Da li radite u školi?"
+        },
+        {
+          "id": "t4",
+          "text": "Oni gledaju film.",
+          "answer": "Da li oni gledaju film?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi govorimo srpski.",
+          "answer": "Da li govorimo srpski?"
+        },
+        {
+          "id": "t6",
+          "text": "Marko nosi torbu.",
+          "answer": "Da li Marko nosi torbu?"
+        },
+        {
+          "id": "t7",
+          "text": "Ana voli kafu.",
+          "answer": "Da li Ana voli kafu?"
+        }
+      ]
+    }
+  ]
+}

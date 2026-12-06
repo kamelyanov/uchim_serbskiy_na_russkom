@@ -1,0 +1,340 @@
+{
+  "id": "elementary-04",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "First Conditional / would",
+  "titleSr": "Kondicional I",
+  "titleRu": "Условное наклонение (кондиционал I)",
+  "rule": {
+    "summaryRu": "**bih, bi, bi, bismo, biste, bi** + причастие.\n*Ja bih radio. Ona bi došla. Mi bismo gledali.*\nОтрицание: **ne bih / ne bi…** + причастие.\nВопрос: **Da li bi…?**",
+    "examples": [
+      {
+        "sr": "Ja bih radio. Ona bi došla. Mi bismo gledali.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ radio.",
+          "options": [
+            "bih",
+            "bi",
+            "bismo"
+          ],
+          "answer": "bih"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ došao.",
+          "options": [
+            "bih",
+            "bi",
+            "biste"
+          ],
+          "answer": "bi"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ putovala.",
+          "options": [
+            "bih",
+            "bi",
+            "bismo"
+          ],
+          "answer": "bi"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ gledali film.",
+          "options": [
+            "bismo",
+            "biste",
+            "bi"
+          ],
+          "answer": "bismo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ učili.",
+          "options": [
+            "bismo",
+            "biste",
+            "bi"
+          ],
+          "answer": "biste"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ igrali.",
+          "options": [
+            "bismo",
+            "biste",
+            "bi"
+          ],
+          "answer": "bi"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ kupio hleb.",
+          "options": [
+            "bih",
+            "bi",
+            "bismo"
+          ],
+          "answer": "bi"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ došli.",
+          "options": [
+            "bismo",
+            "biste",
+            "bi"
+          ],
+          "answer": "bismo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice kondicionalom",
+      "instructionRu": "Поставьте глагол в условное наклонение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ (raditi) sutra. *(м. — radio, ж. — radila)*",
+          "answer": "bih radio",
+          "alternatives": [
+            "bih radio",
+            "bih radila"
+          ]
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ (doći) večeras.",
+          "answer": "bi došao",
+          "alternatives": [
+            "bi došao",
+            "bi došla"
+          ]
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ (putovati) u Beograd.",
+          "answer": "bi putovala"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ (gledati) film.",
+          "answer": "bismo gledali"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ (učiti) srpski.",
+          "answer": "biste učili"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ (igrati) fudbal.",
+          "answer": "bi igrali"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ (kupiti) auto.",
+          "answer": "bi kupio"
+        },
+        {
+          "id": "t8",
+          "text": "Ana ___ (pisati) pismo.",
+          "answer": "bi pisala"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ sutra u školu.",
+          "options": [
+            "bih išao",
+            "bi išao",
+            "bismo išli"
+          ],
+          "answer": "bih išao"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ knjigu.",
+          "options": [
+            "bih čitao",
+            "bi čitao",
+            "biste čitali"
+          ],
+          "answer": "bi čitao"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ kafu.",
+          "options": [
+            "bih popila",
+            "bi popila",
+            "bismo popili"
+          ],
+          "answer": "bi popila"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ film.",
+          "options": [
+            "bismo gledali",
+            "biste gledali",
+            "bi gledali"
+          ],
+          "answer": "bismo gledali"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ u Beogradu.",
+          "options": [
+            "bismo živeli",
+            "biste živeli",
+            "bi živeli"
+          ],
+          "answer": "biste živeli"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ u park.",
+          "options": [
+            "bismo išli",
+            "biste išli",
+            "bi išli"
+          ],
+          "answer": "bi išli"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ pismo.",
+          "options": [
+            "bih napisao",
+            "bi napisao",
+            "bismo napisali"
+          ],
+          "answer": "bi napisao"
+        },
+        {
+          "id": "t8",
+          "text": "Ana i ja ___ ručati.",
+          "options": [
+            "bismo ručali",
+            "biste ručali",
+            "bi ručali"
+          ],
+          "answer": "bismo ručali"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja bih radio.",
+          "answer": "Ja ne bih radio."
+        },
+        {
+          "id": "t2",
+          "text": "Ti bi došao.",
+          "answer": "Ti ne bi došao."
+        },
+        {
+          "id": "t3",
+          "text": "Ona bi putovala.",
+          "answer": "Ona ne bi putovala."
+        },
+        {
+          "id": "t4",
+          "text": "Mi bismo gledali film.",
+          "answer": "Mi ne bismo gledali film."
+        },
+        {
+          "id": "t5",
+          "text": "Vi biste učili.",
+          "answer": "Vi ne biste učili."
+        },
+        {
+          "id": "t6",
+          "text": "Oni bi igrali.",
+          "answer": "Oni ne bi igrali."
+        },
+        {
+          "id": "t7",
+          "text": "Marko bi kupio hleb.",
+          "answer": "Marko ne bi kupio hleb."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы, начиная с «Da li».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti bi došao.",
+          "answer": "Da li bi došao?"
+        },
+        {
+          "id": "t2",
+          "text": "Ona bi putovala.",
+          "answer": "Da li bi ona putovala?"
+        },
+        {
+          "id": "t3",
+          "text": "Vi biste radili.",
+          "answer": "Da li biste radili?"
+        },
+        {
+          "id": "t4",
+          "text": "Oni bi gledali film.",
+          "answer": "Da li bi oni gledali film?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi bismo učili.",
+          "answer": "Da li bismo učili?"
+        },
+        {
+          "id": "t6",
+          "text": "Marko bi kupio hleb.",
+          "answer": "Da li bi Marko kupio hleb?"
+        },
+        {
+          "id": "t7",
+          "text": "Ana bi pisala pismo.",
+          "answer": "Da li bi Ana pisala pismo?"
+        }
+      ]
+    }
+  ]
+}

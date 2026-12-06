@@ -1,0 +1,347 @@
+{
+  "id": "pre-intermediate-14",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "word-order",
+  "categoryTitleEn": "Word order",
+  "categoryTitleRu": "Порядок слов",
+  "titleEn": "Clitics: Word Order",
+  "titleSr": "Enklitike: red reči",
+  "titleRu": "Энклитики: порядок слов",
+  "rule": {
+    "summaryRu": "энклитики стоят на **втором месте** в предложении.\nПорядок:\n1. **li**\n2. вспомогательный глагол: **sam, si, je, smo, ste, su; ću, ćeš…; bih, bi…**\n3. датив: **mi, ti, mu, joj, nam, vam, im**\n4. аккузатив: **me, te, ga, je, nas, vas, ih**\n5. **se**\n6. **je** (3-е лицо ед. ч. среднего рода)\n\n- *Dao sam mu ga.*\n- *On mi se javio.*\n- *Nisam ga se setio.*\n- *Rekao mi je.*\n- *Ona mu ga je dala.*",
+    "examples": [
+      {
+        "sr": "Dao sam mu ga.",
+        "ru": ""
+      },
+      {
+        "sr": "On mi se javio.",
+        "ru": ""
+      },
+      {
+        "sr": "Nisam ga se setio.",
+        "ru": ""
+      },
+      {
+        "sr": "Rekao mi je.",
+        "ru": ""
+      },
+      {
+        "sr": "Ona mu ga je dala.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный порядок энклитик.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dao ___ mu ga.",
+          "options": [
+            "sam",
+            "se",
+            "je"
+          ],
+          "answer": "sam"
+        },
+        {
+          "id": "t2",
+          "text": "On ___ se javio.",
+          "options": [
+            "mi",
+            "me",
+            "je"
+          ],
+          "answer": "mi"
+        },
+        {
+          "id": "t3",
+          "text": "Nisam ___ se setio.",
+          "options": [
+            "ga",
+            "mu",
+            "je"
+          ],
+          "answer": "ga"
+        },
+        {
+          "id": "t4",
+          "text": "Rekao ___ je.",
+          "options": [
+            "mi",
+            "me",
+            "se"
+          ],
+          "answer": "mi"
+        },
+        {
+          "id": "t5",
+          "text": "Da li ___ video?",
+          "options": [
+            "si ga",
+            "ga si",
+            "si se"
+          ],
+          "answer": "si ga"
+        },
+        {
+          "id": "t6",
+          "text": "Ona ___ dala.",
+          "options": [
+            "mu ga je",
+            "mu je ga",
+            "ga mu je"
+          ],
+          "answer": "mu ga je"
+        },
+        {
+          "id": "t7",
+          "text": "Video ___ sam.",
+          "options": [
+            "ga",
+            "mu",
+            "se"
+          ],
+          "answer": "ga"
+        },
+        {
+          "id": "t8",
+          "text": "Oni ___ se igraju.",
+          "options": [
+            "su",
+            "je",
+            "sam"
+          ],
+          "answer": "su"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "sam",
+            "Dao",
+            "mu",
+            "ga"
+          ],
+          "answer": "Dao sam mu ga."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "mi",
+            "On",
+            "se",
+            "javio"
+          ],
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "ga",
+            "Nisam",
+            "se",
+            "setio"
+          ],
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "mi",
+            "Rekao",
+            "je"
+          ],
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "si",
+            "Da li",
+            "ga",
+            "video"
+          ],
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t6",
+          "words": [
+            "mu",
+            "ga",
+            "Ona",
+            "je",
+            "dala"
+          ],
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "sam",
+            "ga",
+            "Video"
+          ],
+          "answer": "Video sam ga."
+        },
+        {
+          "id": "t8",
+          "words": [
+            "su",
+            "Oni",
+            "se",
+            "igrali"
+          ],
+          "answer": "Oni su se igrali."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Umetnite enklitike u ispravan red",
+      "instructionRu": "Вставьте энклитики в правильном порядке.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dao ___ auto. (ja, on)",
+          "answer": "Dao sam mu ga."
+        },
+        {
+          "id": "t2",
+          "text": "On ___ javio. (ja, on)",
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "text": "Nisam ___ setio. (ja, on)",
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "text": "Rekao ___ . (on, ja)",
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "text": "Ona ___ dala. (on, on, auto)",
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t6",
+          "text": "Video ___ . (ja, on)",
+          "answer": "Video sam ga."
+        },
+        {
+          "id": "t7",
+          "text": "Oni ___ igrali. (se)",
+          "answer": "Oni su se igrali."
+        },
+        {
+          "id": "t8",
+          "text": "Da li ___ video? (ti, on)",
+          "answer": "Da li si ga video?"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в порядке энклитик.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dao sam ga mu.",
+          "answer": "Dao sam mu ga."
+        },
+        {
+          "id": "t2",
+          "text": "On se mi javio.",
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "text": "Nisam se ga setio.",
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "text": "Rekao je mi.",
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "text": "Da li ga si video?",
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t6",
+          "text": "Ona mu je ga dala.",
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t7",
+          "text": "Video ga sam.",
+          "answer": "Video sam ga."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я дал ему её.",
+          "answer": "Dao sam mu je."
+        },
+        {
+          "id": "t2",
+          "text": "Он мне позвонил.",
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "text": "Я его не помнил.",
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "text": "Он мне сказал.",
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "text": "Ты его видел?",
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t6",
+          "text": "Она ему его дала.",
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t7",
+          "text": "Они играли.",
+          "answer": "Oni su se igrali."
+        }
+      ]
+    }
+  ]
+}

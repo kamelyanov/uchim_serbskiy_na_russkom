@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-06",
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "beginner",
+      "title": "Beginner",
+      "cefr": "A1",
+      "topics": 15,
+      "exercises": 75,
+      "tasks": 571,
+      "file": "beginner.json"
+    },
+    {
+      "id": "elementary",
+      "title": "Elementary",
+      "cefr": "A2",
+      "topics": 24,
+      "exercises": 120,
+      "tasks": 913,
+      "file": "elementary.json"
+    },
+    {
+      "id": "pre-intermediate",
+      "title": "Pre-Intermediate",
+      "cefr": "B1",
+      "topics": 26,
+      "exercises": 130,
+      "tasks": 988,
+      "file": "pre-intermediate.json"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tenses",
+      "titleEn": "Tenses",
+      "titleRu": "Времена"
+    },
+    {
+      "id": "tenses-aspect",
+      "titleEn": "Tenses & Aspect",
+      "titleRu": "Времена и вид"
+    },
+    {
+      "id": "cases",
+      "titleEn": "Nouns & Cases",
+      "titleRu": "Имена и падежи"
+    },
+    {
+      "id": "adjectives-adverbs",
+      "titleEn": "Adjectives/Adverbs",
+      "titleRu": "Прилагательные и наречия"
+    },
+    {
+      "id": "pronouns",
+      "titleEn": "Pronouns",
+      "titleRu": "Местоимения"
+    },
+    {
+      "id": "questions",
+      "titleEn": "Questions",
+      "titleRu": "Вопросы"
+    },
+    {
+      "id": "sentences",
+      "titleEn": "Sentences",
+      "titleRu": "Предложения"
+    },
+    {
+      "id": "word-order",
+      "titleEn": "Word order",
+      "titleRu": "Порядок слов"
+    },
+    {
+      "id": "word-formation",
+      "titleEn": "Word formation",
+      "titleRu": "Словообразование"
+    },
+    {
+      "id": "verbs",
+      "titleEn": "Verbs",
+      "titleRu": "Глаголы"
+    },
+    {
+      "id": "modals",
+      "titleEn": "Modals",
+      "titleRu": "Модальные глаголы"
+    },
+    {
+      "id": "nouns",
+      "titleEn": "Nouns",
+      "titleRu": "Имена"
+    },
+    {
+      "id": "prepositions",
+      "titleEn": "Prepositions",
+      "titleRu": "Предлоги"
+    },
+    {
+      "id": "numbers",
+      "titleEn": "Numbers",
+      "titleRu": "Числительные"
+    }
+  ]
+}

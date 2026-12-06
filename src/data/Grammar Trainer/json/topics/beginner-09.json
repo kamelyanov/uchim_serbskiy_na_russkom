@@ -1,0 +1,333 @@
+{
+  "id": "beginner-09",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "questions",
+  "categoryTitleEn": "Questions",
+  "categoryTitleRu": "Вопросы",
+  "titleEn": "Word Order in Questions",
+  "titleSr": "Red reči u pitanju",
+  "titleRu": "Порядок слов в вопросе",
+  "rule": {
+    "summaryRu": "- Общий вопрос: **Da li** + подлежащее + глагол? *Da li si student?*\n- С вопросительным словом: **вопрос + глагол + подлежащее?** *Gde živiš?*\n- Вопросительные слова: ko, šta, gde, kada, kako, zašto, koliko, koji.",
+    "examples": [
+      {
+        "sr": "Da li si student?",
+        "ru": ""
+      },
+      {
+        "sr": "Gde živiš?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильное вопросительное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ se zoveš?",
+          "options": [
+            "Kako",
+            "Šta",
+            "Gde"
+          ],
+          "answer": "Kako"
+        },
+        {
+          "id": "t2",
+          "text": "___ živiš?",
+          "options": [
+            "Gde",
+            "Kada",
+            "Ko"
+          ],
+          "answer": "Gde"
+        },
+        {
+          "id": "t3",
+          "text": "___ radiš?",
+          "options": [
+            "Šta",
+            "Kako",
+            "Gde"
+          ],
+          "answer": "Šta"
+        },
+        {
+          "id": "t4",
+          "text": "___ dolaziš?",
+          "options": [
+            "Kada",
+            "Ko",
+            "Šta"
+          ],
+          "answer": "Kada"
+        },
+        {
+          "id": "t5",
+          "text": "___ je to?",
+          "options": [
+            "Ko",
+            "Šta",
+            "Kako"
+          ],
+          "answer": "Ko"
+        },
+        {
+          "id": "t6",
+          "text": "___ si?",
+          "options": [
+            "Kako",
+            "Ko",
+            "Šta"
+          ],
+          "answer": "Kako"
+        },
+        {
+          "id": "t7",
+          "text": "___ je škola?",
+          "options": [
+            "Gde",
+            "Kada",
+            "Ko"
+          ],
+          "answer": "Gde"
+        },
+        {
+          "id": "t8",
+          "text": "___ imaš godina?",
+          "options": [
+            "Koliko",
+            "Kako",
+            "Šta"
+          ],
+          "answer": "Koliko"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite pitanja ispravnom upitnom rečju",
+      "instructionRu": "Вставьте вопросительное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ se zoveš?",
+          "answer": "Kako"
+        },
+        {
+          "id": "t2",
+          "text": "___ živiš?",
+          "answer": "Gde"
+        },
+        {
+          "id": "t3",
+          "text": "___ učiš srpski?",
+          "answer": "Zašto"
+        },
+        {
+          "id": "t4",
+          "text": "___ je tvoj brat?",
+          "answer": "Ko"
+        },
+        {
+          "id": "t5",
+          "text": "___ imaš godina?",
+          "answer": "Koliko"
+        },
+        {
+          "id": "t6",
+          "text": "___ dolaziš?",
+          "answer": "Kada"
+        },
+        {
+          "id": "t7",
+          "text": "___ je ovo?",
+          "answer": "Šta"
+        },
+        {
+          "id": "t8",
+          "text": "___ knjigu čitaš?",
+          "answer": "Koju"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте вопрос из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "se",
+            "Kako",
+            "zoveš",
+            "?"
+          ],
+          "answer": "Kako se zoveš?"
+        },
+        {
+          "id": "t2",
+          "words": [
+            "živiš",
+            "Gde",
+            "?"
+          ],
+          "answer": "Gde živiš?"
+        },
+        {
+          "id": "t3",
+          "words": [
+            "radiš",
+            "Šta",
+            "?"
+          ],
+          "answer": "Šta radiš?"
+        },
+        {
+          "id": "t4",
+          "words": [
+            "dolaziš",
+            "Kada",
+            "?"
+          ],
+          "answer": "Kada dolaziš?"
+        },
+        {
+          "id": "t5",
+          "words": [
+            "je",
+            "Ko",
+            "to",
+            "?"
+          ],
+          "answer": "Ko je to?"
+        },
+        {
+          "id": "t6",
+          "words": [
+            "imaš",
+            "Koliko",
+            "godina",
+            "?"
+          ],
+          "answer": "Koliko imaš godina?"
+        },
+        {
+          "id": "t7",
+          "words": [
+            "učiš",
+            "Zašto",
+            "srpski",
+            "?"
+          ],
+          "answer": "Zašto učiš srpski?"
+        },
+        {
+          "id": "t8",
+          "words": [
+            "je",
+            "Gde",
+            "škola",
+            "?"
+          ],
+          "answer": "Gde je škola?"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite pitanja za odgovore",
+      "instructionRu": "Напишите вопрос к ответу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Zovem se Ana.",
+          "answer": "Kako se zoveš?"
+        },
+        {
+          "id": "t2",
+          "text": "Živim u Beogradu.",
+          "answer": "Gde živiš?"
+        },
+        {
+          "id": "t3",
+          "text": "Imam dvadeset godina.",
+          "answer": "Koliko imaš godina?"
+        },
+        {
+          "id": "t4",
+          "text": "Učim srpski zato što volim Srbiju.",
+          "answer": "Zašto učiš srpski?"
+        },
+        {
+          "id": "t5",
+          "text": "Dolazim sutra.",
+          "answer": "Kada dolaziš?"
+        },
+        {
+          "id": "t6",
+          "text": "To je Marko.",
+          "answer": "Ko je to?"
+        },
+        {
+          "id": "t7",
+          "text": "Čitam knjigu.",
+          "answer": "Šta čitaš?"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Как тебя зовут?",
+          "answer": "Kako se zoveš?"
+        },
+        {
+          "id": "t2",
+          "text": "Где ты живёшь?",
+          "answer": "Gde živiš?"
+        },
+        {
+          "id": "t3",
+          "text": "Что ты делаешь?",
+          "answer": "Šta radiš?"
+        },
+        {
+          "id": "t4",
+          "text": "Когда ты приходишь?",
+          "answer": "Kada dolaziš?"
+        },
+        {
+          "id": "t5",
+          "text": "Сколько тебе лет?",
+          "answer": "Koliko imaš godina?"
+        },
+        {
+          "id": "t6",
+          "text": "Кто это?",
+          "answer": "Ko je to?"
+        },
+        {
+          "id": "t7",
+          "text": "Почему ты учишь сербский?",
+          "answer": "Zašto učiš srpski?"
+        }
+      ]
+    }
+  ]
+}

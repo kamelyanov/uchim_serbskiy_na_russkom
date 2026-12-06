@@ -1,0 +1,327 @@
+{
+  "id": "elementary-08",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Dative",
+  "titleSr": "Dativ",
+  "titleRu": "Дательный падеж (датив)",
+  "rule": {
+    "summaryRu": "адресат (дать, сказать, помочь); предлоги **ka, prema**.\n- м.р. +u: Marko → Marku, grad → gradu\n- ж.р. -i: Ana → Ani, kuća → kući\n- ср.р. +u: selo → selu\n- мн.ч. -ima: gradovima, kućama, selima",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dajem knjigu ___ .",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marku"
+        },
+        {
+          "id": "t2",
+          "text": "Dajem knjigu ___ .",
+          "options": [
+            "Ana",
+            "Ane",
+            "Ani"
+          ],
+          "answer": "Ani"
+        },
+        {
+          "id": "t3",
+          "text": "Idem ka ___ .",
+          "options": [
+            "grad",
+            "grada",
+            "gradu"
+          ],
+          "answer": "gradu"
+        },
+        {
+          "id": "t4",
+          "text": "Pomažem ___ .",
+          "options": [
+            "majka",
+            "majke",
+            "majci"
+          ],
+          "answer": "majci"
+        },
+        {
+          "id": "t5",
+          "text": "Govorim ___ .",
+          "options": [
+            "student",
+            "studenta",
+            "studentu"
+          ],
+          "answer": "studentu"
+        },
+        {
+          "id": "t6",
+          "text": "Idem prema ___ .",
+          "options": [
+            "selo",
+            "sela",
+            "selu"
+          ],
+          "answer": "selu"
+        },
+        {
+          "id": "t7",
+          "text": "Zahvaljujem ___ .",
+          "options": [
+            "prijatelj",
+            "prijatelja",
+            "prijatelju"
+          ],
+          "answer": "prijatelju"
+        },
+        {
+          "id": "t8",
+          "text": "Dajem knjige ___ .",
+          "options": [
+            "deca",
+            "dece",
+            "deci"
+          ],
+          "answer": "deci"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice dativom",
+      "instructionRu": "Поставьте существительное в дательный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dajem knjigu ___ (Marko).",
+          "answer": "Marku"
+        },
+        {
+          "id": "t2",
+          "text": "Dajem knjigu ___ (Ana).",
+          "answer": "Ani"
+        },
+        {
+          "id": "t3",
+          "text": "Idem ka ___ (grad).",
+          "answer": "gradu"
+        },
+        {
+          "id": "t4",
+          "text": "Pomažem ___ (majka).",
+          "answer": "majci"
+        },
+        {
+          "id": "t5",
+          "text": "Govorim ___ (student).",
+          "answer": "studentu"
+        },
+        {
+          "id": "t6",
+          "text": "Idem prema ___ (selo).",
+          "answer": "selu"
+        },
+        {
+          "id": "t7",
+          "text": "Zahvaljujem ___ (prijatelj).",
+          "answer": "prijatelju"
+        },
+        {
+          "id": "t8",
+          "text": "Dajem knjige ___ (deca).",
+          "answer": "deci"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dajem ___ knjigu.",
+          "options": [
+            "Marko",
+            "Marka",
+            "Marku"
+          ],
+          "answer": "Marku"
+        },
+        {
+          "id": "t2",
+          "text": "Pišem pismo ___ .",
+          "options": [
+            "Ana",
+            "Ane",
+            "Ani"
+          ],
+          "answer": "Ani"
+        },
+        {
+          "id": "t3",
+          "text": "Idem ka ___ .",
+          "options": [
+            "škola",
+            "škole",
+            "školi"
+          ],
+          "answer": "školi"
+        },
+        {
+          "id": "t4",
+          "text": "Pomažem ___ .",
+          "options": [
+            "brat",
+            "brata",
+            "bratu"
+          ],
+          "answer": "bratu"
+        },
+        {
+          "id": "t5",
+          "text": "Govorim ___ .",
+          "options": [
+            "nastavnik",
+            "nastavnika",
+            "nastavniku"
+          ],
+          "answer": "nastavniku"
+        },
+        {
+          "id": "t6",
+          "text": "Idem prema ___ .",
+          "options": [
+            "more",
+            "mora",
+            "moru"
+          ],
+          "answer": "moru"
+        },
+        {
+          "id": "t7",
+          "text": "Zahvaljujem ___ .",
+          "options": [
+            "mama",
+            "mame",
+            "mami"
+          ],
+          "answer": "mami"
+        },
+        {
+          "id": "t8",
+          "text": "Dajem knjige ___ .",
+          "options": [
+            "deca",
+            "dece",
+            "deci"
+          ],
+          "answer": "deci"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice sa «Dajem knjigu»",
+      "instructionRu": "Составьте предложения: «Dajem knjigu» + адресат.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko",
+          "answer": "Dajem knjigu Marku."
+        },
+        {
+          "id": "t2",
+          "text": "Ana",
+          "answer": "Dajem knjigu Ani."
+        },
+        {
+          "id": "t3",
+          "text": "brat",
+          "answer": "Dajem knjigu bratu."
+        },
+        {
+          "id": "t4",
+          "text": "majka",
+          "answer": "Dajem knjigu majci."
+        },
+        {
+          "id": "t5",
+          "text": "prijatelj",
+          "answer": "Dajem knjigu prijatelju."
+        },
+        {
+          "id": "t6",
+          "text": "deca",
+          "answer": "Dajem knjige deci."
+        },
+        {
+          "id": "t7",
+          "text": "student",
+          "answer": "Dajem knjigu studentu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я даю книгу Марко.",
+          "answer": "Dajem knjigu Marku."
+        },
+        {
+          "id": "t2",
+          "text": "Я пишу письмо Анне.",
+          "answer": "Pišem pismo Ani."
+        },
+        {
+          "id": "t3",
+          "text": "Я помогаю маме.",
+          "answer": "Pomažem mami."
+        },
+        {
+          "id": "t4",
+          "text": "Я иду к школе.",
+          "answer": "Idem ka školi."
+        },
+        {
+          "id": "t5",
+          "text": "Я говорю студенту.",
+          "answer": "Govorim studentu."
+        },
+        {
+          "id": "t6",
+          "text": "Я благодарю друга.",
+          "answer": "Zahvaljujem prijatelju."
+        },
+        {
+          "id": "t7",
+          "text": "Я даю книги детям.",
+          "answer": "Dajem knjige deci."
+        }
+      ]
+    }
+  ]
+}

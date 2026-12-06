@@ -1,0 +1,364 @@
+{
+  "id": "elementary-19",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "verbs",
+  "categoryTitleEn": "Verbs",
+  "categoryTitleRu": "Глаголы",
+  "titleEn": "Verb Aspect: Pairs",
+  "titleSr": "Glagolski vid: parovi",
+  "titleRu": "Вид глагола: пары",
+  "rule": {
+    "summaryRu": "**nesvršeni** (процесс, повтор) ↔ **svršeni** (результат, однократность).\n- pisati → napisati\n- čitati → pročitati\n- raditi → uraditi\n- kupovati → kupiti\n- gledati → pogledati\n- jesti → pojesti\n- piti → popiti\n- govoriti → reći",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "fill",
+      "titleEn": "Izaberite svršeni glagol",
+      "instructionRu": "Выберите глагол совершенного вида.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "— a) pisati  b) napisati",
+          "answer": "napisati"
+        },
+        {
+          "id": "t2",
+          "text": "— a) čitati  b) pročitati",
+          "answer": "pročitati"
+        },
+        {
+          "id": "t3",
+          "text": "— a) raditi  b) uraditi",
+          "answer": "uraditi"
+        },
+        {
+          "id": "t4",
+          "text": "— a) kupovati  b) kupiti",
+          "answer": "kupiti"
+        },
+        {
+          "id": "t5",
+          "text": "— a) gledati  b) pogledati",
+          "answer": "pogledati"
+        },
+        {
+          "id": "t6",
+          "text": "— a) jesti  b) pojesti",
+          "answer": "pojesti"
+        },
+        {
+          "id": "t7",
+          "text": "— a) piti  b) popiti",
+          "answer": "popiti"
+        },
+        {
+          "id": "t8",
+          "text": "— a) govoriti  b) reći",
+          "answer": "reći"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "match",
+      "titleEn": "Povežite vidovne parove",
+      "instructionRu": "Соедините видовые пары.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "pisati",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "napisati"
+        },
+        {
+          "id": "t2",
+          "text": "čitati",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "pročitati"
+        },
+        {
+          "id": "t3",
+          "text": "raditi",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "uraditi"
+        },
+        {
+          "id": "t4",
+          "text": "kupovati",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "kupiti"
+        },
+        {
+          "id": "t5",
+          "text": "gledati",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "pogledati"
+        },
+        {
+          "id": "t6",
+          "text": "jesti",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "pojesti"
+        },
+        {
+          "id": "t7",
+          "text": "piti",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "popiti"
+        },
+        {
+          "id": "t8",
+          "text": "govoriti",
+          "options": [
+            "napisati",
+            "pročitati",
+            "uraditi",
+            "kupiti",
+            "pogledati",
+            "pojesti",
+            "popiti",
+            "reći"
+          ],
+          "answer": "reći"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильный вид глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Juče sam ___ knjigu.",
+          "options": [
+            "čitao",
+            "pročitao"
+          ],
+          "answer": "pročitao"
+        },
+        {
+          "id": "t2",
+          "text": "Svakog dana ___ knjigu.",
+          "options": [
+            "čitam",
+            "pročitam"
+          ],
+          "answer": "čitam"
+        },
+        {
+          "id": "t3",
+          "text": "___ sam pismo.",
+          "options": [
+            "pisao",
+            "napisao"
+          ],
+          "answer": "napisao"
+        },
+        {
+          "id": "t4",
+          "text": "Ceo dan ___ pismo.",
+          "options": [
+            "pisao",
+            "napisao"
+          ],
+          "answer": "pisao"
+        },
+        {
+          "id": "t5",
+          "text": "___ sam ručak.",
+          "options": [
+            "jeo",
+            "pojeo"
+          ],
+          "answer": "pojeo"
+        },
+        {
+          "id": "t6",
+          "text": "Uvek ___ kafu ujutru.",
+          "options": [
+            "pijem",
+            "popijem"
+          ],
+          "answer": "pijem"
+        },
+        {
+          "id": "t7",
+          "text": "___ sam kafu.",
+          "options": [
+            "pio",
+            "popio"
+          ],
+          "answer": "popio"
+        },
+        {
+          "id": "t8",
+          "text": "___ sam film.",
+          "options": [
+            "gledao",
+            "pogledao"
+          ],
+          "answer": "pogledao"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim vidom",
+      "instructionRu": "Поставьте глагол в нужном виде.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Juče sam ___ (čitati / pročitati) knjigu.",
+          "answer": "pročitao"
+        },
+        {
+          "id": "t2",
+          "text": "Svakog dana ___ (čitati / pročitati) knjigu.",
+          "answer": "čitam"
+        },
+        {
+          "id": "t3",
+          "text": "___ (pisati / napisati) sam pismo.",
+          "answer": "Napisao"
+        },
+        {
+          "id": "t4",
+          "text": "Ceo dan ___ (pisati / napisati) pismo.",
+          "answer": "pisao"
+        },
+        {
+          "id": "t5",
+          "text": "___ (jesti / pojesti) sam ručak.",
+          "answer": "Pojeo"
+        },
+        {
+          "id": "t6",
+          "text": "Uvek ___ (piti / popiti) kafu ujutru.",
+          "answer": "pijem"
+        },
+        {
+          "id": "t7",
+          "text": "___ (piti / popiti) sam kafu.",
+          "answer": "Popio"
+        },
+        {
+          "id": "t8",
+          "text": "___ (gledati / pogledati) sam film.",
+          "answer": "Pogledao"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я прочитал книгу.",
+          "answer": "Pročitao sam knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Я читаю книгу каждый день.",
+          "answer": "Čitam knjigu svakog dana."
+        },
+        {
+          "id": "t3",
+          "text": "Я написал письмо.",
+          "answer": "Napisao sam pismo."
+        },
+        {
+          "id": "t4",
+          "text": "Я писал письмо весь день.",
+          "answer": "Pisao sam pismo ceo dan."
+        },
+        {
+          "id": "t5",
+          "text": "Я поел.",
+          "answer": "Pojeo sam."
+        },
+        {
+          "id": "t6",
+          "text": "Я пью кофе утром.",
+          "answer": "Pijem kafu ujutru."
+        },
+        {
+          "id": "t7",
+          "text": "Я посмотрел фильм.",
+          "answer": "Pogledao sam film."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "id": "pre-intermediate-05",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Past Perfect",
+  "titleSr": "Pluskvamperfekat",
+  "titleRu": "Плюсквамперфект",
+  "rule": {
+    "summaryRu": "плюсквамперфект обозначает действие, которое произошло **раньше другого прошедшего**.\nОбразование: **bio / bila / bilo + причастие** или книжное **bejah + причастие**.\n- *Kad sam došao, on je već bio otišao.*\n- *Ona je već bila pročitala knjigu.*\n- *Rekao je da je bio čitao knjigu.*\nЧасто используется со словом **već**.",
+    "examples": [
+      {
+        "sr": "Kad sam došao, on je već bio otišao.",
+        "ru": ""
+      },
+      {
+        "sr": "Ona je već bila pročitala knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Rekao je da je bio čitao knjigu.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму плюсквамперфекта.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad sam došao, on ___ već otišao.",
+          "options": [
+            "je bio",
+            "je",
+            "bio"
+          ],
+          "answer": "je bio"
+        },
+        {
+          "id": "t2",
+          "text": "Ona ___ već pročitala knjigu.",
+          "options": [
+            "je bila",
+            "je",
+            "bila"
+          ],
+          "answer": "je bila"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ već pojeli ručak.",
+          "options": [
+            "smo bili",
+            "smo",
+            "bili"
+          ],
+          "answer": "smo bili"
+        },
+        {
+          "id": "t4",
+          "text": "Vi ___ već videli film.",
+          "options": [
+            "ste bili",
+            "ste",
+            "bili"
+          ],
+          "answer": "ste bili"
+        },
+        {
+          "id": "t5",
+          "text": "Oni ___ već došli.",
+          "options": [
+            "su bili",
+            "su",
+            "bili"
+          ],
+          "answer": "su bili"
+        },
+        {
+          "id": "t6",
+          "text": "Ja ___ već napisao pismo.",
+          "options": [
+            "sam bio",
+            "sam",
+            "bio"
+          ],
+          "answer": "sam bio"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ već zaspala.",
+          "options": [
+            "je bila",
+            "je",
+            "bila"
+          ],
+          "answer": "je bila"
+        },
+        {
+          "id": "t8",
+          "text": "Deca ___ već pojela kolač.",
+          "options": [
+            "su bila",
+            "su",
+            "bila"
+          ],
+          "answer": "su bila"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice pluskvamperfektom",
+      "instructionRu": "Поставьте глаголы в плюсквамперфект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad sam stigao, oni ___ već ___ (otići).",
+          "answer": "su bili otišli"
+        },
+        {
+          "id": "t2",
+          "text": "Ona ___ već ___ (pročitati) knjigu.",
+          "answer": "je bila pročitala"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ već ___ (pojesti) ručak.",
+          "answer": "smo bili pojeli"
+        },
+        {
+          "id": "t4",
+          "text": "Ja ___ već ___ (napisati) pismo.",
+          "answer": "sam bio napisao"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ već ___ (videti) film.",
+          "answer": "ste bili videli"
+        },
+        {
+          "id": "t6",
+          "text": "On ___ već ___ (doći).",
+          "answer": "je bio došao"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ već ___ (zaspati).",
+          "answer": "je bila zaspala"
+        },
+        {
+          "id": "t8",
+          "text": "Deca ___ već ___ (pojesti) kolač.",
+          "answer": "su bila pojela"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите плюсквамперфект или перфекат.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad smo stigli, film ___ .",
+          "options": [
+            "je počeo",
+            "je bio počeo"
+          ],
+          "answer": "je bio počeo"
+        },
+        {
+          "id": "t2",
+          "text": "Film ___ u osam sati.",
+          "options": [
+            "je počeo",
+            "je bio počeo"
+          ],
+          "answer": "je počeo"
+        },
+        {
+          "id": "t3",
+          "text": "Rekao je da ___ knjigu.",
+          "options": [
+            "je pročitao",
+            "je bio pročitao"
+          ],
+          "answer": "je bio pročitao"
+        },
+        {
+          "id": "t4",
+          "text": "Juče ___ knjigu.",
+          "options": [
+            "sam pročitao",
+            "sam bio pročitao"
+          ],
+          "answer": "sam pročitao"
+        },
+        {
+          "id": "t5",
+          "text": "Kad je došla, on ___ već ___ .",
+          "options": [
+            "je otišao",
+            "je bio otišao"
+          ],
+          "answer": "je bio otišao"
+        },
+        {
+          "id": "t6",
+          "text": "On ___ juče.",
+          "options": [
+            "je otišao",
+            "je bio otišao"
+          ],
+          "answer": "je otišao"
+        },
+        {
+          "id": "t7",
+          "text": "Pošto smo ___ ručak, izašli smo.",
+          "options": [
+            "pojeli",
+            "bili pojeli"
+          ],
+          "answer": "bili pojeli"
+        },
+        {
+          "id": "t8",
+          "text": "Ručak smo ___ u dva sata.",
+          "options": [
+            "pojeli",
+            "bili pojeli"
+          ],
+          "answer": "pojeli"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite u pluskvamperfekat",
+      "instructionRu": "Поставьте предложения в плюсквамперфект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je otišao.",
+          "answer": "On je bio otišao."
+        },
+        {
+          "id": "t2",
+          "text": "Ona je pročitala knjigu.",
+          "answer": "Ona je bila pročitala knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Mi smo pojeli ručak.",
+          "answer": "Mi smo bili pojeli ručak."
+        },
+        {
+          "id": "t4",
+          "text": "Ja sam napisao pismo.",
+          "answer": "Ja sam bio napisao pismo."
+        },
+        {
+          "id": "t5",
+          "text": "Vi ste videli film.",
+          "answer": "Vi ste bili videli film."
+        },
+        {
+          "id": "t6",
+          "text": "Oni su došli.",
+          "answer": "Oni su bili došli."
+        },
+        {
+          "id": "t7",
+          "text": "Ana je zaspala.",
+          "answer": "Ana je bila zaspala."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Когда я пришёл, он уже ушёл.",
+          "answer": "Kad sam došao, on je već bio otišao."
+        },
+        {
+          "id": "t2",
+          "text": "Она уже прочитала книгу.",
+          "answer": "Ona je već bila pročitala knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Мы уже поели.",
+          "answer": "Mi smo već bili pojeli."
+        },
+        {
+          "id": "t4",
+          "text": "Я уже написал письмо.",
+          "answer": "Ja sam već bio napisao pismo."
+        },
+        {
+          "id": "t5",
+          "text": "Они уже пришли.",
+          "answer": "Oni su već bili došli."
+        },
+        {
+          "id": "t6",
+          "text": "Когда мы пришли, фильм уже начался.",
+          "answer": "Kad smo došli, film je već bio počeo."
+        },
+        {
+          "id": "t7",
+          "text": "Она уже спала.",
+          "answer": "Ona je već bila zaspala."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "beginner-15",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "nouns",
+  "categoryTitleEn": "Nouns",
+  "categoryTitleRu": "Имена",
+  "titleEn": "Singular and Plural Nouns",
+  "titleSr": "Jednina i množina",
+  "titleRu": "Единственное и множественное число",
+  "rule": {
+    "summaryRu": "- **М.р.:** -ovi / -evi / -i — grad → gradovi, student → studenti, sto → stolovi.\n- **Ж.р.:** -e / -i — kuća → kuće, knjiga → knjige, noć → noći.\n- **Ср.р.:** -a — selo → sela, more → mora, dete → deca.\nИсключения: čovek → ljudi, dete → deca.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "fill",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму множественного числа.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad → a) gradi  b) gradovi  c) grada",
+          "answer": "gradovi"
+        },
+        {
+          "id": "t2",
+          "text": "student → a) studenti  b) studentovi  c) studenta",
+          "answer": "studenti"
+        },
+        {
+          "id": "t3",
+          "text": "kuća → a) kuće  b) kući  c) kuća",
+          "answer": "kuće"
+        },
+        {
+          "id": "t4",
+          "text": "knjiga → a) knjige  b) knjigi  c) knjiga",
+          "answer": "knjige"
+        },
+        {
+          "id": "t5",
+          "text": "selo → a) sela  b) seli  c) selo",
+          "answer": "sela"
+        },
+        {
+          "id": "t6",
+          "text": "more → a) mora  b) more  c) mori",
+          "answer": "mora"
+        },
+        {
+          "id": "t7",
+          "text": "noć → a) noći  b) noće  c) noća",
+          "answer": "noći"
+        },
+        {
+          "id": "t8",
+          "text": "čovek → a) čoveci  b) ljudi  c) čovekovi",
+          "answer": "ljudi"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Napišite oblik množine",
+      "instructionRu": "Напишите форму множественного числа.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "grad → ___",
+          "answer": "gradovi"
+        },
+        {
+          "id": "t2",
+          "text": "student → ___",
+          "answer": "studenti"
+        },
+        {
+          "id": "t3",
+          "text": "kuća → ___",
+          "answer": "kuće"
+        },
+        {
+          "id": "t4",
+          "text": "knjiga → ___",
+          "answer": "knjige"
+        },
+        {
+          "id": "t5",
+          "text": "selo → ___",
+          "answer": "sela"
+        },
+        {
+          "id": "t6",
+          "text": "more → ___",
+          "answer": "mora"
+        },
+        {
+          "id": "t7",
+          "text": "noć → ___",
+          "answer": "noći"
+        },
+        {
+          "id": "t8",
+          "text": "dete → ___",
+          "answer": "deca"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo su ___.",
+          "options": [
+            "gradovi",
+            "grad",
+            "grada"
+          ],
+          "answer": "gradovi"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo su ___.",
+          "options": [
+            "studenti",
+            "student",
+            "studenta"
+          ],
+          "answer": "studenti"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo su ___.",
+          "options": [
+            "kuće",
+            "kuća",
+            "kući"
+          ],
+          "answer": "kuće"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo su ___.",
+          "options": [
+            "knjige",
+            "knjiga",
+            "knjigi"
+          ],
+          "answer": "knjige"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo su ___.",
+          "options": [
+            "sela",
+            "selo",
+            "seli"
+          ],
+          "answer": "sela"
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su ___.",
+          "options": [
+            "mora",
+            "more",
+            "mori"
+          ],
+          "answer": "mora"
+        },
+        {
+          "id": "t7",
+          "text": "Ovo su ___.",
+          "options": [
+            "noći",
+            "noć",
+            "noće"
+          ],
+          "answer": "noći"
+        },
+        {
+          "id": "t8",
+          "text": "Ovo su ___.",
+          "options": [
+            "ljudi",
+            "čovek",
+            "čoveci"
+          ],
+          "answer": "ljudi"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "fill",
+      "titleEn": "Napišite rečenice u množini",
+      "instructionRu": "Поставьте предложения во множественное число.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je grad.",
+          "answer": "Ovo su gradovi."
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je student.",
+          "answer": "Ovo su studenti."
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je kuća.",
+          "answer": "Ovo su kuće."
+        },
+        {
+          "id": "t4",
+          "text": "Ovo je knjiga.",
+          "answer": "Ovo su knjige."
+        },
+        {
+          "id": "t5",
+          "text": "Ovo je selo.",
+          "answer": "Ovo su sela."
+        },
+        {
+          "id": "t6",
+          "text": "Ovo je more.",
+          "answer": "Ovo su mora."
+        },
+        {
+          "id": "t7",
+          "text": "Ovo je noć.",
+          "answer": "Ovo su noći."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Это города.",
+          "answer": "Ovo su gradovi."
+        },
+        {
+          "id": "t2",
+          "text": "Это студенты.",
+          "answer": "Ovo su studenti."
+        },
+        {
+          "id": "t3",
+          "text": "Это дома.",
+          "answer": "Ovo su kuće."
+        },
+        {
+          "id": "t4",
+          "text": "Это книги.",
+          "answer": "Ovo su knjige."
+        },
+        {
+          "id": "t5",
+          "text": "Это сёла.",
+          "answer": "Ovo su sela."
+        },
+        {
+          "id": "t6",
+          "text": "Это моря.",
+          "answer": "Ovo su mora."
+        },
+        {
+          "id": "t7",
+          "text": "Это люди.",
+          "answer": "Ovo su ljudi."
+        }
+      ]
+    }
+  ]
+}

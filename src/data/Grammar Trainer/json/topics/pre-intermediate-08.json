@@ -1,0 +1,356 @@
+{
+  "id": "pre-intermediate-08",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Passive Voice",
+  "titleSr": "Pasiv",
+  "titleRu": "Пассив",
+  "rule": {
+    "summaryRu": "- **biti + trpni particip:** *Kuća je izgrađena.* *Pismo je napisano.* *Knjige su prodate.*\n- **se + глагол:** *Kuća se gradi.* *Ovde se govori srpski.* *Hleb se peče u pekari.*\n- Агент: **od + генитив:** *Pismo je napisano od Marka.*\n- Причастие согласуется: napisan / napisana / napisano / napisani / napisane / napisana.",
+    "examples": [
+      {
+        "sr": "Kuća je izgrađena.",
+        "ru": ""
+      },
+      {
+        "sr": "Pismo je napisano.",
+        "ru": ""
+      },
+      {
+        "sr": "Knjige su prodate.",
+        "ru": ""
+      },
+      {
+        "sr": "Kuća se gradi.",
+        "ru": ""
+      },
+      {
+        "sr": "Ovde se govori srpski.",
+        "ru": ""
+      },
+      {
+        "sr": "Hleb se peče u pekari.",
+        "ru": ""
+      },
+      {
+        "sr": "Pismo je napisano od Marka.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму пассива.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kuća ___ izgrađena.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t2",
+          "text": "Pisma ___ napisana.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t3",
+          "text": "Ovde ___ govori srpski.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t4",
+          "text": "Film ___ prikazan juče.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t5",
+          "text": "Knjige ___ prodate.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t6",
+          "text": "Zadaci ___ urađeni.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "su"
+        },
+        {
+          "id": "t7",
+          "text": "Hleb ___ peče u pekari.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "se"
+        },
+        {
+          "id": "t8",
+          "text": "Prozori ___ otvoreni.",
+          "options": [
+            "je",
+            "su",
+            "se"
+          ],
+          "answer": "su"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice pasivom",
+      "instructionRu": "Поставьте глагол в пассив.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kuća ___ (izgraditi) prošle godine.",
+          "answer": "je izgrađena"
+        },
+        {
+          "id": "t2",
+          "text": "Pismo ___ (napisati) juče.",
+          "answer": "je napisano"
+        },
+        {
+          "id": "t3",
+          "text": "Knjige ___ (prodati) juče.",
+          "answer": "su prodate"
+        },
+        {
+          "id": "t4",
+          "text": "Ovde ___ (govoriti) srpski.",
+          "answer": "se govori"
+        },
+        {
+          "id": "t5",
+          "text": "Film ___ (prikazati) u bioskopu.",
+          "answer": "je prikazan"
+        },
+        {
+          "id": "t6",
+          "text": "Zadaci ___ (uraditi).",
+          "answer": "su urađeni"
+        },
+        {
+          "id": "t7",
+          "text": "Hleb ___ (peći) u pekari.",
+          "answer": "se peče"
+        },
+        {
+          "id": "t8",
+          "text": "Prozori ___ (otvoriti).",
+          "answer": "su otvoreni"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Pismo ___ od Marka.",
+          "options": [
+            "je napisano",
+            "je napisao",
+            "se napisalo"
+          ],
+          "answer": "je napisano"
+        },
+        {
+          "id": "t2",
+          "text": "Kuću ___ radnici.",
+          "options": [
+            "su izgradili",
+            "je izgrađena",
+            "se gradi"
+          ],
+          "answer": "su izgradili"
+        },
+        {
+          "id": "t3",
+          "text": "Kuća ___ prošle godine.",
+          "options": [
+            "je izgrađena",
+            "je izgradila",
+            "gradi"
+          ],
+          "answer": "je izgrađena"
+        },
+        {
+          "id": "t4",
+          "text": "Ovde se ___ srpski.",
+          "options": [
+            "govori",
+            "govore",
+            "govorimo"
+          ],
+          "answer": "govori"
+        },
+        {
+          "id": "t5",
+          "text": "Roman je ___ od Marka.",
+          "options": [
+            "napisan",
+            "napisao",
+            "se napisao"
+          ],
+          "answer": "napisan"
+        },
+        {
+          "id": "t6",
+          "text": "Večera ___ u sedam sati.",
+          "options": [
+            "se služi",
+            "je služena",
+            "služi"
+          ],
+          "answer": "se služi"
+        },
+        {
+          "id": "t7",
+          "text": "Vrata ___ ujutru.",
+          "options": [
+            "se otvaraju",
+            "su otvorena",
+            "otvaraju"
+          ],
+          "answer": "se otvaraju"
+        },
+        {
+          "id": "t8",
+          "text": "Pismo je ___ juče.",
+          "options": [
+            "poslato",
+            "poslao",
+            "se poslalo"
+          ],
+          "answer": "poslato"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite aktiv u pasiv",
+      "instructionRu": "Замените активную конструкцию пассивной.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je napisao pismo.",
+          "answer": "Pismo je napisano od Marka."
+        },
+        {
+          "id": "t2",
+          "text": "Radnici su izgradili kuću.",
+          "answer": "Kuća je izgrađena od radnika."
+        },
+        {
+          "id": "t3",
+          "text": "Ana je prodala knjige.",
+          "answer": "Knjige su prodate od Ane."
+        },
+        {
+          "id": "t4",
+          "text": "Oni su uradili zadatke.",
+          "answer": "Zadaci su urađeni."
+        },
+        {
+          "id": "t5",
+          "text": "Ljudi govore srpski.",
+          "answer": "Srpski se govori."
+        },
+        {
+          "id": "t6",
+          "text": "Pekar peče hleb.",
+          "answer": "Hleb se peče u pekari."
+        },
+        {
+          "id": "t7",
+          "text": "Nastavnik je otvorio prozore.",
+          "answer": "Prozori su otvoreni od nastavnika."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Дом построен.",
+          "answer": "Kuća je izgrađena."
+        },
+        {
+          "id": "t2",
+          "text": "Письмо написано вчера.",
+          "answer": "Pismo je napisano juče."
+        },
+        {
+          "id": "t3",
+          "text": "Книги проданы.",
+          "answer": "Knjige su prodate."
+        },
+        {
+          "id": "t4",
+          "text": "Здесь говорят по-сербски.",
+          "answer": "Ovde se govori srpski."
+        },
+        {
+          "id": "t5",
+          "text": "Фильм показывают в кинотеатре.",
+          "answer": "Film se prikazuje u bioskopu."
+        },
+        {
+          "id": "t6",
+          "text": "Хлеб пекут в пекарне.",
+          "answer": "Hleb se peče u pekari."
+        },
+        {
+          "id": "t7",
+          "text": "Окна открыты.",
+          "answer": "Prozori su otvoreni."
+        }
+      ]
+    }
+  ]
+}

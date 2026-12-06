@@ -1,0 +1,340 @@
+{
+  "id": "elementary-03",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "tenses",
+  "categoryTitleEn": "Tenses",
+  "categoryTitleRu": "Времена",
+  "titleEn": "Imperative",
+  "titleSr": "Imperativ",
+  "titleRu": "Императив",
+  "rule": {
+    "summaryRu": "основа 3-го лица мн. числа.\n- čitaju → **čitaj!** / **čitajte!**\n- pišu → **piši!** / **pišite!**\n- rade → **radi!** / **radite!**\n- idu → **idi!** / **idite!**\n- jedu → **jedi!** / **jedite!**\n- biti → **budi!** / **budite!**\nОтрицание: **ne** + императив. *Ne čitaj!*",
+    "examples": [
+      {
+        "sr": "Ne čitaj!",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму императива.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ knjigu!",
+          "options": [
+            "Čitaj",
+            "Čitaš",
+            "Čita"
+          ],
+          "answer": "Čitaj"
+        },
+        {
+          "id": "t2",
+          "text": "___ pismo!",
+          "options": [
+            "Piši",
+            "Pišeš",
+            "Piše"
+          ],
+          "answer": "Piši"
+        },
+        {
+          "id": "t3",
+          "text": "___ polako!",
+          "options": [
+            "Radi",
+            "Rade",
+            "Radiš"
+          ],
+          "answer": "Radi"
+        },
+        {
+          "id": "t4",
+          "text": "___ ovamo!",
+          "options": [
+            "Idi",
+            "Ideš",
+            "Ide"
+          ],
+          "answer": "Idi"
+        },
+        {
+          "id": "t5",
+          "text": "___ ručak!",
+          "options": [
+            "Jedi",
+            "Jedeš",
+            "Jede"
+          ],
+          "answer": "Jedi"
+        },
+        {
+          "id": "t6",
+          "text": "___ dobar!",
+          "options": [
+            "Budi",
+            "Jesi",
+            "Je"
+          ],
+          "answer": "Budi"
+        },
+        {
+          "id": "t7",
+          "text": "___ knjigu! *(vi)*",
+          "options": [
+            "Čitajte",
+            "Čitate",
+            "Čitaju"
+          ],
+          "answer": "Čitajte"
+        },
+        {
+          "id": "t8",
+          "text": "___ polako! *(vi)*",
+          "options": [
+            "Radite",
+            "Radimo",
+            "Rade"
+          ],
+          "answer": "Radite"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice imperativom",
+      "instructionRu": "Поставьте глагол в императив.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ (čitati) knjigu!",
+          "answer": "Čitaj"
+        },
+        {
+          "id": "t2",
+          "text": "___ (pisati) pismo!",
+          "answer": "Piši"
+        },
+        {
+          "id": "t3",
+          "text": "___ (raditi) polako!",
+          "answer": "Radi"
+        },
+        {
+          "id": "t4",
+          "text": "___ (ići) ovamo!",
+          "answer": "Idi",
+          "alternatives": [
+            "Idi",
+            "Dođi"
+          ]
+        },
+        {
+          "id": "t5",
+          "text": "___ (jesti) ručak!",
+          "answer": "Jedi"
+        },
+        {
+          "id": "t6",
+          "text": "___ (biti) dobar!",
+          "answer": "Budi"
+        },
+        {
+          "id": "t7",
+          "text": "___ (čitati) knjigu! *(vi)*",
+          "answer": "Čitajte"
+        },
+        {
+          "id": "t8",
+          "text": "___ (raditi) polako! *(vi)*",
+          "answer": "Radite"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko, ___ knjigu!",
+          "options": [
+            "čitaj",
+            "čitaš",
+            "čita"
+          ],
+          "answer": "čitaj"
+        },
+        {
+          "id": "t2",
+          "text": "Ana, ___ pismo!",
+          "options": [
+            "piši",
+            "pišeš",
+            "piše"
+          ],
+          "answer": "piši"
+        },
+        {
+          "id": "t3",
+          "text": "Deca, ___ ovamo!",
+          "options": [
+            "dođite",
+            "dolazite",
+            "dođu"
+          ],
+          "answer": "dođite"
+        },
+        {
+          "id": "t4",
+          "text": "Vi, ___ polako!",
+          "options": [
+            "radite",
+            "radimo",
+            "rade"
+          ],
+          "answer": "radite"
+        },
+        {
+          "id": "t5",
+          "text": "Ti, ___ ručak!",
+          "options": [
+            "jedi",
+            "jedeš",
+            "jede"
+          ],
+          "answer": "jedi"
+        },
+        {
+          "id": "t6",
+          "text": "Vi, ___ dobri!",
+          "options": [
+            "budite",
+            "jeste",
+            "su"
+          ],
+          "answer": "budite"
+        },
+        {
+          "id": "t7",
+          "text": "Marko, ___ vodu!",
+          "options": [
+            "pij",
+            "piješ",
+            "pije"
+          ],
+          "answer": "pij"
+        },
+        {
+          "id": "t8",
+          "text": "Ana, ___ kod kuće!",
+          "options": [
+            "ostani",
+            "ostaješ",
+            "ostaje"
+          ],
+          "answer": "ostani"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične imperative",
+      "instructionRu": "Напишите отрицательный императив.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Čitaj knjigu!",
+          "answer": "Ne čitaj knjigu!"
+        },
+        {
+          "id": "t2",
+          "text": "Piši pismo!",
+          "answer": "Ne piši pismo!"
+        },
+        {
+          "id": "t3",
+          "text": "Idi tamo!",
+          "answer": "Ne idi tamo!"
+        },
+        {
+          "id": "t4",
+          "text": "Jedi ručak!",
+          "answer": "Ne jedi ručak!"
+        },
+        {
+          "id": "t5",
+          "text": "Radi polako!",
+          "answer": "Ne radi polako!"
+        },
+        {
+          "id": "t6",
+          "text": "Budi tužan!",
+          "answer": "Ne budi tužan!"
+        },
+        {
+          "id": "t7",
+          "text": "Slušaj muziku!",
+          "answer": "Ne slušaj muziku!"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Читай книгу!",
+          "answer": "Čitaj knjigu!"
+        },
+        {
+          "id": "t2",
+          "text": "Пиши письмо!",
+          "answer": "Piši pismo!"
+        },
+        {
+          "id": "t3",
+          "text": "Иди сюда!",
+          "answer": "Dođi ovamo!",
+          "alternatives": [
+            "Dođi ovamo!",
+            "Idi ovamo!"
+          ]
+        },
+        {
+          "id": "t4",
+          "text": "Работай медленно!",
+          "answer": "Radi polako!"
+        },
+        {
+          "id": "t5",
+          "text": "Ешь обед!",
+          "answer": "Jedi ručak!"
+        },
+        {
+          "id": "t6",
+          "text": "Будь хорошим!",
+          "answer": "Budi dobar!"
+        },
+        {
+          "id": "t7",
+          "text": "Не читай книгу!",
+          "answer": "Ne čitaj knjigu!"
+        }
+      ]
+    }
+  ]
+}

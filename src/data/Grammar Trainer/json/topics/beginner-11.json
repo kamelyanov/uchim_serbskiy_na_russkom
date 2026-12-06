@@ -1,0 +1,332 @@
+{
+  "id": "beginner-11",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "verbs",
+  "categoryTitleEn": "Verbs",
+  "categoryTitleRu": "Глаголы",
+  "titleEn": "To have",
+  "titleSr": "Glagol imati",
+  "titleRu": "Глагол imati (иметь)",
+  "rule": {
+    "summaryRu": "**imam, imaš, ima, imamo, imate, imaju**.\nОтрицание: **nemam, nemaš, nema, nemamo, nemate, nemaju**.\nВозраст: *Imam dvadeset godina.* (Мне двадцать лет.)",
+    "examples": [
+      {
+        "sr": "Imam dvadeset godina.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ knjigu.",
+          "options": [
+            "imam",
+            "imaš",
+            "ima"
+          ],
+          "answer": "imam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ psa.",
+          "options": [
+            "imam",
+            "imaš",
+            "ima"
+          ],
+          "answer": "imaš"
+        },
+        {
+          "id": "t3",
+          "text": "Ona ___ sestru.",
+          "options": [
+            "imam",
+            "imaš",
+            "ima"
+          ],
+          "answer": "ima"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ auto.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imamo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ decu.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imate"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ kuću.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imaju"
+        },
+        {
+          "id": "t7",
+          "text": "Marko ___ dvadeset godina.",
+          "options": [
+            "imam",
+            "imaš",
+            "ima"
+          ],
+          "answer": "ima"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i Ana ___ psa.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imamo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom glagola *imati*",
+      "instructionRu": "Поставьте глагол imati в правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja ___ brata.",
+          "answer": "imam"
+        },
+        {
+          "id": "t2",
+          "text": "Ti ___ sestru.",
+          "answer": "imaš"
+        },
+        {
+          "id": "t3",
+          "text": "On ___ auto.",
+          "answer": "ima"
+        },
+        {
+          "id": "t4",
+          "text": "Mi ___ kuću.",
+          "answer": "imamo"
+        },
+        {
+          "id": "t5",
+          "text": "Vi ___ decu.",
+          "answer": "imate"
+        },
+        {
+          "id": "t6",
+          "text": "Oni ___ psa.",
+          "answer": "imaju"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ___ dvadeset godina.",
+          "answer": "ima"
+        },
+        {
+          "id": "t8",
+          "text": "Ja ___ vremena.",
+          "answer": "imam"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko ___ brata.",
+          "options": [
+            "ima",
+            "imam",
+            "imaju"
+          ],
+          "answer": "ima"
+        },
+        {
+          "id": "t2",
+          "text": "Ja ___ sestru.",
+          "options": [
+            "ima",
+            "imam",
+            "imate"
+          ],
+          "answer": "imam"
+        },
+        {
+          "id": "t3",
+          "text": "Mi ___ auto.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imamo"
+        },
+        {
+          "id": "t4",
+          "text": "Vi ___ decu.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imate"
+        },
+        {
+          "id": "t5",
+          "text": "Oni ___ kuću.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imaju"
+        },
+        {
+          "id": "t6",
+          "text": "Ana ___ dvadeset godina.",
+          "options": [
+            "ima",
+            "imam",
+            "imaš"
+          ],
+          "answer": "ima"
+        },
+        {
+          "id": "t7",
+          "text": "Ti ___ psa.",
+          "options": [
+            "ima",
+            "imaš",
+            "imate"
+          ],
+          "answer": "imaš"
+        },
+        {
+          "id": "t8",
+          "text": "Ja i ti ___ vremena.",
+          "options": [
+            "imamo",
+            "imate",
+            "imaju"
+          ],
+          "answer": "imamo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Napišite odrične rečenice",
+      "instructionRu": "Напишите отрицательные предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja imam brata.",
+          "answer": "Ja nemam brata."
+        },
+        {
+          "id": "t2",
+          "text": "Ti imaš sestru.",
+          "answer": "Ti nemaš sestru."
+        },
+        {
+          "id": "t3",
+          "text": "Ona ima auto.",
+          "answer": "Ona nema auto."
+        },
+        {
+          "id": "t4",
+          "text": "Mi imamo kuću.",
+          "answer": "Mi nemamo kuću."
+        },
+        {
+          "id": "t5",
+          "text": "Vi imate decu.",
+          "answer": "Vi nemate decu."
+        },
+        {
+          "id": "t6",
+          "text": "Oni imaju psa.",
+          "answer": "Oni nemaju psa."
+        },
+        {
+          "id": "t7",
+          "text": "Marko ima vremena.",
+          "answer": "Marko nema vremena."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "transform",
+      "titleEn": "Napišite pitanja",
+      "instructionRu": "Напишите вопросы, начиная с «Da li».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ti imaš brata.",
+          "answer": "Da li imaš brata?"
+        },
+        {
+          "id": "t2",
+          "text": "Ona ima sestru.",
+          "answer": "Da li ona ima sestru?"
+        },
+        {
+          "id": "t3",
+          "text": "Vi imate auto.",
+          "answer": "Da li imate auto?"
+        },
+        {
+          "id": "t4",
+          "text": "Oni imaju kuću.",
+          "answer": "Da li oni imaju kuću?"
+        },
+        {
+          "id": "t5",
+          "text": "Mi imamo decu.",
+          "answer": "Da li imamo decu?"
+        },
+        {
+          "id": "t6",
+          "text": "Marko ima psa.",
+          "answer": "Da li Marko ima psa?"
+        },
+        {
+          "id": "t7",
+          "text": "Ana ima vremena.",
+          "answer": "Da li Ana ima vremena?"
+        }
+      ]
+    }
+  ]
+}

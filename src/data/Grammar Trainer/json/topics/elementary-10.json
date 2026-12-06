@@ -1,0 +1,327 @@
+{
+  "id": "elementary-10",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "cases",
+  "categoryTitleEn": "Nouns & Cases",
+  "categoryTitleRu": "Имена и падежи",
+  "titleEn": "Instrumental",
+  "titleSr": "Instrumental",
+  "titleRu": "Творительный падеж (инструментал)",
+  "rule": {
+    "summaryRu": "«с кем / чем», орудие; предлоги **s / sa**.\n- м.р. -om/-em: Marko → Markom, prijatelj → prijateljem\n- ж.р. -om: Ana → Anom, kuća → kućom\n- ср.р. -om: selo → selom\n- мн.ч. -ima: gradovima, kućama, selima",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem sa ___ .",
+          "options": [
+            "Marko",
+            "Marka",
+            "Markom"
+          ],
+          "answer": "Markom"
+        },
+        {
+          "id": "t2",
+          "text": "Idem sa ___ .",
+          "options": [
+            "Ana",
+            "Ane",
+            "Anom"
+          ],
+          "answer": "Anom"
+        },
+        {
+          "id": "t3",
+          "text": "Pišem ___ .",
+          "options": [
+            "olovka",
+            "olovke",
+            "olovkom"
+          ],
+          "answer": "olovkom"
+        },
+        {
+          "id": "t4",
+          "text": "Putujem ___ .",
+          "options": [
+            "voz",
+            "voza",
+            "vozom"
+          ],
+          "answer": "vozom"
+        },
+        {
+          "id": "t5",
+          "text": "Idem sa ___ .",
+          "options": [
+            "prijatelj",
+            "prijatelja",
+            "prijateljem"
+          ],
+          "answer": "prijateljem"
+        },
+        {
+          "id": "t6",
+          "text": "Idem sa ___ .",
+          "options": [
+            "deca",
+            "dece",
+            "decom"
+          ],
+          "answer": "decom"
+        },
+        {
+          "id": "t7",
+          "text": "Idem sa ___ .",
+          "options": [
+            "vi",
+            "vas",
+            "vama"
+          ],
+          "answer": "vama"
+        },
+        {
+          "id": "t8",
+          "text": "Idem sa ___ .",
+          "options": [
+            "ja",
+            "mene",
+            "mnom"
+          ],
+          "answer": "mnom"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice instrumentalom",
+      "instructionRu": "Поставьте слово в творительный падеж.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem sa ___ (Marko).",
+          "answer": "Markom"
+        },
+        {
+          "id": "t2",
+          "text": "Idem sa ___ (Ana).",
+          "answer": "Anom"
+        },
+        {
+          "id": "t3",
+          "text": "Pišem ___ (olovka).",
+          "answer": "olovkom"
+        },
+        {
+          "id": "t4",
+          "text": "Putujem ___ (voz).",
+          "answer": "vozom"
+        },
+        {
+          "id": "t5",
+          "text": "Idem sa ___ (prijatelj).",
+          "answer": "prijateljem"
+        },
+        {
+          "id": "t6",
+          "text": "Idem sa ___ (deca).",
+          "answer": "decom"
+        },
+        {
+          "id": "t7",
+          "text": "Idem sa ___ (vi).",
+          "answer": "vama"
+        },
+        {
+          "id": "t8",
+          "text": "Idem sa ___ (ja).",
+          "answer": "mnom"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem sa ___ .",
+          "options": [
+            "brat",
+            "brata",
+            "bratom"
+          ],
+          "answer": "bratom"
+        },
+        {
+          "id": "t2",
+          "text": "Pišem ___ .",
+          "options": [
+            "olovka",
+            "olovke",
+            "olovkom"
+          ],
+          "answer": "olovkom"
+        },
+        {
+          "id": "t3",
+          "text": "Putujem ___ .",
+          "options": [
+            "auto",
+            "auta",
+            "autom"
+          ],
+          "answer": "autom"
+        },
+        {
+          "id": "t4",
+          "text": "Idem sa ___ .",
+          "options": [
+            "mama",
+            "mame",
+            "mamom"
+          ],
+          "answer": "mamom"
+        },
+        {
+          "id": "t5",
+          "text": "Idem sa ___ .",
+          "options": [
+            "prijatelji",
+            "prijatelja",
+            "prijateljima"
+          ],
+          "answer": "prijateljima"
+        },
+        {
+          "id": "t6",
+          "text": "Idem sa ___ .",
+          "options": [
+            "ti",
+            "tebe",
+            "tobom"
+          ],
+          "answer": "tobom"
+        },
+        {
+          "id": "t7",
+          "text": "Idem sa ___ .",
+          "options": [
+            "mi",
+            "nas",
+            "nama"
+          ],
+          "answer": "nama"
+        },
+        {
+          "id": "t8",
+          "text": "Idem sa ___ .",
+          "options": [
+            "on",
+            "njega",
+            "njim"
+          ],
+          "answer": "njim"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice sa «Idem sa»",
+      "instructionRu": "Составьте предложения: «Idem sa» + слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko",
+          "answer": "Idem sa Markom."
+        },
+        {
+          "id": "t2",
+          "text": "Ana",
+          "answer": "Idem sa Anom."
+        },
+        {
+          "id": "t3",
+          "text": "brat",
+          "answer": "Idem sa bratom."
+        },
+        {
+          "id": "t4",
+          "text": "mama",
+          "answer": "Idem sa mamom."
+        },
+        {
+          "id": "t5",
+          "text": "prijatelji",
+          "answer": "Idem sa prijateljima."
+        },
+        {
+          "id": "t6",
+          "text": "deca",
+          "answer": "Idem sa decom."
+        },
+        {
+          "id": "t7",
+          "text": "ti",
+          "answer": "Idem sa tobom."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я иду с Марко.",
+          "answer": "Idem sa Markom."
+        },
+        {
+          "id": "t2",
+          "text": "Я иду с Анной.",
+          "answer": "Idem sa Anom."
+        },
+        {
+          "id": "t3",
+          "text": "Я пишу ручкой.",
+          "answer": "Pišem olovkom."
+        },
+        {
+          "id": "t4",
+          "text": "Я путешествую поездом.",
+          "answer": "Putujem vozom."
+        },
+        {
+          "id": "t5",
+          "text": "Я иду с друзьями.",
+          "answer": "Idem sa prijateljima."
+        },
+        {
+          "id": "t6",
+          "text": "Я иду с тобой.",
+          "answer": "Idem sa tobom."
+        },
+        {
+          "id": "t7",
+          "text": "Я иду с детьми.",
+          "answer": "Idem sa decom."
+        }
+      ]
+    }
+  ]
+}

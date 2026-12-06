@@ -1,0 +1,336 @@
+{
+  "id": "elementary-14",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Superlatives",
+  "titleSr": "Superlativ",
+  "titleRu": "Превосходная степень",
+  "rule": {
+    "summaryRu": "**naj-** + сравнительная степень: najviši, najmlađa, najveći, najlepša.\n*Marko je najviši u razredu.* *Beograd je najveći grad u Srbiji.*",
+    "examples": [
+      {
+        "sr": "Marko je najviši u razredu.",
+        "ru": ""
+      },
+      {
+        "sr": "Beograd je najveći grad u Srbiji.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je ___ u razredu.",
+          "options": [
+            "najviši",
+            "viši",
+            "visok"
+          ],
+          "answer": "najviši"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ od svih.",
+          "options": [
+            "najmlađa",
+            "mlađa",
+            "mlada"
+          ],
+          "answer": "najmlađa"
+        },
+        {
+          "id": "t3",
+          "text": "Beograd je ___ grad u Srbiji.",
+          "options": [
+            "najveći",
+            "veći",
+            "velik"
+          ],
+          "answer": "najveći"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo je ___ knjiga.",
+          "options": [
+            "najzanimljivija",
+            "zanimljivija",
+            "zanimljiva"
+          ],
+          "answer": "najzanimljivija"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo je ___ auto.",
+          "options": [
+            "najbrži",
+            "brži",
+            "brz"
+          ],
+          "answer": "najbrži"
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je ___ od svega.",
+          "options": [
+            "najjeftiniji",
+            "jeftiniji",
+            "jeftin"
+          ],
+          "answer": "najjeftiniji"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ___ dan.",
+          "options": [
+            "najtopliji",
+            "topliji",
+            "topao"
+          ],
+          "answer": "najtopliji"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je ___ devojka.",
+          "options": [
+            "najlepša",
+            "lepša",
+            "lepa"
+          ],
+          "answer": "najlepša"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice superlativom",
+      "instructionRu": "Поставьте прилагательное в превосходную степень.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je ___ (visok) u razredu.",
+          "answer": "najviši"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ (mlad) od svih.",
+          "answer": "najmlađa"
+        },
+        {
+          "id": "t3",
+          "text": "Beograd je ___ (velik) grad u Srbiji.",
+          "answer": "najveći"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo je ___ (zanimljiv) knjiga.",
+          "answer": "najzanimljivija"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo je ___ (brz) auto.",
+          "answer": "najbrži"
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je ___ (jeftin) od svega.",
+          "answer": "najjeftiniji"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ___ (topao) dan.",
+          "answer": "najtopliji"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je ___ (lep) devojka.",
+          "answer": "najlepša"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je ___ u razredu.",
+          "options": [
+            "najviši",
+            "viši",
+            "visok"
+          ],
+          "answer": "najviši"
+        },
+        {
+          "id": "t2",
+          "text": "Ana je ___ od svih.",
+          "options": [
+            "najmlađa",
+            "mlađa",
+            "mlada"
+          ],
+          "answer": "najmlađa"
+        },
+        {
+          "id": "t3",
+          "text": "Beograd je ___ grad u Srbiji.",
+          "options": [
+            "najveći",
+            "veći",
+            "velik"
+          ],
+          "answer": "najveći"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo je ___ knjiga.",
+          "options": [
+            "najzanimljivija",
+            "zanimljivija",
+            "zanimljiva"
+          ],
+          "answer": "najzanimljivija"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo je ___ auto.",
+          "options": [
+            "najbrži",
+            "brži",
+            "brz"
+          ],
+          "answer": "najbrži"
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je ___ od svega.",
+          "options": [
+            "najjeftiniji",
+            "jeftiniji",
+            "jeftin"
+          ],
+          "answer": "najjeftiniji"
+        },
+        {
+          "id": "t7",
+          "text": "Danas je ___ dan.",
+          "options": [
+            "najtopliji",
+            "topliji",
+            "topao"
+          ],
+          "answer": "najtopliji"
+        },
+        {
+          "id": "t8",
+          "text": "Ona je ___ devojka.",
+          "options": [
+            "najlepša",
+            "lepša",
+            "lepa"
+          ],
+          "answer": "najlepša"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Promenite komparativ u superlativ",
+      "instructionRu": "Замените сравнительную степень на превосходную.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je viši od Ane.",
+          "answer": "Marko je najviši u razredu."
+        },
+        {
+          "id": "t2",
+          "text": "Ana je mlađa od Marka.",
+          "answer": "Ana je najmlađa."
+        },
+        {
+          "id": "t3",
+          "text": "Grad je veći od sela.",
+          "answer": "Grad je najveći."
+        },
+        {
+          "id": "t4",
+          "text": "Knjiga je novija od sveske.",
+          "answer": "Knjiga je najnovija."
+        },
+        {
+          "id": "t5",
+          "text": "Auto je brži od bicikla.",
+          "answer": "Auto je najbrži."
+        },
+        {
+          "id": "t6",
+          "text": "Hleb je jeftiniji od kolača.",
+          "answer": "Hleb je najjeftiniji."
+        },
+        {
+          "id": "t7",
+          "text": "Danas je toplije nego juče.",
+          "answer": "Danas je najtoplije."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко самый высокий в классе.",
+          "answer": "Marko je najviši u razredu."
+        },
+        {
+          "id": "t2",
+          "text": "Анна самая младшая.",
+          "answer": "Ana je najmlađa."
+        },
+        {
+          "id": "t3",
+          "text": "Белград — самый большой город в Сербии.",
+          "answer": "Beograd je najveći grad u Srbiji."
+        },
+        {
+          "id": "t4",
+          "text": "Это самая интересная книга.",
+          "answer": "Ovo je najzanimljivija knjiga."
+        },
+        {
+          "id": "t5",
+          "text": "Это самая быстрая машина.",
+          "answer": "Ovo je najbrži auto."
+        },
+        {
+          "id": "t6",
+          "text": "Хлеб самый дешёвый.",
+          "answer": "Hleb je najjeftiniji."
+        },
+        {
+          "id": "t7",
+          "text": "Сегодня самый тёплый день.",
+          "answer": "Danas je najtopliji dan."
+        }
+      ]
+    }
+  ]
+}

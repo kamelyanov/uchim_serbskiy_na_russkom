@@ -1,0 +1,320 @@
+{
+  "id": "pre-intermediate-22",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "adjectives-adverbs",
+  "categoryTitleEn": "Adjectives/Adverbs",
+  "categoryTitleRu": "Прилагательные и наречия",
+  "titleEn": "Definite and Indefinite Adjectives",
+  "titleSr": "Pridevi: određeni/neodređeni vid",
+  "titleRu": "Прилагательные: определённая/неопределённая форма",
+  "rule": {
+    "summaryRu": "в мужском роде единственного числа различаются **неопределённая** и **определённая** формы.\n- **Неопределённая:** nov grad, dobar student, star most — предмет未知, впервые упомянут.\n- **Определённая:** novi grad, dobri student, stari most — предмет известен, конкретный.\n- С указательными местоимениями и при конкретизации обычно определённая форма: *taj novi grad*, *onaj dobri student*.\n- В женском и среднем роде формы в именительном падеже совпадают: nova kuća, novo selo.",
+    "examples": [
+      {
+        "sr": "taj novi grad",
+        "ru": ""
+      },
+      {
+        "sr": "onaj dobri student",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите определённую или неопределённую форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ grad. (впервые)",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "nov"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ grad. (тот самый)",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "novi"
+        },
+        {
+          "id": "t3",
+          "text": "Marko je ___ student. (вообще)",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobar"
+        },
+        {
+          "id": "t4",
+          "text": "Marko je ___ student. (известный)",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobri"
+        },
+        {
+          "id": "t5",
+          "text": "Kupio sam ___ auto. (какой-то)",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "nov"
+        },
+        {
+          "id": "t6",
+          "text": "Kupio sam ___ auto. (тот)",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "novi"
+        },
+        {
+          "id": "t7",
+          "text": "To je ___ čovek. (один)",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobar"
+        },
+        {
+          "id": "t8",
+          "text": "To je ___ čovek. (тот самый)",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobri"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice sa jedan ili taj",
+      "instructionRu": "Вставьте «jedan» или «taj».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "To je ___ nov grad.",
+          "answer": "jedan"
+        },
+        {
+          "id": "t2",
+          "text": "To je ___ novi grad.",
+          "answer": "taj"
+        },
+        {
+          "id": "t3",
+          "text": "Marko je ___ dobar student.",
+          "answer": "jedan"
+        },
+        {
+          "id": "t4",
+          "text": "Marko je ___ dobri student.",
+          "answer": "taj"
+        },
+        {
+          "id": "t5",
+          "text": "Kupio sam ___ nov auto.",
+          "answer": "jedan"
+        },
+        {
+          "id": "t6",
+          "text": "Kupio sam ___ novi auto.",
+          "answer": "taj"
+        },
+        {
+          "id": "t7",
+          "text": "To je ___ dobar čovek.",
+          "answer": "jedan"
+        },
+        {
+          "id": "t8",
+          "text": "To je ___ dobri čovek.",
+          "answer": "taj"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите форму по контексту.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ grad, prvi put ga vidim.",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "nov"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ grad o kojem smo govorili.",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "novi"
+        },
+        {
+          "id": "t3",
+          "text": "Marko je ___ student, tek je došao.",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobar"
+        },
+        {
+          "id": "t4",
+          "text": "Marko je ___ student, svi ga znaju.",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobri"
+        },
+        {
+          "id": "t5",
+          "text": "Kupio sam ___ auto, još ga nisam registrovao.",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "nov"
+        },
+        {
+          "id": "t6",
+          "text": "Kupio sam ___ auto, onaj što smo gledali.",
+          "options": [
+            "nov",
+            "novi"
+          ],
+          "answer": "novi"
+        },
+        {
+          "id": "t7",
+          "text": "To je ___ čovek, ne znam ga.",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobar"
+        },
+        {
+          "id": "t8",
+          "text": "To je ___ čovek, naš komšija.",
+          "options": [
+            "dobar",
+            "dobri"
+          ],
+          "answer": "dobri"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite u određeni oblik",
+      "instructionRu": "Поставьте прилагательное в определённую форму, добавив «taj».",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "To je nov grad.",
+          "answer": "To je taj novi grad."
+        },
+        {
+          "id": "t2",
+          "text": "Marko je dobar student.",
+          "answer": "Marko je taj dobri student."
+        },
+        {
+          "id": "t3",
+          "text": "Kupio sam nov auto.",
+          "answer": "Kupio sam taj novi auto."
+        },
+        {
+          "id": "t4",
+          "text": "To je dobar čovek.",
+          "answer": "To je taj dobri čovek."
+        },
+        {
+          "id": "t5",
+          "text": "Ovo je star most.",
+          "answer": "Ovo je taj stari most."
+        },
+        {
+          "id": "t6",
+          "text": "On je mlad pisac.",
+          "answer": "On je taj mladi pisac."
+        },
+        {
+          "id": "t7",
+          "text": "Imam nov telefon.",
+          "answer": "Imam taj novi telefon."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Это новый город. (какой-то)",
+          "answer": "To je nov grad."
+        },
+        {
+          "id": "t2",
+          "text": "Это тот новый город.",
+          "answer": "To je taj novi grad."
+        },
+        {
+          "id": "t3",
+          "text": "Марко — хороший студент. (вообще)",
+          "answer": "Marko je dobar student."
+        },
+        {
+          "id": "t4",
+          "text": "Марко — тот хороший студент.",
+          "answer": "Marko je taj dobri student."
+        },
+        {
+          "id": "t5",
+          "text": "Я купил новую машину. (какую-то)",
+          "answer": "Kupio sam nov auto."
+        },
+        {
+          "id": "t6",
+          "text": "Я купил ту новую машину.",
+          "answer": "Kupio sam taj novi auto."
+        },
+        {
+          "id": "t7",
+          "text": "Это хороший человек. (один)",
+          "answer": "To je dobar čovek."
+        }
+      ]
+    }
+  ]
+}

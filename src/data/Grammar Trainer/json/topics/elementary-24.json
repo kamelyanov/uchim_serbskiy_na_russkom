@@ -1,0 +1,327 @@
+{
+  "id": "elementary-24",
+  "level": "elementary",
+  "cefr": "A2",
+  "category": "numbers",
+  "categoryTitleEn": "Numbers",
+  "categoryTitleRu": "Числительные",
+  "titleEn": "Numbers and Counted Nouns",
+  "titleSr": "Brojevi i imenice",
+  "titleRu": "Числительные и существительные",
+  "rule": {
+    "summaryRu": "- **1:** jedan grad, jedna kuća, jedno selo + ед.ч.\n- **2–4:** dva grada, dve kuće, dva sela; tri kuće, četiri sela\n- **5+:** pet gradova, pet kuća, pet sela (род. п. мн.)\n- **dvoje dece** — собирательная форма",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ grad.",
+          "options": [
+            "jedan",
+            "jedna",
+            "jedno"
+          ],
+          "answer": "jedan"
+        },
+        {
+          "id": "t2",
+          "text": "___ kuća.",
+          "options": [
+            "jedan",
+            "jedna",
+            "jedno"
+          ],
+          "answer": "jedna"
+        },
+        {
+          "id": "t3",
+          "text": "___ selo.",
+          "options": [
+            "jedan",
+            "jedna",
+            "jedno"
+          ],
+          "answer": "jedno"
+        },
+        {
+          "id": "t4",
+          "text": "___ grada.",
+          "options": [
+            "dva",
+            "dve",
+            "dvoje"
+          ],
+          "answer": "dva"
+        },
+        {
+          "id": "t5",
+          "text": "___ kuće.",
+          "options": [
+            "dva",
+            "dve",
+            "dvoje"
+          ],
+          "answer": "dve"
+        },
+        {
+          "id": "t6",
+          "text": "___ sela.",
+          "options": [
+            "dva",
+            "dve",
+            "dvoje"
+          ],
+          "answer": "dva"
+        },
+        {
+          "id": "t7",
+          "text": "___ gradova.",
+          "options": [
+            "pet",
+            "peti",
+            "peta"
+          ],
+          "answer": "pet"
+        },
+        {
+          "id": "t8",
+          "text": "___ kuća.",
+          "options": [
+            "pet",
+            "peti",
+            "peta"
+          ],
+          "answer": "pet"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite ispravnim oblikom imenice",
+      "instructionRu": "Поставьте существительное в нужную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "jedan ___ (grad)",
+          "answer": "grad"
+        },
+        {
+          "id": "t2",
+          "text": "jedna ___ (kuća)",
+          "answer": "kuća"
+        },
+        {
+          "id": "t3",
+          "text": "jedno ___ (selo)",
+          "answer": "selo"
+        },
+        {
+          "id": "t4",
+          "text": "dva ___ (grad)",
+          "answer": "grada"
+        },
+        {
+          "id": "t5",
+          "text": "dve ___ (kuća)",
+          "answer": "kuće"
+        },
+        {
+          "id": "t6",
+          "text": "dva ___ (selo)",
+          "answer": "sela"
+        },
+        {
+          "id": "t7",
+          "text": "pet ___ (grad)",
+          "answer": "gradova"
+        },
+        {
+          "id": "t8",
+          "text": "pet ___ (kuća)",
+          "answer": "kuća"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Imam ___ brata.",
+          "options": [
+            "jedan",
+            "jedna",
+            "jedno"
+          ],
+          "answer": "jedan"
+        },
+        {
+          "id": "t2",
+          "text": "Imam ___ sestru.",
+          "options": [
+            "jedan",
+            "jedna",
+            "jedno"
+          ],
+          "answer": "jedna"
+        },
+        {
+          "id": "t3",
+          "text": "Imam ___ dete.",
+          "options": [
+            "jedan",
+            "jedna",
+            "jedno"
+          ],
+          "answer": "jedno"
+        },
+        {
+          "id": "t4",
+          "text": "Imam ___ brata. (2)",
+          "options": [
+            "dva",
+            "dve",
+            "dvoje"
+          ],
+          "answer": "dva"
+        },
+        {
+          "id": "t5",
+          "text": "Imam ___ sestre. (2)",
+          "options": [
+            "dva",
+            "dve",
+            "dvoje"
+          ],
+          "answer": "dve"
+        },
+        {
+          "id": "t6",
+          "text": "Imam ___ dece. (2)",
+          "options": [
+            "dva",
+            "dve",
+            "dvoje"
+          ],
+          "answer": "dvoje"
+        },
+        {
+          "id": "t7",
+          "text": "Imam ___ knjiga. (5)",
+          "options": [
+            "pet",
+            "peti",
+            "peta"
+          ],
+          "answer": "pet"
+        },
+        {
+          "id": "t8",
+          "text": "Imam ___ godina. (20)",
+          "options": [
+            "dvadeset",
+            "dvadeseti",
+            "dvadeseta"
+          ],
+          "answer": "dvadeset"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "fill",
+      "titleEn": "Napišite brojeve rečima",
+      "instructionRu": "Запишите числа словами.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "1 grad → ___",
+          "answer": "jedan grad"
+        },
+        {
+          "id": "t2",
+          "text": "2 grada → ___",
+          "answer": "dva grada"
+        },
+        {
+          "id": "t3",
+          "text": "3 kuće → ___",
+          "answer": "tri kuće"
+        },
+        {
+          "id": "t4",
+          "text": "4 sela → ___",
+          "answer": "četiri sela"
+        },
+        {
+          "id": "t5",
+          "text": "5 gradova → ___",
+          "answer": "pet gradova"
+        },
+        {
+          "id": "t6",
+          "text": "10 kuća → ___",
+          "answer": "deset kuća"
+        },
+        {
+          "id": "t7",
+          "text": "20 godina → ___",
+          "answer": "dvadeset godina"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Один город.",
+          "answer": "Jedan grad."
+        },
+        {
+          "id": "t2",
+          "text": "Одна книга.",
+          "answer": "Jedna knjiga."
+        },
+        {
+          "id": "t3",
+          "text": "Одно село.",
+          "answer": "Jedno selo."
+        },
+        {
+          "id": "t4",
+          "text": "Два города.",
+          "answer": "Dva grada."
+        },
+        {
+          "id": "t5",
+          "text": "Две книги.",
+          "answer": "Dve knjige."
+        },
+        {
+          "id": "t6",
+          "text": "Пять городов.",
+          "answer": "Pet gradova."
+        },
+        {
+          "id": "t7",
+          "text": "Десять книг.",
+          "answer": "Deset knjiga."
+        }
+      ]
+    }
+  ]
+}

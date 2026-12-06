@@ -1,0 +1,308 @@
+{
+  "id": "pre-intermediate-19",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Quantifiers",
+  "titleSr": "Kvantifikatori",
+  "titleRu": "Квантификаторы",
+  "rule": {
+    "summaryRu": "- **mnogo, malo, nekoliko, dosta** + родительный падеж мн. числа: *mnogo ljudi, malo vremena, nekoliko knjiga, dosta dece.*\n- **svi / sve / sva** — все: *svi ljudi, sve knjige, sva deca.*\n- **svaki / svaka / svako** — каждый: *svaki dan, svaka knjiga.*\n- **ceo / cela / celo** — весь: *ceo dan, cela knjiga.*\n- **neki / neka / neko** — какой-то, некоторые: *neki ljudi, neke knjige.*",
+    "examples": [
+      {
+        "sr": "mnogo ljudi, malo vremena, nekoliko knjiga, dosta dece.",
+        "ru": ""
+      },
+      {
+        "sr": "svi ljudi, sve knjige, sva deca.",
+        "ru": ""
+      },
+      {
+        "sr": "svaki dan, svaka knjiga.",
+        "ru": ""
+      },
+      {
+        "sr": "ceo dan, cela knjiga.",
+        "ru": ""
+      },
+      {
+        "sr": "neki ljudi, neke knjige.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный квантификатор.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Imam ___ knjiga.",
+          "options": [
+            "mnogo",
+            "mnoge",
+            "mnoga"
+          ],
+          "answer": "mnogo"
+        },
+        {
+          "id": "t2",
+          "text": "Bilo je ___ ljudi.",
+          "options": [
+            "mnogo",
+            "mnogi",
+            "mnoga"
+          ],
+          "answer": "mnogo"
+        },
+        {
+          "id": "t3",
+          "text": "___ dan idem u školu.",
+          "options": [
+            "Svaki",
+            "Svi",
+            "Sve"
+          ],
+          "answer": "Svaki"
+        },
+        {
+          "id": "t4",
+          "text": "___ ljudi su došli.",
+          "options": [
+            "Svi",
+            "Svaki",
+            "Sve"
+          ],
+          "answer": "Svi"
+        },
+        {
+          "id": "t5",
+          "text": "Pročitao sam ___ knjigu.",
+          "options": [
+            "celu",
+            "ceo",
+            "sve"
+          ],
+          "answer": "celu"
+        },
+        {
+          "id": "t6",
+          "text": "Imam ___ vremena.",
+          "options": [
+            "malo",
+            "mali",
+            "mala"
+          ],
+          "answer": "malo"
+        },
+        {
+          "id": "t7",
+          "text": "Došlo je ___ dece.",
+          "options": [
+            "nekoliko",
+            "nekolika",
+            "nekolicina"
+          ],
+          "answer": "nekoliko"
+        },
+        {
+          "id": "t8",
+          "text": "___ knjige su nove.",
+          "options": [
+            "Neke",
+            "Neki",
+            "Neka"
+          ],
+          "answer": "Neke"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice kvantifikatorom",
+      "instructionRu": "Вставьте подходящий квантификатор.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Imam ___ (mnogo) knjiga.",
+          "answer": "mnogo"
+        },
+        {
+          "id": "t2",
+          "text": "Bilo je ___ (mnogo) ljudi.",
+          "answer": "mnogo"
+        },
+        {
+          "id": "t3",
+          "text": "___ (svaki) dan idem u školu.",
+          "answer": "Svaki"
+        },
+        {
+          "id": "t4",
+          "text": "___ (svi) ljudi su došli.",
+          "answer": "Svi"
+        },
+        {
+          "id": "t5",
+          "text": "Pročitao sam ___ (ceo) knjigu.",
+          "answer": "celu"
+        },
+        {
+          "id": "t6",
+          "text": "Imam ___ (malo) vremena.",
+          "answer": "malo"
+        },
+        {
+          "id": "t7",
+          "text": "Došlo je ___ (nekoliko) dece.",
+          "answer": "nekoliko"
+        },
+        {
+          "id": "t8",
+          "text": "___ (neki) knjige su nove.",
+          "answer": "Neke"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Stavite imenicu u ispravan oblik",
+      "instructionRu": "Поставьте существительное в нужную форму после квантификатора.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "mnogo ___ (knjiga)",
+          "answer": "knjiga"
+        },
+        {
+          "id": "t2",
+          "text": "malo ___ (vreme)",
+          "answer": "vremena"
+        },
+        {
+          "id": "t3",
+          "text": "nekoliko ___ (dete)",
+          "answer": "dece"
+        },
+        {
+          "id": "t4",
+          "text": "dosta ___ (ljudi)",
+          "answer": "ljudi"
+        },
+        {
+          "id": "t5",
+          "text": "svi ___ (ljudi)",
+          "answer": "ljudi"
+        },
+        {
+          "id": "t6",
+          "text": "svaki ___ (dan)",
+          "answer": "dan"
+        },
+        {
+          "id": "t7",
+          "text": "cela ___ (knjiga)",
+          "answer": "knjiga"
+        },
+        {
+          "id": "t8",
+          "text": "neke ___ (knjige)",
+          "answer": "knjige"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "fill",
+      "titleEn": "Dodajte kvantifikator",
+      "instructionRu": "Добавьте квантификатор из скобок.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Imam knjige. (mnogo)",
+          "answer": "Imam mnogo knjiga."
+        },
+        {
+          "id": "t2",
+          "text": "Došli su ljudi. (svi)",
+          "answer": "Došli su svi ljudi."
+        },
+        {
+          "id": "t3",
+          "text": "Idem u školu. (svaki dan)",
+          "answer": "Idem u školu svaki dan."
+        },
+        {
+          "id": "t4",
+          "text": "Pročitao sam knjigu. (celu)",
+          "answer": "Pročitao sam celu knjigu."
+        },
+        {
+          "id": "t5",
+          "text": "Imam vremena. (malo)",
+          "answer": "Imam malo vremena."
+        },
+        {
+          "id": "t6",
+          "text": "Došla su deca. (nekoliko)",
+          "answer": "Došlo je nekoliko dece."
+        },
+        {
+          "id": "t7",
+          "text": "Knjige su nove. (neke)",
+          "answer": "Neke knjige su nove."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "У меня много книг.",
+          "answer": "Imam mnogo knjiga."
+        },
+        {
+          "id": "t2",
+          "text": "Было много людей.",
+          "answer": "Bilo je mnogo ljudi."
+        },
+        {
+          "id": "t3",
+          "text": "Каждый день я хожу в школу.",
+          "answer": "Svaki dan idem u školu."
+        },
+        {
+          "id": "t4",
+          "text": "Все люди пришли.",
+          "answer": "Svi ljudi su došli."
+        },
+        {
+          "id": "t5",
+          "text": "Я прочитал всю книгу.",
+          "answer": "Pročitao sam celu knjigu."
+        },
+        {
+          "id": "t6",
+          "text": "У меня мало времени.",
+          "answer": "Imam malo vremena."
+        },
+        {
+          "id": "t7",
+          "text": "Пришло несколько детей.",
+          "answer": "Došlo je nekoliko dece."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "beginner-08",
+  "level": "beginner",
+  "cefr": "A1",
+  "category": "pronouns",
+  "categoryTitleEn": "Pronouns",
+  "categoryTitleRu": "Местоимения",
+  "titleEn": "Possessive Pronouns",
+  "titleSr": "Prisvojne zamenice",
+  "titleRu": "Притяжательные местоимения",
+  "rule": {
+    "summaryRu": "притяжательное местоимение согласуется с существительным.\n| | м.р. | ж.р. | ср.р. | мн.ч. |\n|---|---|---|---|---|\n| ja | moj | moja | moje | moji / moje / moja |\n| ti | tvoj | tvoja | tvoje | tvoji / tvoje / tvoja |\n| on | njegov | njegova | njegovo | njegovi / njegove / njegova |\n| ona | njen | njena | njeno | njeni / njene / njena |\n| mi | naš | naša | naše | naši / naše / naša |\n| vi | vaš | vaša | vaše | vaši / vaše / vaša |\n| oni | njihov | njihova | njihovo | njihovi / njihove / njihova |",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ grad.",
+          "options": [
+            "moj",
+            "moja",
+            "moje"
+          ],
+          "answer": "moj"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ kuća.",
+          "options": [
+            "moj",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ selo.",
+          "options": [
+            "moj",
+            "moja",
+            "moje"
+          ],
+          "answer": "moje"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo su ___ gradovi.",
+          "options": [
+            "moj",
+            "moji",
+            "moje"
+          ],
+          "answer": "moji"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo su ___ kuće.",
+          "options": [
+            "moj",
+            "moji",
+            "moje"
+          ],
+          "answer": "moje"
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su ___ sela.",
+          "options": [
+            "moj",
+            "moji",
+            "moja"
+          ],
+          "answer": "moja"
+        },
+        {
+          "id": "t7",
+          "text": "Ana je ___ sestra.",
+          "options": [
+            "tvoj",
+            "tvoja",
+            "tvoje"
+          ],
+          "answer": "tvoja"
+        },
+        {
+          "id": "t8",
+          "text": "Marko je ___ brat.",
+          "options": [
+            "tvoj",
+            "tvoja",
+            "tvoje"
+          ],
+          "answer": "tvoj"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim posesivnim oblikom",
+      "instructionRu": "Образуйте притяжательное местоимение от местоимения в скобках.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ (ja) knjiga.",
+          "answer": "moja"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ (ti) grad.",
+          "answer": "tvoj"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ (on) kuća.",
+          "answer": "njegova"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo je ___ (ona) selo.",
+          "answer": "njeno"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo su ___ (mi) prijatelji.",
+          "answer": "naši"
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su ___ (vi) knjige.",
+          "answer": "vaše"
+        },
+        {
+          "id": "t7",
+          "text": "Ovo su ___ (oni) deca.",
+          "answer": "njihova"
+        },
+        {
+          "id": "t8",
+          "text": "Ovo je ___ (ja) pismo.",
+          "answer": "moje"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите правильную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je ___ automobil.",
+          "options": [
+            "moj",
+            "moja",
+            "moje"
+          ],
+          "answer": "moj"
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je ___ torba.",
+          "options": [
+            "tvoj",
+            "tvoja",
+            "tvoje"
+          ],
+          "answer": "tvoja"
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je ___ dete.",
+          "options": [
+            "njegov",
+            "njegova",
+            "njegovo"
+          ],
+          "answer": "njegovo"
+        },
+        {
+          "id": "t4",
+          "text": "Ovo su ___ roditelji.",
+          "options": [
+            "naš",
+            "naši",
+            "naše"
+          ],
+          "answer": "naši"
+        },
+        {
+          "id": "t5",
+          "text": "Ovo su ___ sestre.",
+          "options": [
+            "vaš",
+            "vaši",
+            "vaše"
+          ],
+          "answer": "vaše"
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su ___ sela.",
+          "options": [
+            "njihov",
+            "njihovi",
+            "njihova"
+          ],
+          "answer": "njihova"
+        },
+        {
+          "id": "t7",
+          "text": "Ana je ___ drugarica.",
+          "options": [
+            "moj",
+            "moja",
+            "moje"
+          ],
+          "answer": "moja"
+        },
+        {
+          "id": "t8",
+          "text": "Marko je ___ prijatelj.",
+          "options": [
+            "njen",
+            "njena",
+            "njeno"
+          ],
+          "answer": "njen"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Zamenite «od + imenica» posesivnom zamenicom",
+      "instructionRu": "Замените конструкцию «od + существительное» притяжательным местоимением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovo je knjiga od Marka.",
+          "answer": "Ovo je njegova knjiga."
+        },
+        {
+          "id": "t2",
+          "text": "Ovo je kuća od Ane.",
+          "answer": "Ovo je njena kuća."
+        },
+        {
+          "id": "t3",
+          "text": "Ovo je auto od nas.",
+          "answer": "Ovo je naš auto."
+        },
+        {
+          "id": "t4",
+          "text": "Ovo je torba od tebe.",
+          "answer": "Ovo je tvoja torba."
+        },
+        {
+          "id": "t5",
+          "text": "Ovo je pismo od mene.",
+          "answer": "Ovo je moje pismo."
+        },
+        {
+          "id": "t6",
+          "text": "Ovo su knjige od vas.",
+          "answer": "Ovo su vaše knjige."
+        },
+        {
+          "id": "t7",
+          "text": "Ovo su deca od njih.",
+          "answer": "Ovo su njihova deca."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Это мой город.",
+          "answer": "Ovo je moj grad."
+        },
+        {
+          "id": "t2",
+          "text": "Это твоя книга.",
+          "answer": "Ovo je tvoja knjiga."
+        },
+        {
+          "id": "t3",
+          "text": "Это его дом.",
+          "answer": "Ovo je njegova kuća.",
+          "alternatives": [
+            "Ovo je njegova kuća.",
+            "Ovo je njegov dom."
+          ]
+        },
+        {
+          "id": "t4",
+          "text": "Это её село.",
+          "answer": "Ovo je njeno selo."
+        },
+        {
+          "id": "t5",
+          "text": "Это наши друзья.",
+          "answer": "Ovo su naši prijatelji."
+        },
+        {
+          "id": "t6",
+          "text": "Это ваши дети.",
+          "answer": "Ovo su vaša deca."
+        },
+        {
+          "id": "t7",
+          "text": "Это их машина.",
+          "answer": "Ovo je njihov auto."
+        }
+      ]
+    }
+  ]
+}

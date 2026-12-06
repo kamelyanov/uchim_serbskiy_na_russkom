@@ -1,0 +1,332 @@
+{
+  "id": "pre-intermediate-06",
+  "level": "pre-intermediate",
+  "cefr": "B1",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Future Perfect",
+  "titleSr": "Futur II",
+  "titleRu": "Будущее II (футур II)",
+  "rule": {
+    "summaryRu": "futur II = **budem / budeš / bude / budemo / budete / budu + причастие**.\nОбозначает завершённое будущее действие, обычно в придаточном после **kad, ako, pošto, čim, pre nego što**.\n- *Kad budem završio posao, javiću ti.*\n- *Ako budemo stigli ranije, sačekaćemo te.*\n- *Pošto budeš pročitao knjigu, daj mi je.*",
+    "examples": [
+      {
+        "sr": "Kad budem završio posao, javiću ti.",
+        "ru": ""
+      },
+      {
+        "sr": "Ako budemo stigli ranije, sačekaćemo te.",
+        "ru": ""
+      },
+      {
+        "sr": "Pošto budeš pročitao knjigu, daj mi je.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму вспомогательного глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ završio posao, javiću ti.",
+          "options": [
+            "budem",
+            "ću",
+            "sam"
+          ],
+          "answer": "budem"
+        },
+        {
+          "id": "t2",
+          "text": "Kad ___ došao, pozovi me.",
+          "options": [
+            "budeš",
+            "ćeš",
+            "si"
+          ],
+          "answer": "budeš"
+        },
+        {
+          "id": "t3",
+          "text": "Kad ona ___ stigla, krenućemo.",
+          "options": [
+            "bude",
+            "će",
+            "je"
+          ],
+          "answer": "bude"
+        },
+        {
+          "id": "t4",
+          "text": "Kad ___ stigli, javite nam.",
+          "options": [
+            "budemo",
+            "ćemo",
+            "smo"
+          ],
+          "answer": "budemo"
+        },
+        {
+          "id": "t5",
+          "text": "Kad ___ završili, idite kući.",
+          "options": [
+            "budete",
+            "ćete",
+            "ste"
+          ],
+          "answer": "budete"
+        },
+        {
+          "id": "t6",
+          "text": "Kad oni ___ došli, počećemo.",
+          "options": [
+            "budu",
+            "će",
+            "su"
+          ],
+          "answer": "budu"
+        },
+        {
+          "id": "t7",
+          "text": "Ako ___ našao vremena, dođi.",
+          "options": [
+            "budeš",
+            "ćeš",
+            "si"
+          ],
+          "answer": "budeš"
+        },
+        {
+          "id": "t8",
+          "text": "Pošto ___ pročitao knjigu, daj mi je.",
+          "options": [
+            "budeš",
+            "ćeš",
+            "si"
+          ],
+          "answer": "budeš"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice futurom II",
+      "instructionRu": "Поставьте глаголы в futur II.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ (završiti) posao, javiću ti.",
+          "answer": "budem završio"
+        },
+        {
+          "id": "t2",
+          "text": "Kad ___ (doći) kući, pozovi me.",
+          "answer": "budeš došao"
+        },
+        {
+          "id": "t3",
+          "text": "Kad ona ___ (stići), krenućemo.",
+          "answer": "bude stigla"
+        },
+        {
+          "id": "t4",
+          "text": "Kad ___ (stići), javite nam.",
+          "answer": "budemo stigli"
+        },
+        {
+          "id": "t5",
+          "text": "Kad ___ (završiti), idite kući.",
+          "answer": "budete završili"
+        },
+        {
+          "id": "t6",
+          "text": "Kad oni ___ (doći), počećemo.",
+          "answer": "budu došli"
+        },
+        {
+          "id": "t7",
+          "text": "Ako ___ (naći) vremena, dođi.",
+          "answer": "budeš našao"
+        },
+        {
+          "id": "t8",
+          "text": "Pošto ___ (pročitati) knjigu, daj mi je.",
+          "answer": "budeš pročitao"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "choice",
+      "titleEn": "Dopunite rečenice izborom ispravne opcije",
+      "instructionRu": "Выберите futur I или futur II.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Sutra ___ u Beograd.",
+          "options": [
+            "ću ići",
+            "budem išao"
+          ],
+          "answer": "ću ići"
+        },
+        {
+          "id": "t2",
+          "text": "Kad ___ u Beograd, javiću ti.",
+          "options": [
+            "ću doći",
+            "budem došao"
+          ],
+          "answer": "budem došao"
+        },
+        {
+          "id": "t3",
+          "text": "Ako ___ vreme, ići ćemo u park.",
+          "options": [
+            "bude bilo",
+            "će biti"
+          ],
+          "answer": "bude bilo"
+        },
+        {
+          "id": "t4",
+          "text": "Sutra ___ ceo dan.",
+          "options": [
+            "ću raditi",
+            "budem radio"
+          ],
+          "answer": "ću raditi"
+        },
+        {
+          "id": "t5",
+          "text": "Kad ___ zadatak, otići ću.",
+          "options": [
+            "ću uraditi",
+            "budem uradio"
+          ],
+          "answer": "budem uradio"
+        },
+        {
+          "id": "t6",
+          "text": "Čim ___ , javi mi.",
+          "options": [
+            "ćeš stići",
+            "budeš stigao"
+          ],
+          "answer": "budeš stigao"
+        },
+        {
+          "id": "t7",
+          "text": "Pošto ___ ručak, izaći ćemo.",
+          "options": [
+            "ćemo pojesti",
+            "budemo pojeli"
+          ],
+          "answer": "budemo pojeli"
+        },
+        {
+          "id": "t8",
+          "text": "Pre nego što ___ , pozovi me.",
+          "options": [
+            "ćeš doći",
+            "budeš došao"
+          ],
+          "answer": "budeš došao"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite u futur II",
+      "instructionRu": "Замените презенс в придаточном на futur II.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad dođem kući, javiću ti.",
+          "answer": "Kad budem došao kući, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "Kad završim posao, otići ću.",
+          "answer": "Kad budem završio posao, otići ću."
+        },
+        {
+          "id": "t3",
+          "text": "Ako nađem vremena, doći ću.",
+          "answer": "Ako budem našao vremena, doći ću."
+        },
+        {
+          "id": "t4",
+          "text": "Kad stignemo, javićemo vam.",
+          "answer": "Kad budemo stigli, javićemo vam."
+        },
+        {
+          "id": "t5",
+          "text": "Kad pročitaš knjigu, daj mi je.",
+          "answer": "Kad budeš pročitao knjigu, daj mi je."
+        },
+        {
+          "id": "t6",
+          "text": "Pošto pojedemo ručak, izaći ćemo.",
+          "answer": "Pošto budemo pojeli ručak, izaći ćemo."
+        },
+        {
+          "id": "t7",
+          "text": "Čim dođu, počećemo.",
+          "answer": "Čim budu došli, počećemo."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Когда я закончу работу, я позвоню тебе.",
+          "answer": "Kad budem završio posao, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "Когда ты придёшь домой, позвони мне.",
+          "answer": "Kad budeš došao kući, pozovi me."
+        },
+        {
+          "id": "t3",
+          "text": "Если у меня будет время, я приду.",
+          "answer": "Ako budem imao vremena, doći ću."
+        },
+        {
+          "id": "t4",
+          "text": "Когда мы приедем, мы вам сообщим.",
+          "answer": "Kad budemo stigli, javićemo vam."
+        },
+        {
+          "id": "t5",
+          "text": "После того как мы поедим, мы выйдем.",
+          "answer": "Pošto budemo pojeli, izaći ćemo."
+        },
+        {
+          "id": "t6",
+          "text": "Как только они придут, мы начнём.",
+          "answer": "Čim budu došli, počećemo."
+        },
+        {
+          "id": "t7",
+          "text": "Прежде чем ты придёшь, позвони мне.",
+          "answer": "Pre nego što budeš došao, pozovi me."
+        }
+      ]
+    }
+  ]
+}

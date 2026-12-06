@@ -1,0 +1,604 @@
+import { useEffect, useMemo, useState } from 'react';
+import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, X } from 'lucide-react';
+import type { Script } from '../types';
+import { sr } from '../lib/transliterate';
+import { cn } from '@/lib/utils';
+import {
+  grammarTrainerManifest,
+  loadAllTrainerTopicMetas,
+  loadTrainerTopic,
+  LEVEL_ORDER,
+  LEVEL_LABELS,
+  type TrainerLevelId,
+  type TrainerTopicMeta,
+  type TrainerTopic,
+  type TrainerExercise,
+  type TrainerTask,
+} from '../data/grammar-trainer';
+
+interface Props {
+  script: Script;
+  onBack: () => void;
+}
+
+type Phase = 'list' | 'topic';
+
+interface FlatTask {
+  key: string;
+  exercise: TrainerExercise;
+  task: TrainerTask;
+  index: number;
+  total: number;
+}
+
+function normalizeAnswer(s: string): string {
+  return s
+    .trim()
+    .toLowerCase()
+    .replace(/[„“”«»"]/g, '')
+    .replace(/[.!?]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*\/\s*/g, '/');
+}
+
+function isCorrectAnswer(input: string, task: TrainerTask): boolean {
+  const n = normalizeAnswer(input);
+  const candidates = [task.answer, ...(task.alternatives ?? [])];
+  return candidates.some((c) => normalizeAnswer(c) === n);
+}
+
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+const PROGRESS_KEY = 'ucimo-srpski-trainer-v1';
+
+function loadTrainerProgress(): Record<string, { done: number; total: number; best: number }> {
+  try {
+    const raw = localStorage.getItem(PROGRESS_KEY);
+    if (!raw) return {};
+    return JSON.parse(raw) as Record<string, { done: number; total: number; best: number }>;
+  } catch {
+    return {};
+  }
+}
+
+function saveTrainerProgress(p: Record<string, { done: number; total: number; best: number }>) {
+  try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); } catch { /* ignore */ }
+}
+
+export function GrammarTrainerScreen({ script, onBack }: Props) {
+  const [phase, setPhase] = useState<Phase>('list');
+  const [metas, setMetas] = useState<TrainerTopicMeta[] | null>(null);
+  const [activeLevel, setActiveLevel] = useState<TrainerLevelId>('beginner');
+  const [topic, setTopic] = useState<TrainerTopic | null>(null);
+  const [loadingTopic, setLoadingTopic] = useState(false);
+  const [tProgress, setTProgress] = useState<Record<string, { done: number; total: number; best: number }>>(loadTrainerProgress);
+
+  useEffect(() => {
+    let alive = true;
+    loadAllTrainerTopicMetas().then((m) => { if (alive) setMetas(m); });
+    return () => { alive = false; };
+  }, []);
+
+  const openTopic = async (id: string) => {
+    setLoadingTopic(true);
+    const t = await loadTrainerTopic(id);
+    setLoadingTopic(false);
+    if (t) { setTopic(t); setPhase('topic'); window.scrollTo(0, 0); }
+  };
+
+  const finishTopic = (topicId: string, correct: number, total: number) => {
+    setTProgress((prev) => {
+      const cur = prev[topicId];
+      const next = {
+        ...prev,
+        [topicId]: {
+          done: correct,
+          total,
+          best: Math.max(cur?.best ?? 0, correct),
+        },
+      };
+      saveTrainerProgress(next);
+      return next;
+    });
+  };
+
+  if (phase === 'topic' && topic) {
+    return (
+      <TopicRunner
+        topic={topic}
+        script={script}
+        onBack={() => { setPhase('list'); setTopic(null); }}
+        onFinish={finishTopic}
+      />
+    );
+  }
+
+  const levelsPresent = LEVEL_ORDER.filter((l) => grammarTrainerManifest.levels.some((x) => x.id === l));
+  const shown = (metas ?? []).filter((m) => m.level === activeLevel);
+
+  return (
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
+      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={onBack}
+            aria-label="К урокам"
+            className="cursor-pointer rounded-full p-2 text-muted-foreground transition-colors hover:bg-secondary focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]"
+          >
+            <ArrowLeft className="h-5 w-5" />
+          </button>
+          <h1 className="flex items-center gap-2 font-display text-lg text-[hsl(var(--primary))]">
+            <Dumbbell className="h-5 w-5" aria-hidden="true" />
+            Тренажёр грамматики
+          </h1>
+        </div>
+      </header>
+
+      <p className="mb-4 text-sm font-semibold text-muted-foreground">
+        Интерактивные упражнения по темам: правило + тренировка. Выберите тему и решайте задания по порядку.
+      </p>
+
+      <div className="mb-4 flex flex-wrap gap-2">
+        {levelsPresent.map((lvl) => (
+          <button
+            key={lvl}
+            type="button"
+            onClick={() => setActiveLevel(lvl)}
+            className={cn(
+              'rounded-full px-3 py-1.5 text-sm font-medium transition-colors',
+              activeLevel === lvl
+                ? 'bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))]'
+                : 'bg-secondary text-secondary-foreground hover:bg-muted'
+            )}
+          >
+            {LEVEL_LABELS[lvl]}
+          </button>
+        ))}
+      </div>
+
+      {!metas && (
+        <p className="py-8 text-center text-sm text-muted-foreground">Загружаю темы…</p>
+      )}
+
+      {metas && (
+        <div className="overflow-hidden rounded-xl border border-border">
+          {shown.map((m) => {
+            const prog = tProgress[m.id];
+            const done = prog && prog.total > 0 && prog.best >= prog.total;
+            return (
+              <button
+                key={m.id}
+                type="button"
+                disabled={loadingTopic}
+                onClick={() => openTopic(m.id)}
+                className="flex w-full items-center gap-3 border-t border-border px-4 py-3 text-left transition-colors first:border-t-0 hover:bg-secondary disabled:opacity-60"
+              >
+                <span className={cn(
+                  'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold',
+                  done ? 'bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]' : 'bg-secondary text-muted-foreground'
+                )}>
+                  {done ? <Check className="h-4 w-4" /> : m.id.split('-').pop()}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm font-medium">{m.titleRu || m.titleEn}</span>
+                  <span className="block truncate text-xs text-muted-foreground">
+                    {sr(m.titleSr || m.titleEn, script)} · {m.taskCount} заданий
+                  </span>
+                </span>
+                <span className="shrink-0 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+                  {m.categoryTitleRu}
+                </span>
+                <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+              </button>
+            );
+          })}
+          {shown.length === 0 && (
+            <p className="px-4 py-6 text-sm text-muted-foreground">В этом уровне пока нет тем.</p>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function TopicRunner({
+  topic,
+  script,
+  onBack,
+  onFinish,
+}: {
+  topic: TrainerTopic;
+  script: Script;
+  onBack: () => void;
+  onFinish: (topicId: string, correct: number, total: number) => void;
+}) {
+  const tasks: FlatTask[] = useMemo(() => {
+    const flat: FlatTask[] = [];
+    for (const ex of topic.exercises) {
+      for (const task of ex.tasks) {
+        flat.push({ key: `${ex.id}-${task.id}`, exercise: ex, task, index: 0, total: 0 });
+      }
+    }
+    return flat.map((t, i) => ({ ...t, index: i, total: flat.length }));
+  }, [topic]);
+
+  const [pos, setPos] = useState(0);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [textInput, setTextInput] = useState('');
+  const [orderPick, setOrderPick] = useState<string[]>([]);
+  const [orderUsed, setOrderUsed] = useState<number[]>([]);
+  const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
+  const [correctCount, setCorrectCount] = useState(0);
+  const [mistakes, setMistakes] = useState(0);
+  const [showRule, setShowRule] = useState(true);
+  const [finished, setFinished] = useState(false);
+
+  const cur = tasks[pos];
+
+  const resetAnswer = () => {
+    setSelected(null);
+    setTextInput('');
+    setOrderPick([]);
+    setOrderUsed([]);
+    setChecked(null);
+  };
+
+  const canCheck = (): boolean => {
+    if (!cur || checked !== null) return false;
+    const t = cur.exercise.type;
+    if (t === 'choice' || t === 'match') return selected !== null;
+    if (t === 'order') return orderPick.length > 0;
+    return textInput.trim().length > 0;
+  };
+
+  const check = () => {
+    if (!cur) return;
+    const t = cur.exercise.type;
+    let ok = false;
+    if (t === 'choice' || t === 'match') {
+      ok = selected !== null && normalizeAnswer(selected) === normalizeAnswer(cur.task.answer);
+    } else if (t === 'order') {
+      ok = normalizeAnswer(orderPick.join(' ')) === normalizeAnswer(cur.task.answer);
+    } else {
+      ok = isCorrectAnswer(textInput, cur.task);
+    }
+    setChecked(ok ? 'correct' : 'wrong');
+    if (ok) setCorrectCount((n) => n + 1);
+    else setMistakes((n) => n + 1);
+  };
+
+  // ensure we record finish when finishing via last-next
+  const handleNext = () => {
+    if (pos + 1 >= tasks.length) {
+      // correctCount already updated in check()
+      onFinish(topic.id, correctCount, tasks.length);
+      setFinished(true);
+      return;
+    }
+    setPos((p) => p + 1);
+    resetAnswer();
+  };
+
+  if (finished) {
+    const pct = tasks.length ? Math.round((correctCount / tasks.length) * 100) : 0;
+    return (
+      <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col items-center justify-center gap-5 px-6 text-center">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]">
+          <Check className="h-8 w-8" />
+        </div>
+        <h2 className="font-display text-2xl">Тема пройдена</h2>
+        <p className="text-muted-foreground font-semibold">
+          {topic.titleRu || topic.titleEn}
+        </p>
+        <p className="text-lg font-medium">
+          {correctCount} из {tasks.length} правильно · {pct}%
+        </p>
+        {mistakes > 0 && (
+          <p className="text-sm text-muted-foreground">Ошибок: {mistakes}. Можно пройти тему ещё раз для закрепления.</p>
+        )}
+        <div className="flex w-full max-w-xs flex-col gap-3">
+          <button
+            type="button"
+            className="btn-push bg-[hsl(var(--primary))] px-6 py-3 text-[hsl(var(--primary-foreground))]"
+            onClick={() => { setPos(0); setCorrectCount(0); setMistakes(0); setFinished(false); resetAnswer(); setShowRule(true); }}
+          >
+            Пройти ещё раз
+          </button>
+          <button
+            type="button"
+            className="btn-push bg-secondary px-6 py-3 text-secondary-foreground"
+            onClick={onBack}
+          >
+            К списку тем
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
+      <header className="sticky top-0 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={onBack}
+            aria-label="К списку тем"
+            className="cursor-pointer rounded-full p-2 text-muted-foreground transition-colors hover:bg-secondary"
+          >
+            <ArrowLeft className="h-5 w-5" />
+          </button>
+          <div className="min-w-0 flex-1">
+            <p className="truncate text-sm font-medium">{topic.titleRu || topic.titleEn}</p>
+            <p className="truncate text-xs text-muted-foreground">{sr(topic.titleSr || '', script)}</p>
+          </div>
+          <span className="text-sm font-medium text-muted-foreground">{pos + 1}/{tasks.length}</span>
+        </div>
+        <div className="mt-2 h-2 overflow-hidden rounded-full bg-secondary" role="progressbar" aria-valuenow={pos + (checked ? 1 : 0)} aria-valuemin={0} aria-valuemax={tasks.length}>
+          <div className="h-full rounded-full bg-[hsl(var(--primary))] transition-all" style={{ width: `${((pos + (checked ? 1 : 0)) / tasks.length) * 100}%` }} />
+        </div>
+      </header>
+
+      <div className="mx-auto w-full py-4 lg:w-[680px]">
+        <button
+          type="button"
+          onClick={() => setShowRule((v) => !v)}
+          className="mb-4 inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1.5 text-xs font-medium text-secondary-foreground hover:bg-muted"
+        >
+          <BookOpen className="h-3.5 w-3.5" />
+          {showRule ? 'Скрыть правило' : 'Показать правило'}
+        </button>
+
+        {showRule && (
+          <div className="mb-5 rounded-xl border border-border bg-card px-4 py-3">
+            <p className="mb-1 text-xs font-medium uppercase tracking-wider text-muted-foreground">Правило</p>
+            <div className="whitespace-pre-line text-sm leading-relaxed">{topic.rule.summaryRu}</div>
+            {topic.rule.examples?.length > 0 && (
+              <ul className="mt-3 space-y-1">
+                {topic.rule.examples.map((ex, i) => (
+                  <li key={i} className="text-sm">
+                    <span className="font-medium">{sr(ex.sr, script)}</span>
+                    {ex.ru ? <span className="text-muted-foreground"> — {ex.ru}</span> : null}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        )}
+
+        {cur && (
+          <TaskView
+            key={cur.key}
+            exercise={cur.exercise}
+            task={cur.task}
+            script={script}
+            selected={selected}
+            onSelect={setSelected}
+            textInput={textInput}
+            onTextInput={setTextInput}
+            orderPick={orderPick}
+            setOrderPick={setOrderPick}
+            orderUsed={orderUsed}
+            setOrderUsed={setOrderUsed}
+            checked={checked}
+          />
+        )}
+      </div>
+
+      <div className="flex-1" />
+
+      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
+        <div className="mx-auto w-full lg:w-[680px]">
+          <div className="mb-3 min-h-[28px]">
+            {checked && (
+              <div className={cn('flex items-start gap-2 text-sm font-medium', checked === 'correct' ? 'text-[hsl(var(--success))]' : 'text-[hsl(var(--error))]')}>
+                {checked === 'correct' ? <Check className="mt-0.5 h-4 w-4 shrink-0" /> : <X className="mt-0.5 h-4 w-4 shrink-0" />}
+                <span>
+                  {checked === 'correct' ? 'Правильно!' : (
+                    <>Не совсем. Правильный ответ: <span className="font-semibold">{cur?.task.answer}</span></>
+                  )}
+                </span>
+              </div>
+            )}
+          </div>
+          {checked === null ? (
+            <button
+              type="button"
+              className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))] disabled:opacity-50"
+              disabled={!canCheck()}
+              onClick={check}
+            >
+              Проверить
+            </button>
+          ) : (
+            <button
+              type="button"
+              className={cn('btn-push w-full px-5 py-3 text-white', checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]')}
+              onClick={handleNext}
+            >
+              {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TaskView({
+  exercise,
+  task,
+  script,
+  selected,
+  onSelect,
+  textInput,
+  onTextInput,
+  orderPick,
+  setOrderPick,
+  orderUsed,
+  setOrderUsed,
+  checked,
+}: {
+  exercise: TrainerExercise;
+  task: TrainerTask;
+  script: Script;
+  selected: string | null;
+  onSelect: (v: string) => void;
+  textInput: string;
+  onTextInput: (v: string) => void;
+  orderPick: string[];
+  setOrderPick: (v: string[]) => void;
+  orderUsed: number[];
+  setOrderUsed: (v: number[]) => void;
+  checked: 'correct' | 'wrong' | null;
+}) {
+  const t = exercise.type;
+  const isChoiceLike = t === 'choice' || t === 'match';
+  const isOrder = t === 'order';
+  const isInput = !isChoiceLike && !isOrder;
+
+  const promptText = task.text ?? (task.words ? task.words.join(' / ') : '');
+  // For choice/match show the prompt; for input also show prompt
+  const showPrompt = promptText.length > 0;
+
+  // Build order bank (shuffle once per task)
+  const orderBank = useMemo(() => {
+    if (t !== 'order') return [] as string[];
+    const words = task.words && task.words.length > 0 ? task.words : [];
+    return shuffle(words);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [exercise.id, task.id, t]);
+
+  return (
+    <div className="w-full">
+      <p className="mb-1 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+        {exercise.instructionRu || exercise.titleEn || 'Задание'}
+      </p>
+      {exercise.text && (
+        <div className="mb-4 rounded-xl border bg-secondary/40 px-4 py-3 text-sm leading-relaxed">
+          {exercise.text}
+        </div>
+      )}
+
+      {showPrompt && (
+        <div className="mb-4 rounded-xl border bg-card px-4 py-4">
+          <p className="font-serifbian text-xl leading-relaxed">{sr(promptText, script)}</p>
+        </div>
+      )}
+
+      {isChoiceLike && (
+        <div className="grid gap-3">
+          {(task.options ?? []).map((opt) => {
+            const isSelected = selected === opt;
+            const isAnswer = normalizeAnswer(opt) === normalizeAnswer(task.answer);
+            const showCorrect = checked !== null && isAnswer;
+            const showWrong = checked === 'wrong' && isSelected && !isAnswer;
+            return (
+              <button
+                key={opt}
+                type="button"
+                disabled={checked !== null}
+                onClick={() => onSelect(opt)}
+                className={cn(
+                  'w-full rounded-xl border px-4 py-3 text-left text-base font-medium transition-all',
+                  checked === null && (isSelected ? 'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]' : 'border-border bg-card hover:bg-secondary'),
+                  showCorrect && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]',
+                  showWrong && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))]',
+                  checked !== null && !showCorrect && !showWrong && 'border-border bg-card opacity-60'
+                )}
+              >
+                {sr(opt, script)}
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      {isOrder && (
+        <div>
+          <div className={cn(
+            'mb-4 flex min-h-[56px] flex-wrap items-center gap-2 rounded-xl border border-dashed px-3 py-3',
+            checked === null && 'border-border bg-secondary/40',
+            checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
+            checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
+          )}>
+            {orderPick.length === 0 && <span className="text-sm text-muted-foreground">Составьте ответ из слов ниже:</span>}
+            {orderPick.map((w, i) => (
+              <button
+                key={`${w}-${i}`}
+                type="button"
+                disabled={checked !== null}
+                onClick={() => {
+                  const nextPick = orderPick.filter((_, j) => j !== i);
+                  const nextUsed = orderUsed.filter((_, j) => j !== i);
+                  setOrderPick(nextPick);
+                  setOrderUsed(nextUsed);
+                }}
+                className="rounded-lg border border-[hsl(var(--primary))] bg-card px-3 py-1.5 text-sm font-medium text-[hsl(var(--primary))]"
+              >
+                {sr(w, script)}
+              </button>
+            ))}
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {orderBank.map((w, i) => {
+              const used = orderUsed.includes(i);
+              return (
+                <button
+                  key={`${w}-${i}`}
+                  type="button"
+                  disabled={used || checked !== null}
+                  onClick={() => { setOrderPick([...orderPick, w]); setOrderUsed([...orderUsed, i]); }}
+                  className={cn(
+                    'rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors',
+                    used ? 'invisible' : 'border-border bg-card hover:bg-secondary'
+                  )}
+                >
+                  {sr(w, script)}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {isInput && (
+        <div>
+          <input
+            type="text"
+            value={textInput}
+            disabled={checked !== null}
+            onChange={(e) => onTextInput(e.target.value)}
+            onKeyDown={(e) => { if (e.key === 'Enter') { /* handled by outer button via form? no */ } }}
+            placeholder="Введите ответ по-сербски…"
+            className={cn(
+              'w-full rounded-xl border bg-card px-4 py-3 text-base outline-none transition-colors',
+              checked === null && 'border-border focus:border-[hsl(var(--primary))]',
+              checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
+              checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
+            )}
+            autoComplete="off"
+            autoCapitalize="off"
+            spellCheck={false}
+          />
+          {checked === 'wrong' && task.alternatives && task.alternatives.length > 0 && (
+            <p className="mt-2 text-xs text-muted-foreground">
+              Также принимается: {task.alternatives.join(' / ')}
+            </p>
+          )}
+          {t === 'translate' && (
+            <p className="mt-2 text-xs text-muted-foreground">Подсказка: отвечайте на сербском (латиница).</p>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}

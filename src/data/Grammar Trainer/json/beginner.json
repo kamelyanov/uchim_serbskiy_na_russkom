@@ -1,0 +1,5042 @@
+{
+  "level": "beginner",
+  "title": "Beginner",
+  "cefr": "A1",
+  "topicsCount": 15,
+  "exercisesCount": 75,
+  "tasksCount": 571,
+  "topics": [
+    {
+      "id": "beginner-01",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "tenses",
+      "categoryTitleEn": "Tenses",
+      "categoryTitleRu": "Времена",
+      "titleEn": "Present Tense. To be",
+      "titleSr": "Prezent glagola biti",
+      "titleRu": "Настоящее время: глагол biti",
+      "rule": {
+        "summaryRu": "**ja sam · ti si · on/ona/ono je · mi smo · vi ste · oni/one/ona su**\nОтрицание: **nisam · nisi · nije · nismo · niste · nisu**\nВопрос: **Da li si…?** / **Jesi li…?**",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "fill",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ student.",
+              "answer": "sam"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ iz Rusije.",
+              "answer": "si"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ nastavnica.",
+              "answer": "je"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ u Beogradu.",
+              "answer": "smo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ umorni.",
+              "answer": "ste"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ kod kuće.",
+              "answer": "su"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ moj brat.",
+              "answer": "je"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i Ana ___ prijatelji.",
+              "answer": "smo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom glagola *biti*",
+          "instructionRu": "Вставьте правильную форму глагола biti.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ iz Moskve.",
+              "answer": "sam"
+            },
+            {
+              "id": "t2",
+              "text": "Ana ___ moja sestra.",
+              "answer": "je"
+            },
+            {
+              "id": "t3",
+              "text": "Mi ___ studenti.",
+              "answer": "smo"
+            },
+            {
+              "id": "t4",
+              "text": "Ti ___ dobar prijatelj.",
+              "answer": "si"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ u školi.",
+              "answer": "ste"
+            },
+            {
+              "id": "t6",
+              "text": "Marko i Petar ___ braća.",
+              "answer": "su"
+            },
+            {
+              "id": "t7",
+              "text": "Ona ___ lekar.",
+              "answer": "je"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i ti ___ u parku.",
+              "answer": "smo"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Напишите отрицательные предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja sam student.",
+              "answer": "Ja nisam student."
+            },
+            {
+              "id": "t2",
+              "text": "Ona je umorna.",
+              "answer": "Ona nije umorna."
+            },
+            {
+              "id": "t3",
+              "text": "Mi smo kod kuće.",
+              "answer": "Mi nismo kod kuće."
+            },
+            {
+              "id": "t4",
+              "text": "Ti si gladan.",
+              "answer": "Ti nisi gladan."
+            },
+            {
+              "id": "t5",
+              "text": "Oni su u školi.",
+              "answer": "Oni nisu u školi."
+            },
+            {
+              "id": "t6",
+              "text": "Vi ste nastavnici.",
+              "answer": "Vi niste nastavnici."
+            },
+            {
+              "id": "t7",
+              "text": "Marko je lekar.",
+              "answer": "Marko nije lekar."
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite pitanja",
+          "instructionRu": "Напишите вопросы. Используйте «Da li…?» или краткую форму «Jesi li…?».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ti si student.",
+              "answer": "Da li si student?",
+              "alternatives": [
+                "Da li si student?",
+                "Jesi li student?"
+              ]
+            },
+            {
+              "id": "t2",
+              "text": "Ona je iz Srbije.",
+              "answer": "Da li je ona iz Srbije?",
+              "alternatives": [
+                "Da li je ona iz Srbije?",
+                "Je li ona iz Srbije?"
+              ]
+            },
+            {
+              "id": "t3",
+              "text": "Vi ste umorni.",
+              "answer": "Da li ste umorni?",
+              "alternatives": [
+                "Da li ste umorni?",
+                "Jeste li umorni?"
+              ]
+            },
+            {
+              "id": "t4",
+              "text": "Oni su kod kuće.",
+              "answer": "Da li su oni kod kuće?",
+              "alternatives": [
+                "Da li su oni kod kuće?",
+                "Jesu li oni kod kuće?"
+              ]
+            },
+            {
+              "id": "t5",
+              "text": "Mi smo u školi.",
+              "answer": "Da li smo u školi?",
+              "alternatives": [
+                "Da li smo u školi?",
+                "Jesmo li u školi?"
+              ]
+            },
+            {
+              "id": "t6",
+              "text": "Ja sam dobar student.",
+              "answer": "Da li sam dobar student?",
+              "alternatives": [
+                "Da li sam dobar student?",
+                "Jesam li dobar student?"
+              ]
+            },
+            {
+              "id": "t7",
+              "text": "Ana je lekar.",
+              "answer": "Da li je Ana lekar?",
+              "alternatives": [
+                "Da li je Ana lekar?",
+                "Je li Ana lekar?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "choice",
+          "titleEn": "Dopunite tekst izborom ispravne opcije",
+          "instructionRu": "Заполните пропуски, выбирая правильную форму.",
+          "text": "Marko i Ana ___ (1) iz Srbije. Oni ___ (2) studenti. Njihov grad ___ (3) Novi Sad. Marko ___ (4) dobar student, a Ana ___ (5) odlična studentkinja. Oni ___ (6) zadovoljni. Njihovi roditelji ___ (7) u Beogradu. Mi ___ (8) njihovi prijatelji.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "(1)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "su"
+            },
+            {
+              "id": "t2",
+              "text": "(2)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "su"
+            },
+            {
+              "id": "t3",
+              "text": "(3)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "je"
+            },
+            {
+              "id": "t4",
+              "text": "(4)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "je"
+            },
+            {
+              "id": "t5",
+              "text": "(5)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "je"
+            },
+            {
+              "id": "t6",
+              "text": "(6)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "su"
+            },
+            {
+              "id": "t7",
+              "text": "(7)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "su"
+            },
+            {
+              "id": "t8",
+              "text": "(8)",
+              "options": [
+                "sam",
+                "si",
+                "je",
+                "smo",
+                "ste",
+                "su"
+              ],
+              "answer": "smo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-02",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "tenses",
+      "categoryTitleEn": "Tenses",
+      "categoryTitleRu": "Времена",
+      "titleEn": "Present Simple (regular verbs)",
+      "titleSr": "Prezent pravilnih glagola",
+      "titleRu": "Настоящее время: правильные глаголы",
+      "rule": {
+        "summaryRu": "три типа спряжения.\n- **I (–am):** čitati → čitam, čitaš, čita, čitamo, čitate, čitaju\n- **II (–em):** pisati → pišem, pišeš, piše, pišemo, pišete, pišu\n- **III (–im):** raditi → radim, radiš, radi, radimo, radite, rade\nОтрицание: **ne** + глагол (ne čitam). Вопрос: **Da li** + глагол.",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ knjigu.",
+              "options": [
+                "čitam",
+                "čitaš",
+                "čita"
+              ],
+              "answer": "čitam"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ pismo.",
+              "options": [
+                "pišem",
+                "pišeš",
+                "piše"
+              ],
+              "answer": "pišeš"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ u školi.",
+              "options": [
+                "radim",
+                "radiš",
+                "radi"
+              ],
+              "answer": "radi"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ film.",
+              "options": [
+                "gledam",
+                "gledamo",
+                "gledaju"
+              ],
+              "answer": "gledamo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ srpski.",
+              "options": [
+                "govorim",
+                "govorite",
+                "govore"
+              ],
+              "answer": "govorite"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ u parku.",
+              "options": [
+                "trčim",
+                "trčite",
+                "trče"
+              ],
+              "answer": "trče"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ vodu.",
+              "options": [
+                "pijem",
+                "piješ",
+                "pije"
+              ],
+              "answer": "pije"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i Ana ___ u Beogradu.",
+              "options": [
+                "živim",
+                "živimo",
+                "žive"
+              ],
+              "answer": "živimo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom glagola",
+          "instructionRu": "Поставьте глагол в скобках в правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ (čitati) knjigu.",
+              "answer": "čitam"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ (pisati) pismo.",
+              "answer": "pišeš"
+            },
+            {
+              "id": "t3",
+              "text": "On ___ (raditi) u školi.",
+              "answer": "radi"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ (gledati) film.",
+              "answer": "gledamo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ (govoriti) srpski.",
+              "answer": "govorite"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ (nositi) torbe.",
+              "answer": "nose"
+            },
+            {
+              "id": "t7",
+              "text": "Ana ___ (voleti) muziku.",
+              "answer": "voli"
+            },
+            {
+              "id": "t8",
+              "text": "Ja ___ (želeti) kafu.",
+              "answer": "želim"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму глагола.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Moj brat ___ u Beogradu.",
+              "options": [
+                "živi",
+                "živim",
+                "živite"
+              ],
+              "answer": "živi"
+            },
+            {
+              "id": "t2",
+              "text": "Ja ___ kafu ujutru.",
+              "options": [
+                "pijem",
+                "pije",
+                "pijete"
+              ],
+              "answer": "pijem"
+            },
+            {
+              "id": "t3",
+              "text": "Ana i Marko ___ film.",
+              "options": [
+                "gledamo",
+                "gledaju",
+                "gledaš"
+              ],
+              "answer": "gledaju"
+            },
+            {
+              "id": "t4",
+              "text": "Ti ___ srpski?",
+              "options": [
+                "govoriš",
+                "govorim",
+                "govore"
+              ],
+              "answer": "govoriš"
+            },
+            {
+              "id": "t5",
+              "text": "Mi ___ u restoranu.",
+              "options": [
+                "radim",
+                "radimo",
+                "rade"
+              ],
+              "answer": "radimo"
+            },
+            {
+              "id": "t6",
+              "text": "Vi ___ knjigu.",
+              "options": [
+                "čitam",
+                "čitate",
+                "čitaju"
+              ],
+              "answer": "čitate"
+            },
+            {
+              "id": "t7",
+              "text": "On ___ pismo.",
+              "options": [
+                "pišem",
+                "pišeš",
+                "piše"
+              ],
+              "answer": "piše"
+            },
+            {
+              "id": "t8",
+              "text": "One ___ u parku.",
+              "options": [
+                "trčim",
+                "trčite",
+                "trče"
+              ],
+              "answer": "trče"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Напишите отрицательные предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja čitam knjigu.",
+              "answer": "Ja ne čitam knjigu."
+            },
+            {
+              "id": "t2",
+              "text": "Ti pišeš pismo.",
+              "answer": "Ti ne pišeš pismo."
+            },
+            {
+              "id": "t3",
+              "text": "Ona radi u školi.",
+              "answer": "Ona ne radi u školi."
+            },
+            {
+              "id": "t4",
+              "text": "Mi gledamo film.",
+              "answer": "Mi ne gledamo film."
+            },
+            {
+              "id": "t5",
+              "text": "Vi govorite srpski.",
+              "answer": "Vi ne govorite srpski."
+            },
+            {
+              "id": "t6",
+              "text": "Oni nose torbe.",
+              "answer": "Oni ne nose torbe."
+            },
+            {
+              "id": "t7",
+              "text": "Ana voli kafu.",
+              "answer": "Ana ne voli kafu."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "transform",
+          "titleEn": "Napišite pitanja",
+          "instructionRu": "Напишите вопросы, начиная с «Da li».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ti čitaš knjigu.",
+              "answer": "Da li čitaš knjigu?"
+            },
+            {
+              "id": "t2",
+              "text": "Ona piše pismo.",
+              "answer": "Da li ona piše pismo?"
+            },
+            {
+              "id": "t3",
+              "text": "Vi radite u školi.",
+              "answer": "Da li radite u školi?"
+            },
+            {
+              "id": "t4",
+              "text": "Oni gledaju film.",
+              "answer": "Da li oni gledaju film?"
+            },
+            {
+              "id": "t5",
+              "text": "Mi govorimo srpski.",
+              "answer": "Da li govorimo srpski?"
+            },
+            {
+              "id": "t6",
+              "text": "Marko nosi torbu.",
+              "answer": "Da li Marko nosi torbu?"
+            },
+            {
+              "id": "t7",
+              "text": "Ana voli kafu.",
+              "answer": "Da li Ana voli kafu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-03",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "tenses",
+      "categoryTitleEn": "Tenses",
+      "categoryTitleRu": "Времена",
+      "titleEn": "Past Simple",
+      "titleSr": "Perfekat (prošlo vreme)",
+      "titleRu": "Прошедшее время (перфекат)",
+      "rule": {
+        "summaryRu": "**sam / si / je / smo / ste / su** + причастие.\nПричастие: *-o* (м.р.), *-la* (ж.р.), *-lo* (ср.р.), *-li* (мн. м.), *-le* (мн. ж.).\nraditi → radio, radila, radilo, radili, radile\nОтрицание: **nisam / nisi / nije / nismo / niste / nisu** + причастие.\nВопрос: **Da li si…?** / **Jesi li…?**",
+        "examples": [
+          {
+            "sr": "-o",
+            "ru": ""
+          },
+          {
+            "sr": "-la",
+            "ru": ""
+          },
+          {
+            "sr": "-lo",
+            "ru": ""
+          },
+          {
+            "sr": "-li",
+            "ru": ""
+          },
+          {
+            "sr": "-le",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ juče u parku.",
+              "options": [
+                "sam bio",
+                "si bio",
+                "je bio"
+              ],
+              "answer": "sam bio"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ knjigu.",
+              "options": [
+                "sam čitao",
+                "si čitao",
+                "je čitao"
+              ],
+              "answer": "si čitao"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ u školi.",
+              "options": [
+                "sam radila",
+                "si radila",
+                "je radila"
+              ],
+              "answer": "je radila"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ film.",
+              "options": [
+                "smo gledali",
+                "ste gledali",
+                "su gledali"
+              ],
+              "answer": "smo gledali"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ u Beogradu.",
+              "options": [
+                "smo živeli",
+                "ste živeli",
+                "su živeli"
+              ],
+              "answer": "ste živeli"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ kafu.",
+              "options": [
+                "smo pili",
+                "ste pili",
+                "su pili"
+              ],
+              "answer": "su pili"
+            },
+            {
+              "id": "t7",
+              "text": "Ana ___ pismo.",
+              "options": [
+                "sam napisala",
+                "si napisala",
+                "je napisala"
+              ],
+              "answer": "je napisala"
+            },
+            {
+              "id": "t8",
+              "text": "Marko i ja ___ u bioskop.",
+              "options": [
+                "smo išli",
+                "ste išli",
+                "su išli"
+              ],
+              "answer": "smo išli"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom glagola",
+          "instructionRu": "Поставьте глагол в скобках в форму прошедшего времени.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko ___ (raditi) juče.",
+              "answer": "je radio"
+            },
+            {
+              "id": "t2",
+              "text": "Ana ___ (čitati) knjigu.",
+              "answer": "je čitala"
+            },
+            {
+              "id": "t3",
+              "text": "Mi ___ (gledati) film.",
+              "answer": "smo gledali"
+            },
+            {
+              "id": "t4",
+              "text": "Vi ___ (govoriti) srpski.",
+              "answer": "ste govorili"
+            },
+            {
+              "id": "t5",
+              "text": "Oni ___ (nositi) torbe.",
+              "answer": "su nosili"
+            },
+            {
+              "id": "t6",
+              "text": "Ja ___ (kupiti) hleb. *(м. — kupio, ж. — kupila)*",
+              "answer": "sam kupio",
+              "alternatives": [
+                "sam kupio",
+                "sam kupila"
+              ]
+            },
+            {
+              "id": "t7",
+              "text": "Ona ___ (pisati) pismo.",
+              "answer": "je pisala"
+            },
+            {
+              "id": "t8",
+              "text": "Marko i Petar ___ (igrati) fudbal.",
+              "answer": "su igrali"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ u bioskop.",
+              "options": [
+                "sam išao",
+                "si išao",
+                "je išao"
+              ],
+              "answer": "sam išao"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ knjigu.",
+              "options": [
+                "sam čitao",
+                "si čitao",
+                "je čitao"
+              ],
+              "answer": "si čitao"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ u restoranu.",
+              "options": [
+                "sam radila",
+                "si radila",
+                "je radila"
+              ],
+              "answer": "je radila"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ film.",
+              "options": [
+                "smo gledali",
+                "ste gledali",
+                "su gledali"
+              ],
+              "answer": "smo gledali"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ u Novom Sadu.",
+              "options": [
+                "smo živeli",
+                "ste živeli",
+                "su živeli"
+              ],
+              "answer": "ste živeli"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ kafu.",
+              "options": [
+                "smo pili",
+                "ste pili",
+                "su pili"
+              ],
+              "answer": "su pili"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ pismo.",
+              "options": [
+                "sam napisao",
+                "si napisao",
+                "je napisao"
+              ],
+              "answer": "je napisao"
+            },
+            {
+              "id": "t8",
+              "text": "Ana i ja ___ u park.",
+              "options": [
+                "smo išli",
+                "ste išli",
+                "su išli"
+              ],
+              "answer": "smo išli"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Напишите отрицательные предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja sam bio u školi.",
+              "answer": "Ja nisam bio u školi."
+            },
+            {
+              "id": "t2",
+              "text": "Ona je čitala knjigu.",
+              "answer": "Ona nije čitala knjigu."
+            },
+            {
+              "id": "t3",
+              "text": "Mi smo gledali film.",
+              "answer": "Mi nismo gledali film."
+            },
+            {
+              "id": "t4",
+              "text": "Ti si pisao pismo.",
+              "answer": "Ti nisi pisao pismo."
+            },
+            {
+              "id": "t5",
+              "text": "Oni su radili juče.",
+              "answer": "Oni nisu radili juče."
+            },
+            {
+              "id": "t6",
+              "text": "Vi ste govorili srpski.",
+              "answer": "Vi niste govorili srpski."
+            },
+            {
+              "id": "t7",
+              "text": "Marko je kupio hleb.",
+              "answer": "Marko nije kupio hleb."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "transform",
+          "titleEn": "Napišite pitanja",
+          "instructionRu": "Напишите вопросы. Используйте «Da li…?» или краткую форму «Jesi li…?».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ti si bio u školi.",
+              "answer": "Da li si bio u školi?",
+              "alternatives": [
+                "Da li si bio u školi?",
+                "Jesi li bio u školi?"
+              ]
+            },
+            {
+              "id": "t2",
+              "text": "Ona je čitala knjigu.",
+              "answer": "Da li je ona čitala knjigu?",
+              "alternatives": [
+                "Da li je ona čitala knjigu?",
+                "Je li ona čitala knjigu?"
+              ]
+            },
+            {
+              "id": "t3",
+              "text": "Vi ste gledali film.",
+              "answer": "Da li ste gledali film?",
+              "alternatives": [
+                "Da li ste gledali film?",
+                "Jeste li gledali film?"
+              ]
+            },
+            {
+              "id": "t4",
+              "text": "Oni su radili juče.",
+              "answer": "Da li su oni radili juče?",
+              "alternatives": [
+                "Da li su oni radili juče?",
+                "Jesu li oni radili juče?"
+              ]
+            },
+            {
+              "id": "t5",
+              "text": "Mi smo govorili srpski.",
+              "answer": "Da li smo govorili srpski?",
+              "alternatives": [
+                "Da li smo govorili srpski?",
+                "Jesmo li govorili srpski?"
+              ]
+            },
+            {
+              "id": "t6",
+              "text": "Marko je kupio hleb.",
+              "answer": "Da li je Marko kupio hleb?",
+              "alternatives": [
+                "Da li je Marko kupio hleb?",
+                "Je li Marko kupio hleb?"
+              ]
+            },
+            {
+              "id": "t7",
+              "text": "Ana je pisala pismo.",
+              "answer": "Da li je Ana pisala pismo?",
+              "alternatives": [
+                "Da li je Ana pisala pismo?",
+                "Je li Ana pisala pismo?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-04",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "tenses",
+      "categoryTitleEn": "Tenses",
+      "categoryTitleRu": "Времена",
+      "titleEn": "Be going to / will",
+      "titleSr": "Futur I",
+      "titleRu": "Будущее время (футур I)",
+      "rule": {
+        "summaryRu": "**ću / ćeš / će / ćemo / ćete / će** + инфинитив.\nJa ću raditi. Ti ćeš doći. Ona će putovati.\nОтрицание: **neću / nećeš / neće / nećemo / nećete / neće** + инфинитив.\nВопрос: **Da li ćeš…?**",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ sutra raditi.",
+              "options": [
+                "ću",
+                "ćeš",
+                "će"
+              ],
+              "answer": "ću"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ doći.",
+              "options": [
+                "ću",
+                "ćeš",
+                "će"
+              ],
+              "answer": "ćeš"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ putovati.",
+              "options": [
+                "ću",
+                "ćeš",
+                "će"
+              ],
+              "answer": "će"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ učiti.",
+              "options": [
+                "ćemo",
+                "ćete",
+                "će"
+              ],
+              "answer": "ćemo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ gledati film.",
+              "options": [
+                "ćemo",
+                "ćete",
+                "će"
+              ],
+              "answer": "ćete"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ igrati fudbal.",
+              "options": [
+                "ćemo",
+                "ćete",
+                "će"
+              ],
+              "answer": "će"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ kupiti hleb.",
+              "options": [
+                "ću",
+                "ćeš",
+                "će"
+              ],
+              "answer": "će"
+            },
+            {
+              "id": "t8",
+              "text": "Ana i ja ___ doći.",
+              "options": [
+                "ćemo",
+                "ćete",
+                "će"
+              ],
+              "answer": "ćemo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom futura",
+          "instructionRu": "Поставьте глагол в будущее время.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ (putovati) u Beograd.",
+              "answer": "ću putovati"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ (učiti) srpski.",
+              "answer": "ćeš učiti"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ (doći) sutra.",
+              "answer": "će doći"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ (gledati) film.",
+              "answer": "ćemo gledati"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ (raditi) u ponedeljak.",
+              "answer": "ćete raditi"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ (igrati) fudbal.",
+              "answer": "će igrati"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ (kupiti) hleb.",
+              "answer": "će kupiti"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i Ana ___ (pisati) pismo.",
+              "answer": "ćemo pisati"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja sutra ___ u školu.",
+              "options": [
+                "ću ići",
+                "ćeš ići",
+                "će ići"
+              ],
+              "answer": "ću ići"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ knjigu.",
+              "options": [
+                "ću čitati",
+                "ćeš čitati",
+                "će čitati"
+              ],
+              "answer": "ćeš čitati"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ kafu.",
+              "options": [
+                "ću popiti",
+                "ćeš popiti",
+                "će popiti"
+              ],
+              "answer": "će popiti"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ film.",
+              "options": [
+                "ćemo gledati",
+                "ćete gledati",
+                "će gledati"
+              ],
+              "answer": "ćemo gledati"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ u Beogradu.",
+              "options": [
+                "ćemo živeti",
+                "ćete živeti",
+                "će živeti"
+              ],
+              "answer": "ćete živeti"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ u park.",
+              "options": [
+                "ćemo ići",
+                "ćete ići",
+                "će ići"
+              ],
+              "answer": "će ići"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ pismo.",
+              "options": [
+                "ću napisati",
+                "ćeš napisati",
+                "će napisati"
+              ],
+              "answer": "će napisati"
+            },
+            {
+              "id": "t8",
+              "text": "Ana i ja ___ ručati.",
+              "options": [
+                "ćemo ručati",
+                "ćete ručati",
+                "će ručati"
+              ],
+              "answer": "ćemo ručati"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Напишите отрицательные предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ću raditi.",
+              "answer": "Ja neću raditi."
+            },
+            {
+              "id": "t2",
+              "text": "Ti ćeš doći.",
+              "answer": "Ti nećeš doći."
+            },
+            {
+              "id": "t3",
+              "text": "Ona će putovati.",
+              "answer": "Ona neće putovati."
+            },
+            {
+              "id": "t4",
+              "text": "Mi ćemo gledati film.",
+              "answer": "Mi nećemo gledati film."
+            },
+            {
+              "id": "t5",
+              "text": "Vi ćete učiti.",
+              "answer": "Vi nećete učiti."
+            },
+            {
+              "id": "t6",
+              "text": "Oni će igrati.",
+              "answer": "Oni neće igrati."
+            },
+            {
+              "id": "t7",
+              "text": "Marko će kupiti hleb.",
+              "answer": "Marko neće kupiti hleb."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "transform",
+          "titleEn": "Napišite pitanja",
+          "instructionRu": "Напишите вопросы, начиная с «Da li».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ti ćeš doći.",
+              "answer": "Da li ćeš doći?"
+            },
+            {
+              "id": "t2",
+              "text": "Ona će putovati.",
+              "answer": "Da li će ona putovati?"
+            },
+            {
+              "id": "t3",
+              "text": "Vi ćete raditi.",
+              "answer": "Da li ćete raditi?"
+            },
+            {
+              "id": "t4",
+              "text": "Oni će gledati film.",
+              "answer": "Da li će oni gledati film?"
+            },
+            {
+              "id": "t5",
+              "text": "Mi ćemo učiti.",
+              "answer": "Da li ćemo učiti?"
+            },
+            {
+              "id": "t6",
+              "text": "Marko će kupiti hleb.",
+              "answer": "Da li će Marko kupiti hleb?"
+            },
+            {
+              "id": "t7",
+              "text": "Ana će pisati pismo.",
+              "answer": "Da li će Ana pisati pismo?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-05",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "adjectives-adverbs",
+      "categoryTitleEn": "Adjectives/Adverbs",
+      "categoryTitleRu": "Прилагательные и наречия",
+      "titleEn": "Adjectives: gender and number",
+      "titleSr": "Pridevi: rod i broj",
+      "titleRu": "Прилагательные: род и число",
+      "rule": {
+        "summaryRu": "прилагательное согласуется с существительным.\n| | м.р. | ж.р. | ср.р. |\n|---|---|---|---|\n| ед.ч. | nov grad | nova kuća | novo selo |\n| мн.ч. | novi gradovi | nove kuće | nova sela |\n\ndobar → dobra, dobro; dobri, dobre, dobra",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je ___ grad.",
+              "options": [
+                "nov",
+                "nova",
+                "novo"
+              ],
+              "answer": "nov"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je ___ kuća.",
+              "options": [
+                "nov",
+                "nova",
+                "novo"
+              ],
+              "answer": "nova"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je ___ selo.",
+              "options": [
+                "nov",
+                "nova",
+                "novo"
+              ],
+              "answer": "novo"
+            },
+            {
+              "id": "t4",
+              "text": "Ovo su ___ gradovi.",
+              "options": [
+                "nov",
+                "novi",
+                "nove"
+              ],
+              "answer": "novi"
+            },
+            {
+              "id": "t5",
+              "text": "Ovo su ___ kuće.",
+              "options": [
+                "nov",
+                "novi",
+                "nove"
+              ],
+              "answer": "nove"
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su ___ sela.",
+              "options": [
+                "nov",
+                "novi",
+                "nova"
+              ],
+              "answer": "nova"
+            },
+            {
+              "id": "t7",
+              "text": "Marko je ___ student.",
+              "options": [
+                "dobar",
+                "dobra",
+                "dobro"
+              ],
+              "answer": "dobar"
+            },
+            {
+              "id": "t8",
+              "text": "Ana je ___ studentkinja.",
+              "options": [
+                "dobar",
+                "dobra",
+                "dobro"
+              ],
+              "answer": "dobra"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom prideva",
+          "instructionRu": "Поставьте прилагательное в скобках в нужную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je ___ (star) grad.",
+              "answer": "star"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je ___ (star) kuća.",
+              "answer": "stara"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je ___ (star) selo.",
+              "answer": "staro"
+            },
+            {
+              "id": "t4",
+              "text": "Ovo su ___ (star) gradovi.",
+              "answer": "stari"
+            },
+            {
+              "id": "t5",
+              "text": "Ovo su ___ (star) kuće.",
+              "answer": "stare"
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su ___ (star) sela.",
+              "answer": "stara"
+            },
+            {
+              "id": "t7",
+              "text": "Marko je ___ (mlad) čovek.",
+              "answer": "mlad"
+            },
+            {
+              "id": "t8",
+              "text": "Ana je ___ (mlad) devojka.",
+              "answer": "mlada"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму прилагательного.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Beograd je ___ grad.",
+              "options": [
+                "velik",
+                "velika",
+                "veliko"
+              ],
+              "answer": "velik"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je ___ kuća.",
+              "options": [
+                "velik",
+                "velika",
+                "veliko"
+              ],
+              "answer": "velika"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je ___ selo.",
+              "options": [
+                "velik",
+                "velika",
+                "veliko"
+              ],
+              "answer": "veliko"
+            },
+            {
+              "id": "t4",
+              "text": "To su ___ automobili.",
+              "options": [
+                "brz",
+                "brzi",
+                "brze"
+              ],
+              "answer": "brzi"
+            },
+            {
+              "id": "t5",
+              "text": "To su ___ devojke.",
+              "options": [
+                "mlad",
+                "mladi",
+                "mlade"
+              ],
+              "answer": "mlade"
+            },
+            {
+              "id": "t6",
+              "text": "To su ___ deca.",
+              "options": [
+                "malen",
+                "mali",
+                "mala"
+              ],
+              "answer": "mala"
+            },
+            {
+              "id": "t7",
+              "text": "Anina kosa je ___.",
+              "options": [
+                "dug",
+                "duga",
+                "dugo"
+              ],
+              "answer": "duga"
+            },
+            {
+              "id": "t8",
+              "text": "Ovo je ___ more.",
+              "options": [
+                "plav",
+                "plava",
+                "plavo"
+              ],
+              "answer": "plavo"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "match",
+          "titleEn": "Povežite suprotnosti",
+          "instructionRu": "Соедините прилагательные с противоположными по смыслу.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "dobar",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "loš"
+            },
+            {
+              "id": "t2",
+              "text": "velik",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "mali"
+            },
+            {
+              "id": "t3",
+              "text": "nov",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "star"
+            },
+            {
+              "id": "t4",
+              "text": "lep",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "ružan"
+            },
+            {
+              "id": "t5",
+              "text": "topao",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "hladan"
+            },
+            {
+              "id": "t6",
+              "text": "brz",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "spor"
+            },
+            {
+              "id": "t7",
+              "text": "skup",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "jeftin"
+            },
+            {
+              "id": "t8",
+              "text": "visok",
+              "options": [
+                "mali",
+                "loš",
+                "star",
+                "ružan",
+                "hladan",
+                "spor",
+                "jeftin",
+                "nizak"
+              ],
+              "answer": "nizak"
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Это новый город.",
+              "answer": "Ovo je nov grad."
+            },
+            {
+              "id": "t2",
+              "text": "Это новая книга.",
+              "answer": "Ovo je nova knjiga."
+            },
+            {
+              "id": "t3",
+              "text": "Это новое село.",
+              "answer": "Ovo je novo selo."
+            },
+            {
+              "id": "t4",
+              "text": "Это новые книги.",
+              "answer": "Ovo su nove knjige."
+            },
+            {
+              "id": "t5",
+              "text": "Марко — хороший студент.",
+              "answer": "Marko je dobar student."
+            },
+            {
+              "id": "t6",
+              "text": "Анна — красивая девушка.",
+              "answer": "Ana je lepa devojka."
+            },
+            {
+              "id": "t7",
+              "text": "Это большой город.",
+              "answer": "Ovo je velik grad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-06",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "adjectives-adverbs",
+      "categoryTitleEn": "Adjectives/Adverbs",
+      "categoryTitleRu": "Прилагательные и наречия",
+      "titleEn": "Adverbs of Frequency",
+      "titleSr": "Prilozi za učestalost",
+      "titleRu": "Наречия частотности",
+      "rule": {
+        "summaryRu": "**uvek** (всегда) → **skoro uvek** → **često** (часто) → **obično** (обычно) → **ponekad** (иногда) → **retko** (редко) → **nikad / nikada** (никогда).\nМесто: перед глаголом. *Ja uvek pijem kafu.*\nС «nikad» отрицание обязательно: *Ja nikad ne pijem kafu.*",
+        "examples": [
+          {
+            "sr": "Ja uvek pijem kafu.",
+            "ru": ""
+          },
+          {
+            "sr": "Ja nikad ne pijem kafu.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите подходящее наречие по смыслу.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "(Я всегда пью кофе утром.) Ja ___ pijem kafu ujutru.",
+              "options": [
+                "uvek",
+                "nikad"
+              ],
+              "answer": "uvek"
+            },
+            {
+              "id": "t2",
+              "text": "(Она никогда не ест мясо.) Ona ___ jede meso.",
+              "options": [
+                "nikad",
+                "uvek"
+              ],
+              "answer": "nikad"
+            },
+            {
+              "id": "t3",
+              "text": "(Мы иногда ходим в кино.) Mi ___ idemo u bioskop.",
+              "options": [
+                "ponekad",
+                "uvek"
+              ],
+              "answer": "ponekad"
+            },
+            {
+              "id": "t4",
+              "text": "(Он всегда работает по воскресеньям.) On ___ radi nedeljom.",
+              "options": [
+                "uvek",
+                "nikad"
+              ],
+              "answer": "uvek"
+            },
+            {
+              "id": "t5",
+              "text": "(Ана никогда не опаздывает.) Ana ___ kasni.",
+              "options": [
+                "nikad",
+                "često"
+              ],
+              "answer": "nikad"
+            },
+            {
+              "id": "t6",
+              "text": "(Я часто читаю книги.) Ja ___ čitam knjige.",
+              "options": [
+                "često",
+                "retko"
+              ],
+              "answer": "često"
+            },
+            {
+              "id": "t7",
+              "text": "(Они редко путешествуют.) Oni ___ putuju.",
+              "options": [
+                "retko",
+                "uvek"
+              ],
+              "answer": "retko"
+            },
+            {
+              "id": "t8",
+              "text": "(Ты всегда смотришь телевизор вечером.) Ti ___ gledaš televiziju.",
+              "options": [
+                "uvek",
+                "nikad"
+              ],
+              "answer": "uvek"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice prilogom u zagradi",
+          "instructionRu": "Вставьте наречие из скобок в правильное место.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ (uvek) pijem kafu.",
+              "answer": "Ja uvek pijem kafu."
+            },
+            {
+              "id": "t2",
+              "text": "Ona ___ (obično) dolazi na vreme.",
+              "answer": "Ona obično dolazi na vreme."
+            },
+            {
+              "id": "t3",
+              "text": "Mi ___ (retko) idemo u pozorište.",
+              "answer": "Mi retko idemo u pozorište."
+            },
+            {
+              "id": "t4",
+              "text": "Oni ___ (nikad) ne rade subotom.",
+              "answer": "Oni nikad ne rade subotom."
+            },
+            {
+              "id": "t5",
+              "text": "Ti ___ (često) čitaš uveče.",
+              "answer": "Ti često čitaš uveče."
+            },
+            {
+              "id": "t6",
+              "text": "Marko ___ (obično) ustaje u sedam.",
+              "answer": "Marko obično ustaje u sedam."
+            },
+            {
+              "id": "t7",
+              "text": "Ana ___ (ponekad) zaboravi ključ.",
+              "answer": "Ana ponekad zaboravi ključ."
+            },
+            {
+              "id": "t8",
+              "text": "Vi ___ (uvek) putujete leti.",
+              "answer": "Vi uvek putujete leti."
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильное наречие.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko ___ ustaje u sedam.",
+              "options": [
+                "obično",
+                "nikad"
+              ],
+              "answer": "obično"
+            },
+            {
+              "id": "t2",
+              "text": "Ona ___ ne pije kafu.",
+              "options": [
+                "nikad",
+                "uvek"
+              ],
+              "answer": "nikad"
+            },
+            {
+              "id": "t3",
+              "text": "Mi ___ idemo u bioskop, jednom mesečno.",
+              "options": [
+                "ponekad",
+                "uvek"
+              ],
+              "answer": "ponekad"
+            },
+            {
+              "id": "t4",
+              "text": "Oni ___ dolaze na vreme, uvek u osam.",
+              "options": [
+                "uvek",
+                "retko"
+              ],
+              "answer": "uvek"
+            },
+            {
+              "id": "t5",
+              "text": "Ti ___ kasniš, ali danas si došao ranije.",
+              "options": [
+                "često",
+                "nikad"
+              ],
+              "answer": "često"
+            },
+            {
+              "id": "t6",
+              "text": "Ana ___ čita knjige, ali ne svaki dan.",
+              "options": [
+                "ponekad",
+                "uvek"
+              ],
+              "answer": "ponekad"
+            },
+            {
+              "id": "t7",
+              "text": "Ja ___ putujem, samo jednom godišnje.",
+              "options": [
+                "retko",
+                "često"
+              ],
+              "answer": "retko"
+            },
+            {
+              "id": "t8",
+              "text": "Vi ___ radite nedeljom.",
+              "options": [
+                "nikad",
+                "uvek"
+              ],
+              "answer": "nikad"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "order",
+          "titleEn": "Poređajte reči u ispravan red",
+          "instructionRu": "Составьте предложение из слов.",
+          "tasks": [
+            {
+              "id": "t1",
+              "words": [
+                "uvek",
+                "Ja",
+                "kafu",
+                "pijem",
+                "ujutru"
+              ],
+              "answer": "Ja uvek pijem kafu ujutru."
+            },
+            {
+              "id": "t2",
+              "words": [
+                "nikad",
+                "Ona",
+                "ne",
+                "kasni"
+              ],
+              "answer": "Ona nikad ne kasni."
+            },
+            {
+              "id": "t3",
+              "words": [
+                "često",
+                "Mi",
+                "gledamo",
+                "filmove"
+              ],
+              "answer": "Mi često gledamo filmove."
+            },
+            {
+              "id": "t4",
+              "words": [
+                "ponekad",
+                "Ti",
+                "čitaš",
+                "uveče"
+              ],
+              "answer": "Ti ponekad čitaš uveče."
+            },
+            {
+              "id": "t5",
+              "words": [
+                "retko",
+                "Oni",
+                "idu",
+                "u pozorište"
+              ],
+              "answer": "Oni retko idu u pozorište."
+            },
+            {
+              "id": "t6",
+              "words": [
+                "uvek",
+                "Vi",
+                "dolazite",
+                "na vreme"
+              ],
+              "answer": "Vi uvek dolazite na vreme."
+            },
+            {
+              "id": "t7",
+              "words": [
+                "nikad",
+                "Ja",
+                "ne",
+                "pijem",
+                "kafu"
+              ],
+              "answer": "Ja nikad ne pijem kafu."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Я всегда пью кофе утром.",
+              "answer": "Ja uvek pijem kafu ujutru."
+            },
+            {
+              "id": "t2",
+              "text": "Она никогда не опаздывает.",
+              "answer": "Ona nikad ne kasni."
+            },
+            {
+              "id": "t3",
+              "text": "Мы часто смотрим фильмы.",
+              "answer": "Mi često gledamo filmove."
+            },
+            {
+              "id": "t4",
+              "text": "Он иногда читает вечером.",
+              "answer": "On ponekad čita uveče."
+            },
+            {
+              "id": "t5",
+              "text": "Они редко ходят в театр.",
+              "answer": "Oni retko idu u pozorište."
+            },
+            {
+              "id": "t6",
+              "text": "Вы всегда приходите вовремя.",
+              "answer": "Vi uvek dolazite na vreme."
+            },
+            {
+              "id": "t7",
+              "text": "Я никогда не пью кофе.",
+              "answer": "Ja nikad ne pijem kafu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-07",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "pronouns",
+      "categoryTitleEn": "Pronouns",
+      "categoryTitleRu": "Местоимения",
+      "titleEn": "Personal Pronouns (subject and object)",
+      "titleSr": "Lične zamenice",
+      "titleRu": "Личные местоимения",
+      "rule": {
+        "summaryRu": "| Лицо | Именительный | Винительный (краткая форма) |\n|---|---|---|\n| ja | ja | me |\n| ti | ti | te |\n| on | on | ga |\n| ona | ona | je |\n| ono | ono | ga |\n| mi | mi | nas |\n| vi | vi | vas |\n| oni/one/ona | oni/one/ona | ih |",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильное местоимение.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ sam student.",
+              "options": [
+                "Ja",
+                "Me",
+                "Mi"
+              ],
+              "answer": "Ja"
+            },
+            {
+              "id": "t2",
+              "text": "___ si iz Rusije.",
+              "options": [
+                "Ti",
+                "Te",
+                "Vi"
+              ],
+              "answer": "Ti"
+            },
+            {
+              "id": "t3",
+              "text": "___ je nastavnica.",
+              "options": [
+                "Ona",
+                "Je",
+                "Nju"
+              ],
+              "answer": "Ona"
+            },
+            {
+              "id": "t4",
+              "text": "___ smo u školi.",
+              "options": [
+                "Mi",
+                "Nas",
+                "Nam"
+              ],
+              "answer": "Mi"
+            },
+            {
+              "id": "t5",
+              "text": "___ ste umorni.",
+              "options": [
+                "Vi",
+                "Vas",
+                "Vam"
+              ],
+              "answer": "Vi"
+            },
+            {
+              "id": "t6",
+              "text": "___ su kod kuće.",
+              "options": [
+                "Oni",
+                "Ih",
+                "Im"
+              ],
+              "answer": "Oni"
+            },
+            {
+              "id": "t7",
+              "text": "Marko je moj brat. ___ je student.",
+              "options": [
+                "On",
+                "Ga",
+                "Mu"
+              ],
+              "answer": "On"
+            },
+            {
+              "id": "t8",
+              "text": "Ana je moja sestra. ___ je lekar.",
+              "options": [
+                "Ona",
+                "Je",
+                "Nju"
+              ],
+              "answer": "Ona"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnom zamenicom objekta",
+          "instructionRu": "Вставьте правильное местоимение в винительном падеже.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko je tu. Vidiš li ___?",
+              "answer": "ga"
+            },
+            {
+              "id": "t2",
+              "text": "Ana je tu. Vidiš li ___?",
+              "answer": "je"
+            },
+            {
+              "id": "t3",
+              "text": "Roditelji su tu. Vidiš li ___?",
+              "answer": "ih"
+            },
+            {
+              "id": "t4",
+              "text": "Ja sam tu. Vidiš li ___?",
+              "answer": "me"
+            },
+            {
+              "id": "t5",
+              "text": "Mi smo tu. Vidiš li ___?",
+              "answer": "nas"
+            },
+            {
+              "id": "t6",
+              "text": "Vi ste tu. Vidiš li ___?",
+              "answer": "vas"
+            },
+            {
+              "id": "t7",
+              "text": "Deca su tu. Vidiš li ___?",
+              "answer": "ih"
+            },
+            {
+              "id": "t8",
+              "text": "On je tu. Vidiš li ___?",
+              "answer": "ga"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "transform",
+          "titleEn": "Zamenite imenicu zamenicom",
+          "instructionRu": "Замените дополнение местоимением.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Vidim Marka.",
+              "answer": "Vidim ga."
+            },
+            {
+              "id": "t2",
+              "text": "Vidim Anu.",
+              "answer": "Vidim je."
+            },
+            {
+              "id": "t3",
+              "text": "Volim roditelje.",
+              "answer": "Volim ih."
+            },
+            {
+              "id": "t4",
+              "text": "Čekam tebe.",
+              "answer": "Čekam te."
+            },
+            {
+              "id": "t5",
+              "text": "Poznajem Mariju.",
+              "answer": "Poznajem je."
+            },
+            {
+              "id": "t6",
+              "text": "Gledam film.",
+              "answer": "Gledam ga."
+            },
+            {
+              "id": "t7",
+              "text": "Kupujem knjige.",
+              "answer": "Kupujem ih."
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильное местоимение.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko je moj prijatelj. Ja ___ volim.",
+              "options": [
+                "ga",
+                "je",
+                "ih"
+              ],
+              "answer": "ga"
+            },
+            {
+              "id": "t2",
+              "text": "Ana je moja sestra. Ja ___ volim.",
+              "options": [
+                "ga",
+                "je",
+                "ih"
+              ],
+              "answer": "je"
+            },
+            {
+              "id": "t3",
+              "text": "Knjige su nove. Ja ___ čitam.",
+              "options": [
+                "ga",
+                "je",
+                "ih"
+              ],
+              "answer": "ih"
+            },
+            {
+              "id": "t4",
+              "text": "Ti si dobar student. Ja ___ znam.",
+              "options": [
+                "te",
+                "vas",
+                "ga"
+              ],
+              "answer": "te"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ste moji prijatelji. Ja ___ volim.",
+              "options": [
+                "te",
+                "vas",
+                "ih"
+              ],
+              "answer": "vas"
+            },
+            {
+              "id": "t6",
+              "text": "Mi smo studenti. Profesor ___ zna.",
+              "options": [
+                "nas",
+                "vas",
+                "ih"
+              ],
+              "answer": "nas"
+            },
+            {
+              "id": "t7",
+              "text": "Oni su deca. Ja ___ čuvam.",
+              "options": [
+                "ga",
+                "je",
+                "ih"
+              ],
+              "answer": "ih"
+            },
+            {
+              "id": "t8",
+              "text": "Ona je lekar. Ja ___ poznajem.",
+              "options": [
+                "ga",
+                "je",
+                "ih"
+              ],
+              "answer": "je"
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Я вижу Марко.",
+              "answer": "Vidim Marka."
+            },
+            {
+              "id": "t2",
+              "text": "Я вижу его.",
+              "answer": "Vidim ga."
+            },
+            {
+              "id": "t3",
+              "text": "Я вижу её.",
+              "answer": "Vidim je."
+            },
+            {
+              "id": "t4",
+              "text": "Я вижу их.",
+              "answer": "Vidim ih."
+            },
+            {
+              "id": "t5",
+              "text": "Ты меня знаешь?",
+              "answer": "Da li me znaš?"
+            },
+            {
+              "id": "t6",
+              "text": "Мы вас ждём.",
+              "answer": "Čekamo vas."
+            },
+            {
+              "id": "t7",
+              "text": "Он нас знает.",
+              "answer": "On nas zna."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-08",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "pronouns",
+      "categoryTitleEn": "Pronouns",
+      "categoryTitleRu": "Местоимения",
+      "titleEn": "Possessive Pronouns",
+      "titleSr": "Prisvojne zamenice",
+      "titleRu": "Притяжательные местоимения",
+      "rule": {
+        "summaryRu": "притяжательное местоимение согласуется с существительным.\n| | м.р. | ж.р. | ср.р. | мн.ч. |\n|---|---|---|---|---|\n| ja | moj | moja | moje | moji / moje / moja |\n| ti | tvoj | tvoja | tvoje | tvoji / tvoje / tvoja |\n| on | njegov | njegova | njegovo | njegovi / njegove / njegova |\n| ona | njen | njena | njeno | njeni / njene / njena |\n| mi | naš | naša | naše | naši / naše / naša |\n| vi | vaš | vaša | vaše | vaši / vaše / vaša |\n| oni | njihov | njihova | njihovo | njihovi / njihove / njihova |",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je ___ grad.",
+              "options": [
+                "moj",
+                "moja",
+                "moje"
+              ],
+              "answer": "moj"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je ___ kuća.",
+              "options": [
+                "moj",
+                "moja",
+                "moje"
+              ],
+              "answer": "moja"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je ___ selo.",
+              "options": [
+                "moj",
+                "moja",
+                "moje"
+              ],
+              "answer": "moje"
+            },
+            {
+              "id": "t4",
+              "text": "Ovo su ___ gradovi.",
+              "options": [
+                "moj",
+                "moji",
+                "moje"
+              ],
+              "answer": "moji"
+            },
+            {
+              "id": "t5",
+              "text": "Ovo su ___ kuće.",
+              "options": [
+                "moj",
+                "moji",
+                "moje"
+              ],
+              "answer": "moje"
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su ___ sela.",
+              "options": [
+                "moj",
+                "moji",
+                "moja"
+              ],
+              "answer": "moja"
+            },
+            {
+              "id": "t7",
+              "text": "Ana je ___ sestra.",
+              "options": [
+                "tvoj",
+                "tvoja",
+                "tvoje"
+              ],
+              "answer": "tvoja"
+            },
+            {
+              "id": "t8",
+              "text": "Marko je ___ brat.",
+              "options": [
+                "tvoj",
+                "tvoja",
+                "tvoje"
+              ],
+              "answer": "tvoj"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim posesivnim oblikom",
+          "instructionRu": "Образуйте притяжательное местоимение от местоимения в скобках.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je ___ (ja) knjiga.",
+              "answer": "moja"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je ___ (ti) grad.",
+              "answer": "tvoj"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je ___ (on) kuća.",
+              "answer": "njegova"
+            },
+            {
+              "id": "t4",
+              "text": "Ovo je ___ (ona) selo.",
+              "answer": "njeno"
+            },
+            {
+              "id": "t5",
+              "text": "Ovo su ___ (mi) prijatelji.",
+              "answer": "naši"
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su ___ (vi) knjige.",
+              "answer": "vaše"
+            },
+            {
+              "id": "t7",
+              "text": "Ovo su ___ (oni) deca.",
+              "answer": "njihova"
+            },
+            {
+              "id": "t8",
+              "text": "Ovo je ___ (ja) pismo.",
+              "answer": "moje"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je ___ automobil.",
+              "options": [
+                "moj",
+                "moja",
+                "moje"
+              ],
+              "answer": "moj"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je ___ torba.",
+              "options": [
+                "tvoj",
+                "tvoja",
+                "tvoje"
+              ],
+              "answer": "tvoja"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je ___ dete.",
+              "options": [
+                "njegov",
+                "njegova",
+                "njegovo"
+              ],
+              "answer": "njegovo"
+            },
+            {
+              "id": "t4",
+              "text": "Ovo su ___ roditelji.",
+              "options": [
+                "naš",
+                "naši",
+                "naše"
+              ],
+              "answer": "naši"
+            },
+            {
+              "id": "t5",
+              "text": "Ovo su ___ sestre.",
+              "options": [
+                "vaš",
+                "vaši",
+                "vaše"
+              ],
+              "answer": "vaše"
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su ___ sela.",
+              "options": [
+                "njihov",
+                "njihovi",
+                "njihova"
+              ],
+              "answer": "njihova"
+            },
+            {
+              "id": "t7",
+              "text": "Ana je ___ drugarica.",
+              "options": [
+                "moj",
+                "moja",
+                "moje"
+              ],
+              "answer": "moja"
+            },
+            {
+              "id": "t8",
+              "text": "Marko je ___ prijatelj.",
+              "options": [
+                "njen",
+                "njena",
+                "njeno"
+              ],
+              "answer": "njen"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Zamenite «od + imenica» posesivnom zamenicom",
+          "instructionRu": "Замените конструкцию «od + существительное» притяжательным местоимением.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je knjiga od Marka.",
+              "answer": "Ovo je njegova knjiga."
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je kuća od Ane.",
+              "answer": "Ovo je njena kuća."
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je auto od nas.",
+              "answer": "Ovo je naš auto."
+            },
+            {
+              "id": "t4",
+              "text": "Ovo je torba od tebe.",
+              "answer": "Ovo je tvoja torba."
+            },
+            {
+              "id": "t5",
+              "text": "Ovo je pismo od mene.",
+              "answer": "Ovo je moje pismo."
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su knjige od vas.",
+              "answer": "Ovo su vaše knjige."
+            },
+            {
+              "id": "t7",
+              "text": "Ovo su deca od njih.",
+              "answer": "Ovo su njihova deca."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Это мой город.",
+              "answer": "Ovo je moj grad."
+            },
+            {
+              "id": "t2",
+              "text": "Это твоя книга.",
+              "answer": "Ovo je tvoja knjiga."
+            },
+            {
+              "id": "t3",
+              "text": "Это его дом.",
+              "answer": "Ovo je njegova kuća.",
+              "alternatives": [
+                "Ovo je njegova kuća.",
+                "Ovo je njegov dom."
+              ]
+            },
+            {
+              "id": "t4",
+              "text": "Это её село.",
+              "answer": "Ovo je njeno selo."
+            },
+            {
+              "id": "t5",
+              "text": "Это наши друзья.",
+              "answer": "Ovo su naši prijatelji."
+            },
+            {
+              "id": "t6",
+              "text": "Это ваши дети.",
+              "answer": "Ovo su vaša deca."
+            },
+            {
+              "id": "t7",
+              "text": "Это их машина.",
+              "answer": "Ovo je njihov auto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-09",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "questions",
+      "categoryTitleEn": "Questions",
+      "categoryTitleRu": "Вопросы",
+      "titleEn": "Word Order in Questions",
+      "titleSr": "Red reči u pitanju",
+      "titleRu": "Порядок слов в вопросе",
+      "rule": {
+        "summaryRu": "- Общий вопрос: **Da li** + подлежащее + глагол? *Da li si student?*\n- С вопросительным словом: **вопрос + глагол + подлежащее?** *Gde živiš?*\n- Вопросительные слова: ko, šta, gde, kada, kako, zašto, koliko, koji.",
+        "examples": [
+          {
+            "sr": "Da li si student?",
+            "ru": ""
+          },
+          {
+            "sr": "Gde živiš?",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильное вопросительное слово.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ se zoveš?",
+              "options": [
+                "Kako",
+                "Šta",
+                "Gde"
+              ],
+              "answer": "Kako"
+            },
+            {
+              "id": "t2",
+              "text": "___ živiš?",
+              "options": [
+                "Gde",
+                "Kada",
+                "Ko"
+              ],
+              "answer": "Gde"
+            },
+            {
+              "id": "t3",
+              "text": "___ radiš?",
+              "options": [
+                "Šta",
+                "Kako",
+                "Gde"
+              ],
+              "answer": "Šta"
+            },
+            {
+              "id": "t4",
+              "text": "___ dolaziš?",
+              "options": [
+                "Kada",
+                "Ko",
+                "Šta"
+              ],
+              "answer": "Kada"
+            },
+            {
+              "id": "t5",
+              "text": "___ je to?",
+              "options": [
+                "Ko",
+                "Šta",
+                "Kako"
+              ],
+              "answer": "Ko"
+            },
+            {
+              "id": "t6",
+              "text": "___ si?",
+              "options": [
+                "Kako",
+                "Ko",
+                "Šta"
+              ],
+              "answer": "Kako"
+            },
+            {
+              "id": "t7",
+              "text": "___ je škola?",
+              "options": [
+                "Gde",
+                "Kada",
+                "Ko"
+              ],
+              "answer": "Gde"
+            },
+            {
+              "id": "t8",
+              "text": "___ imaš godina?",
+              "options": [
+                "Koliko",
+                "Kako",
+                "Šta"
+              ],
+              "answer": "Koliko"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite pitanja ispravnom upitnom rečju",
+          "instructionRu": "Вставьте вопросительное слово.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ se zoveš?",
+              "answer": "Kako"
+            },
+            {
+              "id": "t2",
+              "text": "___ živiš?",
+              "answer": "Gde"
+            },
+            {
+              "id": "t3",
+              "text": "___ učiš srpski?",
+              "answer": "Zašto"
+            },
+            {
+              "id": "t4",
+              "text": "___ je tvoj brat?",
+              "answer": "Ko"
+            },
+            {
+              "id": "t5",
+              "text": "___ imaš godina?",
+              "answer": "Koliko"
+            },
+            {
+              "id": "t6",
+              "text": "___ dolaziš?",
+              "answer": "Kada"
+            },
+            {
+              "id": "t7",
+              "text": "___ je ovo?",
+              "answer": "Šta"
+            },
+            {
+              "id": "t8",
+              "text": "___ knjigu čitaš?",
+              "answer": "Koju"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "order",
+          "titleEn": "Poređajte reči u ispravan red",
+          "instructionRu": "Составьте вопрос из слов.",
+          "tasks": [
+            {
+              "id": "t1",
+              "words": [
+                "se",
+                "Kako",
+                "zoveš",
+                "?"
+              ],
+              "answer": "Kako se zoveš?"
+            },
+            {
+              "id": "t2",
+              "words": [
+                "živiš",
+                "Gde",
+                "?"
+              ],
+              "answer": "Gde živiš?"
+            },
+            {
+              "id": "t3",
+              "words": [
+                "radiš",
+                "Šta",
+                "?"
+              ],
+              "answer": "Šta radiš?"
+            },
+            {
+              "id": "t4",
+              "words": [
+                "dolaziš",
+                "Kada",
+                "?"
+              ],
+              "answer": "Kada dolaziš?"
+            },
+            {
+              "id": "t5",
+              "words": [
+                "je",
+                "Ko",
+                "to",
+                "?"
+              ],
+              "answer": "Ko je to?"
+            },
+            {
+              "id": "t6",
+              "words": [
+                "imaš",
+                "Koliko",
+                "godina",
+                "?"
+              ],
+              "answer": "Koliko imaš godina?"
+            },
+            {
+              "id": "t7",
+              "words": [
+                "učiš",
+                "Zašto",
+                "srpski",
+                "?"
+              ],
+              "answer": "Zašto učiš srpski?"
+            },
+            {
+              "id": "t8",
+              "words": [
+                "je",
+                "Gde",
+                "škola",
+                "?"
+              ],
+              "answer": "Gde je škola?"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite pitanja za odgovore",
+          "instructionRu": "Напишите вопрос к ответу.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Zovem se Ana.",
+              "answer": "Kako se zoveš?"
+            },
+            {
+              "id": "t2",
+              "text": "Živim u Beogradu.",
+              "answer": "Gde živiš?"
+            },
+            {
+              "id": "t3",
+              "text": "Imam dvadeset godina.",
+              "answer": "Koliko imaš godina?"
+            },
+            {
+              "id": "t4",
+              "text": "Učim srpski zato što volim Srbiju.",
+              "answer": "Zašto učiš srpski?"
+            },
+            {
+              "id": "t5",
+              "text": "Dolazim sutra.",
+              "answer": "Kada dolaziš?"
+            },
+            {
+              "id": "t6",
+              "text": "To je Marko.",
+              "answer": "Ko je to?"
+            },
+            {
+              "id": "t7",
+              "text": "Čitam knjigu.",
+              "answer": "Šta čitaš?"
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Как тебя зовут?",
+              "answer": "Kako se zoveš?"
+            },
+            {
+              "id": "t2",
+              "text": "Где ты живёшь?",
+              "answer": "Gde živiš?"
+            },
+            {
+              "id": "t3",
+              "text": "Что ты делаешь?",
+              "answer": "Šta radiš?"
+            },
+            {
+              "id": "t4",
+              "text": "Когда ты приходишь?",
+              "answer": "Kada dolaziš?"
+            },
+            {
+              "id": "t5",
+              "text": "Сколько тебе лет?",
+              "answer": "Koliko imaš godina?"
+            },
+            {
+              "id": "t6",
+              "text": "Кто это?",
+              "answer": "Ko je to?"
+            },
+            {
+              "id": "t7",
+              "text": "Почему ты учишь сербский?",
+              "answer": "Zašto učiš srpski?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-10",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "sentences",
+      "categoryTitleEn": "Sentences",
+      "categoryTitleRu": "Предложения",
+      "titleEn": "There is / There are",
+      "titleSr": "Ima / nema",
+      "titleRu": "Конструкция ima / nema (есть / нет)",
+      "rule": {
+        "summaryRu": "**ima** (есть) и **nema** (нет) + родительный падеж.\nIma kafe. Nema mleka. Ima knjiga. Nema problema.\nВопрос: **Ima li…?** *Ima li kafe?*\nОтрицание: **nema** (не «ne ima»).",
+        "examples": [
+          {
+            "sr": "Ima li kafe?",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант по смыслу.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "(В магазине есть кофе?) ___ li kafe?",
+              "options": [
+                "Ima",
+                "Nema"
+              ],
+              "answer": "Ima"
+            },
+            {
+              "id": "t2",
+              "text": "(Молока нет.) ___ mleka.",
+              "options": [
+                "Ima",
+                "Nema"
+              ],
+              "answer": "Nema"
+            },
+            {
+              "id": "t3",
+              "text": "(В городе много людей.) U gradu ___ mnogo ljudi.",
+              "options": [
+                "ima",
+                "nema"
+              ],
+              "answer": "ima"
+            },
+            {
+              "id": "t4",
+              "text": "(Есть проблема?) ___ li problema?",
+              "options": [
+                "Ima",
+                "Nema"
+              ],
+              "answer": "Ima"
+            },
+            {
+              "id": "t5",
+              "text": "(Сегодня нет времени.) Danas ___ vremena.",
+              "options": [
+                "ima",
+                "nema"
+              ],
+              "answer": "nema"
+            },
+            {
+              "id": "t6",
+              "text": "(В комнате есть стулья.) U sobi ___ stolica.",
+              "options": [
+                "ima",
+                "nema"
+              ],
+              "answer": "ima"
+            },
+            {
+              "id": "t7",
+              "text": "(Дома нет хлеба.) ___ hleba u kući.",
+              "options": [
+                "Ima",
+                "Nema"
+              ],
+              "answer": "Nema"
+            },
+            {
+              "id": "t8",
+              "text": "(Есть вода?) ___ li vode?",
+              "options": [
+                "Ima",
+                "Nema"
+              ],
+              "answer": "Ima"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice sa *ima* ili *nema*",
+          "instructionRu": "Вставьте ima или nema по смыслу.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ li kafe? (есть?)",
+              "answer": "Ima"
+            },
+            {
+              "id": "t2",
+              "text": "Ne, ___ kafe. (нет)",
+              "answer": "nema"
+            },
+            {
+              "id": "t3",
+              "text": "U gradu ___ mnogo ljudi. (есть)",
+              "answer": "ima"
+            },
+            {
+              "id": "t4",
+              "text": "Danas ___ vremena. (нет)",
+              "answer": "nema"
+            },
+            {
+              "id": "t5",
+              "text": "___ li problema? (есть?)",
+              "answer": "Ima"
+            },
+            {
+              "id": "t6",
+              "text": "Ne, ___ problema. (нет)",
+              "answer": "nema"
+            },
+            {
+              "id": "t7",
+              "text": "U sobi ___ stolica. (есть)",
+              "answer": "ima"
+            },
+            {
+              "id": "t8",
+              "text": "___ hleba u kući. (нет)",
+              "answer": "Nema"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Izaberite ispravan oblik imenice",
+          "instructionRu": "Выберите правильную форму существительного.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ima ___ .",
+              "options": [
+                "kafa",
+                "kafe"
+              ],
+              "answer": "kafe"
+            },
+            {
+              "id": "t2",
+              "text": "Nema ___ .",
+              "options": [
+                "voda",
+                "vode"
+              ],
+              "answer": "vode"
+            },
+            {
+              "id": "t3",
+              "text": "Ima ___ .",
+              "options": [
+                "hleb",
+                "hleba"
+              ],
+              "answer": "hleba"
+            },
+            {
+              "id": "t4",
+              "text": "Nema ___ .",
+              "options": [
+                "mleko",
+                "mleka"
+              ],
+              "answer": "mleka"
+            },
+            {
+              "id": "t5",
+              "text": "Ima ___ .",
+              "options": [
+                "knjiga",
+                "knjige"
+              ],
+              "answer": "knjiga"
+            },
+            {
+              "id": "t6",
+              "text": "Nema ___ .",
+              "options": [
+                "jabuka",
+                "jabuke"
+              ],
+              "answer": "jabuka"
+            },
+            {
+              "id": "t7",
+              "text": "Ima ___ .",
+              "options": [
+                "ljudi",
+                "ljude"
+              ],
+              "answer": "ljudi"
+            },
+            {
+              "id": "t8",
+              "text": "Nema ___ .",
+              "options": [
+                "vreme",
+                "vremena"
+              ],
+              "answer": "vremena"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Замените «ima» на «nema».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ima kafe.",
+              "answer": "Nema kafe."
+            },
+            {
+              "id": "t2",
+              "text": "Ima hleba.",
+              "answer": "Nema hleba."
+            },
+            {
+              "id": "t3",
+              "text": "Ima mleka.",
+              "answer": "Nema mleka."
+            },
+            {
+              "id": "t4",
+              "text": "Ima vode.",
+              "answer": "Nema vode."
+            },
+            {
+              "id": "t5",
+              "text": "Ima knjiga.",
+              "answer": "Nema knjiga."
+            },
+            {
+              "id": "t6",
+              "text": "Ima jabuka.",
+              "answer": "Nema jabuka."
+            },
+            {
+              "id": "t7",
+              "text": "Ima ljudi.",
+              "answer": "Nema ljudi."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Есть кофе?",
+              "answer": "Ima li kafe?"
+            },
+            {
+              "id": "t2",
+              "text": "Нет молока.",
+              "answer": "Nema mleka."
+            },
+            {
+              "id": "t3",
+              "text": "В городе много людей.",
+              "answer": "U gradu ima mnogo ljudi."
+            },
+            {
+              "id": "t4",
+              "text": "Сегодня нет времени.",
+              "answer": "Danas nema vremena."
+            },
+            {
+              "id": "t5",
+              "text": "В комнате есть стулья.",
+              "answer": "U sobi ima stolica."
+            },
+            {
+              "id": "t6",
+              "text": "Нет хлеба.",
+              "answer": "Nema hleba."
+            },
+            {
+              "id": "t7",
+              "text": "Есть вода?",
+              "answer": "Ima li vode?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-11",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "verbs",
+      "categoryTitleEn": "Verbs",
+      "categoryTitleRu": "Глаголы",
+      "titleEn": "To have",
+      "titleSr": "Glagol imati",
+      "titleRu": "Глагол imati (иметь)",
+      "rule": {
+        "summaryRu": "**imam, imaš, ima, imamo, imate, imaju**.\nОтрицание: **nemam, nemaš, nema, nemamo, nemate, nemaju**.\nВозраст: *Imam dvadeset godina.* (Мне двадцать лет.)",
+        "examples": [
+          {
+            "sr": "Imam dvadeset godina.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ knjigu.",
+              "options": [
+                "imam",
+                "imaš",
+                "ima"
+              ],
+              "answer": "imam"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ psa.",
+              "options": [
+                "imam",
+                "imaš",
+                "ima"
+              ],
+              "answer": "imaš"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ sestru.",
+              "options": [
+                "imam",
+                "imaš",
+                "ima"
+              ],
+              "answer": "ima"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ auto.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imamo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ decu.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imate"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ kuću.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imaju"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ dvadeset godina.",
+              "options": [
+                "imam",
+                "imaš",
+                "ima"
+              ],
+              "answer": "ima"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i Ana ___ psa.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imamo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom glagola *imati*",
+          "instructionRu": "Поставьте глагол imati в правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ brata.",
+              "answer": "imam"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ sestru.",
+              "answer": "imaš"
+            },
+            {
+              "id": "t3",
+              "text": "On ___ auto.",
+              "answer": "ima"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ kuću.",
+              "answer": "imamo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ decu.",
+              "answer": "imate"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ psa.",
+              "answer": "imaju"
+            },
+            {
+              "id": "t7",
+              "text": "Ana ___ dvadeset godina.",
+              "answer": "ima"
+            },
+            {
+              "id": "t8",
+              "text": "Ja ___ vremena.",
+              "answer": "imam"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko ___ brata.",
+              "options": [
+                "ima",
+                "imam",
+                "imaju"
+              ],
+              "answer": "ima"
+            },
+            {
+              "id": "t2",
+              "text": "Ja ___ sestru.",
+              "options": [
+                "ima",
+                "imam",
+                "imate"
+              ],
+              "answer": "imam"
+            },
+            {
+              "id": "t3",
+              "text": "Mi ___ auto.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imamo"
+            },
+            {
+              "id": "t4",
+              "text": "Vi ___ decu.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imate"
+            },
+            {
+              "id": "t5",
+              "text": "Oni ___ kuću.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imaju"
+            },
+            {
+              "id": "t6",
+              "text": "Ana ___ dvadeset godina.",
+              "options": [
+                "ima",
+                "imam",
+                "imaš"
+              ],
+              "answer": "ima"
+            },
+            {
+              "id": "t7",
+              "text": "Ti ___ psa.",
+              "options": [
+                "ima",
+                "imaš",
+                "imate"
+              ],
+              "answer": "imaš"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i ti ___ vremena.",
+              "options": [
+                "imamo",
+                "imate",
+                "imaju"
+              ],
+              "answer": "imamo"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Напишите отрицательные предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja imam brata.",
+              "answer": "Ja nemam brata."
+            },
+            {
+              "id": "t2",
+              "text": "Ti imaš sestru.",
+              "answer": "Ti nemaš sestru."
+            },
+            {
+              "id": "t3",
+              "text": "Ona ima auto.",
+              "answer": "Ona nema auto."
+            },
+            {
+              "id": "t4",
+              "text": "Mi imamo kuću.",
+              "answer": "Mi nemamo kuću."
+            },
+            {
+              "id": "t5",
+              "text": "Vi imate decu.",
+              "answer": "Vi nemate decu."
+            },
+            {
+              "id": "t6",
+              "text": "Oni imaju psa.",
+              "answer": "Oni nemaju psa."
+            },
+            {
+              "id": "t7",
+              "text": "Marko ima vremena.",
+              "answer": "Marko nema vremena."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "transform",
+          "titleEn": "Napišite pitanja",
+          "instructionRu": "Напишите вопросы, начиная с «Da li».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ti imaš brata.",
+              "answer": "Da li imaš brata?"
+            },
+            {
+              "id": "t2",
+              "text": "Ona ima sestru.",
+              "answer": "Da li ona ima sestru?"
+            },
+            {
+              "id": "t3",
+              "text": "Vi imate auto.",
+              "answer": "Da li imate auto?"
+            },
+            {
+              "id": "t4",
+              "text": "Oni imaju kuću.",
+              "answer": "Da li oni imaju kuću?"
+            },
+            {
+              "id": "t5",
+              "text": "Mi imamo decu.",
+              "answer": "Da li imamo decu?"
+            },
+            {
+              "id": "t6",
+              "text": "Marko ima psa.",
+              "answer": "Da li Marko ima psa?"
+            },
+            {
+              "id": "t7",
+              "text": "Ana ima vremena.",
+              "answer": "Da li Ana ima vremena?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-12",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "verbs",
+      "categoryTitleEn": "Verbs",
+      "categoryTitleRu": "Глаголы",
+      "titleEn": "Reflexive Verbs",
+      "titleSr": "Povratni glagoli (se)",
+      "titleRu": "Возвратные глаголы (se)",
+      "rule": {
+        "summaryRu": "частица **se** стоит после глагола (в начале предложения — после первого слова).\nzvati se: **zovem se, zoveš se, zove se, zovemo se, zovete se, zovu se**\numivati se, oblačiti se, igrati se, radovati se.",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ zovem Ana.",
+              "options": [
+                "se",
+                "me"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t2",
+              "text": "Kako ___ zoveš?",
+              "options": [
+                "se",
+                "te"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t3",
+              "text": "On ___ zove Marko.",
+              "options": [
+                "se",
+                "ga"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ zovemo Petrovi.",
+              "options": [
+                "se",
+                "nas"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t5",
+              "text": "Ona ___ umiva.",
+              "options": [
+                "se",
+                "je"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t6",
+              "text": "Deca ___ igraju.",
+              "options": [
+                "se",
+                "ih"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t7",
+              "text": "Ti ___ oblačiš.",
+              "options": [
+                "se",
+                "te"
+              ],
+              "answer": "se"
+            },
+            {
+              "id": "t8",
+              "text": "Oni ___ raduju.",
+              "options": [
+                "se",
+                "ih"
+              ],
+              "answer": "se"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom povratnog glagola",
+          "instructionRu": "Поставьте возвратный глагол в правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ (zvati se) Ana.",
+              "answer": "se zovem"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ (zvati se) Marko.",
+              "answer": "se zoveš"
+            },
+            {
+              "id": "t3",
+              "text": "On ___ (zvati se) Petar.",
+              "answer": "se zove"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ (zvati se) Ana i Marko.",
+              "answer": "se zovemo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ (zvati se) Petar i Ana.",
+              "answer": "se zovete"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ (zvati se) Marko i Ana.",
+              "answer": "se zovu"
+            },
+            {
+              "id": "t7",
+              "text": "Ona ___ (umivati se) ujutru.",
+              "answer": "se umiva"
+            },
+            {
+              "id": "t8",
+              "text": "Deca ___ (igrati se) u parku.",
+              "answer": "se igraju"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "fill",
+          "titleEn": "Dopunite tekst ispravnim oblicima",
+          "instructionRu": "Заполните пропуски правильными формами возвратных глаголов.",
+          "text": "Moja porodica i ja ___ (1) zovemo Petrovi. Ja ___ (2) zovem Ana. Moj brat ___ (3) zove Marko. Ujutru ja ___ (4) umivam, a Marko ___ (5) oblači. Posle škole mi ___ (6) igramo u parku. Mama ___ (7) raduje kada dođemo kući. Ona ___ (8) zove Marija.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "(1)",
+              "answer": "se zovemo"
+            },
+            {
+              "id": "t2",
+              "text": "(2)",
+              "answer": "se zovem"
+            },
+            {
+              "id": "t3",
+              "text": "(3)",
+              "answer": "se zove"
+            },
+            {
+              "id": "t4",
+              "text": "(4)",
+              "answer": "se umivam"
+            },
+            {
+              "id": "t5",
+              "text": "(5)",
+              "answer": "se oblači"
+            },
+            {
+              "id": "t6",
+              "text": "(6)",
+              "answer": "se igramo"
+            },
+            {
+              "id": "t7",
+              "text": "(7)",
+              "answer": "se raduje"
+            },
+            {
+              "id": "t8",
+              "text": "(8)",
+              "answer": "se zove"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "order",
+          "titleEn": "Poređajte reči u ispravan red",
+          "instructionRu": "Составьте предложение из слов.",
+          "tasks": [
+            {
+              "id": "t1",
+              "words": [
+                "se",
+                "Ja",
+                "zovem",
+                "Ana"
+              ],
+              "answer": "Ja se zovem Ana."
+            },
+            {
+              "id": "t2",
+              "words": [
+                "se",
+                "Kako",
+                "zoveš",
+                "?"
+              ],
+              "answer": "Kako se zoveš?"
+            },
+            {
+              "id": "t3",
+              "words": [
+                "se",
+                "On",
+                "zove",
+                "Marko"
+              ],
+              "answer": "On se zove Marko."
+            },
+            {
+              "id": "t4",
+              "words": [
+                "se",
+                "Mi",
+                "zovemo",
+                "Petrovi"
+              ],
+              "answer": "Mi se zovemo Petrovi."
+            },
+            {
+              "id": "t5",
+              "words": [
+                "se",
+                "Deca",
+                "igraju",
+                "u parku"
+              ],
+              "answer": "Deca se igraju u parku."
+            },
+            {
+              "id": "t6",
+              "words": [
+                "se",
+                "Ona",
+                "umiva",
+                "ujutru"
+              ],
+              "answer": "Ona se umiva ujutru."
+            },
+            {
+              "id": "t7",
+              "words": [
+                "se",
+                "Oni",
+                "raduju",
+                "poklonu"
+              ],
+              "answer": "Oni se raduju poklonu."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Как тебя зовут?",
+              "answer": "Kako se zoveš?"
+            },
+            {
+              "id": "t2",
+              "text": "Меня зовут Анна.",
+              "answer": "Ja se zovem Ana."
+            },
+            {
+              "id": "t3",
+              "text": "Его зовут Марко.",
+              "answer": "On se zove Marko."
+            },
+            {
+              "id": "t4",
+              "text": "Мы — Петровичи.",
+              "answer": "Mi se zovemo Petrovi."
+            },
+            {
+              "id": "t5",
+              "text": "Дети играют в парке.",
+              "answer": "Deca se igraju u parku."
+            },
+            {
+              "id": "t6",
+              "text": "Она умывается утром.",
+              "answer": "Ona se umiva ujutru."
+            },
+            {
+              "id": "t7",
+              "text": "Они радуются подарку.",
+              "answer": "Oni se raduju poklonu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-13",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "modals",
+      "categoryTitleEn": "Modals",
+      "categoryTitleRu": "Модальные глаголы",
+      "titleEn": "Can / Can't",
+      "titleSr": "Moći / ne moći",
+      "titleRu": "Moći / ne moći (мочь / не мочь)",
+      "rule": {
+        "summaryRu": "**mogu, možeš, može, možemo, možete, mogu**.\nОтрицание: **ne mogu, ne možeš, ne može, ne možemo, ne možete, ne mogu**.\nКонструкция: **moći + da + глагол** (*Mogu da radim.*) или **moći + инфинитив** (*Mogu raditi.*).",
+        "examples": [
+          {
+            "sr": "Mogu da radim.",
+            "ru": ""
+          },
+          {
+            "sr": "Mogu raditi.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ da radim.",
+              "options": [
+                "mogu",
+                "možeš",
+                "može"
+              ],
+              "answer": "mogu"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ da dođeš.",
+              "options": [
+                "mogu",
+                "možeš",
+                "može"
+              ],
+              "answer": "možeš"
+            },
+            {
+              "id": "t3",
+              "text": "Ona ___ da govori srpski.",
+              "options": [
+                "mogu",
+                "možeš",
+                "može"
+              ],
+              "answer": "može"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ da idemo.",
+              "options": [
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "možemo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ da čitate.",
+              "options": [
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "možete"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ da igraju.",
+              "options": [
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "mogu"
+            },
+            {
+              "id": "t7",
+              "text": "Marko ___ da pliva.",
+              "options": [
+                "mogu",
+                "možeš",
+                "može"
+              ],
+              "answer": "može"
+            },
+            {
+              "id": "t8",
+              "text": "Ja i Ana ___ da putujemo.",
+              "options": [
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "možemo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom glagola *moći*",
+          "instructionRu": "Поставьте глагол moći в правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja ___ da dođem.",
+              "answer": "mogu"
+            },
+            {
+              "id": "t2",
+              "text": "Ti ___ da pomogneš.",
+              "answer": "možeš"
+            },
+            {
+              "id": "t3",
+              "text": "On ___ da govori srpski.",
+              "answer": "može"
+            },
+            {
+              "id": "t4",
+              "text": "Mi ___ da radimo.",
+              "answer": "možemo"
+            },
+            {
+              "id": "t5",
+              "text": "Vi ___ da čitate.",
+              "answer": "možete"
+            },
+            {
+              "id": "t6",
+              "text": "Oni ___ da igraju.",
+              "answer": "mogu"
+            },
+            {
+              "id": "t7",
+              "text": "Ana ___ da pliva.",
+              "answer": "može"
+            },
+            {
+              "id": "t8",
+              "text": "Ja ___ da putujem.",
+              "answer": "mogu"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite tekst izborom ispravne opcije",
+          "instructionRu": "Заполните пропуски правильной формой глагола moći.",
+          "text": "Marko ___ (1) da govori srpski i engleski. Ana ___ (2) da igra tenis. Mi ___ (3) da idemo u bioskop. Vi ___ (4) da dođete sutra. Oni ___ (5) da rade. Ja ___ (6) da pomognem. Ti ___ (7) da čitaš. Ona ___ (8) da pliva.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "(1)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "može"
+            },
+            {
+              "id": "t2",
+              "text": "(2)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "može"
+            },
+            {
+              "id": "t3",
+              "text": "(3)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "možemo"
+            },
+            {
+              "id": "t4",
+              "text": "(4)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "možete"
+            },
+            {
+              "id": "t5",
+              "text": "(5)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "mogu"
+            },
+            {
+              "id": "t6",
+              "text": "(6)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "mogu"
+            },
+            {
+              "id": "t7",
+              "text": "(7)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "možeš"
+            },
+            {
+              "id": "t8",
+              "text": "(8)",
+              "options": [
+                "mogu",
+                "možeš",
+                "može",
+                "možemo",
+                "možete",
+                "mogu"
+              ],
+              "answer": "može"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Napišite odrične rečenice",
+          "instructionRu": "Напишите отрицательные предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ja mogu da radim.",
+              "answer": "Ja ne mogu da radim."
+            },
+            {
+              "id": "t2",
+              "text": "Ti možeš da dođeš.",
+              "answer": "Ti ne možeš da dođeš."
+            },
+            {
+              "id": "t3",
+              "text": "Ona može da govori.",
+              "answer": "Ona ne može da govori."
+            },
+            {
+              "id": "t4",
+              "text": "Mi možemo da idemo.",
+              "answer": "Mi ne možemo da idemo."
+            },
+            {
+              "id": "t5",
+              "text": "Vi možete da čitate.",
+              "answer": "Vi ne možete da čitate."
+            },
+            {
+              "id": "t6",
+              "text": "Oni mogu da igraju.",
+              "answer": "Oni ne mogu da igraju."
+            },
+            {
+              "id": "t7",
+              "text": "Marko može da pliva.",
+              "answer": "Marko ne može da pliva."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "transform",
+          "titleEn": "Napišite pitanja",
+          "instructionRu": "Напишите вопросы, начиная с «Da li».",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ti možeš da dođeš.",
+              "answer": "Da li možeš da dođeš?"
+            },
+            {
+              "id": "t2",
+              "text": "Ona može da govori srpski.",
+              "answer": "Da li ona može da govori srpski?"
+            },
+            {
+              "id": "t3",
+              "text": "Vi možete da radite.",
+              "answer": "Da li možete da radite?"
+            },
+            {
+              "id": "t4",
+              "text": "Oni mogu da igraju.",
+              "answer": "Da li oni mogu da igraju?"
+            },
+            {
+              "id": "t5",
+              "text": "Mi možemo da idemo.",
+              "answer": "Da li možemo da idemo?"
+            },
+            {
+              "id": "t6",
+              "text": "Marko može da pliva.",
+              "answer": "Da li Marko može da pliva?"
+            },
+            {
+              "id": "t7",
+              "text": "Ana može da čita.",
+              "answer": "Da li Ana može da čita?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-14",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "nouns",
+      "categoryTitleEn": "Nouns",
+      "categoryTitleRu": "Имена",
+      "titleEn": "Gender of Nouns",
+      "titleSr": "Rod imenica",
+      "titleRu": "Род существительных",
+      "rule": {
+        "summaryRu": "- **Мужской род:** оканчивается на согласный — grad, sto, student, prozor. Есть исключения на -a: tata, sudija.\n- **Женский род:** на **-a** — kuća, knjiga, žena; или на согласный — noć, ljubav, stvar, kost.\n- **Средний род:** на **-o / -e** — selo, more, dete, polje.",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Определите род: on (м.р.), ona (ж.р.), ono (ср.р.).",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "grad",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "on"
+            },
+            {
+              "id": "t2",
+              "text": "kuća",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "ona"
+            },
+            {
+              "id": "t3",
+              "text": "selo",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "ono"
+            },
+            {
+              "id": "t4",
+              "text": "sto",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "on"
+            },
+            {
+              "id": "t5",
+              "text": "knjiga",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "ona"
+            },
+            {
+              "id": "t6",
+              "text": "more",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "ono"
+            },
+            {
+              "id": "t7",
+              "text": "noć",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "ona"
+            },
+            {
+              "id": "t8",
+              "text": "prozor",
+              "options": [
+                "on",
+                "ona",
+                "ono"
+              ],
+              "answer": "on"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite tabelu ispravnim rodom",
+          "instructionRu": "Определите род существительного: muški rod, ženski rod или srednji rod.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "student — ___",
+              "answer": "muški rod"
+            },
+            {
+              "id": "t2",
+              "text": "žena — ___",
+              "answer": "ženski rod"
+            },
+            {
+              "id": "t3",
+              "text": "dete — ___",
+              "answer": "srednji rod"
+            },
+            {
+              "id": "t4",
+              "text": "grad — ___",
+              "answer": "muški rod"
+            },
+            {
+              "id": "t5",
+              "text": "kuća — ___",
+              "answer": "ženski rod"
+            },
+            {
+              "id": "t6",
+              "text": "selo — ___",
+              "answer": "srednji rod"
+            },
+            {
+              "id": "t7",
+              "text": "noć — ___",
+              "answer": "ženski rod"
+            },
+            {
+              "id": "t8",
+              "text": "more — ___",
+              "answer": "srednji rod"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnom zamenicom",
+          "instructionRu": "Вставьте on, ona или ono.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Grad je velik. ___ je lep.",
+              "answer": "On"
+            },
+            {
+              "id": "t2",
+              "text": "Kuća je velika. ___ je lepa.",
+              "answer": "Ona"
+            },
+            {
+              "id": "t3",
+              "text": "Selo je veliko. ___ je lepo.",
+              "answer": "Ono"
+            },
+            {
+              "id": "t4",
+              "text": "Student je mlad. ___ je dobar.",
+              "answer": "On"
+            },
+            {
+              "id": "t5",
+              "text": "Knjiga je nova. ___ je zanimljiva.",
+              "answer": "Ona"
+            },
+            {
+              "id": "t6",
+              "text": "More je plavo. ___ je toplo.",
+              "answer": "Ono"
+            },
+            {
+              "id": "t7",
+              "text": "Noć je tiha. ___ je lepa.",
+              "answer": "Ona"
+            },
+            {
+              "id": "t8",
+              "text": "Prozor je otvoren. ___ je čist.",
+              "answer": "On"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "short",
+          "titleEn": "Pronađite uljeza",
+          "instructionRu": "Найдите лишнее слово (другой род).",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "grad, sto, prozor, kuća",
+              "answer": "kuća (ж.р.)"
+            },
+            {
+              "id": "t2",
+              "text": "žena, knjiga, noć, selo",
+              "answer": "selo (ср.р.)"
+            },
+            {
+              "id": "t3",
+              "text": "dete, more, polje, sto",
+              "answer": "sto (м.р.)"
+            },
+            {
+              "id": "t4",
+              "text": "student, tata, sudija, žena",
+              "answer": "žena (ж.р.)"
+            },
+            {
+              "id": "t5",
+              "text": "ljubav, kost, stvar, grad",
+              "answer": "grad (м.р.)"
+            },
+            {
+              "id": "t6",
+              "text": "selo, more, dete, noć",
+              "answer": "noć (ж.р.)"
+            },
+            {
+              "id": "t7",
+              "text": "prozor, sto, kuća, grad",
+              "answer": "kuća (ж.р.)"
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Это город.",
+              "answer": "Ovo je grad."
+            },
+            {
+              "id": "t2",
+              "text": "Это женщина.",
+              "answer": "Ovo je žena."
+            },
+            {
+              "id": "t3",
+              "text": "Это село.",
+              "answer": "Ovo je selo."
+            },
+            {
+              "id": "t4",
+              "text": "Это ночь.",
+              "answer": "Ovo je noć."
+            },
+            {
+              "id": "t5",
+              "text": "Это море.",
+              "answer": "Ovo je more."
+            },
+            {
+              "id": "t6",
+              "text": "Это студент.",
+              "answer": "Ovo je student."
+            },
+            {
+              "id": "t7",
+              "text": "Это книга.",
+              "answer": "Ovo je knjiga."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginner-15",
+      "level": "beginner",
+      "cefr": "A1",
+      "category": "nouns",
+      "categoryTitleEn": "Nouns",
+      "categoryTitleRu": "Имена",
+      "titleEn": "Singular and Plural Nouns",
+      "titleSr": "Jednina i množina",
+      "titleRu": "Единственное и множественное число",
+      "rule": {
+        "summaryRu": "- **М.р.:** -ovi / -evi / -i — grad → gradovi, student → studenti, sto → stolovi.\n- **Ж.р.:** -e / -i — kuća → kuće, knjiga → knjige, noć → noći.\n- **Ср.р.:** -a — selo → sela, more → mora, dete → deca.\nИсключения: čovek → ljudi, dete → deca.",
+        "examples": []
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "fill",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную форму множественного числа.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "grad → a) gradi  b) gradovi  c) grada",
+              "answer": "gradovi"
+            },
+            {
+              "id": "t2",
+              "text": "student → a) studenti  b) studentovi  c) studenta",
+              "answer": "studenti"
+            },
+            {
+              "id": "t3",
+              "text": "kuća → a) kuće  b) kući  c) kuća",
+              "answer": "kuće"
+            },
+            {
+              "id": "t4",
+              "text": "knjiga → a) knjige  b) knjigi  c) knjiga",
+              "answer": "knjige"
+            },
+            {
+              "id": "t5",
+              "text": "selo → a) sela  b) seli  c) selo",
+              "answer": "sela"
+            },
+            {
+              "id": "t6",
+              "text": "more → a) mora  b) more  c) mori",
+              "answer": "mora"
+            },
+            {
+              "id": "t7",
+              "text": "noć → a) noći  b) noće  c) noća",
+              "answer": "noći"
+            },
+            {
+              "id": "t8",
+              "text": "čovek → a) čoveci  b) ljudi  c) čovekovi",
+              "answer": "ljudi"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Napišite oblik množine",
+          "instructionRu": "Напишите форму множественного числа.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "grad → ___",
+              "answer": "gradovi"
+            },
+            {
+              "id": "t2",
+              "text": "student → ___",
+              "answer": "studenti"
+            },
+            {
+              "id": "t3",
+              "text": "kuća → ___",
+              "answer": "kuće"
+            },
+            {
+              "id": "t4",
+              "text": "knjiga → ___",
+              "answer": "knjige"
+            },
+            {
+              "id": "t5",
+              "text": "selo → ___",
+              "answer": "sela"
+            },
+            {
+              "id": "t6",
+              "text": "more → ___",
+              "answer": "mora"
+            },
+            {
+              "id": "t7",
+              "text": "noć → ___",
+              "answer": "noći"
+            },
+            {
+              "id": "t8",
+              "text": "dete → ___",
+              "answer": "deca"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "choice",
+          "titleEn": "Dopunite rečenice izborom ispravne opcije",
+          "instructionRu": "Выберите правильную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo su ___.",
+              "options": [
+                "gradovi",
+                "grad",
+                "grada"
+              ],
+              "answer": "gradovi"
+            },
+            {
+              "id": "t2",
+              "text": "Ovo su ___.",
+              "options": [
+                "studenti",
+                "student",
+                "studenta"
+              ],
+              "answer": "studenti"
+            },
+            {
+              "id": "t3",
+              "text": "Ovo su ___.",
+              "options": [
+                "kuće",
+                "kuća",
+                "kući"
+              ],
+              "answer": "kuće"
+            },
+            {
+              "id": "t4",
+              "text": "Ovo su ___.",
+              "options": [
+                "knjige",
+                "knjiga",
+                "knjigi"
+              ],
+              "answer": "knjige"
+            },
+            {
+              "id": "t5",
+              "text": "Ovo su ___.",
+              "options": [
+                "sela",
+                "selo",
+                "seli"
+              ],
+              "answer": "sela"
+            },
+            {
+              "id": "t6",
+              "text": "Ovo su ___.",
+              "options": [
+                "mora",
+                "more",
+                "mori"
+              ],
+              "answer": "mora"
+            },
+            {
+              "id": "t7",
+              "text": "Ovo su ___.",
+              "options": [
+                "noći",
+                "noć",
+                "noće"
+              ],
+              "answer": "noći"
+            },
+            {
+              "id": "t8",
+              "text": "Ovo su ___.",
+              "options": [
+                "ljudi",
+                "čovek",
+                "čoveci"
+              ],
+              "answer": "ljudi"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "fill",
+          "titleEn": "Napišite rečenice u množini",
+          "instructionRu": "Поставьте предложения во множественное число.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ovo je grad.",
+              "answer": "Ovo su gradovi."
+            },
+            {
+              "id": "t2",
+              "text": "Ovo je student.",
+              "answer": "Ovo su studenti."
+            },
+            {
+              "id": "t3",
+              "text": "Ovo je kuća.",
+              "answer": "Ovo su kuće."
+            },
+            {
+              "id": "t4",
+              "text": "Ovo je knjiga.",
+              "answer": "Ovo su knjige."
+            },
+            {
+              "id": "t5",
+              "text": "Ovo je selo.",
+              "answer": "Ovo su sela."
+            },
+            {
+              "id": "t6",
+              "text": "Ovo je more.",
+              "answer": "Ovo su mora."
+            },
+            {
+              "id": "t7",
+              "text": "Ovo je noć.",
+              "answer": "Ovo su noći."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Это города.",
+              "answer": "Ovo su gradovi."
+            },
+            {
+              "id": "t2",
+              "text": "Это студенты.",
+              "answer": "Ovo su studenti."
+            },
+            {
+              "id": "t3",
+              "text": "Это дома.",
+              "answer": "Ovo su kuće."
+            },
+            {
+              "id": "t4",
+              "text": "Это книги.",
+              "answer": "Ovo su knjige."
+            },
+            {
+              "id": "t5",
+              "text": "Это сёла.",
+              "answer": "Ovo su sela."
+            },
+            {
+              "id": "t6",
+              "text": "Это моря.",
+              "answer": "Ovo su mora."
+            },
+            {
+              "id": "t7",
+              "text": "Это люди.",
+              "answer": "Ovo su ljudi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
