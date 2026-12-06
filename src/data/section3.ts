@@ -78,7 +78,7 @@ export const section3Units: Theme[] = [
       {
         id: 's3u1l2',
         titleRu: 'Причастие: -o/-la/-li',
-        titleSr: 'Prilog',
+        titleSr: 'Glagolski prilog',
         insight:
           'Глагольное причастие меняется как прилагательное: -o (муж.), -la (жен.), -li (мн.ч.): čitao, čitala, čitali. Запомни пару глаголов: radio/radila (работал), stigao/stigla (приехал).',
         exercises: [
@@ -217,7 +217,7 @@ export const section3Units: Theme[] = [
       {
         id: 's3u1l9',
         titleRu: 'Причастие от спряжений: -ao/-io/-eo',
-        titleSr: 'Prilog: tri tipa',
+        titleSr: 'Glagolski prilog: tri tipa',
         insight:
           'Причастие наследует спряжение: čitati → čitao (a), učiti → učio (i), jesti → jeo (e). Одна тематическая гласная — и в презенте, и в причастии: čitam/čitao, učim/učio, jedem/jeo.',
         exercises: [

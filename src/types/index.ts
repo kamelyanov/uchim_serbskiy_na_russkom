@@ -147,4 +147,7 @@ export interface Progress {
   unlockedSections: number[];
   /** Ids выученных словарных слов (см. src/data/vocab.ts). */
   learnedWords: string[];
+  /** Счётчик ошибок по грамматическим темам (id темы → число ошибок).
+   *  Используется персональным марафоном слабых мест. */
+  errorStats: Record<string, number>;
 }

@@ -249,7 +249,7 @@ export const section4Units: Theme[] = [
             { sr: 'zatvoren', ru: 'закрыт (м.)' },
           ] },
           { type: 'build', ru: 'Дверь открыта.', sr: 'Vrata su otvorena.', extra: ['otvoren', 'zatvoren'] },
-          { type: 'minimal-pair', ru: 'Взят', options: ['uzet', 'uzet i'], answer: 0 },
+          { type: 'minimal-pair', ru: 'Взят', options: ['uzet', 'uzan'], answer: 0 },
         ],
       },
       {

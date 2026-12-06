@@ -3,7 +3,7 @@ import type { Script } from './types';
 import { findLesson, findNextLessonId } from './data';
 import { grammarTopicForLesson } from './data/grammar-map';
 import { useProgress } from './hooks/useProgress';
-import { buildMarathon, type MarathonPlan } from './lib/marathon';
+import { buildMarathon, buildWeakMarathon, type MarathonPlan } from './lib/marathon';
 import { Home } from './sections/Home';
 import { LessonRunner } from './sections/LessonRunner';
 import { MarathonRunner } from './sections/MarathonRunner';
@@ -52,7 +52,7 @@ export default function App() {
     const saved = localStorage.getItem(SCRIPT_KEY);
     return saved === 'cyrillic' ? 'cyrillic' : 'latin';
   });
-  const { progress, completeLesson, unlockSection, markWordLearned, resetProgress } = useProgress();
+  const { progress, completeLesson, unlockSection, markWordLearned, resetProgress, importProgress, recordError } = useProgress();
   const [palette, setPalette] = useState<Palette>(() => {
     const saved = localStorage.getItem(PALETTE_KEY);
     return PALETTES.includes(saved as Palette) ? (saved as Palette) : 'white';
@@ -138,12 +138,20 @@ export default function App() {
     [progress.completedLessons, rememberHomeScroll]
   );
 
+  const startWeakMarathon = useCallback(() => {
+    const plan = buildWeakMarathon(progress.errorStats);
+    if (!plan || plan.exercises.length === 0) return;
+    rememberHomeScroll();
+    setMarathon(plan);
+    setView('marathon');
+  }, [progress.errorStats, rememberHomeScroll]);
+
   const finishMarathon = useCallback(
     (xp: number, _correct: number, mistakes: number) => {
       if (marathon) {
         const nextLesson = marathon.lessonsToComplete[0];
         if (nextLesson) completeLesson(nextLesson, xp);
-        unlockSection(marathon.sectionIndex);
+        if (marathon.sectionIndex >= 0) unlockSection(marathon.sectionIndex);
         setSummary({
           xp,
           total: marathon.exercises.length,
@@ -195,6 +203,12 @@ export default function App() {
         onExit={() => setView('home')}
         onComplete={finishLesson}
         onOpenGrammar={openGrammarFromLesson}
+        onMistake={() => {
+          if (activeLessonId) {
+            const topic = grammarTopicForLesson(activeLessonId);
+            if (topic) recordError(topic);
+          }
+        }}
       />
     );
   } else if (view === 'summary' && summary) {
@@ -247,6 +261,9 @@ export default function App() {
         onStartLesson={startLesson}
         onStartSection={startMarathon}
         onResetProgress={resetProgress}
+        onImportProgress={importProgress}
+        onStartWeakMarathon={startWeakMarathon}
+        hasWeakSpots={Object.values(progress.errorStats).some((n) => n >= 2)}
         onOpenGrammar={() => setView('grammar')}
         onOpenVocab={() => setView('vocab')}
         onOpenReading={() => setView('reading')}

@@ -251,8 +251,8 @@ export const sections: Section[] = [
     id: 'section-6',
     index: 6,
     titleRu: 'Модуль 7',
-    cefr: 'B1',
-    descriptionRu: 'Обсуждайте более сложные темы',
+    cefr: 'B2',
+    descriptionRu: 'Два стандарта: ekavica/ijekavica; словообразование; стили и регистры речи; фразеологизмы',
     units: s7,
   },
   {

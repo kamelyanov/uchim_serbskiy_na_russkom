@@ -1,5 +1,6 @@
 import type { Exercise } from '../types';
 import { allLessons, sections } from '../data';
+import { grammarTopicForLesson } from '../data/grammar-map';
 
 export interface MarathonPlan {
   /** The 15 randomly picked exercises for this round. */
@@ -74,5 +75,46 @@ export function buildMarathon(
     cefr: target.cefr,
     color: target.units[0].color,
     colorDeep: target.units[0].colorDeep,
+  };
+}
+
+/** Минимум ошибок по теме, чтобы она считалась «слабой». */
+const WEAK_THRESHOLD = 2;
+/** Сколько слабых тем берём в один персональный марафон. */
+const WEAK_TOPICS_MAX = 3;
+
+/**
+ * Персональный марафон: упражнения из уроков, привязанных к самым ошибочным
+ * грамматическим темам пользователя (errorStats). Уроки не засчитываются
+ * и модули не разблокируются — это чистая тренировка.
+ */
+export function buildWeakMarathon(
+  errorStats: Record<string, number>,
+  count = 15
+): MarathonPlan | null {
+  const weakTopics = Object.entries(errorStats)
+    .filter(([, n]) => n >= WEAK_THRESHOLD)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, WEAK_TOPICS_MAX)
+    .map(([topic]) => topic);
+  if (weakTopics.length === 0) return null;
+
+  const pool: Exercise[] = [];
+  for (const loc of allLessons) {
+    const lesson = loc.theme.lessons[loc.lessonIndex];
+    const topic = grammarTopicForLesson(lesson.id);
+    if (topic && weakTopics.includes(topic)) pool.push(...lesson.exercises);
+  }
+  if (pool.length === 0) return null;
+
+  return {
+    exercises: shuffle(pool).slice(0, count),
+    lessonsToComplete: [],
+    available: pool.length,
+    sectionTitle: 'Слабые места',
+    sectionIndex: -1,
+    cefr: '',
+    color: '275 30% 55%',
+    colorDeep: '275 35% 40%',
   };
 }

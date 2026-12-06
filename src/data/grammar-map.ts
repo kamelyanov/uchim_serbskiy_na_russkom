@@ -9,7 +9,7 @@ const DEFAULT_BY_SECTION: Record<string, string> = {
   s3: 'glagoli-perfekat',
   s4: 'glagoli-kondicional',
   s5: 'slozene-recenice',
-  s6: 'glagoli-aorist',
+  s6: 'tvorba-reci',
   s7: 'glagoli-kondicional',
   s8: 'slozene-recenice',
 };
@@ -169,15 +169,32 @@ const OVERRIDES: Record<string, string> = {
   s5u1l50: 'slozene-recenice', // slažem se
   s5u1l51: 'slozene-recenice', // итоговая практика
 
-  // Модуль 6 (B1, аорист / сложное)
-  s6u1l13: 'slozene-recenice', // report what someone said
-  s6u1l16: 'slozene-recenice', // repeat what you heard
-  s6u1l24: 'pasiv-bezlicne', // passive voice
-  s6u1l27: 'glagoli-modalni', // advice
-  s6u1l37: 'glagoli-kondicional', // would have happened
-  s6u1l44: 'pasiv-bezlicne', // passive voice
-  s6u1l52: 'glagoli-kondicional', // wishes
-  s6u1l15: 'glagoli-kondicional', // suggestions
+  // Модуль 7 (B2: ekavica/ijekavica, словообразование, стили)
+  s6u1l1: 'grafika-fonetika', // два стандарта
+  s6u1l2: 'pravopis-interpunkcija', // e → ije
+  s6u1l3: 'pravopis-interpunkcija', // где je не меняется
+  s6u1l4: 'pravopis-interpunkcija', // videti/vidjeti
+  s6u1l5: 'pravopis-interpunkcija', // ovde/ovdje
+  s6u1l6: 'pravopis-interpunkcija', // beo/bijel
+  s6u1l7: 'pravopis-interpunkcija', // sreda/srijeda
+  s6u1l8: 'pravopis-interpunkcija', // lek/lijek
+  s6u1l9: 'grafika-fonetika', // чтение ijekavica
+  s6u1l10: 'pravopis-interpunkcija', // тренировка e → ije
+  s6u1l11: 'grafika-fonetika', // понимание ijekavica
+  s6u1l12: 'grafika-fonetika', // итог: два стандарта
+  s6u1l14: 'glagoli-vid', // приставки и вид
+  s6u1l24: 'glagoli-vid', // приставка меняет вид
+  s6u1l32: 'zamenice-lice', // ti и Vi
+  s6u1l33: 'glagoli-kondicional', // bih li mogli
+  s6u1l34: 'veznici-recce-uzvici', // bre, brate, ajde
+  s6u1l35: 'veznici-recce-uzvici', // baš, ipak, zar, valjda
+  s6u1l37: 'glagoli-kondicional', // смягчение bih
+  s6u1l38: 'veznici', // письменные связки
+  s6u1l39: 'pasiv-bezlicne', // navodi se, saopšteno je
+  s6u1l44: 'glagoli-kondicional', // формальный регистр
+  s6u1l47: 'veznici', // ukratko, zapravo
+  s6u1l48: 'veznici', // аргументы
+  s6u1l51: 'grafika-fonetika', // финал ekavica/ijekavica
 
   // Модуль 7 (B2, условное)
   s7u1l10: 'glagoli-futur', // predict

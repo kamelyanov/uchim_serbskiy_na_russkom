@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import {
   MessageCircle, MapPin, UserRound, Users, Building2, HeartHandshake,
   Gamepad2, UtensilsCrossed, PawPrint, Apple, Heart, LifeBuoy, Sparkles,
@@ -16,6 +16,7 @@ import {
   ClipboardCheck, Sprout, Route, Gavel, CloudRain, Flag, Shield, Radio,
   ThumbsDown, Swords, CloudLightning, Brain, HelpCircle, BadgeCheck, Ban,
   Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw, ChevronRight,
+  Download, Upload,
   BookMarked, Library,
   Volume2, Type, Beaker,
   type LucideIcon,
@@ -58,13 +59,18 @@ interface Props {
   onStartLesson: (lessonId: string) => void;
   onStartSection: (sectionIndex: number) => void;
   onResetProgress: () => void;
+  onImportProgress: (data: unknown) => boolean;
+  onStartWeakMarathon: () => void;
+  /** Есть ли накопленные слабые темы для персонального марафона. */
+  hasWeakSpots: boolean;
   onOpenGrammar: () => void;
   onOpenVocab: () => void;
   onOpenReading: () => void;
   onOpenLab: () => void;
 }
 
-export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab }: Props) {
+export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab }: Props) {
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
 
   const nextLessonId = useMemo(
@@ -343,20 +349,78 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           {progress.xp} XP · серия {progress.streak} дн.
         </p>
         <p className="mt-1 text-xs text-muted-foreground">
-          Прогресс сохраняется только в этом браузере.
+          Прогресс сохраняется только в этом браузере — экспортируйте его, чтобы перенести на другое устройство.
         </p>
-        <button
-          type="button"
-          onClick={() => {
-            if (window.confirm('Сбросить весь прогресс? Это удалит уроки, XP и серию, сохранённые в этом браузере.')) {
-              onResetProgress();
-            }
+        {hasWeakSpots && (
+          <button
+            type="button"
+            onClick={onStartWeakMarathon}
+            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-[hsl(var(--primary))] px-4 py-2 text-sm font-medium text-[hsl(var(--primary-foreground))] transition-opacity hover:opacity-90"
+          >
+            <Target className="h-4 w-4" aria-hidden="true" />
+            Марафон слабых мест
+          </button>
+        )}
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              const blob = new Blob([JSON.stringify(progress, null, 2)], { type: 'application/json' });
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement('a');
+              a.href = url;
+              a.download = 'ucimo-srpski-progress.json';
+              a.click();
+              URL.revokeObjectURL(url);
+            }}
+            className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            <Download className="h-4 w-4" aria-hidden="true" />
+            Экспорт
+          </button>
+          <button
+            type="button"
+            onClick={() => fileInputRef.current?.click()}
+            className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            <Upload className="h-4 w-4" aria-hidden="true" />
+            Импорт
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              if (window.confirm('Сбросить весь прогресс? Это удалит уроки, XP и серию, сохранённые в этом браузере.')) {
+                onResetProgress();
+              }
+            }}
+            className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            <RotateCcw className="h-4 w-4" aria-hidden="true" />
+            Сбросить прогресс
+          </button>
+        </div>
+        <input
+          ref={fileInputRef}
+          type="file"
+          accept="application/json,.json"
+          className="hidden"
+          onChange={(e) => {
+            const file = e.target.files?.[0];
+            e.target.value = '';
+            if (!file) return;
+            file.text().then((text) => {
+              let ok = false;
+              try {
+                ok = onImportProgress(JSON.parse(text));
+              } catch {
+                ok = false;
+              }
+              window.alert(ok
+                ? 'Прогресс успешно импортирован.'
+                : 'Не удалось импортировать: файл не похож на экспорт прогресса.');
+            });
           }}
-          className="mt-4 inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-        >
-          <RotateCcw className="h-4 w-4" aria-hidden="true" />
-          Сбросить прогресс
-        </button>
+        />
 
         {/* Palette picker */}
         <div className="mt-4 border-t-2 border-border pt-4">          <p className="mb-2 text-xs font-medium uppercase tracking-widest text-muted-foreground">

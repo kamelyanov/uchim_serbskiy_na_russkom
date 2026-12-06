@@ -20,11 +20,13 @@ interface Props {
   onExit: () => void;
   onComplete: (lessonId: string, xp: number, mistakes: number) => void;
   onOpenGrammar: () => void;
+  /** Вызывается при каждой ошибке (для статистики слабых мест). */
+  onMistake?: () => void;
 }
 
 const MAX_HEARTS = 5;
 
-export function LessonRunner({ location, script, onExit, onComplete, onOpenGrammar }: Props) {
+export function LessonRunner({ location, script, onExit, onComplete, onOpenGrammar, onMistake }: Props) {
   const { theme, lessonIndex } = location;
   const lesson = theme.lessons[lessonIndex];
   const exercises: Exercise[] = lesson.exercises;
@@ -111,6 +113,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
               : buildSel.join(' '),
       ]);
       setMistakes((m) => m + 1);
+      onMistake?.();
       const h = hearts - 1;
       setHearts(h);
       if (h <= 0) setFailed(true);
@@ -152,7 +155,10 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
     setChecked('correct');
     setXp((x) => x + (matchMistakes === 0 ? 10 : 5));
     // Ошибки в парах — как неверный ответ: упражнение уйдёт в конец урока
-    if (matchMistakes > 0) setWrongMarks(['match']);
+    if (matchMistakes > 0) {
+      setWrongMarks(['match']);
+      onMistake?.();
+    }
     if (!lesson.insight) nextTimer.current = window.setTimeout(next, 500);
   };
 

@@ -300,11 +300,15 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
               setDragX(0);
             }}
             className={cn(
-              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-xl border border-border bg-card px-6 py-10 text-center select-none transition-all duration-100',
+              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-xl border border-border bg-card px-6 py-10 text-center select-none',
               revealed && 'cursor-default',
               hintSwipe && !revealed && !dragX && 'hint-swipe',
               !exitDir && 'card-enter',
-              exitDir ? 'transition-all duration-200 ease-out' : !dragX && 'transition-transform duration-200 ease-out'
+              exitDir
+                ? 'transition-all duration-200 ease-out'
+                : dragX
+                  ? 'transition-none'
+                  : 'transition-transform duration-200 ease-out'
             )}
             style={
               exitDir

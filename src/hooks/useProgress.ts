@@ -10,6 +10,7 @@ const DEFAULT_PROGRESS: Progress = {
   lastPlayed: '',
   unlockedSections: [1],
   learnedWords: [],
+  errorStats: {},
 };
 
 function load(): Progress {
@@ -80,6 +81,13 @@ export function useProgress() {
     );
   }, []);
 
+  const recordError = useCallback((topicId: string) => {
+    setProgress((p) => ({
+      ...p,
+      errorStats: { ...p.errorStats, [topicId]: (p.errorStats[topicId] ?? 0) + 1 },
+    }));
+  }, []);
+
   const resetProgress = useCallback(() => {
     try {
       localStorage.removeItem(KEY);
@@ -89,10 +97,40 @@ export function useProgress() {
     setProgress(DEFAULT_PROGRESS);
   }, []);
 
+  /** Импорт прогресса из JSON (экспортированного этим же приложением).
+   *  Возвращает true, если данные валидны и применены. */
+  const importProgress = useCallback((data: unknown): boolean => {
+    if (!data || typeof data !== 'object') return false;
+    const d = data as Partial<Progress>;
+    if (!Array.isArray(d.completedLessons) || typeof d.xp !== 'number') return false;
+    setProgress({
+      ...DEFAULT_PROGRESS,
+      completedLessons: d.completedLessons.filter((x): x is string => typeof x === 'string'),
+      xp: d.xp,
+      streak: typeof d.streak === 'number' ? d.streak : 0,
+      lastPlayed: typeof d.lastPlayed === 'string' ? d.lastPlayed : '',
+      unlockedSections: Array.isArray(d.unlockedSections)
+        ? d.unlockedSections.filter((x): x is number => typeof x === 'number')
+        : [1],
+      learnedWords: Array.isArray(d.learnedWords)
+        ? d.learnedWords.filter((x): x is string => typeof x === 'string')
+        : [],
+      errorStats:
+        d.errorStats && typeof d.errorStats === 'object' && !Array.isArray(d.errorStats)
+          ? Object.fromEntries(
+              Object.entries(d.errorStats).filter(
+                (e): e is [string, number] => typeof e[1] === 'number'
+              )
+            )
+          : {},
+    });
+    return true;
+  }, []);
+
   const isCompleted = useCallback(
     (lessonId: string) => progress.completedLessons.includes(lessonId),
     [progress.completedLessons]
   );
 
-  return { progress, completeLesson, unlockSection, markWordLearned, isCompleted, resetProgress };
+  return { progress, completeLesson, unlockSection, markWordLearned, isCompleted, resetProgress, importProgress, recordError };
 }
