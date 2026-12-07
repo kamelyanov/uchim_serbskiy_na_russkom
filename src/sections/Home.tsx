@@ -120,7 +120,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
               aria-label="Наверх"
               title="Наверх"
-              className="flex min-w-0 cursor-pointer items-center gap-2 rounded-full focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]"
+              className="flex min-w-0 cursor-pointer items-center gap-2 rounded-full transition-transform duration-200 hover:scale-105 focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]"
             >
               <Owl size={28} />
               <span
@@ -132,11 +132,11 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             </button>
           </div>
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--gold-deep))]" title="Streak">
+            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--gold-deep))] transition-transform duration-200 hover:scale-105" title="Streak">
               <Flame className="h-4 w-4 fill-current" aria-hidden="true" />
               {progress.streak}
             </span>
-            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--primary))]" title="Total XP">
+            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--primary))] transition-transform duration-200 hover:scale-105" title="Total XP">
               <Zap className="h-4 w-4 fill-current" aria-hidden="true" />
               {progress.xp}
             </span>
@@ -145,7 +145,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               onClick={onTogglePalette}
               aria-label={`Цветовая гамма: ${PALETTE_NAMES[palette]}. Нажми, чтобы переключить`}
               title={`Гамма: ${PALETTE_NAMES[palette]} → ${PALETTE_NAMES[nextPalette(palette)]}`}
-              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-secondary-foreground transition-colors hover:bg-muted"
+              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted"
             >
               <PaletteIcon className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -153,7 +153,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               type="button"
               onClick={onToggleScript}
               aria-label="Переключить латиницу / кириллицу"
-              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-sm text-secondary-foreground transition-colors hover:bg-muted"
+              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-sm text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted"
               title="Латиница / кириллица"
             >
               <span className="flex items-center gap-1 leading-none">
@@ -181,7 +181,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 key={label}
                 type="button"
                 onClick={onClick}
-                className="flex flex-1 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-2 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
+                className="flex shrink-0 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-2 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground sm:flex-1"
               >
                 <TabIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 <span className="hidden min-[420px]:inline">{label}</span>

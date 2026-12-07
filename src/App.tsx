@@ -56,7 +56,7 @@ export default function App() {
     const saved = localStorage.getItem(SCRIPT_KEY);
     return saved === 'cyrillic' ? 'cyrillic' : 'latin';
   });
-  const { progress, completeLesson, unlockSection, markWordLearned, resetProgress, importProgress, recordError } = useProgress();
+  const { progress, completeLesson, unlockSection, markWordLearned, resetProgress, importProgress, recordError, fixError } = useProgress();
   const [palette, setPalette] = useState<Palette>(() => {
     const saved = localStorage.getItem(PALETTE_KEY);
     return PALETTES.includes(saved as Palette) ? (saved as Palette) : 'white';
@@ -254,7 +254,7 @@ export default function App() {
   } else if (view === 'lab') {
     content = <WordLabScreen script={script} onBack={() => setView('home')} />;
   } else if (view === 'trainer') {
-    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} />;
+    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} />;
   } else {
     content = (
       <Home

@@ -88,6 +88,18 @@ export function useProgress() {
     }));
   }, []);
 
+  /** Одно верное решение в тренировке слабых мест гасит одну ошибку по теме. */
+  const fixError = useCallback((topicId: string) => {
+    setProgress((p) => {
+      const n = p.errorStats[topicId] ?? 0;
+      if (n <= 0) return p;
+      return {
+        ...p,
+        errorStats: { ...p.errorStats, [topicId]: n - 1 },
+      };
+    });
+  }, []);
+
   const resetProgress = useCallback(() => {
     try {
       localStorage.removeItem(KEY);
@@ -132,5 +144,5 @@ export function useProgress() {
     [progress.completedLessons]
   );
 
-  return { progress, completeLesson, unlockSection, markWordLearned, isCompleted, resetProgress, importProgress, recordError };
+  return { progress, completeLesson, unlockSection, markWordLearned, isCompleted, resetProgress, importProgress, recordError, fixError };
 }

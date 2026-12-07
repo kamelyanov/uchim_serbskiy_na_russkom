@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, X } from 'lucide-react';
+import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, Target, X } from 'lucide-react';
 import type { Script } from '../types';
 import { sr } from '../lib/transliterate';
 import { RuleText } from '../components/RuleText';
+import { buildWeakTrainerSet, type WeakSet } from '../lib/trainer-weak';
 import { cn } from '@/lib/utils';
 import {
   grammarTrainerManifest,
@@ -21,6 +22,10 @@ import {
 interface Props {
   script: Script;
   onBack: () => void;
+  /** Ошибки по темам грамматики (для персональной тренировки слабых мест). */
+  errorStats?: Record<string, number>;
+  /** Гасит одну ошибку по теме после верного ответа в тренировке слабых мест. */
+  onFixError?: (grammarTopic: string) => void;
 }
 
 type Phase = 'list' | 'topic';
@@ -77,13 +82,15 @@ function saveTrainerProgress(p: Record<string, { done: number; total: number; be
   try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); } catch { /* ignore */ }
 }
 
-export function GrammarTrainerScreen({ script, onBack }: Props) {
+export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }: Props) {
   const [phase, setPhase] = useState<Phase>('list');
   const [metas, setMetas] = useState<TrainerTopicMeta[] | null>(null);
   const [activeLevel, setActiveLevel] = useState<TrainerLevelId>('beginner');
   const [topic, setTopic] = useState<TrainerTopic | null>(null);
   const [loadingTopic, setLoadingTopic] = useState(false);
   const [tProgress, setTProgress] = useState<Record<string, { done: number; total: number; best: number }>>(loadTrainerProgress);
+  const [weakSet, setWeakSet] = useState<WeakSet | null>(null);
+  const [weakLoading, setWeakLoading] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -125,6 +132,29 @@ export function GrammarTrainerScreen({ script, onBack }: Props) {
     );
   }
 
+  if (weakSet) {
+    return (
+      <WeakRunner
+        weakSet={weakSet}
+        script={script}
+        onBack={() => setWeakSet(null)}
+        onFixError={onFixError}
+      />
+    );
+  }
+
+  const startWeakTraining = async () => {
+    if (!errorStats) return;
+    setWeakLoading(true);
+    const set = await buildWeakTrainerSet(errorStats);
+    setWeakLoading(false);
+    if (set && set.tasks.length > 0) setWeakSet(set);
+  };
+
+  const weakTopicCount = errorStats
+    ? Object.values(errorStats).filter((n) => n >= 2).length
+    : 0;
+
   const levelsPresent = LEVEL_ORDER.filter((l) => grammarTrainerManifest.levels.some((x) => x.id === l));
   const shown = (metas ?? []).filter((m) => m.level === activeLevel);
 
@@ -150,6 +180,26 @@ export function GrammarTrainerScreen({ script, onBack }: Props) {
       <p className="mb-4 text-sm font-semibold text-muted-foreground">
         Интерактивные упражнения по темам: правило + тренировка. Выберите тему и решайте задания по порядку.
       </p>
+
+      {weakTopicCount > 0 && (
+        <button
+          type="button"
+          disabled={weakLoading}
+          onClick={startWeakTraining}
+          className="mb-4 flex w-full items-center gap-3 rounded-xl border border-[hsl(var(--error)/0.4)] bg-[hsl(var(--error-bg))] px-4 py-3 text-left transition-colors hover:bg-[hsl(var(--error)/0.15)] disabled:opacity-60"
+        >
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[hsl(var(--error)/0.15)] text-[hsl(var(--error))]">
+            <Target className="h-4 w-4" aria-hidden="true" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-sm font-medium">Тренировать слабые места</span>
+            <span className="block text-xs text-muted-foreground">
+              {weakTopicCount} {weakTopicCount === 1 ? 'тема' : weakTopicCount < 5 ? 'темы' : 'тем'} с ошибками из уроков · сет из 10 заданий
+            </span>
+          </span>
+          <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+        </button>
+      )}
 
       <div className="mb-4 flex flex-wrap gap-2">
         {levelsPresent.map((lvl) => (
@@ -531,6 +581,177 @@ function TopicRunner({
               onClick={handleNext}
             >
               {taskIdx + 1 >= exercise.tasks.length ? 'Завершить упражнение' : 'Дальше'}
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function WeakRunner({
+  weakSet,
+  script,
+  onBack,
+  onFixError,
+}: {
+  weakSet: WeakSet;
+  script: Script;
+  onBack: () => void;
+  onFixError?: (grammarTopic: string) => void;
+}) {
+  const tasks = weakSet.tasks;
+  const [pos, setPos] = useState(0);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [textInput, setTextInput] = useState('');
+  const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
+  const [correctCount, setCorrectCount] = useState(0);
+  const [fixed, setFixed] = useState(0);
+  const [finished, setFinished] = useState(false);
+
+  const cur = tasks[pos];
+
+  const resetAnswer = () => {
+    setSelected(null);
+    setTextInput('');
+    setChecked(null);
+  };
+
+  const canCheck = (): boolean => {
+    if (!cur || checked !== null) return false;
+    if (cur.exercise.type === 'choice') return selected !== null;
+    return textInput.trim().length > 0;
+  };
+
+  const check = () => {
+    if (!cur) return;
+    const ok =
+      cur.exercise.type === 'choice'
+        ? selected !== null && normalizeAnswer(selected) === normalizeAnswer(cur.task.answer)
+        : isCorrectAnswer(textInput, cur.task);
+    setChecked(ok ? 'correct' : 'wrong');
+    if (ok) {
+      setCorrectCount((n) => n + 1);
+      onFixError?.(cur.grammarTopic);
+      setFixed((n) => n + 1);
+    }
+  };
+
+  const handleNext = () => {
+    if (pos + 1 >= tasks.length) {
+      setFinished(true);
+      return;
+    }
+    setPos((p) => p + 1);
+    resetAnswer();
+  };
+
+  if (finished) {
+    const pct = tasks.length ? Math.round((correctCount / tasks.length) * 100) : 0;
+    return (
+      <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col items-center justify-center gap-5 px-6 text-center">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]">
+          <Check className="h-8 w-8" />
+        </div>
+        <h2 className="font-display text-2xl">Тренировка слабых мест</h2>
+        <p className="text-lg font-medium">
+          {correctCount} из {tasks.length} правильно · {pct}%
+        </p>
+        {fixed > 0 && (
+          <p className="text-sm text-muted-foreground">
+            Погашено ошибок: {fixed}. Темы: {weakSet.topics.map(([, title]) => title).join(' · ')}.
+          </p>
+        )}
+        <div className="flex w-full max-w-xs flex-col gap-3">
+          <button
+            type="button"
+            className="btn-push bg-[hsl(var(--primary))] px-6 py-3 text-[hsl(var(--primary-foreground))]"
+            onClick={onBack}
+          >
+            К списку тем
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
+      <header className="sticky top-0 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={onBack}
+            aria-label="К списку тем"
+            className="cursor-pointer rounded-full p-2 text-muted-foreground transition-colors hover:bg-secondary"
+          >
+            <ArrowLeft className="h-5 w-5" />
+          </button>
+          <div className="min-w-0 flex-1">
+            <p className="truncate text-sm font-medium">Слабые места</p>
+            <p className="truncate text-xs text-muted-foreground">
+              {cur?.topicTitle ?? ''}
+            </p>
+          </div>
+          <span className="shrink-0 text-sm font-medium text-muted-foreground">{pos + 1}/{tasks.length}</span>
+        </div>
+        <div className="mt-2 h-2 overflow-hidden rounded-full bg-secondary" role="progressbar" aria-valuenow={pos + (checked ? 1 : 0)} aria-valuemin={0} aria-valuemax={tasks.length}>
+          <div className="h-full rounded-full bg-[hsl(var(--primary))] transition-all" style={{ width: `${((pos + (checked ? 1 : 0)) / tasks.length) * 100}%` }} />
+        </div>
+      </header>
+
+      <div className="mx-auto w-full py-4 lg:w-[680px]">
+        {cur && (
+          <TaskView
+            key={`${cur.exercise.id}-${cur.task.id}-${pos}`}
+            exercise={cur.exercise}
+            task={cur.task}
+            script={script}
+            selected={selected}
+            onSelect={setSelected}
+            textInput={textInput}
+            onTextInput={setTextInput}
+            orderPick={[]}
+            setOrderPick={() => undefined}
+            orderUsed={[]}
+            setOrderUsed={() => undefined}
+            checked={checked}
+          />
+        )}
+      </div>
+
+      <div className="flex-1" />
+
+      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
+        <div className="mx-auto w-full lg:w-[680px]">
+          <div className="mb-3 min-h-[28px]">
+            {checked && (
+              <div className={cn('flex items-start gap-2 text-sm font-medium', checked === 'correct' ? 'text-[hsl(var(--success))]' : 'text-[hsl(var(--error))]')}>
+                {checked === 'correct' ? <Check className="mt-0.5 h-4 w-4 shrink-0" /> : <X className="mt-0.5 h-4 w-4 shrink-0" />}
+                <span>
+                  {checked === 'correct' ? 'Правильно! Ошибка по теме погашена.' : (
+                    <>Не совсем. Правильный ответ: <span className="font-semibold">{cur?.task.answer}</span></>
+                  )}
+                </span>
+              </div>
+            )}
+          </div>
+          {checked === null ? (
+            <button
+              type="button"
+              className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))] disabled:opacity-50"
+              disabled={!canCheck()}
+              onClick={check}
+            >
+              Проверить
+            </button>
+          ) : (
+            <button
+              type="button"
+              className={cn('btn-push w-full px-5 py-3 text-white', checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]')}
+              onClick={handleNext}
+            >
+              {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
             </button>
           )}
         </div>
