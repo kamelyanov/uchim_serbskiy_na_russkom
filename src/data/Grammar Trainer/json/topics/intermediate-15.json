@@ -1,0 +1,491 @@
+{
+  "id": "intermediate-15",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "word-formation",
+  "categoryTitleEn": "Word formation",
+  "categoryTitleRu": "Словообразование",
+  "titleEn": "Suffixes",
+  "titleSr": "Sufiksi",
+  "titleRu": "Суффиксы",
+  "rule": {
+    "summaryRu": "- Суффиксы образуют новые слова от корня или основы.\n- Существительные от прилагательных: *-ost* (hrabar → hrabrost), *-ota* (lep → lepota), *-ina* (dubok → dubina).\n- Существительные от глаголов: *-nje* (pisati → pisanje), *-telj* (učiti → učitelj), *-ač* (pevati → pevač).\n- Существительные-профессии: *-nik* (raditi → radnik), *-ica* (učitelj → učiteljica), *-ar* (riba → ribar).\n- Абстрактные существительные: *-stvo* (prijatelj → prijateljstvo), *-acija* (organizovati → organizacija), *-izam* (optimističan → optimizam).\n- Прилагательные: *-ski* (Srbija → srpski), *-ni* (raditi → radni), *-an* (korist → koristan), *-iv* (videti → vidljiv), *-ast* (crven → crvenkast).\n- Уменьшительные: *-ić* (sto → stolić), *-ica* (kuća → kućica), *-ce* (selo → selce).\n- Выбор суффикса часто задаётся традицией, его нужно запоминать вместе со словом.",
+    "examples": [
+      {
+        "sr": "-ost",
+        "ru": ""
+      },
+      {
+        "sr": "-ota",
+        "ru": ""
+      },
+      {
+        "sr": "-ina",
+        "ru": ""
+      },
+      {
+        "sr": "-nje",
+        "ru": ""
+      },
+      {
+        "sr": "-telj",
+        "ru": ""
+      },
+      {
+        "sr": "-ač",
+        "ru": ""
+      },
+      {
+        "sr": "-nik",
+        "ru": ""
+      },
+      {
+        "sr": "-ica",
+        "ru": ""
+      },
+      {
+        "sr": "-ar",
+        "ru": ""
+      },
+      {
+        "sr": "-stvo",
+        "ru": ""
+      },
+      {
+        "sr": "-acija",
+        "ru": ""
+      },
+      {
+        "sr": "-izam",
+        "ru": ""
+      },
+      {
+        "sr": "-ski",
+        "ru": ""
+      },
+      {
+        "sr": "-ni",
+        "ru": ""
+      },
+      {
+        "sr": "-an",
+        "ru": ""
+      },
+      {
+        "sr": "-iv",
+        "ru": ""
+      },
+      {
+        "sr": "-ast",
+        "ru": ""
+      },
+      {
+        "sr": "-ić",
+        "ru": ""
+      },
+      {
+        "sr": "-ce",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильное производное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je poznat po svojoj ___.",
+          "options": [
+            "hrabrosti",
+            "hrabrenju",
+            "hrabrivosti"
+          ],
+          "answer": "hrabrosti"
+        },
+        {
+          "id": "t2",
+          "text": "Njena ___ je bila lepa.",
+          "options": [
+            "mladost",
+            "mladiti",
+            "mlad"
+          ],
+          "answer": "mladost"
+        },
+        {
+          "id": "t3",
+          "text": "___ je važno za svakog čoveka.",
+          "options": [
+            "Prijateljstvo",
+            "Prijateljski",
+            "Prijateljevati"
+          ],
+          "answer": "Prijateljstvo"
+        },
+        {
+          "id": "t4",
+          "text": "Čovek koji uči druge je ___.",
+          "options": [
+            "učitelj",
+            "učiti",
+            "učen"
+          ],
+          "answer": "učitelj"
+        },
+        {
+          "id": "t5",
+          "text": "Osoba koja radi u fabrici je ___.",
+          "options": [
+            "radnik",
+            "radni",
+            "raditi"
+          ],
+          "answer": "radnik"
+        },
+        {
+          "id": "t6",
+          "text": "___ ovog grada je poznata.",
+          "options": [
+            "Lepota",
+            "Lepši",
+            "Lepo"
+          ],
+          "answer": "Lepota"
+        },
+        {
+          "id": "t7",
+          "text": "___ je bila odlična.",
+          "options": [
+            "Organizacija",
+            "Organizovan",
+            "Organizovati"
+          ],
+          "answer": "Organizacija"
+        },
+        {
+          "id": "t8",
+          "text": "Zid je blago ___.",
+          "options": [
+            "crvenkast",
+            "crveneti",
+            "crvenilo"
+          ],
+          "answer": "crvenkast"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Образуйте нужное слово от основы в скобках.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je poznat po svojoj ___. (hrabar)",
+          "answer": "hrabrosti"
+        },
+        {
+          "id": "t2",
+          "text": "Njena ___ je bila lepa. (mlad)",
+          "answer": "mladost"
+        },
+        {
+          "id": "t3",
+          "text": "___ je važno za svakog čoveka. (prijatelj)",
+          "answer": "Prijateljstvo"
+        },
+        {
+          "id": "t4",
+          "text": "Čovek koji uči druge je ___. (učiti)",
+          "answer": "učitelj"
+        },
+        {
+          "id": "t5",
+          "text": "Osoba koja radi u fabrici je ___. (raditi)",
+          "answer": "radnik"
+        },
+        {
+          "id": "t6",
+          "text": "___ ovog grada je poznata. (lep)",
+          "answer": "Lepota"
+        },
+        {
+          "id": "t7",
+          "text": "___ je bila odlična. (organizovati)",
+          "answer": "Organizacija"
+        },
+        {
+          "id": "t8",
+          "text": "Zid je blago ___. (crven)",
+          "answer": "crvenkast"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite osnovu sa izvedenicom",
+      "instructionRu": "Соедините основу с производным словом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "hrabar",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "hrabrost"
+        },
+        {
+          "id": "t2",
+          "text": "mlad",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "mladost"
+        },
+        {
+          "id": "t3",
+          "text": "prijatelj",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "prijateljstvo"
+        },
+        {
+          "id": "t4",
+          "text": "učiti",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "učitelj"
+        },
+        {
+          "id": "t5",
+          "text": "raditi",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "radnik"
+        },
+        {
+          "id": "t6",
+          "text": "lep",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "lepota"
+        },
+        {
+          "id": "t7",
+          "text": "organizovati",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "organizacija"
+        },
+        {
+          "id": "t8",
+          "text": "crven",
+          "options": [
+            "hrabrost",
+            "mladost",
+            "prijateljstvo",
+            "učitelj",
+            "radnik",
+            "lepota",
+            "organizacija",
+            "crvenkast"
+          ],
+          "answer": "crvenkast"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "je",
+            "Njegova",
+            "poznata",
+            "hrabrost"
+          ],
+          "answer": "Njegova hrabrost je poznata."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "je",
+            "Njena",
+            "lepa",
+            "mladost",
+            "bila"
+          ],
+          "answer": "Njena mladost je bila lepa."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "je",
+            "Prijateljstvo",
+            "važno"
+          ],
+          "answer": "Prijateljstvo je važno."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "je",
+            "Učitelj",
+            "ušao",
+            "u",
+            "učionicu"
+          ],
+          "answer": "Učitelj je ušao u učionicu."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "radi",
+            "Radnik",
+            "vredno"
+          ],
+          "answer": "Radnik vredno radi."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "je",
+            "Lepota",
+            "prolazna"
+          ],
+          "answer": "Lepota je prolazna."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "je",
+            "Organizacija",
+            "odlična"
+          ],
+          "answer": "Organizacija je odlična."
+        },
+        {
+          "id": "t8",
+          "words": [
+            "je",
+            "Crvenkast",
+            "zid"
+          ],
+          "answer": "Zid je crvenkast."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, используя производные слова.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Его смелость известна.",
+          "answer": "Njegova hrabrost je poznata."
+        },
+        {
+          "id": "t2",
+          "text": "Её молодость была прекрасной.",
+          "answer": "Njena mladost je bila lepa."
+        },
+        {
+          "id": "t3",
+          "text": "Дружба важна.",
+          "answer": "Prijateljstvo je važno."
+        },
+        {
+          "id": "t4",
+          "text": "Учитель вошёл в класс.",
+          "answer": "Učitelj je ušao u učionicu."
+        },
+        {
+          "id": "t5",
+          "text": "Рабочий работает усердно.",
+          "answer": "Radnik vredno radi."
+        },
+        {
+          "id": "t6",
+          "text": "Красота мимолётна.",
+          "answer": "Lepota je prolazna."
+        },
+        {
+          "id": "t7",
+          "text": "Организация отличная.",
+          "answer": "Organizacija je odlična."
+        },
+        {
+          "id": "t8",
+          "text": "Стена красноватая.",
+          "answer": "Zid je crvenkast."
+        }
+      ]
+    }
+  ]
+}

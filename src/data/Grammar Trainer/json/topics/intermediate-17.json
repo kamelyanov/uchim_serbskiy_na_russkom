@@ -1,0 +1,438 @@
+{
+  "id": "intermediate-17",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "prepositions",
+  "categoryTitleEn": "Prepositions",
+  "categoryTitleRu": "Предлоги",
+  "titleEn": "Prepositional Phrases",
+  "titleSr": "Frazeologizmi sa predlozima",
+  "titleRu": "Фразеологизмы с предлогами",
+  "rule": {
+    "summaryRu": "- Многие устойчивые выражения закреплены с определённым предлогом.\n- Время: *na vreme* (вовремя), *u toku* (в течение), *s vremena na vreme* (время от времени).\n- Причина и условие: *bez obzira na* (несмотря на), *u skladu sa* (в соответствии с), *u vezi sa* (в связи с), *pod uslovom da* (при условии что).\n- Место и роль: *na kraju* (в конце), *na početku* (в начале), *na čelu* (во главе), *na sred* (посреди).\n- Сравнение: *u poređenju sa* (по сравнению с), *s obzirom na* (учитывая).\n- Предлог нельзя заменять по смыслу — выражение нужно учить целиком.\n- После *sa/s* в этих выражениях идёт творительный падеж: *u skladu sa zakonom*.",
+    "examples": [
+      {
+        "sr": "na vreme",
+        "ru": ""
+      },
+      {
+        "sr": "u toku",
+        "ru": ""
+      },
+      {
+        "sr": "s vremena na vreme",
+        "ru": ""
+      },
+      {
+        "sr": "bez obzira na",
+        "ru": ""
+      },
+      {
+        "sr": "u skladu sa",
+        "ru": ""
+      },
+      {
+        "sr": "u vezi sa",
+        "ru": ""
+      },
+      {
+        "sr": "pod uslovom da",
+        "ru": ""
+      },
+      {
+        "sr": "na kraju",
+        "ru": ""
+      },
+      {
+        "sr": "na početku",
+        "ru": ""
+      },
+      {
+        "sr": "na čelu",
+        "ru": ""
+      },
+      {
+        "sr": "na sred",
+        "ru": ""
+      },
+      {
+        "sr": "u poređenju sa",
+        "ru": ""
+      },
+      {
+        "sr": "s obzirom na",
+        "ru": ""
+      },
+      {
+        "sr": "sa/s",
+        "ru": ""
+      },
+      {
+        "sr": "u skladu sa zakonom",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный предлог.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao je ___ vreme. (вовремя)",
+          "options": [
+            "na",
+            "u",
+            "po"
+          ],
+          "answer": "na"
+        },
+        {
+          "id": "t2",
+          "text": "___ toku nedelje. (в течение)",
+          "options": [
+            "U",
+            "Na",
+            "Po"
+          ],
+          "answer": "U"
+        },
+        {
+          "id": "t3",
+          "text": "___ obzira na kišu, izašli smo. (несмотря на)",
+          "options": [
+            "Bez",
+            "S",
+            "U"
+          ],
+          "answer": "Bez"
+        },
+        {
+          "id": "t4",
+          "text": "___ skladu sa zakonom. (в соответствии с)",
+          "options": [
+            "U",
+            "Na",
+            "Po"
+          ],
+          "answer": "U"
+        },
+        {
+          "id": "t5",
+          "text": "Sedeli smo ___ kraju. (в конце)",
+          "options": [
+            "na",
+            "u",
+            "po"
+          ],
+          "answer": "na"
+        },
+        {
+          "id": "t6",
+          "text": "___ čelu delegacije. (во главе)",
+          "options": [
+            "Na",
+            "U",
+            "S"
+          ],
+          "answer": "Na"
+        },
+        {
+          "id": "t7",
+          "text": "___ vezi sa tim. (в связи с)",
+          "options": [
+            "U",
+            "Na",
+            "Po"
+          ],
+          "answer": "U"
+        },
+        {
+          "id": "t8",
+          "text": "___ poređenju sa prošlom godinom. (по сравнению с)",
+          "options": [
+            "U",
+            "Na",
+            "S"
+          ],
+          "answer": "U"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужный предлог.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao je ___ vreme. (вовремя)",
+          "answer": "na"
+        },
+        {
+          "id": "t2",
+          "text": "___ toku nedelje. (в течение)",
+          "answer": "U"
+        },
+        {
+          "id": "t3",
+          "text": "___ obzira na kišu, izašli smo. (несмотря на)",
+          "answer": "Bez"
+        },
+        {
+          "id": "t4",
+          "text": "___ skladu sa zakonom. (в соответствии с)",
+          "answer": "U"
+        },
+        {
+          "id": "t5",
+          "text": "Sedeli smo ___ kraju. (в конце)",
+          "answer": "na"
+        },
+        {
+          "id": "t6",
+          "text": "___ čelu delegacije. (во главе)",
+          "answer": "Na"
+        },
+        {
+          "id": "t7",
+          "text": "___ vezi sa tim. (в связи с)",
+          "answer": "U"
+        },
+        {
+          "id": "t8",
+          "text": "___ poređenju sa prošlom godinom. (по сравнению с)",
+          "answer": "U"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite izraz sa značenjem",
+      "instructionRu": "Соедините выражение с его значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "na vreme",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "вовремя"
+        },
+        {
+          "id": "t2",
+          "text": "u toku",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "в течение"
+        },
+        {
+          "id": "t3",
+          "text": "bez obzira na",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "несмотря на"
+        },
+        {
+          "id": "t4",
+          "text": "u skladu sa",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "в соответствии с"
+        },
+        {
+          "id": "t5",
+          "text": "na čelu",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "во главе"
+        },
+        {
+          "id": "t6",
+          "text": "u vezi sa",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "в связи с"
+        },
+        {
+          "id": "t7",
+          "text": "u poređenju sa",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "по сравнению с"
+        },
+        {
+          "id": "t8",
+          "text": "pre svega",
+          "options": [
+            "вовремя",
+            "в течение",
+            "несмотря на",
+            "в соответствии с",
+            "во главе",
+            "в связи с",
+            "по сравнению с",
+            "прежде всего"
+          ],
+          "answer": "прежде всего"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в предлоге.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao je u vreme.",
+          "answer": "Došao je na vreme."
+        },
+        {
+          "id": "t2",
+          "text": "Na toku nedelje.",
+          "answer": "U toku nedelje."
+        },
+        {
+          "id": "t3",
+          "text": "S obzira na kišu, izašli smo.",
+          "answer": "Bez obzira na kišu, izašli smo."
+        },
+        {
+          "id": "t4",
+          "text": "Na skladu sa zakonom.",
+          "answer": "U skladu sa zakonom."
+        },
+        {
+          "id": "t5",
+          "text": "Sedeli smo u kraju.",
+          "answer": "Sedeli smo na kraju."
+        },
+        {
+          "id": "t6",
+          "text": "U čelu delegacije.",
+          "answer": "Na čelu delegacije."
+        },
+        {
+          "id": "t7",
+          "text": "Na vezi sa tim.",
+          "answer": "U vezi sa tim."
+        },
+        {
+          "id": "t8",
+          "text": "Na poređenju sa prošlom godinom.",
+          "answer": "U poređenju sa prošlom godinom."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он пришёл вовремя.",
+          "answer": "Došao je na vreme."
+        },
+        {
+          "id": "t2",
+          "text": "В течение недели.",
+          "answer": "U toku nedelje."
+        },
+        {
+          "id": "t3",
+          "text": "Несмотря на дождь, мы вышли.",
+          "answer": "Bez obzira na kišu, izašli smo."
+        },
+        {
+          "id": "t4",
+          "text": "В соответствии с законом.",
+          "answer": "U skladu sa zakonom."
+        },
+        {
+          "id": "t5",
+          "text": "Мы сидели в конце.",
+          "answer": "Sedeli smo na kraju."
+        },
+        {
+          "id": "t6",
+          "text": "Во главе делегации.",
+          "answer": "Na čelu delegacije."
+        },
+        {
+          "id": "t7",
+          "text": "В связи с этим.",
+          "answer": "U vezi sa tim."
+        },
+        {
+          "id": "t8",
+          "text": "По сравнению с прошлым годом.",
+          "answer": "U poređenju sa prošlom godinom."
+        }
+      ]
+    }
+  ]
+}

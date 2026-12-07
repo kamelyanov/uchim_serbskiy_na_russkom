@@ -1,0 +1,450 @@
+{
+  "id": "advanced-05",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Norm and Language Doubts",
+  "titleSr": "Norma i jezičke nedoumice",
+  "titleRu": "Норма и языковые сомнения",
+  "rule": {
+    "summaryRu": "- *Da li* и *je li* оба правильны; *je li* звучит разговорнее: *Je li tačno?*\n- После предлога *s* перед неудобным стечением согласных ставится *sa*: *sa mnom, sa njim, sa mnom*.\n- *u* + локатив — где: *u Beogradu*; *u* + аккузатив — куда: *u Beograd*.\n- *na* + локатив — где: *na stolu*; *na* + аккузатив — куда: *na posao*.\n- *zbog* + генитив — причина: *zbog kiše*; *radi* + генитив — цель: *radi novca*.\n- *nije* — не находится / не является: *On nije tu.*; *nema* — не имеет: *On nema vremena.*\n- *da bi* — цель с личной формой: *Došao sam da bih te video.*\n- *kako bi* — книжный вариант цели; в разговорной речи чаще *da bi*.",
+    "examples": [
+      {
+        "sr": "Da li",
+        "ru": ""
+      },
+      {
+        "sr": "je li",
+        "ru": ""
+      },
+      {
+        "sr": "Je li tačno?",
+        "ru": ""
+      },
+      {
+        "sr": "s",
+        "ru": ""
+      },
+      {
+        "sr": "sa",
+        "ru": ""
+      },
+      {
+        "sr": "sa mnom, sa njim, sa mnom",
+        "ru": ""
+      },
+      {
+        "sr": "u",
+        "ru": ""
+      },
+      {
+        "sr": "u Beogradu",
+        "ru": ""
+      },
+      {
+        "sr": "u Beograd",
+        "ru": ""
+      },
+      {
+        "sr": "na",
+        "ru": ""
+      },
+      {
+        "sr": "na stolu",
+        "ru": ""
+      },
+      {
+        "sr": "na posao",
+        "ru": ""
+      },
+      {
+        "sr": "zbog",
+        "ru": ""
+      },
+      {
+        "sr": "zbog kiše",
+        "ru": ""
+      },
+      {
+        "sr": "radi",
+        "ru": ""
+      },
+      {
+        "sr": "radi novca",
+        "ru": ""
+      },
+      {
+        "sr": "nije",
+        "ru": ""
+      },
+      {
+        "sr": "On nije tu.",
+        "ru": ""
+      },
+      {
+        "sr": "nema",
+        "ru": ""
+      },
+      {
+        "sr": "On nema vremena.",
+        "ru": ""
+      },
+      {
+        "sr": "da bi",
+        "ru": ""
+      },
+      {
+        "sr": "Došao sam da bih te video.",
+        "ru": ""
+      },
+      {
+        "sr": "kako bi",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите нормативно правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koji je oblik pravilan?",
+          "options": [
+            "Je li tačno?",
+            "Li je tačno?",
+            "Je tačno li?"
+          ],
+          "answer": "Je li tačno?"
+        },
+        {
+          "id": "t2",
+          "text": "Koji je oblik pravilan?",
+          "options": [
+            "sa mnom",
+            "s mnom",
+            "so mnom"
+          ],
+          "answer": "sa mnom"
+        },
+        {
+          "id": "t3",
+          "text": "Dopunite: Živim ___ Beogradu.",
+          "options": [
+            "u",
+            "na",
+            "po"
+          ],
+          "answer": "u"
+        },
+        {
+          "id": "t4",
+          "text": "Dopunite: Idem ___ posao.",
+          "options": [
+            "na",
+            "u",
+            "po"
+          ],
+          "answer": "na"
+        },
+        {
+          "id": "t5",
+          "text": "Dopunite: Nisam došao ___ kiše.",
+          "options": [
+            "zbog",
+            "radi",
+            "po"
+          ],
+          "answer": "zbog"
+        },
+        {
+          "id": "t6",
+          "text": "Dopunite: Došao sam ___ bih te video.",
+          "options": [
+            "da",
+            "kada",
+            "jer"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t7",
+          "text": "Dopunite: On ___ vremena.",
+          "options": [
+            "nema",
+            "nije",
+            "ne ima"
+          ],
+          "answer": "nema"
+        },
+        {
+          "id": "t8",
+          "text": "Dopunite: Knjiga je ___ stolu.",
+          "options": [
+            "na",
+            "u",
+            "po"
+          ],
+          "answer": "na"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте пропущенное слово или форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Je li ___ tačno? (to)",
+          "answer": "to"
+        },
+        {
+          "id": "t2",
+          "text": "Dođi ___ mnom. (sa)",
+          "answer": "sa"
+        },
+        {
+          "id": "t3",
+          "text": "Živim ___ Beogradu. (u)",
+          "answer": "u"
+        },
+        {
+          "id": "t4",
+          "text": "Idem ___ posao. (na)",
+          "answer": "na"
+        },
+        {
+          "id": "t5",
+          "text": "Nisam došao ___ kiše. (zbog)",
+          "answer": "zbog"
+        },
+        {
+          "id": "t6",
+          "text": "Došao sam ___ bih te video. (da)",
+          "answer": "da"
+        },
+        {
+          "id": "t7",
+          "text": "On ___ vremena. (nema)",
+          "answer": "nema"
+        },
+        {
+          "id": "t8",
+          "text": "Knjiga je ___ stolu. (na)",
+          "answer": "na"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite izraz sa značenjem",
+      "instructionRu": "Соедините выражение с его значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "da li",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "вопросительная частица"
+        },
+        {
+          "id": "t2",
+          "text": "je li",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "разговорная вопросительная частица"
+        },
+        {
+          "id": "t3",
+          "text": "zbog",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "причина"
+        },
+        {
+          "id": "t4",
+          "text": "radi",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "цель"
+        },
+        {
+          "id": "t5",
+          "text": "nije",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "не находится"
+        },
+        {
+          "id": "t6",
+          "text": "nema",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "не имеет"
+        },
+        {
+          "id": "t7",
+          "text": "da bi",
+          "options": [
+            "вопросительная частица",
+            "разговорная вопросительная частица",
+            "причина",
+            "цель",
+            "не находится",
+            "не имеет",
+            "чтобы",
+            "после"
+          ],
+          "answer": "чтобы"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте нормативную ошибку.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Li je tačno?",
+          "answer": "Je li tačno?"
+        },
+        {
+          "id": "t2",
+          "text": "Dođi s mnom.",
+          "answer": "Dođi sa mnom."
+        },
+        {
+          "id": "t3",
+          "text": "Živim na Beogradu.",
+          "answer": "Živim u Beogradu."
+        },
+        {
+          "id": "t4",
+          "text": "Idem u posao.",
+          "answer": "Idem na posao."
+        },
+        {
+          "id": "t5",
+          "text": "Nisam došao radi kiše.",
+          "answer": "Nisam došao zbog kiše."
+        },
+        {
+          "id": "t6",
+          "text": "On nije vremena.",
+          "answer": "On nema vremena."
+        },
+        {
+          "id": "t7",
+          "text": "Došao sam kako bih te vidim.",
+          "answer": "Došao sam da bih te video."
+        },
+        {
+          "id": "t8",
+          "text": "Knjiga je u stolu.",
+          "answer": "Knjiga je na stolu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Это правда?",
+          "answer": "Je li to tačno?"
+        },
+        {
+          "id": "t2",
+          "text": "Иди со мной.",
+          "answer": "Dođi sa mnom."
+        },
+        {
+          "id": "t3",
+          "text": "Я живу в Белграде.",
+          "answer": "Živim u Beogradu."
+        },
+        {
+          "id": "t4",
+          "text": "Я иду на работу.",
+          "answer": "Idem na posao."
+        },
+        {
+          "id": "t5",
+          "text": "Я не пришёл из-за дождя.",
+          "answer": "Nisam došao zbog kiše."
+        },
+        {
+          "id": "t6",
+          "text": "У него нет времени.",
+          "answer": "On nema vremena."
+        },
+        {
+          "id": "t7",
+          "text": "Я пришёл, чтобы увидеть тебя.",
+          "answer": "Došao sam da bih te video."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "id": "advanced-08",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "False Friends and Calques",
+  "titleSr": "Lažni prijatelji i kalkovi",
+  "titleRu": "Ложные друзья и кальки",
+  "rule": {
+    "summaryRu": "- **Ложные друзья** похожи по звучанию, но значат разное.\n- *stolica* — стул, а «столица» — *glavni grad*.\n- *krasan* — красивый, а «красный» — *crven*.\n- *iskusan* — опытный, а «искусный» — *vešt*.\n- *vreme* — время и погода; *godina* — год.\n- *svet* — мир (вселенная), *savet* — совет, *mir* — мир (покой).\n- *reč* — слово, *govor* — речь, *govornik* — оратор.\n- *strana* — сторона и страница; *list* — лист.\n- *skup* — дорогой (о цене) и собрание; *skuplji* — дороже.\n- **Кальки** с русского: *иметь место* → *održati se*, *врач* → *lekar*, *дом* (здание) → *kuća*.",
+    "examples": [
+      {
+        "sr": "stolica",
+        "ru": ""
+      },
+      {
+        "sr": "glavni grad",
+        "ru": ""
+      },
+      {
+        "sr": "krasan",
+        "ru": ""
+      },
+      {
+        "sr": "crven",
+        "ru": ""
+      },
+      {
+        "sr": "iskusan",
+        "ru": ""
+      },
+      {
+        "sr": "vešt",
+        "ru": ""
+      },
+      {
+        "sr": "vreme",
+        "ru": ""
+      },
+      {
+        "sr": "godina",
+        "ru": ""
+      },
+      {
+        "sr": "svet",
+        "ru": ""
+      },
+      {
+        "sr": "savet",
+        "ru": ""
+      },
+      {
+        "sr": "mir",
+        "ru": ""
+      },
+      {
+        "sr": "reč",
+        "ru": ""
+      },
+      {
+        "sr": "govor",
+        "ru": ""
+      },
+      {
+        "sr": "govornik",
+        "ru": ""
+      },
+      {
+        "sr": "strana",
+        "ru": ""
+      },
+      {
+        "sr": "list",
+        "ru": ""
+      },
+      {
+        "sr": "skup",
+        "ru": ""
+      },
+      {
+        "sr": "skuplji",
+        "ru": ""
+      },
+      {
+        "sr": "иметь место",
+        "ru": ""
+      },
+      {
+        "sr": "održati se",
+        "ru": ""
+      },
+      {
+        "sr": "врач",
+        "ru": ""
+      },
+      {
+        "sr": "lekar",
+        "ru": ""
+      },
+      {
+        "sr": "дом",
+        "ru": ""
+      },
+      {
+        "sr": "kuća",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный сербский перевод.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "столица (город)",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "presto"
+          ],
+          "answer": "glavni grad"
+        },
+        {
+          "id": "t2",
+          "text": "стул",
+          "options": [
+            "stolica",
+            "glavni grad",
+            "sto"
+          ],
+          "answer": "stolica"
+        },
+        {
+          "id": "t3",
+          "text": "красный",
+          "options": [
+            "crven",
+            "krasan",
+            "lep"
+          ],
+          "answer": "crven"
+        },
+        {
+          "id": "t4",
+          "text": "красивый",
+          "options": [
+            "krasan",
+            "crven",
+            "ružan"
+          ],
+          "answer": "krasan"
+        },
+        {
+          "id": "t5",
+          "text": "опытный",
+          "options": [
+            "iskusan",
+            "neiskusan",
+            "mlad"
+          ],
+          "answer": "iskusan"
+        },
+        {
+          "id": "t6",
+          "text": "погода",
+          "options": [
+            "vreme",
+            "godina",
+            "dan"
+          ],
+          "answer": "vreme"
+        },
+        {
+          "id": "t7",
+          "text": "мир (вселенная)",
+          "options": [
+            "svet",
+            "mir",
+            "savet"
+          ],
+          "answer": "svet"
+        },
+        {
+          "id": "t8",
+          "text": "слово",
+          "options": [
+            "reč",
+            "govor",
+            "glas"
+          ],
+          "answer": "reč"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте правильный сербский эквивалент.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "столица → ___",
+          "answer": "glavni grad"
+        },
+        {
+          "id": "t2",
+          "text": "стул → ___",
+          "answer": "stolica"
+        },
+        {
+          "id": "t3",
+          "text": "красный → ___",
+          "answer": "crven"
+        },
+        {
+          "id": "t4",
+          "text": "красивый → ___",
+          "answer": "krasan"
+        },
+        {
+          "id": "t5",
+          "text": "опытный → ___",
+          "answer": "iskusan"
+        },
+        {
+          "id": "t6",
+          "text": "погода → ___",
+          "answer": "vreme"
+        },
+        {
+          "id": "t7",
+          "text": "мир → ___",
+          "answer": "svet"
+        },
+        {
+          "id": "t8",
+          "text": "слово → ___",
+          "answer": "reč"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite rusku reč sa srpskim značenjem",
+      "instructionRu": "Соедините русское слово с сербским переводом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "столица",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "glavni grad"
+        },
+        {
+          "id": "t2",
+          "text": "стул",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "stolica"
+        },
+        {
+          "id": "t3",
+          "text": "красный",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "crven"
+        },
+        {
+          "id": "t4",
+          "text": "красивый",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "krasan"
+        },
+        {
+          "id": "t5",
+          "text": "опытный",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "iskusan"
+        },
+        {
+          "id": "t6",
+          "text": "погода",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "vreme"
+        },
+        {
+          "id": "t7",
+          "text": "мир",
+          "options": [
+            "glavni grad",
+            "stolica",
+            "crven",
+            "krasan",
+            "iskusan",
+            "vreme",
+            "svet",
+            "reč"
+          ],
+          "answer": "svet"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ложного друга или кальку.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Moskva je stolica Rusije.",
+          "answer": "Moskva je glavni grad Rusije."
+        },
+        {
+          "id": "t2",
+          "text": "Sedim na glavnom gradu.",
+          "answer": "Sedim na stolici."
+        },
+        {
+          "id": "t3",
+          "text": "Zastava je krasna.",
+          "answer": "Zastava je crvena."
+        },
+        {
+          "id": "t4",
+          "text": "On je crven čovek.",
+          "answer": "On je krasan čovek."
+        },
+        {
+          "id": "t5",
+          "text": "Imam dvadeset let.",
+          "answer": "Imam dvadeset godina."
+        },
+        {
+          "id": "t6",
+          "text": "On je vrač.",
+          "answer": "On je lekar."
+        },
+        {
+          "id": "t7",
+          "text": "Idem u dom.",
+          "answer": "Idem kući."
+        },
+        {
+          "id": "t8",
+          "text": "On je dobar govor.",
+          "answer": "On je dobar govornik."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, избегая ложных друзей.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Москва — столица России.",
+          "answer": "Moskva je glavni grad Rusije."
+        },
+        {
+          "id": "t2",
+          "text": "Я сижу на стуле.",
+          "answer": "Sedim na stolici."
+        },
+        {
+          "id": "t3",
+          "text": "Флаг красный.",
+          "answer": "Zastava je crvena."
+        },
+        {
+          "id": "t4",
+          "text": "Он красивый человек.",
+          "answer": "On je krasan čovek."
+        },
+        {
+          "id": "t5",
+          "text": "Мне двадцать лет.",
+          "answer": "Imam dvadeset godina."
+        },
+        {
+          "id": "t6",
+          "text": "Он врач.",
+          "answer": "On je lekar."
+        },
+        {
+          "id": "t7",
+          "text": "Я иду домой.",
+          "answer": "Idem kući."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "intermediate-08",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Distancing and Hedging",
+  "titleSr": "Distanciranje",
+  "titleRu": "Дистанцирование",
+  "rule": {
+    "summaryRu": "- **Дистанцирование** показывает, что говорящий не ручается за информацию.\n- *navodno* — якобы, *tobože* — будто бы, *kao* — как бы.\n- *po svemu sudeći* — судя по всему, *čini se* — кажется.\n- *verovatno* — вероятно, *moguće je* — возможно.\n- *prema rečima* — по словам, *prema pisanju* — по сообщению.\n- Дистанцирование смягчает утверждение и уместно в новостях, науке и вежливой речи.",
+    "examples": [
+      {
+        "sr": "navodno",
+        "ru": ""
+      },
+      {
+        "sr": "tobože",
+        "ru": ""
+      },
+      {
+        "sr": "kao",
+        "ru": ""
+      },
+      {
+        "sr": "po svemu sudeći",
+        "ru": ""
+      },
+      {
+        "sr": "čini se",
+        "ru": ""
+      },
+      {
+        "sr": "verovatno",
+        "ru": ""
+      },
+      {
+        "sr": "moguće je",
+        "ru": ""
+      },
+      {
+        "sr": "prema rečima",
+        "ru": ""
+      },
+      {
+        "sr": "prema pisanju",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите дистанцированное высказывание.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "On je, navodno, kriv.",
+            "On je kriv.",
+            "On je sigurno kriv."
+          ],
+          "answer": "On je, navodno, kriv."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "Po svemu sudeći, doći će.",
+            "Doći će.",
+            "Doći će sigurno."
+          ],
+          "answer": "Po svemu sudeći, doći će."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "Čini se da je u pravu.",
+            "On je u pravu.",
+            "On je sigurno u pravu."
+          ],
+          "answer": "Čini se da je u pravu."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "Prema rečima ministra, zakon će biti usvojen.",
+            "Ministar kaže da će zakon biti usvojen.",
+            "Zakon će biti usvojen."
+          ],
+          "answer": "Prema rečima ministra, zakon će biti usvojen."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "Verovatno će padati kiša.",
+            "Padajće kiša.",
+            "Sigurno će padati kiša."
+          ],
+          "answer": "Verovatno će padati kiša."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "Moguće je da je otišao.",
+            "Otišao je.",
+            "Sigurno je otišao."
+          ],
+          "answer": "Moguće je da je otišao."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "On je tobože stručnjak.",
+            "On je stručnjak.",
+            "On je sigurno stručnjak."
+          ],
+          "answer": "On je tobože stručnjak."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica distancirana?",
+          "options": [
+            "Kao, on je naš prijatelj.",
+            "On je naš prijatelj.",
+            "On je sigurno naš prijatelj."
+          ],
+          "answer": "Kao, on je naš prijatelj."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте средство дистанцирования.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je, ___, kriv. (navodno)",
+          "answer": "navodno"
+        },
+        {
+          "id": "t2",
+          "text": "___ sudeći, doći će. (po svemu)",
+          "answer": "Po svemu"
+        },
+        {
+          "id": "t3",
+          "text": "___ se da je u pravu. (čini)",
+          "answer": "Čini"
+        },
+        {
+          "id": "t4",
+          "text": "___ rečima ministra, zakon će biti usvojen. (prema)",
+          "answer": "Prema"
+        },
+        {
+          "id": "t5",
+          "text": "___ će padati kiša. (verovatno)",
+          "answer": "Verovatno"
+        },
+        {
+          "id": "t6",
+          "text": "___ je da je otišao. (moguće)",
+          "answer": "Moguće"
+        },
+        {
+          "id": "t7",
+          "text": "On je ___ stručnjak. (tobože)",
+          "answer": "tobože"
+        },
+        {
+          "id": "t8",
+          "text": "___, on je naš prijatelj. (kao)",
+          "answer": "Kao"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite izraz sa značenjem",
+      "instructionRu": "Соедините выражение с его значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "navodno",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "якобы"
+        },
+        {
+          "id": "t2",
+          "text": "tobože",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "будто бы"
+        },
+        {
+          "id": "t3",
+          "text": "po svemu sudeći",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "судя по всему"
+        },
+        {
+          "id": "t4",
+          "text": "čini se",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "кажется"
+        },
+        {
+          "id": "t5",
+          "text": "verovatno",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "вероятно"
+        },
+        {
+          "id": "t6",
+          "text": "moguće je",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "возможно"
+        },
+        {
+          "id": "t7",
+          "text": "prema rečima",
+          "options": [
+            "якобы",
+            "будто бы",
+            "судя по всему",
+            "кажется",
+            "вероятно",
+            "возможно",
+            "по словам",
+            "конечно"
+          ],
+          "answer": "по словам"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в дистанцировании.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je navodno kriv je.",
+          "answer": "On je navodno kriv."
+        },
+        {
+          "id": "t2",
+          "text": "Po svemu sudeći, doći će sigurno.",
+          "answer": "Po svemu sudeći, doći će."
+        },
+        {
+          "id": "t3",
+          "text": "Čini se da je u pravu je.",
+          "answer": "Čini se da je u pravu."
+        },
+        {
+          "id": "t4",
+          "text": "Prema rečima od ministra, zakon će biti usvojen.",
+          "answer": "Prema rečima ministra, zakon će biti usvojen."
+        },
+        {
+          "id": "t5",
+          "text": "Verovatno će padati kiša sigurno.",
+          "answer": "Verovatno će padati kiša."
+        },
+        {
+          "id": "t6",
+          "text": "Moguće je otišao je.",
+          "answer": "Moguće je da je otišao."
+        },
+        {
+          "id": "t7",
+          "text": "On je tobože stručnjak je.",
+          "answer": "On je tobože stručnjak."
+        },
+        {
+          "id": "t8",
+          "text": "Kao, on je naš prijatelj je.",
+          "answer": "Kao, on je naš prijatelj."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он, якобы, виноват.",
+          "answer": "On je, navodno, kriv."
+        },
+        {
+          "id": "t2",
+          "text": "Судя по всему, он придёт.",
+          "answer": "Po svemu sudeći, on će doći."
+        },
+        {
+          "id": "t3",
+          "text": "Кажется, он прав.",
+          "answer": "Čini se da je u pravu."
+        },
+        {
+          "id": "t4",
+          "text": "По словам министра, закон будет принят.",
+          "answer": "Prema rečima ministra, zakon će biti usvojen."
+        },
+        {
+          "id": "t5",
+          "text": "Вероятно, будет дождь.",
+          "answer": "Verovatno će padati kiša."
+        },
+        {
+          "id": "t6",
+          "text": "Возможно, он ушёл.",
+          "answer": "Moguće je da je otišao."
+        },
+        {
+          "id": "t7",
+          "text": "Он, будто бы, специалист.",
+          "answer": "On je, tobože, stručnjak."
+        }
+      ]
+    }
+  ]
+}

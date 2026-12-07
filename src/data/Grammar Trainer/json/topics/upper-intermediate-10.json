@@ -1,0 +1,395 @@
+{
+  "id": "upper-intermediate-10",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Academic Style",
+  "titleSr": "Akademski stil",
+  "titleRu": "Академический стиль",
+  "rule": {
+    "summaryRu": "- Академический стиль тяготеет к безличности: *može se primetiti, smatra se, istraživanja pokazuju.*\n- Номинализация: *vršiti analizu* вместо *analizirati*, *donošenje odluke* вместо *odlučiti.*\n- Связки: *s obzirom na, u vezi sa, prema tome, međutim, stoga.*\n- Хеджирование: *može se pretpostaviti, čini se, verovatno.*\n- Разговорные слова *baš, strašno, ono, super, ok* в академическом тексте неуместны.",
+    "examples": [
+      {
+        "sr": "može se primetiti, smatra se, istraživanja pokazuju.",
+        "ru": ""
+      },
+      {
+        "sr": "vršiti analizu",
+        "ru": ""
+      },
+      {
+        "sr": "analizirati",
+        "ru": ""
+      },
+      {
+        "sr": "donošenje odluke",
+        "ru": ""
+      },
+      {
+        "sr": "odlučiti.",
+        "ru": ""
+      },
+      {
+        "sr": "s obzirom na, u vezi sa, prema tome, međutim, stoga.",
+        "ru": ""
+      },
+      {
+        "sr": "može se pretpostaviti, čini se, verovatno.",
+        "ru": ""
+      },
+      {
+        "sr": "baš, strašno, ono, super, ok",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите предложение в академическом стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Može se primetiti da rezultati variraju.",
+            "Baš se vidi da rezultati variraju.",
+            "Ono, rezultati variraju."
+          ],
+          "answer": "Može se primetiti da rezultati variraju."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Istraživanja pokazuju da je pojava česta.",
+            "Istraživanja kažu da je pojava strašno česta.",
+            "Istraživanja ono, pokazuju da je pojava česta."
+          ],
+          "answer": "Istraživanja pokazuju da je pojava česta."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "S obzirom na dobijene rezultate, može se zaključiti da je hipoteza potvrđena.",
+            "Zbog rezultata, ono, zaključujemo da je hipoteza potvrđena.",
+            "Rezultati su super, pa je hipoteza potvrđena."
+          ],
+          "answer": "S obzirom na dobijene rezultate, može se zaključiti da je hipoteza potvrđena."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "U radu se analiziraju uzroci pojave.",
+            "U radu analiziramo uzroke ono, pojave.",
+            "U radu pričamo o uzrocima pojave."
+          ],
+          "answer": "U radu se analiziraju uzroci pojave."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Prema tome, hipoteza se može prihvatiti.",
+            "Znači, hipoteza je ok.",
+            "Pa, hipoteza može da prođe."
+          ],
+          "answer": "Prema tome, hipoteza se može prihvatiti."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Međutim, rezultati nisu jednoznačni.",
+            "Ali, rezultati nisu baš jasni.",
+            "Ono, rezultati nisu jednoznačni."
+          ],
+          "answer": "Međutim, rezultati nisu jednoznačni."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Čini se da je uticaj značajan.",
+            "Izgleda da utiče baš jako.",
+            "Valjda utiče."
+          ],
+          "answer": "Čini se da je uticaj značajan."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Stoga se predlaže dalje istraživanje.",
+            "Zato predlažemo da se još istražuje.",
+            "Pa, treba još da se istražuje."
+          ],
+          "answer": "Stoga se predlaže dalje istraživanje."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Дополните академические конструкции.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "može se ___ (primetiti)",
+          "answer": "primetiti"
+        },
+        {
+          "id": "t2",
+          "text": "istraživanja ___ (pokazivati)",
+          "answer": "pokazuju"
+        },
+        {
+          "id": "t3",
+          "text": "s obzirom ___ rezultate",
+          "answer": "na"
+        },
+        {
+          "id": "t4",
+          "text": "u vezi ___ problemom",
+          "answer": "sa"
+        },
+        {
+          "id": "t5",
+          "text": "prema ___ (tome)",
+          "answer": "tome"
+        },
+        {
+          "id": "t6",
+          "text": "može se ___ (pretpostaviti)",
+          "answer": "pretpostaviti"
+        },
+        {
+          "id": "t7",
+          "text": "čini ___ da je uticaj značajan",
+          "answer": "se"
+        },
+        {
+          "id": "t8",
+          "text": "stoga se ___ (predlagati) dalje istraživanje",
+          "answer": "predlaže"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite konektor sa funkcijom",
+      "instructionRu": "Соедините связку с её функцией.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "međutim",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "однако"
+        },
+        {
+          "id": "t2",
+          "text": "stoga",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "поэтому"
+        },
+        {
+          "id": "t3",
+          "text": "s obzirom na",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "учитывая"
+        },
+        {
+          "id": "t4",
+          "text": "u vezi sa",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "в связи с"
+        },
+        {
+          "id": "t5",
+          "text": "prema tome",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "следовательно"
+        },
+        {
+          "id": "t6",
+          "text": "čini se",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "кажется"
+        },
+        {
+          "id": "t7",
+          "text": "istraživanja pokazuju",
+          "options": [
+            "однако",
+            "поэтому",
+            "учитывая",
+            "в связи с",
+            "следовательно",
+            "кажется",
+            "исследования показывают",
+            "кроме того"
+          ],
+          "answer": "исследования показывают"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Замените разговорные элементы академическими.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Baš se vidi da rezultati variraju.",
+          "answer": "Može se primetiti da rezultati variraju."
+        },
+        {
+          "id": "t2",
+          "text": "Istraživanja kažu da je pojava strašno česta.",
+          "answer": "Istraživanja pokazuju da je pojava veoma česta."
+        },
+        {
+          "id": "t3",
+          "text": "Rezultati su super.",
+          "answer": "Rezultati su zadovoljavajući."
+        },
+        {
+          "id": "t4",
+          "text": "Ono, hipoteza je ok.",
+          "answer": "Hipoteza se može prihvatiti."
+        },
+        {
+          "id": "t5",
+          "text": "Pa, zaključujemo da je hipoteza potvrđena.",
+          "answer": "Stoga zaključujemo da je hipoteza potvrđena."
+        },
+        {
+          "id": "t6",
+          "text": "Izgleda da utiče baš jako.",
+          "answer": "Čini se da je uticaj značajan."
+        },
+        {
+          "id": "t7",
+          "text": "Treba još da se istražuje.",
+          "answer": "Predlaže se dalje istraživanje."
+        },
+        {
+          "id": "t8",
+          "text": "Ali, rezultati nisu baš jasni.",
+          "answer": "Međutim, rezultati nisu jednoznačni."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в академическом стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Можно заметить, что результаты различаются.",
+          "answer": "Može se primetiti da rezultati variraju."
+        },
+        {
+          "id": "t2",
+          "text": "Исследования показывают, что явление частое.",
+          "answer": "Istraživanja pokazuju da je pojava česta."
+        },
+        {
+          "id": "t3",
+          "text": "Учитывая полученные результаты, можно сделать вывод.",
+          "answer": "S obzirom na dobijene rezultate, može se zaključiti."
+        },
+        {
+          "id": "t4",
+          "text": "В работе анализируются причины явления.",
+          "answer": "U radu se analiziraju uzroci pojave."
+        },
+        {
+          "id": "t5",
+          "text": "Следовательно, гипотезу можно принять.",
+          "answer": "Prema tome, hipoteza se može prihvatiti."
+        },
+        {
+          "id": "t6",
+          "text": "Однако результаты неоднозначны.",
+          "answer": "Međutim, rezultati nisu jednoznačni."
+        },
+        {
+          "id": "t7",
+          "text": "Кажется, что влияние значительное.",
+          "answer": "Čini se da je uticaj značajan."
+        },
+        {
+          "id": "t8",
+          "text": "Поэтому предлагается дальнейшее исследование.",
+          "answer": "Stoga se predlaže dalje istraživanje."
+        }
+      ]
+    }
+  ]
+}

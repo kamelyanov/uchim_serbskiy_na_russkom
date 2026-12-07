@@ -1,0 +1,375 @@
+{
+  "id": "intermediate-10",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Register",
+  "titleSr": "Registar",
+  "titleRu": "Регистр",
+  "rule": {
+    "summaryRu": "- **Регистр** — выбор языковых средств в зависимости от ситуации.\n- **Formalni / poslovni:** *Vi, molim Vas, S poštovanjem, u prilogu dostavljam.*\n- **Akademski:** *može se zaključiti, istraživanja pokazuju, s obzirom na.*\n- **Novinarski:** *prema pisanju medija, saopšteno je.*\n- **Neutralni:** *Idem u grad.*\n- **Razgovorni:** *ti, oću, ajde, ono, baš.*\n- Нельзя смешивать регистры в одном тексте: *Ćao, molim Vas…* звучит нелепо.",
+    "examples": [
+      {
+        "sr": "Vi, molim Vas, S poštovanjem, u prilogu dostavljam.",
+        "ru": ""
+      },
+      {
+        "sr": "može se zaključiti, istraživanja pokazuju, s obzirom na.",
+        "ru": ""
+      },
+      {
+        "sr": "prema pisanju medija, saopšteno je.",
+        "ru": ""
+      },
+      {
+        "sr": "Idem u grad.",
+        "ru": ""
+      },
+      {
+        "sr": "ti, oću, ajde, ono, baš.",
+        "ru": ""
+      },
+      {
+        "sr": "Ćao, molim Vas…",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите вариант, подходящий к ситуации.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "В официальном письме",
+          "options": [
+            "Molim Vas da mi dostavite podatke.",
+            "Daj mi podatke.",
+            "Ajde, pošalji podatke."
+          ],
+          "answer": "Molim Vas da mi dostavite podatke."
+        },
+        {
+          "id": "t2",
+          "text": "В разговоре с другом",
+          "options": [
+            "Šta ima?",
+            "Molim Vas da mi kažete.",
+            "Ovim putem Vas obaveštavam."
+          ],
+          "answer": "Šta ima?"
+        },
+        {
+          "id": "t3",
+          "text": "В академическом тексте",
+          "options": [
+            "Može se zaključiti da…",
+            "Ono, zaključujemo…",
+            "Pa, izgleda da…"
+          ],
+          "answer": "Može se zaključiti da…"
+        },
+        {
+          "id": "t4",
+          "text": "В новостях",
+          "options": [
+            "Prema pisanju medija…",
+            "Kažu…",
+            "Ono, pišu…"
+          ],
+          "answer": "Prema pisanju medija…"
+        },
+        {
+          "id": "t5",
+          "text": "В деловом письме",
+          "options": [
+            "S poštovanjem,",
+            "Pozdrav,",
+            "Ćao"
+          ],
+          "answer": "S poštovanjem,"
+        },
+        {
+          "id": "t6",
+          "text": "В разговоре",
+          "options": [
+            "Oćeš kafu?",
+            "Želite li kafu?",
+            "Molim Vas da mi date kafu."
+          ],
+          "answer": "Oćeš kafu?"
+        },
+        {
+          "id": "t7",
+          "text": "В официальном документе",
+          "options": [
+            "U prilogu dostavljam…",
+            "Evo ti…",
+            "Šaljem ti…"
+          ],
+          "answer": "U prilogu dostavljam…"
+        },
+        {
+          "id": "t8",
+          "text": "В нейтральной речи",
+          "options": [
+            "Idem u grad.",
+            "Odoh u grad.",
+            "Ajmo u grad."
+          ],
+          "answer": "Idem u grad."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "match",
+      "titleEn": "Povežite izraz sa registrom",
+      "instructionRu": "Соедините выражение с регистром.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Molim Vas da…",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "formalan"
+        },
+        {
+          "id": "t2",
+          "text": "Ćao, šta ima?",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "razgovoran"
+        },
+        {
+          "id": "t3",
+          "text": "Može se zaključiti…",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "akademski"
+        },
+        {
+          "id": "t4",
+          "text": "Prema pisanju medija…",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "novinarski"
+        },
+        {
+          "id": "t5",
+          "text": "S poštovanjem",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "poslovan"
+        },
+        {
+          "id": "t6",
+          "text": "Idem u grad.",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "neutralan"
+        },
+        {
+          "id": "t7",
+          "text": "Oću kafu.",
+          "options": [
+            "formalan",
+            "razgovoran",
+            "akademski",
+            "novinarski",
+            "poslovan",
+            "neutralan",
+            "književni"
+          ],
+          "answer": "razgovoran"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте слово, соответствующее регистру.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "В письме: ___ Vas da mi dostavite podatke. (molim)",
+          "answer": "Molim"
+        },
+        {
+          "id": "t2",
+          "text": "Другу: ___ kafu? (oćeš)",
+          "answer": "Oćeš"
+        },
+        {
+          "id": "t3",
+          "text": "Академически: Može se ___. (zaključiti)",
+          "answer": "zaključiti"
+        },
+        {
+          "id": "t4",
+          "text": "Новости: Prema ___ medija… (pisanju)",
+          "answer": "pisanju"
+        },
+        {
+          "id": "t5",
+          "text": "Деловое: S ___. (poštovanjem)",
+          "answer": "poštovanjem"
+        },
+        {
+          "id": "t6",
+          "text": "Нейтрально: ___ u grad. (idem)",
+          "answer": "Idem"
+        },
+        {
+          "id": "t7",
+          "text": "Разговорно: ___ u grad. (ajmo)",
+          "answer": "Ajmo"
+        },
+        {
+          "id": "t8",
+          "text": "Официально: U ___ dostavljam… (prilogu)",
+          "answer": "prilogu"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Замените неуместный регистр.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ćao, molim Vas da mi dostavite podatke.",
+          "answer": "Poštovani, molim Vas da mi dostavite podatke."
+        },
+        {
+          "id": "t2",
+          "text": "U akademskom radu: Ono, rezultati variraju.",
+          "answer": "Može se primetiti da rezultati variraju."
+        },
+        {
+          "id": "t3",
+          "text": "U novinama: Kažu da je sednica odložena.",
+          "answer": "Saopšteno je da je sednica odložena."
+        },
+        {
+          "id": "t4",
+          "text": "U poslovnom pismu: Daj mi dokumentaciju.",
+          "answer": "Molim Vas da mi dostavite dokumentaciju."
+        },
+        {
+          "id": "t5",
+          "text": "U razgovoru: Molim Vas da mi date kafu.",
+          "answer": "Daj mi kafu."
+        },
+        {
+          "id": "t6",
+          "text": "U akademskom tekstu: Baš se vidi da…",
+          "answer": "Može se primetiti da…"
+        },
+        {
+          "id": "t7",
+          "text": "U poslovnom pismu: Evo ti u prilogu.",
+          "answer": "U prilogu dostavljam."
+        },
+        {
+          "id": "t8",
+          "text": "U razgovoru: Ovim putem Vas obaveštavam da dolazim.",
+          "answer": "Dolazim sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в указанном регистре.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Уважаемый, прошу Вас предоставить данные. (официально)",
+          "answer": "Poštovani, molim Vas da mi dostavite podatke."
+        },
+        {
+          "id": "t2",
+          "text": "Что нового? (разговорно)",
+          "answer": "Šta ima?"
+        },
+        {
+          "id": "t3",
+          "text": "Можно заключить, что результаты различаются. (академически)",
+          "answer": "Može se zaključiti da rezultati variraju."
+        },
+        {
+          "id": "t4",
+          "text": "По сообщению СМИ, заседание отложено. (новости)",
+          "answer": "Prema pisanju medija, sednica je odložena."
+        },
+        {
+          "id": "t5",
+          "text": "С уважением. (деловое)",
+          "answer": "S poštovanjem."
+        },
+        {
+          "id": "t6",
+          "text": "Я иду в город. (нейтрально)",
+          "answer": "Idem u grad."
+        },
+        {
+          "id": "t7",
+          "text": "Хочешь кофе? (разговорно)",
+          "answer": "Oćeš kafu?"
+        }
+      ]
+    }
+  ]
+}

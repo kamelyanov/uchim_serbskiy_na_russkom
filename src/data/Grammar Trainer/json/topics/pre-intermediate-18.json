@@ -164,56 +164,48 @@
     },
     {
       "id": "ex3",
-      "type": "match",
-      "titleEn": "Povežite prefiks sa zamenicom",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
       "instructionRu": "Образуйте местоимение с помощью приставки.",
       "tasks": [
         {
           "id": "t1",
           "text": "ne- + ko — ___",
-          "options": [],
           "answer": "neko"
         },
         {
           "id": "t2",
           "text": "ni- + ko — ___",
-          "options": [],
           "answer": "niko"
         },
         {
           "id": "t3",
           "text": "bilo- + ko — ___",
-          "options": [],
           "answer": "bilo ko"
         },
         {
           "id": "t4",
           "text": "i- + ko — ___",
-          "options": [],
           "answer": "iko"
         },
         {
           "id": "t5",
           "text": "ne- + šta — ___",
-          "options": [],
           "answer": "nešto"
         },
         {
           "id": "t6",
           "text": "ni- + šta — ___",
-          "options": [],
           "answer": "ništa"
         },
         {
           "id": "t7",
           "text": "bilo- + gde — ___",
-          "options": [],
           "answer": "bilo gde"
         },
         {
           "id": "t8",
           "text": "sva- + ko — ___",
-          "options": [],
           "answer": "svako"
         }
       ]

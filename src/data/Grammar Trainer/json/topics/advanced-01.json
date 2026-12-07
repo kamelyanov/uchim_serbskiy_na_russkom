@@ -1,0 +1,314 @@
+{
+  "id": "advanced-01",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "grammar",
+  "categoryTitleEn": "Grammar",
+  "categoryTitleRu": "Грамматика",
+  "titleEn": "Aorist and Imperfect in Literature",
+  "titleSr": "Aorist i imperfekat u književnosti",
+  "titleRu": "Аорист и имперфект в литературе",
+  "rule": {
+    "summaryRu": "- **Аорист** обозначает завершённое действие и двигает сюжет: *On uze knjigu i izađe.*\n- **Имперфект** рисует фон, повторяемость или длительность: *Dok čitaše, mrak je padao.*\n- В литературе аорист создаёт динамику, имперфект — атмосферу и описание.\n- Аорист 1-го лица ед. ч.: *uzeh, dođoh, videh, pisah.*\n- Имперфект 3-го лица мн. ч.: *čitahu, igrahu, spavahu.*\n- В современной речи эти формы звучат книжно; в разговоре обычно используется перфекат.",
+    "examples": [
+      {
+        "sr": "On uze knjigu i izađe.",
+        "ru": ""
+      },
+      {
+        "sr": "Dok čitaše, mrak je padao.",
+        "ru": ""
+      },
+      {
+        "sr": "uzeh, dođoh, videh, pisah.",
+        "ru": ""
+      },
+      {
+        "sr": "čitahu, igrahu, spavahu.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica u aoristu?",
+          "options": [
+            "On uze knjigu.",
+            "On je uzeo knjigu.",
+            "On uzimaše knjigu."
+          ],
+          "answer": "On uze knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica u imperfektu?",
+          "options": [
+            "On čitaše knjigu.",
+            "On je čitao knjigu.",
+            "On pročita knjigu."
+          ],
+          "answer": "On čitaše knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Koji oblik je aorist?",
+          "options": [
+            "uze",
+            "uzeo",
+            "uzimaše"
+          ],
+          "answer": "uze"
+        },
+        {
+          "id": "t4",
+          "text": "Koji oblik je imperfekat?",
+          "options": [
+            "čitaše",
+            "čitao",
+            "pročita"
+          ],
+          "answer": "čitaše"
+        },
+        {
+          "id": "t5",
+          "text": "Koja rečenica opisuje pozadinu radnje?",
+          "options": [
+            "Dok čitaše, mrak je padao.",
+            "On uze knjigu.",
+            "On izađe."
+          ],
+          "answer": "Dok čitaše, mrak je padao."
+        },
+        {
+          "id": "t6",
+          "text": "Koja rečenica razvija radnju?",
+          "options": [
+            "On uze knjigu i izađe.",
+            "Dok čitaše, mrak je padao.",
+            "Bila je noć."
+          ],
+          "answer": "On uze knjigu i izađe."
+        },
+        {
+          "id": "t7",
+          "text": "Koji oblik je aorist 1. lica jednine?",
+          "options": [
+            "uzeh",
+            "uzeo sam",
+            "uzimah"
+          ],
+          "answer": "uzeh"
+        },
+        {
+          "id": "t8",
+          "text": "Koji oblik je imperfekat 3. lica množine?",
+          "options": [
+            "čitahu",
+            "čitaše",
+            "čitali su"
+          ],
+          "answer": "čitahu"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в аорист.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On ___ (uzeti) knjigu.",
+          "answer": "uze"
+        },
+        {
+          "id": "t2",
+          "text": "Ja ___ (doći) kući.",
+          "answer": "dođoh"
+        },
+        {
+          "id": "t3",
+          "text": "Oni ___ (otići) u grad.",
+          "answer": "odoše"
+        },
+        {
+          "id": "t4",
+          "text": "Ona ___ (reći) istinu.",
+          "answer": "reče"
+        },
+        {
+          "id": "t5",
+          "text": "Mi ___ (videti) Marka.",
+          "answer": "videsmo"
+        },
+        {
+          "id": "t6",
+          "text": "Vi ___ (početi) posao.",
+          "answer": "počeste"
+        },
+        {
+          "id": "t7",
+          "text": "On ___ (napisati) pismo.",
+          "answer": "napisa"
+        },
+        {
+          "id": "t8",
+          "text": "Deca ___ (utrčati) u sobu.",
+          "answer": "utrčaše"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Поставьте глагол в имперфект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dok sam čitao, on je slušao muziku.",
+          "answer": "Dok čitah, on je slušao muziku."
+        },
+        {
+          "id": "t2",
+          "text": "Ona je pevala svako veče.",
+          "answer": "Ona pevaše svako veče."
+        },
+        {
+          "id": "t3",
+          "text": "Mi smo šetali pored reke.",
+          "answer": "Mi šetasmo pored reke."
+        },
+        {
+          "id": "t4",
+          "text": "Vi ste gledali film.",
+          "answer": "Vi gledaste film."
+        },
+        {
+          "id": "t5",
+          "text": "Oni su igrali u parku.",
+          "answer": "Oni igrahu u parku."
+        },
+        {
+          "id": "t6",
+          "text": "Ja sam pisao pismo.",
+          "answer": "Ja pisah pismo."
+        },
+        {
+          "id": "t7",
+          "text": "On je govorio tiho.",
+          "answer": "On govoraše tiho."
+        },
+        {
+          "id": "t8",
+          "text": "Deca su spavala.",
+          "answer": "Deca spavahu."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в литературном времени.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On uze knjigu i je izašao.",
+          "answer": "On uze knjigu i izađe."
+        },
+        {
+          "id": "t2",
+          "text": "Dok čitaše, mrak padne.",
+          "answer": "Dok čitaše, mrak je padao."
+        },
+        {
+          "id": "t3",
+          "text": "Ona reče istinu i je izašla.",
+          "answer": "Ona reče istinu i izađe."
+        },
+        {
+          "id": "t4",
+          "text": "Ja vidoh Marka.",
+          "answer": "Ja videh Marka."
+        },
+        {
+          "id": "t5",
+          "text": "Oni igraše u parku.",
+          "answer": "Oni igrahu u parku."
+        },
+        {
+          "id": "t6",
+          "text": "Ja pišah pismo.",
+          "answer": "Ja pisah pismo."
+        },
+        {
+          "id": "t7",
+          "text": "Deca spavaše.",
+          "answer": "Deca spavahu."
+        },
+        {
+          "id": "t8",
+          "text": "Mi videh Marka.",
+          "answer": "Mi videsmo Marka."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, используя аорист или имперфект.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он взял книгу и вышел.",
+          "answer": "On uze knjigu i izađe."
+        },
+        {
+          "id": "t2",
+          "text": "Пока он читал, темнело.",
+          "answer": "Dok on čitaše, mrak je padao."
+        },
+        {
+          "id": "t3",
+          "text": "Она сказала правду.",
+          "answer": "Ona reče istinu."
+        },
+        {
+          "id": "t4",
+          "text": "Мы пришли домой.",
+          "answer": "Mi dođosmo kući."
+        },
+        {
+          "id": "t5",
+          "text": "Они пошли в город.",
+          "answer": "Oni odoše u grad."
+        },
+        {
+          "id": "t6",
+          "text": "Дети играли в парке.",
+          "answer": "Deca se igrahu u parku."
+        },
+        {
+          "id": "t7",
+          "text": "Я написал письмо.",
+          "answer": "Ja napisah pismo."
+        },
+        {
+          "id": "t8",
+          "text": "Он говорил тихо.",
+          "answer": "On govoraše tiho."
+        }
+      ]
+    }
+  ]
+}

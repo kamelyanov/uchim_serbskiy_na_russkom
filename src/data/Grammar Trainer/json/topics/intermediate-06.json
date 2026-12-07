@@ -1,0 +1,375 @@
+{
+  "id": "intermediate-06",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "syntax",
+  "categoryTitleEn": "Syntax",
+  "categoryTitleRu": "Синтаксис",
+  "titleEn": "Word Order in Complex Sentences",
+  "titleSr": "Red reči u složenoj rečenici",
+  "titleRu": "Порядок слов в сложном предложении",
+  "rule": {
+    "summaryRu": "- В каждой клаузе энклитики стоят на втором месте, сразу после первого ударного слова или союза.\n- После союза: *Kad sam došao, rekao mi je istinu.* — не *Kad došao sam*.\n- После *da*: *Rekao je da sam ga video.* — не *da ga sam*.\n- После *ako*: *Ako budeš došao, javi mi.*\n- В главной клаузе свой порядок энклитик: *Rekao mi je da će doći.*\n- Вопросительная частица *li* стоит после вспомогательного глагола или сразу после первого слова: *Je li došao?*",
+    "examples": [
+      {
+        "sr": "Kad sam došao, rekao mi je istinu.",
+        "ru": ""
+      },
+      {
+        "sr": "Kad došao sam",
+        "ru": ""
+      },
+      {
+        "sr": "da",
+        "ru": ""
+      },
+      {
+        "sr": "Rekao je da sam ga video.",
+        "ru": ""
+      },
+      {
+        "sr": "da ga sam",
+        "ru": ""
+      },
+      {
+        "sr": "ako",
+        "ru": ""
+      },
+      {
+        "sr": "Ako budeš došao, javi mi.",
+        "ru": ""
+      },
+      {
+        "sr": "Rekao mi je da će doći.",
+        "ru": ""
+      },
+      {
+        "sr": "li",
+        "ru": ""
+      },
+      {
+        "sr": "Je li došao?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный порядок энклитик.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Kad sam došao, rekao mi je istinu.",
+            "Kad došao sam, rekao mi je istinu.",
+            "Kad sam došao, rekao je mi istinu."
+          ],
+          "answer": "Kad sam došao, rekao mi je istinu."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Rekao je da sam ga video.",
+            "Rekao je da ga sam video.",
+            "Rekao je da sam video ga."
+          ],
+          "answer": "Rekao je da sam ga video."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Ona je rekla da će doći.",
+            "Ona je rekla da doći će.",
+            "Ona rekla je da će doći."
+          ],
+          "answer": "Ona je rekla da će doći."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Ako budeš došao, javi mi.",
+            "Ako došao budeš, javi mi.",
+            "Ako budeš došao, javi mi se ti."
+          ],
+          "answer": "Ako budeš došao, javi mi."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Znam da me voliš.",
+            "Znam da voliš me.",
+            "Znam me da voliš."
+          ],
+          "answer": "Znam da me voliš."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Reci mi kad ćeš doći.",
+            "Reci mi kad doći ćeš.",
+            "Reci kad mi ćeš doći."
+          ],
+          "answer": "Reci mi kad ćeš doći."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "On je rekao da mu je žao.",
+            "On je rekao da mu žao je.",
+            "On rekao je da mu je žao."
+          ],
+          "answer": "On je rekao da mu je žao."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Dok smo šetali, pričali smo o svemu.",
+            "Dok šetali smo, pričali smo o svemu.",
+            "Dok smo šetali, pričali smo o svemu je."
+          ],
+          "answer": "Dok smo šetali, pričali smo o svemu."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "sam",
+            "Kad",
+            "došao,",
+            "rekao",
+            "mi",
+            "je",
+            "istinu"
+          ],
+          "answer": "Kad sam došao, rekao mi je istinu."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "je",
+            "Rekao",
+            "da",
+            "sam",
+            "ga",
+            "video"
+          ],
+          "answer": "Rekao je da sam ga video."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "je",
+            "Ona",
+            "rekla",
+            "da",
+            "će",
+            "doći"
+          ],
+          "answer": "Ona je rekla da će doći."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "budeš",
+            "Ako",
+            "došao,",
+            "javi",
+            "mi"
+          ],
+          "answer": "Ako budeš došao, javi mi."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "da",
+            "Znam",
+            "me",
+            "voliš"
+          ],
+          "answer": "Znam da me voliš."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "mi",
+            "Reci",
+            "kad",
+            "ćeš",
+            "doći"
+          ],
+          "answer": "Reci mi kad ćeš doći."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "smo",
+            "Dok",
+            "šetali,",
+            "pričali",
+            "smo",
+            "o",
+            "svemu"
+          ],
+          "answer": "Dok smo šetali, pričali smo o svemu."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужную энклитику.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ došao, rekao mi je istinu. (sam)",
+          "answer": "sam"
+        },
+        {
+          "id": "t2",
+          "text": "Rekao je da ___ ga video. (sam)",
+          "answer": "sam"
+        },
+        {
+          "id": "t3",
+          "text": "Ona je rekla da ___ doći. (će)",
+          "answer": "će"
+        },
+        {
+          "id": "t4",
+          "text": "Ako ___ došao, javi mi. (budeš)",
+          "answer": "budeš"
+        },
+        {
+          "id": "t5",
+          "text": "Znam da ___ voliš. (me)",
+          "answer": "me"
+        },
+        {
+          "id": "t6",
+          "text": "Reci mi kad ___ doći. (ćeš)",
+          "answer": "ćeš"
+        },
+        {
+          "id": "t7",
+          "text": "On je rekao da ___ je žao. (mu)",
+          "answer": "mu"
+        },
+        {
+          "id": "t8",
+          "text": "Dok ___ šetali, pričali smo o svemu. (smo)",
+          "answer": "smo"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в порядке энклитик.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad došao sam, rekao mi je istinu.",
+          "answer": "Kad sam došao, rekao mi je istinu."
+        },
+        {
+          "id": "t2",
+          "text": "Rekao je da ga sam video.",
+          "answer": "Rekao je da sam ga video."
+        },
+        {
+          "id": "t3",
+          "text": "Ona je rekla da doći će.",
+          "answer": "Ona je rekla da će doći."
+        },
+        {
+          "id": "t4",
+          "text": "Ako došao budeš, javi mi.",
+          "answer": "Ako budeš došao, javi mi."
+        },
+        {
+          "id": "t5",
+          "text": "Znam da voliš me.",
+          "answer": "Znam da me voliš."
+        },
+        {
+          "id": "t6",
+          "text": "Reci mi kad doći ćeš.",
+          "answer": "Reci mi kad ćeš doći."
+        },
+        {
+          "id": "t7",
+          "text": "On je rekao da mu žao je.",
+          "answer": "On je rekao da mu je žao."
+        },
+        {
+          "id": "t8",
+          "text": "Dok šetali smo, pričali smo o svemu.",
+          "answer": "Dok smo šetali, pričali smo o svemu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Когда я пришёл, он рассказал мне правду.",
+          "answer": "Kad sam došao, rekao mi je istinu."
+        },
+        {
+          "id": "t2",
+          "text": "Он сказал, что видел его.",
+          "answer": "Rekao je da ga je video."
+        },
+        {
+          "id": "t3",
+          "text": "Она сказала, что придёт.",
+          "answer": "Ona je rekla da će doći."
+        },
+        {
+          "id": "t4",
+          "text": "Если придёшь, сообщи мне.",
+          "answer": "Ako dođeš, javi mi."
+        },
+        {
+          "id": "t5",
+          "text": "Я знаю, что ты меня любишь.",
+          "answer": "Znam da me voliš."
+        },
+        {
+          "id": "t6",
+          "text": "Скажи мне, когда придёшь.",
+          "answer": "Reci mi kad ćeš doći."
+        },
+        {
+          "id": "t7",
+          "text": "Пока мы гуляли, мы говорили обо всём.",
+          "answer": "Dok smo šetali, pričali smo o svemu."
+        }
+      ]
+    }
+  ]
+}

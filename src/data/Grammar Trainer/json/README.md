@@ -1,4 +1,4 @@
-# JSON-экспорт: Beginner (A1) + Elementary (A2) + Pre-Intermediate (B1)
+# JSON-экспорт: Beginner (A1) + Elementary (A2) + Pre-Intermediate (B1) + Intermediate (B1+) + Upper-Intermediate (B2) + Advanced (C1)
 
 Готовые данные для приложения. Экспорт собран из markdown-тем скриптом
 `../scripts/export-json.mjs`; повторный запуск:
@@ -14,20 +14,26 @@ node "Grammar Trainer\scripts\export-json.mjs"
 | `beginner.json` | весь уровень A1 | 15 | 75 | 571 |
 | `elementary.json` | весь уровень A2 | 24 | 120 | 913 |
 | `pre-intermediate.json` | весь уровень B1 | 26 | 130 | 988 |
-| `all-levels.json` | все три уровня одним файлом | 65 | 325 | 2 472 |
-| `all-topics.json` | плоский массив всех тем | 65 | 325 | 2 472 |
-| `topics/*.json` | одна тема = один файл | 65 | 325 | 2 472 |
+| `intermediate.json` | весь уровень B1+ | 20 | 100 | 771 |
+| `upper-intermediate.json` | весь уровень B2 | 15 | 75 | 574 |
+| `advanced.json` | весь уровень C1 | 12 | 60 | 463 |
+| `all-levels.json` | все шесть уровней одним файлом | 112 | 560 | 4 280 |
+| `all-topics.json` | плоский массив всех тем | 112 | 560 | 4 280 |
+| `topics/*.json` | одна тема = один файл | 112 | 560 | 4 280 |
 | `manifest.json` | оглавление, категории, счётчики | — | — | — |
 
 Имена тем: `topics/beginner-01.json` … `topics/beginner-15.json`,
 `topics/elementary-01.json` … `topics/elementary-24.json`,
-`topics/pre-intermediate-01.json` … `topics/pre-intermediate-26.json`.
+`topics/pre-intermediate-01.json` … `topics/pre-intermediate-26.json`,
+`topics/intermediate-01.json` … `topics/intermediate-20.json`,
+`topics/upper-intermediate-01.json` … `topics/upper-intermediate-15.json`,
+`topics/advanced-01.json` … `topics/advanced-12.json`.
 
 ## Быстрый импорт
 
 - Весь курс одним файлом: `all-levels.json` → `levels[]`.
 - Все темы плоским списком: `all-topics.json` → `Topic[]`, у каждой темы есть `level` и `levelTitle`.
-- Один уровень: `beginner.json`, `elementary.json`, `pre-intermediate.json`.
+- Один уровень: `beginner.json`, `elementary.json`, `pre-intermediate.json`, `intermediate.json`, `upper-intermediate.json`, `advanced.json`.
 - Оглавление и счётчики: `manifest.json`.
 
 ## Схема уровня
@@ -119,4 +125,4 @@ node "Grammar Trainer\scripts\export-json.mjs"
 - в каждом упражнении 6–8 заданий;
 - у каждого задания непустой `answer`;
 - в `choice` ответ совпадает с одним из `options`;
-- все 42 JSON-файла валидны.
+- все 121 JSON-файл валидны.

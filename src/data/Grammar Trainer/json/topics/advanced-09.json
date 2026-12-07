@@ -1,0 +1,416 @@
+{
+  "id": "advanced-09",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "Russian-Serbian Translation Differences",
+  "titleSr": "Rusko-srpske prevodne razlike",
+  "titleRu": "Русско-сербские переводческие различия",
+  "rule": {
+    "summaryRu": "- *есть* в значении наличия → *ima*: *Ima li hleba?*; *У меня есть* → *Imam*.\n- *нужно / надо* → *treba*: *Treba da idem.*\n- *можно* → *može se* или *mogu*: *Može li se ući?*\n- *нельзя* (запрет) → *ne sme se*; *нельзя* (нет возможности) → *ne može se*.\n- *должен* → *moram* (обязанность); *следует* → *treba*.\n- *нравится* → *sviđa mi se*; *жаль* → *žao mi je*.\n- *по-моему* → *po mom mišljenju*; *то есть* → *to jest*.\n- *уже* → *već*; *ещё* → *još*.\n- Русский совершенный вид часто передаётся приставочным глаголом: *прочитать* → *pročitati*.",
+    "examples": [
+      {
+        "sr": "есть",
+        "ru": ""
+      },
+      {
+        "sr": "ima",
+        "ru": ""
+      },
+      {
+        "sr": "Ima li hleba?",
+        "ru": ""
+      },
+      {
+        "sr": "У меня есть",
+        "ru": ""
+      },
+      {
+        "sr": "Imam",
+        "ru": ""
+      },
+      {
+        "sr": "нужно / надо",
+        "ru": ""
+      },
+      {
+        "sr": "treba",
+        "ru": ""
+      },
+      {
+        "sr": "Treba da idem.",
+        "ru": ""
+      },
+      {
+        "sr": "можно",
+        "ru": ""
+      },
+      {
+        "sr": "može se",
+        "ru": ""
+      },
+      {
+        "sr": "mogu",
+        "ru": ""
+      },
+      {
+        "sr": "Može li se ući?",
+        "ru": ""
+      },
+      {
+        "sr": "нельзя",
+        "ru": ""
+      },
+      {
+        "sr": "ne sme se",
+        "ru": ""
+      },
+      {
+        "sr": "ne može se",
+        "ru": ""
+      },
+      {
+        "sr": "должен",
+        "ru": ""
+      },
+      {
+        "sr": "moram",
+        "ru": ""
+      },
+      {
+        "sr": "следует",
+        "ru": ""
+      },
+      {
+        "sr": "нравится",
+        "ru": ""
+      },
+      {
+        "sr": "sviđa mi se",
+        "ru": ""
+      },
+      {
+        "sr": "жаль",
+        "ru": ""
+      },
+      {
+        "sr": "žao mi je",
+        "ru": ""
+      },
+      {
+        "sr": "по-моему",
+        "ru": ""
+      },
+      {
+        "sr": "po mom mišljenju",
+        "ru": ""
+      },
+      {
+        "sr": "то есть",
+        "ru": ""
+      },
+      {
+        "sr": "to jest",
+        "ru": ""
+      },
+      {
+        "sr": "уже",
+        "ru": ""
+      },
+      {
+        "sr": "već",
+        "ru": ""
+      },
+      {
+        "sr": "ещё",
+        "ru": ""
+      },
+      {
+        "sr": "još",
+        "ru": ""
+      },
+      {
+        "sr": "прочитать",
+        "ru": ""
+      },
+      {
+        "sr": "pročitati",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный сербский перевод.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "У меня есть время.",
+          "options": [
+            "Imam vremena.",
+            "Ja sam vreme.",
+            "Kod mene je vreme."
+          ],
+          "answer": "Imam vremena."
+        },
+        {
+          "id": "t2",
+          "text": "Мне нужно идти.",
+          "options": [
+            "Treba da idem.",
+            "Imam da idem.",
+            "Idem treba."
+          ],
+          "answer": "Treba da idem."
+        },
+        {
+          "id": "t3",
+          "text": "Можно войти?",
+          "options": [
+            "Može li se ući?",
+            "Treba li ući?",
+            "Ima li ući?"
+          ],
+          "answer": "Može li se ući?"
+        },
+        {
+          "id": "t4",
+          "text": "Нельзя курить.",
+          "options": [
+            "Ne sme se pušiti.",
+            "Ne treba pušiti.",
+            "Ne može pušiti."
+          ],
+          "answer": "Ne sme se pušiti."
+        },
+        {
+          "id": "t5",
+          "text": "Я должен работать.",
+          "options": [
+            "Moram da radim.",
+            "Treba da radim.",
+            "Imam da radim."
+          ],
+          "answer": "Moram da radim."
+        },
+        {
+          "id": "t6",
+          "text": "Мне нравится Белград.",
+          "options": [
+            "Sviđa mi se Beograd.",
+            "Sviđam se Beogradu.",
+            "Volim se Beograd."
+          ],
+          "answer": "Sviđa mi se Beograd."
+        },
+        {
+          "id": "t7",
+          "text": "Мне жаль.",
+          "options": [
+            "Žao mi je.",
+            "Žalim se.",
+            "Ja sam žao."
+          ],
+          "answer": "Žao mi je."
+        },
+        {
+          "id": "t8",
+          "text": "То есть…",
+          "options": [
+            "To jest…",
+            "To je…",
+            "To ima…"
+          ],
+          "answer": "To jest…"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "У меня есть брат. → ___ brata.",
+          "answer": "Imam"
+        },
+        {
+          "id": "t2",
+          "text": "Мне нужно идти. → ___ da idem.",
+          "answer": "Treba"
+        },
+        {
+          "id": "t3",
+          "text": "Можно? → ___ li?",
+          "answer": "Može"
+        },
+        {
+          "id": "t4",
+          "text": "Нельзя курить. → Ne ___ se pušiti.",
+          "answer": "sme"
+        },
+        {
+          "id": "t5",
+          "text": "Я должен работать. → ___ da radim.",
+          "answer": "Moram"
+        },
+        {
+          "id": "t6",
+          "text": "Мне нравится город. → ___ mi se grad.",
+          "answer": "Sviđa"
+        },
+        {
+          "id": "t7",
+          "text": "Мне жаль. → ___ mi je.",
+          "answer": "Žao"
+        },
+        {
+          "id": "t8",
+          "text": "То есть… → ___ jest…",
+          "answer": "To"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Замените кальки естественными сербскими конструкциями.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja sam dvadeset godina.",
+          "answer": "Imam dvadeset godina."
+        },
+        {
+          "id": "t2",
+          "text": "Meni je žao.",
+          "answer": "Žao mi je."
+        },
+        {
+          "id": "t3",
+          "text": "Ja se sviđam Beogradu.",
+          "answer": "Sviđa mi se Beograd."
+        },
+        {
+          "id": "t4",
+          "text": "Kod mene je vreme.",
+          "answer": "Imam vremena."
+        },
+        {
+          "id": "t5",
+          "text": "Ja imam da idem.",
+          "answer": "Treba da idem."
+        },
+        {
+          "id": "t6",
+          "text": "Ne treba pušiti.",
+          "answer": "Ne sme se pušiti."
+        },
+        {
+          "id": "t7",
+          "text": "To je da kažem.",
+          "answer": "To jest."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте переводческую ошибку.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ja sam vreme.",
+          "answer": "Imam vremena."
+        },
+        {
+          "id": "t2",
+          "text": "Meni treba ići.",
+          "answer": "Treba da idem."
+        },
+        {
+          "id": "t3",
+          "text": "Mogu li se ući?",
+          "answer": "Može li se ući?"
+        },
+        {
+          "id": "t4",
+          "text": "Ne treba se pušiti.",
+          "answer": "Ne sme se pušiti."
+        },
+        {
+          "id": "t5",
+          "text": "Ja imam da radim.",
+          "answer": "Moram da radim."
+        },
+        {
+          "id": "t6",
+          "text": "Ja sviđam se Beogradu.",
+          "answer": "Sviđa mi se Beograd."
+        },
+        {
+          "id": "t7",
+          "text": "Ja sam žao.",
+          "answer": "Žao mi je."
+        },
+        {
+          "id": "t8",
+          "text": "To je jest.",
+          "answer": "To jest."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "У меня есть брат.",
+          "answer": "Imam brata."
+        },
+        {
+          "id": "t2",
+          "text": "Мне нужно идти.",
+          "answer": "Treba da idem."
+        },
+        {
+          "id": "t3",
+          "text": "Можно войти?",
+          "answer": "Može li se ući?"
+        },
+        {
+          "id": "t4",
+          "text": "Здесь нельзя курить.",
+          "answer": "Ovde se ne sme pušiti."
+        },
+        {
+          "id": "t5",
+          "text": "Я должен работать.",
+          "answer": "Moram da radim."
+        },
+        {
+          "id": "t6",
+          "text": "Мне нравится Белград.",
+          "answer": "Sviđa mi se Beograd."
+        },
+        {
+          "id": "t7",
+          "text": "Мне жаль.",
+          "answer": "Žao mi je."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "id": "intermediate-01",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "syntax",
+  "categoryTitleEn": "Syntax",
+  "categoryTitleRu": "Синтаксис",
+  "titleEn": "Complex Sentences: Types",
+  "titleSr": "Složene rečenice: tipovi",
+  "titleRu": "Сложные предложения: типы",
+  "rule": {
+    "summaryRu": "- **Напоредне (независиме)** реченице: *i, pa, te* — соединение; *a, ali, no* — противопоставление; *ili* — выбор; *dakle, stoga* — вывод.\n- **Зависне (zavisne)** реченице вводятся союзом или союзным словом.\n- Изъяснительные: *da* — *Rekao je da dolazi.*\n- Относительные: *koji, koja, koje* — *Knjiga koju sam pročitao je dobra.*\n- Временные: *kad, dok, čim, pre nego što* — *Kad dođeš, javi mi.*\n- Причинные: *jer, pošto, zato što* — *Nije došao jer je bolestan.*\n- Условные: *ako, ukoliko* — *Ako padne kiša, ostaćemo.*\n- Уступительные: *iako, mada, premda* — *Iako je umoran, radi.*\n- Целевые: *da bi* — *Došao je da bi video Anu.*\n- Следственные: *tako da, toliko da* — *Bio je umoran, tako da je zaspao.*",
+    "examples": [
+      {
+        "sr": "i, pa, te",
+        "ru": ""
+      },
+      {
+        "sr": "a, ali, no",
+        "ru": ""
+      },
+      {
+        "sr": "ili",
+        "ru": ""
+      },
+      {
+        "sr": "dakle, stoga",
+        "ru": ""
+      },
+      {
+        "sr": "da",
+        "ru": ""
+      },
+      {
+        "sr": "Rekao je da dolazi.",
+        "ru": ""
+      },
+      {
+        "sr": "koji, koja, koje",
+        "ru": ""
+      },
+      {
+        "sr": "Knjiga koju sam pročitao je dobra.",
+        "ru": ""
+      },
+      {
+        "sr": "kad, dok, čim, pre nego što",
+        "ru": ""
+      },
+      {
+        "sr": "Kad dođeš, javi mi.",
+        "ru": ""
+      },
+      {
+        "sr": "jer, pošto, zato što",
+        "ru": ""
+      },
+      {
+        "sr": "Nije došao jer je bolestan.",
+        "ru": ""
+      },
+      {
+        "sr": "ako, ukoliko",
+        "ru": ""
+      },
+      {
+        "sr": "Ako padne kiša, ostaćemo.",
+        "ru": ""
+      },
+      {
+        "sr": "iako, mada, premda",
+        "ru": ""
+      },
+      {
+        "sr": "Iako je umoran, radi.",
+        "ru": ""
+      },
+      {
+        "sr": "da bi",
+        "ru": ""
+      },
+      {
+        "sr": "Došao je da bi video Anu.",
+        "ru": ""
+      },
+      {
+        "sr": "tako da, toliko da",
+        "ru": ""
+      },
+      {
+        "sr": "Bio je umoran, tako da je zaspao.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный союз.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao je ___ je hteo da vidi Anu.",
+          "options": [
+            "jer",
+            "ali",
+            "ili"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t2",
+          "text": "Učio je, ___ je položio ispit.",
+          "options": [
+            "pa",
+            "ali",
+            "ili"
+          ],
+          "answer": "pa"
+        },
+        {
+          "id": "t3",
+          "text": "Nije došao, ___ je bio bolestan.",
+          "options": [
+            "jer",
+            "ali",
+            "i"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t4",
+          "text": "___ padne kiša, ostaćemo.",
+          "options": [
+            "Ako",
+            "Iako",
+            "Jer"
+          ],
+          "answer": "Ako"
+        },
+        {
+          "id": "t5",
+          "text": "___ je bio umoran, nastavio je rad.",
+          "options": [
+            "Iako",
+            "Ako",
+            "Jer"
+          ],
+          "answer": "Iako"
+        },
+        {
+          "id": "t6",
+          "text": "Došao je ___ bi video Anu.",
+          "options": [
+            "da",
+            "jer",
+            "i"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t7",
+          "text": "Rekao je ___ dolazi sutra.",
+          "options": [
+            "da",
+            "ako",
+            "iako"
+          ],
+          "answer": "da"
+        },
+        {
+          "id": "t8",
+          "text": "Knjiga ___ sam pročitao je dobra.",
+          "options": [
+            "koju",
+            "koja",
+            "kojoj"
+          ],
+          "answer": "koju"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте подходящий союз.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao je ___ je hteo da vidi Anu. (jer)",
+          "answer": "jer"
+        },
+        {
+          "id": "t2",
+          "text": "Učio je, ___ je položio ispit. (pa)",
+          "answer": "pa"
+        },
+        {
+          "id": "t3",
+          "text": "___ padne kiša, ostaćemo. (ako)",
+          "answer": "Ako"
+        },
+        {
+          "id": "t4",
+          "text": "___ je bio umoran, nastavio je rad. (iako)",
+          "answer": "Iako"
+        },
+        {
+          "id": "t5",
+          "text": "Došao je ___ bi video Anu. (da)",
+          "answer": "da"
+        },
+        {
+          "id": "t6",
+          "text": "Rekao je ___ dolazi sutra. (da)",
+          "answer": "da"
+        },
+        {
+          "id": "t7",
+          "text": "Knjiga ___ sam pročitao je dobra. (koju)",
+          "answer": "koju"
+        },
+        {
+          "id": "t8",
+          "text": "Toliko je bio umoran ___ je zaspao. (da)",
+          "answer": "da"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite tip rečenice sa veznikom",
+      "instructionRu": "Соедините тип придаточного с союзом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "uzrok",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "jer"
+        },
+        {
+          "id": "t2",
+          "text": "uslov",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "ako"
+        },
+        {
+          "id": "t3",
+          "text": "ustupak",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "iako"
+        },
+        {
+          "id": "t4",
+          "text": "cilj",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "da bi"
+        },
+        {
+          "id": "t5",
+          "text": "posledica",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "tako da"
+        },
+        {
+          "id": "t6",
+          "text": "vreme",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "dok"
+        },
+        {
+          "id": "t7",
+          "text": "odnosna rečenica",
+          "options": [
+            "jer",
+            "ako",
+            "iako",
+            "da bi",
+            "tako da",
+            "dok",
+            "koji",
+            "ali"
+          ],
+          "answer": "koji"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в союзе.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao je ali je hteo da vidi Anu.",
+          "answer": "Došao je jer je hteo da vidi Anu."
+        },
+        {
+          "id": "t2",
+          "text": "Učio je, ili je položio ispit.",
+          "answer": "Učio je, pa je položio ispit."
+        },
+        {
+          "id": "t3",
+          "text": "Iako padne kiša, ostaćemo.",
+          "answer": "Ako padne kiša, ostaćemo."
+        },
+        {
+          "id": "t4",
+          "text": "Došao je jer bi video Anu.",
+          "answer": "Došao je da bi video Anu."
+        },
+        {
+          "id": "t5",
+          "text": "Rekao je ako dolazi sutra.",
+          "answer": "Rekao je da dolazi sutra."
+        },
+        {
+          "id": "t6",
+          "text": "Knjiga koja sam pročitao je dobra.",
+          "answer": "Knjiga koju sam pročitao je dobra."
+        },
+        {
+          "id": "t7",
+          "text": "Toliko je bio umoran ali je zaspao.",
+          "answer": "Toliko je bio umoran da je zaspao."
+        },
+        {
+          "id": "t8",
+          "text": "Nije došao, pa je bio bolestan.",
+          "answer": "Nije došao jer je bio bolestan."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он пришёл, потому что хотел увидеть Анну.",
+          "answer": "Došao je jer je hteo da vidi Anu."
+        },
+        {
+          "id": "t2",
+          "text": "Он учился, и сдал экзамен.",
+          "answer": "Učio je, pa je položio ispit."
+        },
+        {
+          "id": "t3",
+          "text": "Если пойдёт дождь, мы останемся.",
+          "answer": "Ako padne kiša, ostaćemo."
+        },
+        {
+          "id": "t4",
+          "text": "Хотя он был усталым, он продолжил работу.",
+          "answer": "Iako je bio umoran, nastavio je rad."
+        },
+        {
+          "id": "t5",
+          "text": "Он пришёл, чтобы увидеть Анну.",
+          "answer": "Došao je da bi video Anu."
+        },
+        {
+          "id": "t6",
+          "text": "Он сказал, что приходит завтра.",
+          "answer": "Rekao je da dolazi sutra."
+        },
+        {
+          "id": "t7",
+          "text": "Книга, которую я прочитал, хорошая.",
+          "answer": "Knjiga koju sam pročitao je dobra."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "intermediate-03",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "syntax",
+  "categoryTitleEn": "Syntax",
+  "categoryTitleRu": "Синтаксис",
+  "titleEn": "Verbal Nouns",
+  "titleSr": "Glagolske imenice",
+  "titleRu": "Отглагольные существительные",
+  "rule": {
+    "summaryRu": "- Глагольные существительные образуются от глаголов с помощью суффиксов *-nje, -će, -ba, -tva*.\n- *čitati → čitanje, pisati → pisanje, učiti → učenje, pevati → pevanje.*\n- *putovati → putovanje, igrati → igranje, boriti se → borba, živeti → život.*\n- Глагольное существительное сохраняет управление глагола: *čitanje knjige* (родительный падеж).\n- В номинальном стиле глагольные существительные заменяют глаголы: *Vrši se analiza.*\n- В разговорной речи предпочтительнее глагол: *Čitam knjigu*, а не *Vršim čitanje knjige.*",
+    "examples": [
+      {
+        "sr": "-nje, -će, -ba, -tva",
+        "ru": ""
+      },
+      {
+        "sr": "čitati → čitanje, pisati → pisanje, učiti → učenje, pevati → pevanje.",
+        "ru": ""
+      },
+      {
+        "sr": "putovati → putovanje, igrati → igranje, boriti se → borba, živeti → život.",
+        "ru": ""
+      },
+      {
+        "sr": "čitanje knjige",
+        "ru": ""
+      },
+      {
+        "sr": "Vrši se analiza.",
+        "ru": ""
+      },
+      {
+        "sr": "Čitam knjigu",
+        "ru": ""
+      },
+      {
+        "sr": "Vršim čitanje knjige.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильное отглагольное существительное.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "čitati",
+          "options": [
+            "čitanje",
+            "čitalac",
+            "čitan"
+          ],
+          "answer": "čitanje"
+        },
+        {
+          "id": "t2",
+          "text": "pisati",
+          "options": [
+            "pisanje",
+            "pisac",
+            "pisan"
+          ],
+          "answer": "pisanje"
+        },
+        {
+          "id": "t3",
+          "text": "učiti",
+          "options": [
+            "učenje",
+            "učenik",
+            "učen"
+          ],
+          "answer": "učenje"
+        },
+        {
+          "id": "t4",
+          "text": "pevati",
+          "options": [
+            "pevanje",
+            "pevač",
+            "pevan"
+          ],
+          "answer": "pevanje"
+        },
+        {
+          "id": "t5",
+          "text": "putovati",
+          "options": [
+            "putovanje",
+            "putnik",
+            "putni"
+          ],
+          "answer": "putovanje"
+        },
+        {
+          "id": "t6",
+          "text": "igrati",
+          "options": [
+            "igranje",
+            "igrač",
+            "igran"
+          ],
+          "answer": "igranje"
+        },
+        {
+          "id": "t7",
+          "text": "boriti se",
+          "options": [
+            "borba",
+            "borac",
+            "borben"
+          ],
+          "answer": "borba"
+        },
+        {
+          "id": "t8",
+          "text": "živeti",
+          "options": [
+            "život",
+            "žitelj",
+            "živ"
+          ],
+          "answer": "život"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Образуйте отглагольное существительное.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "čitati → ___",
+          "answer": "čitanje"
+        },
+        {
+          "id": "t2",
+          "text": "pisati → ___",
+          "answer": "pisanje"
+        },
+        {
+          "id": "t3",
+          "text": "učiti → ___",
+          "answer": "učenje"
+        },
+        {
+          "id": "t4",
+          "text": "pevati → ___",
+          "answer": "pevanje"
+        },
+        {
+          "id": "t5",
+          "text": "putovati → ___",
+          "answer": "putovanje"
+        },
+        {
+          "id": "t6",
+          "text": "igrati → ___",
+          "answer": "igranje"
+        },
+        {
+          "id": "t7",
+          "text": "boriti se → ___",
+          "answer": "borba"
+        },
+        {
+          "id": "t8",
+          "text": "živeti → ___",
+          "answer": "život"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Преобразуйте предложение в именную конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On čita knjigu.",
+          "answer": "Čitanje knjige."
+        },
+        {
+          "id": "t2",
+          "text": "Ona piše pismo.",
+          "answer": "Pisanje pisma."
+        },
+        {
+          "id": "t3",
+          "text": "Učimo jezik.",
+          "answer": "Učenje jezika."
+        },
+        {
+          "id": "t4",
+          "text": "Oni putuju u grad.",
+          "answer": "Putovanje u grad."
+        },
+        {
+          "id": "t5",
+          "text": "Deca se igraju u parku.",
+          "answer": "Igranje dece u parku."
+        },
+        {
+          "id": "t6",
+          "text": "On se bori za prava.",
+          "answer": "Borba za prava."
+        },
+        {
+          "id": "t7",
+          "text": "Ona peva pesmu.",
+          "answer": "Pevanje pesme."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в именной конструкции.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Čitanje knjiga je korisno.",
+          "answer": "Čitanje knjige je korisno."
+        },
+        {
+          "id": "t2",
+          "text": "Učenje jezik je važno.",
+          "answer": "Učenje jezika je važno."
+        },
+        {
+          "id": "t3",
+          "text": "Putovanje u grad su bili lepi.",
+          "answer": "Putovanje u grad je bilo lepo."
+        },
+        {
+          "id": "t4",
+          "text": "Igranje dece u park je bilo veselo.",
+          "answer": "Igranje dece u parku je bilo veselo."
+        },
+        {
+          "id": "t5",
+          "text": "Borba za prava su bila teška.",
+          "answer": "Borba za prava je bila teška."
+        },
+        {
+          "id": "t6",
+          "text": "Pevanje pesma je prijalo.",
+          "answer": "Pevanje pesme je prijalo."
+        },
+        {
+          "id": "t7",
+          "text": "Pisanje pismo je trajalo dugo.",
+          "answer": "Pisanje pisma je trajalo dugo."
+        },
+        {
+          "id": "t8",
+          "text": "Čitanje knjige su korisno.",
+          "answer": "Čitanje knjige je korisno."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Чтение книги полезно.",
+          "answer": "Čitanje knjige je korisno."
+        },
+        {
+          "id": "t2",
+          "text": "Написание письма заняло время.",
+          "answer": "Pisanje pisma je trajalo vreme."
+        },
+        {
+          "id": "t3",
+          "text": "Изучение языка важно.",
+          "answer": "Učenje jezika je važno."
+        },
+        {
+          "id": "t4",
+          "text": "Поездка в город была красивой.",
+          "answer": "Putovanje u grad je bilo lepo."
+        },
+        {
+          "id": "t5",
+          "text": "Игра детей в парке была весёлой.",
+          "answer": "Igranje dece u parku je bilo veselo."
+        },
+        {
+          "id": "t6",
+          "text": "Борьба за права важна.",
+          "answer": "Borba za prava je važna."
+        },
+        {
+          "id": "t7",
+          "text": "Пение песни было приятным.",
+          "answer": "Pevanje pesme je bilo prijatno."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "intermediate-02",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "syntax",
+  "categoryTitleEn": "Syntax",
+  "categoryTitleRu": "Синтаксис",
+  "titleEn": "Participles (Active and Passive)",
+  "titleSr": "Participi (radni/trpni)",
+  "titleRu": "Причастия (действительные/страдательные)",
+  "rule": {
+    "summaryRu": "- **Radni glagolski particip** оканчивается на *-o, -la, -lo, -li, -le, -la*: *radio, radila, radilo, radili.*\n- С *biti* он образует перфекат и плюсквамперфект: *Ona je pročitala knjigu.*\n- **Trpni glagolski particip** оканчивается на *-n, -na, -no, -ni, -ne, -na*: *pročitan, napisan, otvoren.*\n- С *biti* он образует пассив: *Knjiga je pročitana.*\n- Оба причастия согласуются с подлежащим в роде и числе: *on je napisao, ona je napisala, pismo je napisano.*\n- Trpni particip образуется в основном от переходных глаголов: *napisati → napisan, otvoriti → otvoren.*",
+    "examples": [
+      {
+        "sr": "-o, -la, -lo, -li, -le, -la",
+        "ru": ""
+      },
+      {
+        "sr": "radio, radila, radilo, radili.",
+        "ru": ""
+      },
+      {
+        "sr": "biti",
+        "ru": ""
+      },
+      {
+        "sr": "Ona je pročitala knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "-n, -na, -no, -ni, -ne, -na",
+        "ru": ""
+      },
+      {
+        "sr": "pročitan, napisan, otvoren.",
+        "ru": ""
+      },
+      {
+        "sr": "Knjiga je pročitana.",
+        "ru": ""
+      },
+      {
+        "sr": "on je napisao, ona je napisala, pismo je napisano.",
+        "ru": ""
+      },
+      {
+        "sr": "napisati → napisan, otvoriti → otvoren.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму причастия.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ona je ___ knjigu.",
+          "options": [
+            "pročitala",
+            "pročitan",
+            "pročitana"
+          ],
+          "answer": "pročitala"
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je ___.",
+          "options": [
+            "pročitana",
+            "pročitala",
+            "pročitan"
+          ],
+          "answer": "pročitana"
+        },
+        {
+          "id": "t3",
+          "text": "Pismo je ___.",
+          "options": [
+            "napisano",
+            "napisao",
+            "napisala"
+          ],
+          "answer": "napisano"
+        },
+        {
+          "id": "t4",
+          "text": "On je ___ pismo.",
+          "options": [
+            "napisao",
+            "napisano",
+            "napisana"
+          ],
+          "answer": "napisao"
+        },
+        {
+          "id": "t5",
+          "text": "Vrata su ___.",
+          "options": [
+            "otvorena",
+            "otvorila",
+            "otvoren"
+          ],
+          "answer": "otvorena"
+        },
+        {
+          "id": "t6",
+          "text": "Ona je ___ vrata.",
+          "options": [
+            "otvorila",
+            "otvorena",
+            "otvoreno"
+          ],
+          "answer": "otvorila"
+        },
+        {
+          "id": "t7",
+          "text": "Dečaci su ___ fudbal.",
+          "options": [
+            "igrali",
+            "igran",
+            "igrana"
+          ],
+          "answer": "igrali"
+        },
+        {
+          "id": "t8",
+          "text": "Utakmica je ___.",
+          "options": [
+            "igrana",
+            "igrala",
+            "igrali"
+          ],
+          "answer": "igrana"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Образуйте нужное причастие.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ona je ___ (pročitati) knjigu.",
+          "answer": "pročitala"
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je ___ (pročitati).",
+          "answer": "pročitana"
+        },
+        {
+          "id": "t3",
+          "text": "On je ___ (napisati) pismo.",
+          "answer": "napisao"
+        },
+        {
+          "id": "t4",
+          "text": "Pismo je ___ (napisati).",
+          "answer": "napisano"
+        },
+        {
+          "id": "t5",
+          "text": "Vrata su ___ (otvoriti).",
+          "answer": "otvorena"
+        },
+        {
+          "id": "t6",
+          "text": "Ona je ___ (otvoriti) vrata.",
+          "answer": "otvorila"
+        },
+        {
+          "id": "t7",
+          "text": "Deca su ___ (igrati) u parku.",
+          "answer": "igrala"
+        },
+        {
+          "id": "t8",
+          "text": "Utakmica je ___ (igrati).",
+          "answer": "igrana"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite particip sa opisom",
+      "instructionRu": "Соедините причастие с его характеристикой.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "pročitao",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "muški rod jednine"
+        },
+        {
+          "id": "t2",
+          "text": "pročitala",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "ženski rod jednine"
+        },
+        {
+          "id": "t3",
+          "text": "pročitalo",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "srednji rod jednine"
+        },
+        {
+          "id": "t4",
+          "text": "pročitali",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "muški rod množine"
+        },
+        {
+          "id": "t5",
+          "text": "pročitana",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "ženski rod jednine (trpni)"
+        },
+        {
+          "id": "t6",
+          "text": "pročitano",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "srednji rod jednine (trpni)"
+        },
+        {
+          "id": "t7",
+          "text": "pročitani",
+          "options": [
+            "muški rod jednine",
+            "ženski rod jednine",
+            "srednji rod jednine",
+            "muški rod množine",
+            "ženski rod jednine (trpni)",
+            "srednji rod jednine (trpni)",
+            "muški rod množine (trpni)",
+            "ženski rod množine"
+          ],
+          "answer": "muški rod množine (trpni)"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в согласовании причастия.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ona je pročitan knjigu.",
+          "answer": "Ona je pročitala knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je pročitao.",
+          "answer": "Knjiga je pročitana."
+        },
+        {
+          "id": "t3",
+          "text": "Pismo je napisao.",
+          "answer": "Pismo je napisano."
+        },
+        {
+          "id": "t4",
+          "text": "Vrata su otvoren.",
+          "answer": "Vrata su otvorena."
+        },
+        {
+          "id": "t5",
+          "text": "Deca su igrao u parku.",
+          "answer": "Deca su igrala u parku."
+        },
+        {
+          "id": "t6",
+          "text": "Utakmica je igrali.",
+          "answer": "Utakmica je igrana."
+        },
+        {
+          "id": "t7",
+          "text": "On je napisala pismo.",
+          "answer": "On je napisao pismo."
+        },
+        {
+          "id": "t8",
+          "text": "Knjige su pročitan.",
+          "answer": "Knjige su pročitane."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Она прочитала книгу.",
+          "answer": "Ona je pročitala knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Книга прочитана.",
+          "answer": "Knjiga je pročitana."
+        },
+        {
+          "id": "t3",
+          "text": "Он написал письмо.",
+          "answer": "On je napisao pismo."
+        },
+        {
+          "id": "t4",
+          "text": "Письмо написано.",
+          "answer": "Pismo je napisano."
+        },
+        {
+          "id": "t5",
+          "text": "Дверь открыта.",
+          "answer": "Vrata su otvorena."
+        },
+        {
+          "id": "t6",
+          "text": "Дети играли в парке.",
+          "answer": "Deca su igrala u parku."
+        },
+        {
+          "id": "t7",
+          "text": "Игра была сыграна.",
+          "answer": "Utakmica je igrana."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "intermediate-14",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Conditional II",
+  "titleSr": "Kondicional II",
+  "titleRu": "Сослагательное наклонение II (кондиционал II)",
+  "rule": {
+    "summaryRu": "- **Кондиционал II** обозначает нереальное действие в прошлом: *Da sam znao, bio bih došao.*\n- Форма: *bio/bila/bilo/bili/bile/bila* + *bih/bi/bi/bismo/biste/bi* + причастие.\n- Условие вводится через *da* + плюсквамперфект или перфекат: *Da si bio došao…*\n- Кондиционал I (*došao bih*) — реальное или будущее условие; кондиционал II — нереальное прошлое.\n- Порядок энклитик: *bio bih*, *bili bismo*, *bili biste*.\n- В современной речи кондиционал II часто заменяется кондиционалом I, но в литературе сохраняется.",
+    "examples": [
+      {
+        "sr": "Da sam znao, bio bih došao.",
+        "ru": ""
+      },
+      {
+        "sr": "bio/bila/bilo/bili/bile/bila",
+        "ru": ""
+      },
+      {
+        "sr": "bih/bi/bi/bismo/biste/bi",
+        "ru": ""
+      },
+      {
+        "sr": "da",
+        "ru": ""
+      },
+      {
+        "sr": "Da si bio došao…",
+        "ru": ""
+      },
+      {
+        "sr": "došao bih",
+        "ru": ""
+      },
+      {
+        "sr": "bio bih",
+        "ru": ""
+      },
+      {
+        "sr": "bili bismo",
+        "ru": ""
+      },
+      {
+        "sr": "bili biste",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную форму кондиционала II.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Da sam znao, ___ došao.",
+          "options": [
+            "bio bih",
+            "bih bio",
+            "sam bio"
+          ],
+          "answer": "bio bih"
+        },
+        {
+          "id": "t2",
+          "text": "Da si bio došao, ___ ga video.",
+          "options": [
+            "bio bi",
+            "bi bio",
+            "si bio"
+          ],
+          "answer": "bio bi"
+        },
+        {
+          "id": "t3",
+          "text": "Da smo krenuli ranije, ___ stigli.",
+          "options": [
+            "bili bismo",
+            "bismo bili",
+            "smo bili"
+          ],
+          "answer": "bili bismo"
+        },
+        {
+          "id": "t4",
+          "text": "Da je bila učila, ___ ispit.",
+          "options": [
+            "bila bi položila",
+            "bi bila položila",
+            "je položila"
+          ],
+          "answer": "bila bi položila"
+        },
+        {
+          "id": "t5",
+          "text": "Da nije bilo kiše, ___ u park.",
+          "options": [
+            "bili bismo išli",
+            "bismo bili išli",
+            "smo bili išli"
+          ],
+          "answer": "bili bismo išli"
+        },
+        {
+          "id": "t6",
+          "text": "Da sam imao vremena, ___ te.",
+          "options": [
+            "bio bih posetio",
+            "bih bio posetio",
+            "sam posetio"
+          ],
+          "answer": "bio bih posetio"
+        },
+        {
+          "id": "t7",
+          "text": "Da ste znali, ___ drugačije.",
+          "options": [
+            "bili biste postupili",
+            "biste bili postupili",
+            "ste bili postupili"
+          ],
+          "answer": "bili biste postupili"
+        },
+        {
+          "id": "t8",
+          "text": "Da je bilo moguće, ___ to.",
+          "options": [
+            "bio bih uradio",
+            "bih bio uradio",
+            "sam uradio"
+          ],
+          "answer": "bio bih uradio"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в кондиционал II.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Da sam znao, ___ (doći).",
+          "answer": "bio bih došao"
+        },
+        {
+          "id": "t2",
+          "text": "Da si bio došao, ___ (videti) ga.",
+          "answer": "bio bi ga video"
+        },
+        {
+          "id": "t3",
+          "text": "Da smo krenuli ranije, ___ (stići).",
+          "answer": "bili bismo stigli"
+        },
+        {
+          "id": "t4",
+          "text": "Da je bila učila, ___ (položiti) ispit.",
+          "answer": "bila bi položila"
+        },
+        {
+          "id": "t5",
+          "text": "Da nije bilo kiše, ___ (otići) u park.",
+          "answer": "bili bismo išli"
+        },
+        {
+          "id": "t6",
+          "text": "Da sam imao vremena, ___ (posetiti) te.",
+          "answer": "bio bih posetio"
+        },
+        {
+          "id": "t7",
+          "text": "Da ste znali, ___ (postupiti) drugačije.",
+          "answer": "bili biste postupili"
+        },
+        {
+          "id": "t8",
+          "text": "Da je bilo moguće, ___ (uraditi) to.",
+          "answer": "bio bih uradio"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite formu sa značenjem",
+      "instructionRu": "Соедините форму с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "bio bih došao",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "я бы пришёл"
+        },
+        {
+          "id": "t2",
+          "text": "bili bismo stigli",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "мы бы успели"
+        },
+        {
+          "id": "t3",
+          "text": "bila bi položila",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "она бы сдала"
+        },
+        {
+          "id": "t4",
+          "text": "bili biste postupili",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "вы бы поступили"
+        },
+        {
+          "id": "t5",
+          "text": "bio bi ga video",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "он бы его увидел"
+        },
+        {
+          "id": "t6",
+          "text": "bili bismo išli",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "мы бы пошли"
+        },
+        {
+          "id": "t7",
+          "text": "bio bih uradio",
+          "options": [
+            "я бы пришёл",
+            "мы бы успели",
+            "она бы сдала",
+            "вы бы поступили",
+            "он бы его увидел",
+            "мы бы пошли",
+            "я бы сделал",
+            "они бы пришли"
+          ],
+          "answer": "я бы сделал"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в кондиционале II.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Da sam znao, bih bio došao.",
+          "answer": "Da sam znao, bio bih došao."
+        },
+        {
+          "id": "t2",
+          "text": "Da si bio došao, bi ga video.",
+          "answer": "Da si bio došao, bio bi ga video."
+        },
+        {
+          "id": "t3",
+          "text": "Da smo krenuli ranije, bismo bili stigli.",
+          "answer": "Da smo krenuli ranije, bili bismo stigli."
+        },
+        {
+          "id": "t4",
+          "text": "Da je bila učila, bi bila položila ispit.",
+          "answer": "Da je bila učila, bila bi položila ispit."
+        },
+        {
+          "id": "t5",
+          "text": "Da nije bilo kiše, bismo bili išli u park.",
+          "answer": "Da nije bilo kiše, bili bismo išli u park."
+        },
+        {
+          "id": "t6",
+          "text": "Da sam imao vremena, bih bio posetio te.",
+          "answer": "Da sam imao vremena, bio bih posetio te."
+        },
+        {
+          "id": "t7",
+          "text": "Da ste znali, biste bili postupili drugačije.",
+          "answer": "Da ste znali, bili biste postupili drugačije."
+        },
+        {
+          "id": "t8",
+          "text": "Da je bilo moguće, bih bio uradio to.",
+          "answer": "Da je bilo moguće, bio bih uradio to."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Если бы я знал, я бы пришёл.",
+          "answer": "Da sam znao, bio bih došao."
+        },
+        {
+          "id": "t2",
+          "text": "Если бы ты пришёл, ты бы его увидел.",
+          "answer": "Da si bio došao, bio bi ga video."
+        },
+        {
+          "id": "t3",
+          "text": "Если бы мы вышли раньше, мы бы успели.",
+          "answer": "Da smo krenuli ranije, bili bismo stigli."
+        },
+        {
+          "id": "t4",
+          "text": "Если бы она учила, она бы сдала экзамен.",
+          "answer": "Da je bila učila, bila bi položila ispit."
+        },
+        {
+          "id": "t5",
+          "text": "Если бы не было дождя, мы бы пошли в парк.",
+          "answer": "Da nije bilo kiše, bili bismo išli u park."
+        },
+        {
+          "id": "t6",
+          "text": "Если бы у меня было время, я бы навестил тебя.",
+          "answer": "Da sam imao vremena, bio bih posetio te."
+        },
+        {
+          "id": "t7",
+          "text": "Если бы вы знали, вы бы поступили иначе.",
+          "answer": "Da ste znali, bili biste postupili drugačije."
+        }
+      ]
+    }
+  ]
+}

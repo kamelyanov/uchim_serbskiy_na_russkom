@@ -1,0 +1,394 @@
+{
+  "id": "intermediate-13",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Passive: Choosing the Construction",
+  "titleSr": "Pasiv: izbor konstrukcije",
+  "titleRu": "Пассив: выбор конструкции",
+  "rule": {
+    "summaryRu": "- Пассив с *biti* + trpni particip обозначает конкретный результат: *Knjiga je objavljena 1921.*\n- Пассив с *se* обозначает общее правило, обычай, повторяемость: *Ovde se govori srpski.*\n- Агенс вводится предлогом *od*: *Roman je napisan od strane poznatog pisca.*\n- В *se*-пассиве глагол стоит в 3-м лице: *Kuće se grade.*\n- Для общих инструкций и объявлений чаще выбирают *se*: *Ovde se ne puši.*\n- Для официальных документов и результатов — *biti* + particip: *Zakon je usvojen.*",
+    "examples": [
+      {
+        "sr": "biti",
+        "ru": ""
+      },
+      {
+        "sr": "Knjiga je objavljena 1921.",
+        "ru": ""
+      },
+      {
+        "sr": "se",
+        "ru": ""
+      },
+      {
+        "sr": "Ovde se govori srpski.",
+        "ru": ""
+      },
+      {
+        "sr": "od",
+        "ru": ""
+      },
+      {
+        "sr": "Roman je napisan od strane poznatog pisca.",
+        "ru": ""
+      },
+      {
+        "sr": "Kuće se grade.",
+        "ru": ""
+      },
+      {
+        "sr": "Ovde se ne puši.",
+        "ru": ""
+      },
+      {
+        "sr": "Zakon je usvojen.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите естественную пассивную конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovde se ___ srpski.",
+          "options": [
+            "govori",
+            "je govoren",
+            "govore"
+          ],
+          "answer": "govori"
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je ___ 1921.",
+          "options": [
+            "objavljena",
+            "objavljivala",
+            "se objavila"
+          ],
+          "answer": "objavljena"
+        },
+        {
+          "id": "t3",
+          "text": "U školi se ___ znanje.",
+          "options": [
+            "prenosi",
+            "je prenošeno",
+            "prenose"
+          ],
+          "answer": "prenosi"
+        },
+        {
+          "id": "t4",
+          "text": "Zakon je ___ prošle godine.",
+          "options": [
+            "usvojen",
+            "usvajan",
+            "se usvojio"
+          ],
+          "answer": "usvojen"
+        },
+        {
+          "id": "t5",
+          "text": "Kod nas se ___ rano.",
+          "options": [
+            "ustaje",
+            "je ustajano",
+            "ustaju"
+          ],
+          "answer": "ustaje"
+        },
+        {
+          "id": "t6",
+          "text": "Pismo je ___ juče.",
+          "options": [
+            "poslato",
+            "slato",
+            "se poslalo"
+          ],
+          "answer": "poslato"
+        },
+        {
+          "id": "t7",
+          "text": "U restoranu se ___ hrana.",
+          "options": [
+            "služi",
+            "je služena",
+            "služe"
+          ],
+          "answer": "služi"
+        },
+        {
+          "id": "t8",
+          "text": "Most je ___ 1935.",
+          "options": [
+            "izgrađen",
+            "građen",
+            "se izgradio"
+          ],
+          "answer": "izgrađen"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужную пассивную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ovde se ___ (govoriti) srpski.",
+          "answer": "govori"
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je ___ (objaviti) 1921.",
+          "answer": "objavljena"
+        },
+        {
+          "id": "t3",
+          "text": "U školi se ___ (prenositi) znanje.",
+          "answer": "prenosi"
+        },
+        {
+          "id": "t4",
+          "text": "Zakon je ___ (usvojiti) prošle godine.",
+          "answer": "usvojen"
+        },
+        {
+          "id": "t5",
+          "text": "Kod nas se rano ___ (ustajati).",
+          "answer": "ustaje"
+        },
+        {
+          "id": "t6",
+          "text": "Pismo je ___ (poslati) juče.",
+          "answer": "poslato"
+        },
+        {
+          "id": "t7",
+          "text": "U restoranu se ___ (služiti) hrana.",
+          "answer": "služi"
+        },
+        {
+          "id": "t8",
+          "text": "Most je ___ (izgraditi) 1935.",
+          "answer": "izgrađen"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite konstrukciju sa značenjem",
+      "instructionRu": "Соедините конструкцию с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "govori se",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "говорят"
+        },
+        {
+          "id": "t2",
+          "text": "je objavljena",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "была опубликована"
+        },
+        {
+          "id": "t3",
+          "text": "prenosi se",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "передаётся"
+        },
+        {
+          "id": "t4",
+          "text": "je usvojen",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "был принят"
+        },
+        {
+          "id": "t5",
+          "text": "ustaje se",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "встают"
+        },
+        {
+          "id": "t6",
+          "text": "je poslato",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "было отправлено"
+        },
+        {
+          "id": "t7",
+          "text": "služi se",
+          "options": [
+            "говорят",
+            "была опубликована",
+            "передаётся",
+            "был принят",
+            "встают",
+            "было отправлено",
+            "подаётся",
+            "будет построен"
+          ],
+          "answer": "подаётся"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Преобразуйте предложение в пассив.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Neko je objavio knjigu 1921.",
+          "answer": "Knjiga je objavljena 1921."
+        },
+        {
+          "id": "t2",
+          "text": "Ljudi ovde govore srpski.",
+          "answer": "Ovde se govori srpski."
+        },
+        {
+          "id": "t3",
+          "text": "Neko je poslao pismo juče.",
+          "answer": "Pismo je poslato juče."
+        },
+        {
+          "id": "t4",
+          "text": "U školi prenose znanje.",
+          "answer": "U školi se prenosi znanje."
+        },
+        {
+          "id": "t5",
+          "text": "Vlada je usvojila zakon.",
+          "answer": "Zakon je usvojen."
+        },
+        {
+          "id": "t6",
+          "text": "Radnici grade most.",
+          "answer": "Most se gradi."
+        },
+        {
+          "id": "t7",
+          "text": "Neko je otvorio vrata.",
+          "answer": "Vrata su otvorena."
+        },
+        {
+          "id": "t8",
+          "text": "Kod nas ljudi rano ustaju.",
+          "answer": "Kod nas se rano ustaje."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Здесь говорят по-сербски.",
+          "answer": "Ovde se govori srpski."
+        },
+        {
+          "id": "t2",
+          "text": "Книга была опубликована в 1921 году.",
+          "answer": "Knjiga je objavljena 1921. godine."
+        },
+        {
+          "id": "t3",
+          "text": "Письмо было отправлено вчера.",
+          "answer": "Pismo je poslato juče."
+        },
+        {
+          "id": "t4",
+          "text": "В школе передают знания.",
+          "answer": "U školi se prenosi znanje."
+        },
+        {
+          "id": "t5",
+          "text": "Закон был принят.",
+          "answer": "Zakon je usvojen."
+        },
+        {
+          "id": "t6",
+          "text": "Мост строится.",
+          "answer": "Most se gradi."
+        },
+        {
+          "id": "t7",
+          "text": "Дверь открыта.",
+          "answer": "Vrata su otvorena."
+        }
+      ]
+    }
+  ]
+}

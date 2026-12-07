@@ -1,0 +1,395 @@
+{
+  "id": "advanced-11",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "varieties",
+  "categoryTitleEn": "Varieties",
+  "categoryTitleRu": "Варианты языка",
+  "titleEn": "History of the Language and Scripts",
+  "titleSr": "Istorija jezika i pisma",
+  "titleRu": "История языка и письменности",
+  "rule": {
+    "summaryRu": "- Славянскую письменность создали **Кирилл и Мефодий** в IX веке; древнейшее славянское письмо — **глаголица**.\n- Из глаголицы развилась **кириллица**, которой пользуются сербы.\n- До XVIII века в сербской письменности господствовал **славяносербский** (церковнославянский) язык.\n- **Доситей Обрадович** ввёл народный язык в литературу.\n- **Вук Стефанович Караджич**: «Писменица» (1814), «Српски рјечник» (1818), реформа азбуки по принципу «пиши как говоришь».\n- **Людевит Гай** в 1830-е годы реформировал хорватскую латиницу; отсюда **гаевица**.\n- В 1868 году сербское правительство официально приняло вуковскую орфографию.\n- Сегодня сербский язык использует **кириллицу** и **латиницу**.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный ответ.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Кто создал славянскую письменность?",
+          "options": [
+            "Ćirilo i Metodije",
+            "Vuk Karadžić",
+            "Ljudevit Gaj"
+          ],
+          "answer": "Ćirilo i Metodije"
+        },
+        {
+          "id": "t2",
+          "text": "Какое славянское письмо древнее?",
+          "options": [
+            "glagoljica",
+            "ćirilica",
+            "latinica"
+          ],
+          "answer": "glagoljica"
+        },
+        {
+          "id": "t3",
+          "text": "Кто реформировал сербскую азбуку?",
+          "options": [
+            "Vuk Karadžić",
+            "Dositej Obradović",
+            "Ljudevit Gaj"
+          ],
+          "answer": "Vuk Karadžić"
+        },
+        {
+          "id": "t4",
+          "text": "Кто реформировал хорватскую латиницу?",
+          "options": [
+            "Ljudevit Gaj",
+            "Vuk Karadžić",
+            "Ćirilo"
+          ],
+          "answer": "Ljudevit Gaj"
+        },
+        {
+          "id": "t5",
+          "text": "В каком году вышел «Српски рјечник»?",
+          "options": [
+            "1818",
+            "1868",
+            "1918"
+          ],
+          "answer": "1818"
+        },
+        {
+          "id": "t6",
+          "text": "В каком году официально принята вуковская орфография?",
+          "options": [
+            "1868",
+            "1818",
+            "1848"
+          ],
+          "answer": "1868"
+        },
+        {
+          "id": "t7",
+          "text": "Что такое гаевица?",
+          "options": [
+            "hrvatska latinica",
+            "srpska ćirilica",
+            "glagoljica"
+          ],
+          "answer": "hrvatska latinica"
+        },
+        {
+          "id": "t8",
+          "text": "Какое письмо официально в Сербии?",
+          "options": [
+            "ćirilica",
+            "glagoljica",
+            "samo latinica"
+          ],
+          "answer": "ćirilica"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте пропущенное слово или год.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Slovensku pismenost stvorili su ___ i Metodije.",
+          "answer": "Ćirilo"
+        },
+        {
+          "id": "t2",
+          "text": "Najstarije slovensko pismo je ___.",
+          "answer": "glagoljica"
+        },
+        {
+          "id": "t3",
+          "text": "Vuk Karadžić objavio je „Srpski rječnik\" ___ godine.",
+          "answer": "1818"
+        },
+        {
+          "id": "t4",
+          "text": "Ljudevit Gaj reformisao je hrvatsku ___.",
+          "answer": "latinicu"
+        },
+        {
+          "id": "t5",
+          "text": "Godine ___ srpska vlada prihvatila je Vukov pravopis.",
+          "answer": "1868"
+        },
+        {
+          "id": "t6",
+          "text": "Dositej Obradović uveo je ___ jezik u književnost.",
+          "answer": "narodni"
+        },
+        {
+          "id": "t7",
+          "text": "Srpski jezik danas koristi ćirilicu i ___.",
+          "answer": "latinicu"
+        },
+        {
+          "id": "t8",
+          "text": "„Pismenica serbskoga jezika\" objavljena je ___ godine.",
+          "answer": "1814"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite pojam sa objašnjenjem",
+      "instructionRu": "Соедините понятие с объяснением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "glagoljica",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "najstarije slovensko pismo"
+        },
+        {
+          "id": "t2",
+          "text": "ćirilica",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "slovensko pismo od IX veka"
+        },
+        {
+          "id": "t3",
+          "text": "Vuk Karadžić",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "reformator srpske azbuke"
+        },
+        {
+          "id": "t4",
+          "text": "Dositej Obradović",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "pisac koji je uveo narodni jezik"
+        },
+        {
+          "id": "t5",
+          "text": "Ljudevit Gaj",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "reformator hrvatske latinice"
+        },
+        {
+          "id": "t6",
+          "text": "1818",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "Srpski rječnik"
+        },
+        {
+          "id": "t7",
+          "text": "1868",
+          "options": [
+            "najstarije slovensko pismo",
+            "slovensko pismo od IX veka",
+            "reformator srpske azbuke",
+            "pisac koji je uveo narodni jezik",
+            "reformator hrvatske latinice",
+            "Srpski rječnik",
+            "prihvatanje Vukovog pravopisa",
+            "savremeno srpsko pismo"
+          ],
+          "answer": "prihvatanje Vukovog pravopisa"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči o istoriji jezika",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "su",
+            "Ćirilo",
+            "Metodije",
+            "i",
+            "stvorili",
+            "glagoljicu"
+          ],
+          "answer": "Ćirilo i Metodije su stvorili glagoljicu."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "je",
+            "Vuk",
+            "objavio",
+            "1818",
+            "Srpski rječnik"
+          ],
+          "answer": "Vuk je objavio Srpski rječnik 1818."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "je",
+            "Gaj",
+            "reformisao",
+            "latinicu"
+          ],
+          "answer": "Gaj je reformisao latinicu."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "je",
+            "1868",
+            "prihvaćen",
+            "Vukov",
+            "pravopis"
+          ],
+          "answer": "Vukov pravopis je prihvaćen 1868."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "je",
+            "Dositej",
+            "uveo",
+            "narodni",
+            "jezik"
+          ],
+          "answer": "Dositej je uveo narodni jezik."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "danas",
+            "Srbi",
+            "koriste",
+            "ćirilicu",
+            "i",
+            "latinicu"
+          ],
+          "answer": "Danas Srbi koriste ćirilicu i latinicu."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "je",
+            "glagoljica",
+            "starija",
+            "od",
+            "ćirilice"
+          ],
+          "answer": "Glagoljica je starija od ćirilice."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Славянскую письменность создали Кирилл и Мефодий.",
+          "answer": "Slovensku pismenost stvorili su Ćirilo i Metodije."
+        },
+        {
+          "id": "t2",
+          "text": "Глаголица — древнейшее славянское письмо.",
+          "answer": "Glagoljica je najstarije slovensko pismo."
+        },
+        {
+          "id": "t3",
+          "text": "Вук Караджич реформировал сербскую азбуку.",
+          "answer": "Vuk Karadžić je reformisao srpsku azbuku."
+        },
+        {
+          "id": "t4",
+          "text": "Людевит Гай реформировал хорватскую латиницу.",
+          "answer": "Ljudevit Gaj je reformisao hrvatsku latinicu."
+        },
+        {
+          "id": "t5",
+          "text": "«Сербский словарь» вышел в 1818 году.",
+          "answer": "„Srpski rječnik\" je objavljen 1818. godine."
+        },
+        {
+          "id": "t6",
+          "text": "В 1868 году был принят вуковский правопис.",
+          "answer": "Vukov pravopis je prihvaćen 1868. godine."
+        },
+        {
+          "id": "t7",
+          "text": "Сегодня сербы используют кириллицу и латиницу.",
+          "answer": "Danas Srbi koriste ćirilicu i latinicu."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "upper-intermediate-04",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Punctuation",
+  "titleSr": "Interpunkcija",
+  "titleRu": "Пунктуация",
+  "rule": {
+    "summaryRu": "- Запятая ставится перед придаточным: *Kad dođeš, javi mi.* *Ako padne kiša, ostaćemo.*\n- Обращение выделяется запятыми: *Marko, dođi ovamo.*\n- Приложение выделяется запятыми: *Beograd, glavni grad Srbije, je velik.*\n- Однородные члены разделяются запятыми, но перед *i, ni, ili* запятая обычно не ставится: *jabuke, kruške i šljive.*\n- Вводные слова выделяются: *Naravno, doći ću.* *Međutim, on nije došao.*\n- Нераспространённое относительное придаточное может не выделяться запятой; распространённое — выделяется.",
+    "examples": [
+      {
+        "sr": "Kad dođeš, javi mi.",
+        "ru": ""
+      },
+      {
+        "sr": "Ako padne kiša, ostaćemo.",
+        "ru": ""
+      },
+      {
+        "sr": "Marko, dođi ovamo.",
+        "ru": ""
+      },
+      {
+        "sr": "Beograd, glavni grad Srbije, je velik.",
+        "ru": ""
+      },
+      {
+        "sr": "i, ni, ili",
+        "ru": ""
+      },
+      {
+        "sr": "jabuke, kruške i šljive.",
+        "ru": ""
+      },
+      {
+        "sr": "Naravno, doći ću.",
+        "ru": ""
+      },
+      {
+        "sr": "Međutim, on nije došao.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите предложение с правильной пунктуацией.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Marko, dođi ovamo.",
+            "Marko dođi, ovamo.",
+            "Marko dođi ovamo."
+          ],
+          "answer": "Marko, dođi ovamo."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Kad dođeš, javi mi.",
+            "Kad dođeš javi mi.",
+            "Kad, dođeš javi mi."
+          ],
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Volim jabuke, kruške i šljive.",
+            "Volim jabuke kruške, i šljive.",
+            "Volim, jabuke, kruške i šljive."
+          ],
+          "answer": "Volim jabuke, kruške i šljive."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Beograd, glavni grad Srbije, je velik.",
+            "Beograd glavni, grad Srbije je velik.",
+            "Beograd glavni grad Srbije je, velik."
+          ],
+          "answer": "Beograd, glavni grad Srbije, je velik."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "On je rekao da dolazi sutra.",
+            "On je rekao, da dolazi sutra.",
+            "On je, rekao da dolazi sutra."
+          ],
+          "answer": "On je rekao da dolazi sutra."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Ako padne kiša, ostaćemo kod kuće.",
+            "Ako padne kiša ostaćemo, kod kuće.",
+            "Ako, padne kiša ostaćemo kod kuće."
+          ],
+          "answer": "Ako padne kiša, ostaćemo kod kuće."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Naravno, doći ću.",
+            "Naravno doći, ću.",
+            "Naravno doći ću."
+          ],
+          "answer": "Naravno, doći ću."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica pravilno napisana?",
+          "options": [
+            "Marko, koji je moj brat, dolazi sutra.",
+            "Marko koji je moj brat, dolazi sutra.",
+            "Marko, koji je moj brat dolazi sutra."
+          ],
+          "answer": "Marko, koji je moj brat, dolazi sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Расставьте запятые.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko dođi ovamo.",
+          "answer": "Marko, dođi ovamo."
+        },
+        {
+          "id": "t2",
+          "text": "Kad dođeš javi mi.",
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t3",
+          "text": "Volim jabuke kruške i šljive.",
+          "answer": "Volim jabuke, kruške i šljive."
+        },
+        {
+          "id": "t4",
+          "text": "Beograd glavni grad Srbije je velik.",
+          "answer": "Beograd, glavni grad Srbije, je velik."
+        },
+        {
+          "id": "t5",
+          "text": "Ako padne kiša ostaćemo kod kuće.",
+          "answer": "Ako padne kiša, ostaćemo kod kuće."
+        },
+        {
+          "id": "t6",
+          "text": "Naravno doći ću.",
+          "answer": "Naravno, doći ću."
+        },
+        {
+          "id": "t7",
+          "text": "Marko koji je moj brat dolazi sutra.",
+          "answer": "Marko, koji je moj brat, dolazi sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте пунктуационную ошибку.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko dođi ovamo.",
+          "answer": "Marko, dođi ovamo."
+        },
+        {
+          "id": "t2",
+          "text": "Kad dođeš javi mi.",
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t3",
+          "text": "Volim jabuke kruške i šljive.",
+          "answer": "Volim jabuke, kruške i šljive."
+        },
+        {
+          "id": "t4",
+          "text": "Beograd glavni grad Srbije je velik.",
+          "answer": "Beograd, glavni grad Srbije, je velik."
+        },
+        {
+          "id": "t5",
+          "text": "Ako padne kiša ostaćemo kod kuće.",
+          "answer": "Ako padne kiša, ostaćemo kod kuće."
+        },
+        {
+          "id": "t6",
+          "text": "Naravno doći ću.",
+          "answer": "Naravno, doći ću."
+        },
+        {
+          "id": "t7",
+          "text": "Marko koji je moj brat dolazi sutra.",
+          "answer": "Marko, koji je moj brat, dolazi sutra."
+        },
+        {
+          "id": "t8",
+          "text": "On je rekao da dolazi, sutra.",
+          "answer": "On je rekao da dolazi sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Sastavite rečenice",
+      "instructionRu": "Соедините предложения с помощью относительного придаточного и запятых.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko dolazi sutra. On je moj brat.",
+          "answer": "Marko, koji je moj brat, dolazi sutra."
+        },
+        {
+          "id": "t2",
+          "text": "Beograd je velik. On je glavni grad Srbije.",
+          "answer": "Beograd, koji je glavni grad Srbije, je velik."
+        },
+        {
+          "id": "t3",
+          "text": "Ana je došla. Ona je moja sestra.",
+          "answer": "Ana, koja je moja sestra, je došla."
+        },
+        {
+          "id": "t4",
+          "text": "Knjiga je zanimljiva. Ja sam je pročitao.",
+          "answer": "Knjiga, koju sam pročitao, je zanimljiva."
+        },
+        {
+          "id": "t5",
+          "text": "Film je dobar. Mi smo ga gledali.",
+          "answer": "Film, koji smo gledali, je dobar."
+        },
+        {
+          "id": "t6",
+          "text": "Grad je lep. U njemu živim.",
+          "answer": "Grad, u kojem živim, je lep."
+        },
+        {
+          "id": "t7",
+          "text": "Devojka je Ana. Ja sam joj dao knjigu.",
+          "answer": "Devojka, kojoj sam dao knjigu, je Ana."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко, иди сюда.",
+          "answer": "Marko, dođi ovamo."
+        },
+        {
+          "id": "t2",
+          "text": "Когда придёшь, сообщи мне.",
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t3",
+          "text": "Я люблю яблоки, груши и сливы.",
+          "answer": "Volim jabuke, kruške i šljive."
+        },
+        {
+          "id": "t4",
+          "text": "Белград, столица Сербии, большой.",
+          "answer": "Beograd, glavni grad Srbije, je velik."
+        },
+        {
+          "id": "t5",
+          "text": "Если пойдёт дождь, мы останемся дома.",
+          "answer": "Ako padne kiša, ostaćemo kod kuće."
+        },
+        {
+          "id": "t6",
+          "text": "Конечно, я приду.",
+          "answer": "Naravno, doći ću."
+        },
+        {
+          "id": "t7",
+          "text": "Марко, который мой брат, приходит завтра.",
+          "answer": "Marko, koji je moj brat, dolazi sutra."
+        }
+      ]
+    }
+  ]
+}

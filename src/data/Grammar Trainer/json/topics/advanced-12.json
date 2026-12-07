@@ -1,0 +1,297 @@
+{
+  "id": "advanced-12",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "practice",
+  "categoryTitleEn": "Practice",
+  "categoryTitleRu": "Практика",
+  "titleEn": "Complex Mix: Final C1 Test",
+  "titleSr": "Složeni miks: završni test C1",
+  "titleRu": "Сложный микс: итоговый тест C1",
+  "rule": {
+    "summaryRu": "- Итоговый тест проверяет весь материал уровня C1: литературные времена, сложные энклитики, пассив и кондиционал II, стиль, лексику и диалекты.\n- Повторите: аорист и имперфект, порядок энклитик, пассив, кондиционал II, номинализацию, ложных друзей, диалекты.\n- В каждом задании выберите или постройте нормативно правильный вариант.\n- Обращайте внимание на согласование причастий и место энклитик.\n- Счёт темы: 10 × правильные / всего; 8.0+ два раза подряд — тема освоена.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica u aoristu?",
+          "options": [
+            "On uze knjigu.",
+            "On je uzeo knjigu.",
+            "On uzima knjigu."
+          ],
+          "answer": "On uze knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica u imperfektu?",
+          "options": [
+            "On čitaše.",
+            "On je čitao.",
+            "On čita."
+          ],
+          "answer": "On čitaše."
+        },
+        {
+          "id": "t3",
+          "text": "Koji je pravilan red enklitika?",
+          "options": [
+            "Ona mu ga je dala.",
+            "Ona mu je ga dala.",
+            "Ona ga mu je dala."
+          ],
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica u pasivu?",
+          "options": [
+            "Knjiga je objavljena.",
+            "Knjiga je objavila.",
+            "Knjiga objavljuje."
+          ],
+          "answer": "Knjiga je objavljena."
+        },
+        {
+          "id": "t5",
+          "text": "Koji je ispravan oblik kondicionala II?",
+          "options": [
+            "bio bih došao",
+            "bih bio došao",
+            "sam bio došao"
+          ],
+          "answer": "bio bih došao"
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica u akademskom stilu?",
+          "options": [
+            "Može se primetiti da rezultati variraju.",
+            "Baš se vidi da rezultati variraju.",
+            "Ono, rezultati variraju."
+          ],
+          "answer": "Može se primetiti da rezultati variraju."
+        },
+        {
+          "id": "t7",
+          "text": "Koja reč je lažni prijatelj za rusko „столица\"?",
+          "options": [
+            "stolica",
+            "glavni grad",
+            "presto"
+          ],
+          "answer": "stolica"
+        },
+        {
+          "id": "t8",
+          "text": "Koje narečje je osnova standarda?",
+          "options": [
+            "štokavsko",
+            "kajkavsko",
+            "čakavsko"
+          ],
+          "answer": "štokavsko"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ (završiti) posao, javiću ti.",
+          "answer": "budem završio"
+        },
+        {
+          "id": "t2",
+          "text": "Ona ___ (čitati) knjigu svako veče. (imperfekat)",
+          "answer": "čitaše"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga je ___ (objaviti) 1921. godine.",
+          "answer": "objavljena"
+        },
+        {
+          "id": "t4",
+          "text": "Da sam znao, ___ (doći).",
+          "answer": "bio bih došao"
+        },
+        {
+          "id": "t5",
+          "text": "Ona ___ ga je dala. (ja)",
+          "answer": "mi"
+        },
+        {
+          "id": "t6",
+          "text": "U skladu ___ zakonom.",
+          "answer": "sa"
+        },
+        {
+          "id": "t7",
+          "text": "On je rekao da ___ (pročitati) knjigu.",
+          "answer": "je bio pročitao"
+        },
+        {
+          "id": "t8",
+          "text": "Imam dvadeset ___. (godina)",
+          "answer": "godina"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ona mu je ga dala.",
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je objavila 1921. godine.",
+          "answer": "Knjiga je objavljena 1921. godine."
+        },
+        {
+          "id": "t3",
+          "text": "Da sam znao, bih bio došao.",
+          "answer": "Da sam znao, bio bih došao."
+        },
+        {
+          "id": "t4",
+          "text": "Moskva je stolica Rusije.",
+          "answer": "Moskva je glavni grad Rusije."
+        },
+        {
+          "id": "t5",
+          "text": "On je rekao da bio je došao.",
+          "answer": "On je rekao da je bio došao."
+        },
+        {
+          "id": "t6",
+          "text": "Ja sam vreme.",
+          "answer": "Imam vremena."
+        },
+        {
+          "id": "t7",
+          "text": "U parku su deca se igrala.",
+          "answer": "U parku su se deca igrala."
+        },
+        {
+          "id": "t8",
+          "text": "Zastava je krasna.",
+          "answer": "Zastava je crvena."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Преобразуйте предложения по образцу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Oni analiziraju podatke. (nominalizacija)",
+          "answer": "Oni vrše analizu podataka."
+        },
+        {
+          "id": "t2",
+          "text": "Neko je objavio knjigu 1921. (pasiv)",
+          "answer": "Knjiga je objavljena 1921."
+        },
+        {
+          "id": "t3",
+          "text": "On je napisao pismo. (pasiv)",
+          "answer": "Pismo je napisano."
+        },
+        {
+          "id": "t4",
+          "text": "Vlada je odlučila da poveća poreze. (nominalizacija)",
+          "answer": "Vlada je donela odluku o povećanju poreza."
+        },
+        {
+          "id": "t5",
+          "text": "Oni primenjuju zakon. (nominalizacija)",
+          "answer": "Oni vrše primenu zakona."
+        },
+        {
+          "id": "t6",
+          "text": "Marko je kupio knjigu. (objekat na početak)",
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t7",
+          "text": "On je rekao: „Dolazim sutra.\" (neupravni govor)",
+          "answer": "On je rekao da dolazi sutra."
+        },
+        {
+          "id": "t8",
+          "text": "Ljudi ovde govore srpski. (bezlična konstrukcija)",
+          "answer": "Ovde se govori srpski."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Когда я закончу работу, я сообщу тебе.",
+          "answer": "Kad budem završio posao, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "Книга была опубликована в 1921 году.",
+          "answer": "Knjiga je bila objavljena 1921. godine."
+        },
+        {
+          "id": "t3",
+          "text": "Она мне его дала.",
+          "answer": "Ona mi ga je dala."
+        },
+        {
+          "id": "t4",
+          "text": "Москва — столица России.",
+          "answer": "Moskva je glavni grad Rusije."
+        },
+        {
+          "id": "t5",
+          "text": "Мне нужно идти.",
+          "answer": "Treba da idem."
+        },
+        {
+          "id": "t6",
+          "text": "Если бы я знал, я бы пришёл.",
+          "answer": "Da sam znao, bio bih došao."
+        },
+        {
+          "id": "t7",
+          "text": "В соответствии с законом.",
+          "answer": "U skladu sa zakonom."
+        },
+        {
+          "id": "t8",
+          "text": "Хотя шёл дождь, мы вышли.",
+          "answer": "Iako je padala kiša, izašli smo."
+        }
+      ]
+    }
+  ]
+}

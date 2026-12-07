@@ -144,6 +144,15 @@
 }
 
 @layer components {
+  /* Горизонтальная прокрутка без видимого скроллбара (вкладки на узком экране) */
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
   /* Clean flat button */
   .btn-push {
     @apply relative inline-flex items-center justify-center gap-2 rounded-xl font-medium transition-colors duration-150 select-none cursor-pointer;

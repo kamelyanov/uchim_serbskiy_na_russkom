@@ -1,0 +1,418 @@
+{
+  "id": "intermediate-16",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "word-formation",
+  "categoryTitleEn": "Word formation",
+  "categoryTitleRu": "Словообразование",
+  "titleEn": "Compound Words",
+  "titleSr": "Složenice",
+  "titleRu": "Сложные слова",
+  "rule": {
+    "summaryRu": "- **Сло́женица** — слово, образованное соединением двух основ.\n- Соединительный гласный обычно *-o-*: *vodopad, zemljotres, putopis, ledolomac, brodolom*.\n- Кроме *-o-*, встречаются и другие соединительные элементы: *kažiprst* (kaži + prst).\n- Модели: существительное + существительное (*vodopad*), существительное + глагол (*ledolomac*), числительное + существительное (*poluvreme*), местоимение + существительное (*samoposluga*).\n- Сложные прилагательные: *crveno-beli, društveno-politički* — пишутся через дефис.\n- Полупрефиксы *polu-, ne-* пишутся слитно: *poluvreme, neprijatelj*.\n- Сложное слово пишется слитно, если это одна лексема; раздельное написание — ошибка.",
+    "examples": [
+      {
+        "sr": "-o-",
+        "ru": ""
+      },
+      {
+        "sr": "vodopad, zemljotres, putopis, ledolomac, brodolom",
+        "ru": ""
+      },
+      {
+        "sr": "kažiprst",
+        "ru": ""
+      },
+      {
+        "sr": "vodopad",
+        "ru": ""
+      },
+      {
+        "sr": "ledolomac",
+        "ru": ""
+      },
+      {
+        "sr": "poluvreme",
+        "ru": ""
+      },
+      {
+        "sr": "samoposluga",
+        "ru": ""
+      },
+      {
+        "sr": "crveno-beli, društveno-politički",
+        "ru": ""
+      },
+      {
+        "sr": "polu-, ne-",
+        "ru": ""
+      },
+      {
+        "sr": "poluvreme, neprijatelj",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите сложное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "vodopad",
+            "voda",
+            "voditi"
+          ],
+          "answer": "vodopad"
+        },
+        {
+          "id": "t2",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "zemljotres",
+            "zemlja",
+            "zemljani"
+          ],
+          "answer": "zemljotres"
+        },
+        {
+          "id": "t3",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "putopis",
+            "putnik",
+            "putovati"
+          ],
+          "answer": "putopis"
+        },
+        {
+          "id": "t4",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "ledolomac",
+            "leden",
+            "lediti"
+          ],
+          "answer": "ledolomac"
+        },
+        {
+          "id": "t5",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "brodolom",
+            "brodić",
+            "broditi"
+          ],
+          "answer": "brodolom"
+        },
+        {
+          "id": "t6",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "samoposluga",
+            "samotan",
+            "samovati"
+          ],
+          "answer": "samoposluga"
+        },
+        {
+          "id": "t7",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "poluvreme",
+            "polovina",
+            "podeliti"
+          ],
+          "answer": "poluvreme"
+        },
+        {
+          "id": "t8",
+          "text": "Koja je reč složenica?",
+          "options": [
+            "romanopisac",
+            "roman",
+            "romanski"
+          ],
+          "answer": "romanopisac"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Образуйте сложное слово из двух основ.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "voda + pad → ___",
+          "answer": "vodopad"
+        },
+        {
+          "id": "t2",
+          "text": "zemlja + tres → ___",
+          "answer": "zemljotres"
+        },
+        {
+          "id": "t3",
+          "text": "put + opis → ___",
+          "answer": "putopis"
+        },
+        {
+          "id": "t4",
+          "text": "led + lomiti → ___",
+          "answer": "ledolomac"
+        },
+        {
+          "id": "t5",
+          "text": "brod + lom → ___",
+          "answer": "brodolom"
+        },
+        {
+          "id": "t6",
+          "text": "samo + posluga → ___",
+          "answer": "samoposluga"
+        },
+        {
+          "id": "t7",
+          "text": "polu + vreme → ___",
+          "answer": "poluvreme"
+        },
+        {
+          "id": "t8",
+          "text": "roman + pisac → ___",
+          "answer": "romanopisac"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite delove složenice",
+      "instructionRu": "Соедините части сложного слова.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "voda",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "pad"
+        },
+        {
+          "id": "t2",
+          "text": "zemlja",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "tres"
+        },
+        {
+          "id": "t3",
+          "text": "put",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "opis"
+        },
+        {
+          "id": "t4",
+          "text": "led",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "lomac"
+        },
+        {
+          "id": "t5",
+          "text": "brod",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "lom"
+        },
+        {
+          "id": "t6",
+          "text": "samo",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "posluga"
+        },
+        {
+          "id": "t7",
+          "text": "polu",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "vreme"
+        },
+        {
+          "id": "t8",
+          "text": "roman",
+          "options": [
+            "pad",
+            "tres",
+            "opis",
+            "lomac",
+            "lom",
+            "posluga",
+            "vreme",
+            "pisac"
+          ],
+          "answer": "pisac"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в написании сложного слова.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idemo na voda pad.",
+          "answer": "Idemo na vodopad."
+        },
+        {
+          "id": "t2",
+          "text": "Zemlja tres je bio jak.",
+          "answer": "Zemljotres je bio jak."
+        },
+        {
+          "id": "t3",
+          "text": "Čitao sam put opis.",
+          "answer": "Čitao sam putopis."
+        },
+        {
+          "id": "t4",
+          "text": "Led lomac plovi na sever.",
+          "answer": "Ledolomac plovi na sever."
+        },
+        {
+          "id": "t5",
+          "text": "Brod lom se dogodio noću.",
+          "answer": "Brodolom se dogodio noću."
+        },
+        {
+          "id": "t6",
+          "text": "Samo posluga je zatvorena.",
+          "answer": "Samoposluga je zatvorena."
+        },
+        {
+          "id": "t7",
+          "text": "Posle polu vreme rezultat je nerešen.",
+          "answer": "Posle poluvremena rezultat je nerešen."
+        },
+        {
+          "id": "t8",
+          "text": "On je poznat roman pisac.",
+          "answer": "On je poznat romanopisac."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, используя сложные слова.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Мы идём к водопаду.",
+          "answer": "Idemo ka vodopadu."
+        },
+        {
+          "id": "t2",
+          "text": "Землетрясение было сильным.",
+          "answer": "Zemljotres je bio jak."
+        },
+        {
+          "id": "t3",
+          "text": "Я читаю путевые заметки.",
+          "answer": "Čitam putopis."
+        },
+        {
+          "id": "t4",
+          "text": "Ледокол плывёт на север.",
+          "answer": "Ledolomac plovi na sever."
+        },
+        {
+          "id": "t5",
+          "text": "Кораблекрушение произошло ночью.",
+          "answer": "Brodolom se dogodio noću."
+        },
+        {
+          "id": "t6",
+          "text": "Магазин самообслуживания закрыт.",
+          "answer": "Samoposluga je zatvorena."
+        },
+        {
+          "id": "t7",
+          "text": "После первого тайма счёт равный.",
+          "answer": "Posle prvog poluvremena rezultat je nerešen."
+        },
+        {
+          "id": "t8",
+          "text": "Он известный романист.",
+          "answer": "On je poznat romanopisac."
+        }
+      ]
+    }
+  ]
+}

@@ -40,7 +40,7 @@
 
 ---
 
-## Упражнение 3. Povežite prefiks sa zamenicom
+## Упражнение 3. Dopunite rečenice ispravnim oblikom
 *Образуйте местоимение с помощью приставки.*
 
 1. ne- + ko — ___

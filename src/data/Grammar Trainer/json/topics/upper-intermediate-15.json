@@ -1,0 +1,374 @@
+{
+  "id": "upper-intermediate-15",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "grammar",
+  "categoryTitleEn": "Grammar",
+  "categoryTitleRu": "Грамматика",
+  "titleEn": "Complex Clitic Clusters",
+  "titleSr": "Složene enklitike",
+  "titleRu": "Сложные энклитики",
+  "rule": {
+    "summaryRu": "порядок энклитик в кластере фиксирован.\n1. **li**\n2. вспомогательный глагол: *sam, si, je, smo, ste, su; ću, ćeš…; bih, bi…*\n3. датив: *mi, ti, mu, joj, nam, vam, im*\n4. аккузатив: *me, te, ga, je, nas, vas, ih*\n5. **se**\n6. **je** (3-е лицо ед. ч. среднего рода)\n\n- *Dao sam mu ga.*\n- *Ona mu ga je dala.*\n- *Nisam ga se setio.*\n- *Da li si mu ga dao?*\n- *On mi se javio.*\n- *Poklonila mi ga je.*",
+    "examples": [
+      {
+        "sr": "sam, si, je, smo, ste, su; ću, ćeš…; bih, bi…",
+        "ru": ""
+      },
+      {
+        "sr": "mi, ti, mu, joj, nam, vam, im",
+        "ru": ""
+      },
+      {
+        "sr": "me, te, ga, je, nas, vas, ih",
+        "ru": ""
+      },
+      {
+        "sr": "Dao sam mu ga.",
+        "ru": ""
+      },
+      {
+        "sr": "Ona mu ga je dala.",
+        "ru": ""
+      },
+      {
+        "sr": "Nisam ga se setio.",
+        "ru": ""
+      },
+      {
+        "sr": "Da li si mu ga dao?",
+        "ru": ""
+      },
+      {
+        "sr": "On mi se javio.",
+        "ru": ""
+      },
+      {
+        "sr": "Poklonila mi ga je.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный порядок энклитик.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dao ___ mu ga.",
+          "options": [
+            "sam",
+            "se",
+            "je"
+          ],
+          "answer": "sam"
+        },
+        {
+          "id": "t2",
+          "text": "Ona ___ dala.",
+          "options": [
+            "mu ga je",
+            "mu je ga",
+            "ga mu je"
+          ],
+          "answer": "mu ga je"
+        },
+        {
+          "id": "t3",
+          "text": "Nisam ___ setio.",
+          "options": [
+            "ga se",
+            "se ga",
+            "ga je"
+          ],
+          "answer": "ga se"
+        },
+        {
+          "id": "t4",
+          "text": "Da li ___ video?",
+          "options": [
+            "si ga",
+            "ga si",
+            "si se"
+          ],
+          "answer": "si ga"
+        },
+        {
+          "id": "t5",
+          "text": "On ___ javio.",
+          "options": [
+            "mi se",
+            "se mi",
+            "mi je"
+          ],
+          "answer": "mi se"
+        },
+        {
+          "id": "t6",
+          "text": "Rekao ___ je.",
+          "options": [
+            "mi",
+            "me",
+            "se"
+          ],
+          "answer": "mi"
+        },
+        {
+          "id": "t7",
+          "text": "Oni ___ igrali.",
+          "options": [
+            "su se",
+            "se su",
+            "su je"
+          ],
+          "answer": "su se"
+        },
+        {
+          "id": "t8",
+          "text": "Ona ___ poklonila.",
+          "options": [
+            "mi ga je",
+            "mi je ga",
+            "ga mi je"
+          ],
+          "answer": "mi ga je"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "sam",
+            "Dao",
+            "mu",
+            "ga"
+          ],
+          "answer": "Dao sam mu ga."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "mi",
+            "On",
+            "se",
+            "javio"
+          ],
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "ga",
+            "Nisam",
+            "se",
+            "setio"
+          ],
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "mi",
+            "Rekao",
+            "je"
+          ],
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "si",
+            "Da li",
+            "ga",
+            "video"
+          ],
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t6",
+          "words": [
+            "mu",
+            "ga",
+            "Ona",
+            "je",
+            "dala"
+          ],
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "su",
+            "se",
+            "Oni",
+            "igrali"
+          ],
+          "answer": "Oni su se igrali."
+        },
+        {
+          "id": "t8",
+          "words": [
+            "mi",
+            "ga",
+            "je",
+            "Poklonila"
+          ],
+          "answer": "Poklonila mi ga je."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте энклитики в правильном порядке.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dao ___ . (ja, on, auto)",
+          "answer": "sam mu ga"
+        },
+        {
+          "id": "t2",
+          "text": "On ___ javio. (ja, on)",
+          "answer": "mi se"
+        },
+        {
+          "id": "t3",
+          "text": "Nisam ___ setio. (ja, on)",
+          "answer": "ga se"
+        },
+        {
+          "id": "t4",
+          "text": "Rekao ___ . (on, ja)",
+          "answer": "mi je"
+        },
+        {
+          "id": "t5",
+          "text": "Ona ___ dala. (on, on, auto)",
+          "answer": "mu ga je"
+        },
+        {
+          "id": "t6",
+          "text": "Da li ___ video? (ti, on)",
+          "answer": "si ga"
+        },
+        {
+          "id": "t7",
+          "text": "Oni ___ igrali. (se)",
+          "answer": "su se"
+        },
+        {
+          "id": "t8",
+          "text": "Poklonila ___ . (ona, ja, on)",
+          "answer": "mi ga je"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в порядке энклитик.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Dao sam ga mu.",
+          "answer": "Dao sam mu ga."
+        },
+        {
+          "id": "t2",
+          "text": "On se mi javio.",
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "text": "Nisam se ga setio.",
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "text": "Rekao je mi.",
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "text": "Da li ga si video?",
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t6",
+          "text": "Ona mu je ga dala.",
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t7",
+          "text": "Video ga sam.",
+          "answer": "Video sam ga."
+        },
+        {
+          "id": "t8",
+          "text": "Poklonila mi je ga.",
+          "answer": "Poklonila mi ga je."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я дал ему её.",
+          "answer": "Dao sam mu je."
+        },
+        {
+          "id": "t2",
+          "text": "Он мне позвонил.",
+          "answer": "On mi se javio."
+        },
+        {
+          "id": "t3",
+          "text": "Я его не помнил.",
+          "answer": "Nisam ga se setio."
+        },
+        {
+          "id": "t4",
+          "text": "Он мне сказал.",
+          "answer": "Rekao mi je."
+        },
+        {
+          "id": "t5",
+          "text": "Ты его видел?",
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t6",
+          "text": "Она ему его дала.",
+          "answer": "Ona mu ga je dala."
+        },
+        {
+          "id": "t7",
+          "text": "Они играли.",
+          "answer": "Oni su se igrali."
+        },
+        {
+          "id": "t8",
+          "text": "Она подарила мне его.",
+          "answer": "Poklonila mi ga je."
+        }
+      ]
+    }
+  ]
+}

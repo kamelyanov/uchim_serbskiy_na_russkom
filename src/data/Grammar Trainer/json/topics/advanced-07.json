@@ -1,0 +1,398 @@
+{
+  "id": "advanced-07",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "Advanced Idioms",
+  "titleSr": "Idiomatska frazeologija",
+  "titleRu": "Идиоматическая фразеология",
+  "rule": {
+    "summaryRu": "- *baciti rukavicu* — бросить вызов.\n- *dići ruke od nečega* — отказаться, опустить руки.\n- *stati nekome na žulj* — наступить на больную мозоль.\n- *terati mak na konac* — доводить до крайности, перегибать палку.\n- *kopati sebi jamu* — копать себе яму.\n- *doći glave* — погубить, стоить жизни.\n- *biti u škripcu* — быть в затруднительном положении.\n- *imati pune ruke posla* — иметь много работы.\n- *nositi svoj krst* — нести свой крест.\n- *gledati kroz prste* — смотреть сквозь пальцы.",
+    "examples": [
+      {
+        "sr": "baciti rukavicu",
+        "ru": ""
+      },
+      {
+        "sr": "dići ruke od nečega",
+        "ru": ""
+      },
+      {
+        "sr": "stati nekome na žulj",
+        "ru": ""
+      },
+      {
+        "sr": "terati mak na konac",
+        "ru": ""
+      },
+      {
+        "sr": "kopati sebi jamu",
+        "ru": ""
+      },
+      {
+        "sr": "doći glave",
+        "ru": ""
+      },
+      {
+        "sr": "biti u škripcu",
+        "ru": ""
+      },
+      {
+        "sr": "imati pune ruke posla",
+        "ru": ""
+      },
+      {
+        "sr": "nositi svoj krst",
+        "ru": ""
+      },
+      {
+        "sr": "gledati kroz prste",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите идиому, соответствующую русскому выражению.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "бросить вызов",
+          "options": [
+            "baciti rukavicu",
+            "baciti kapu",
+            "baciti oko"
+          ],
+          "answer": "baciti rukavicu"
+        },
+        {
+          "id": "t2",
+          "text": "опустить руки",
+          "options": [
+            "dići ruke od nečega",
+            "dići ruke uvis",
+            "podići ruke"
+          ],
+          "answer": "dići ruke od nečega"
+        },
+        {
+          "id": "t3",
+          "text": "наступить на больную мозоль",
+          "options": [
+            "stati na žulj",
+            "stati na nogu",
+            "stati na prst"
+          ],
+          "answer": "stati na žulj"
+        },
+        {
+          "id": "t4",
+          "text": "перегибать палку",
+          "options": [
+            "terati mak na konac",
+            "terati vodu na mlin",
+            "terati konja"
+          ],
+          "answer": "terati mak na konac"
+        },
+        {
+          "id": "t5",
+          "text": "копать себе яму",
+          "options": [
+            "kopati sebi jamu",
+            "kopati sebi grob",
+            "kopati po dvorištu"
+          ],
+          "answer": "kopati sebi jamu"
+        },
+        {
+          "id": "t6",
+          "text": "стоить жизни",
+          "options": [
+            "doći glave",
+            "doći kući",
+            "doći sebi"
+          ],
+          "answer": "doći glave"
+        },
+        {
+          "id": "t7",
+          "text": "быть в затруднении",
+          "options": [
+            "biti u škripcu",
+            "biti u školi",
+            "biti u redu"
+          ],
+          "answer": "biti u škripcu"
+        },
+        {
+          "id": "t8",
+          "text": "нести свой крест",
+          "options": [
+            "nositi krst",
+            "nositi kaput",
+            "nositi torbu"
+          ],
+          "answer": "nositi krst"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте пропущенное слово в идиому.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "baciti ___ (rukavica)",
+          "answer": "rukavicu"
+        },
+        {
+          "id": "t2",
+          "text": "dići ___ od nečega (ruke)",
+          "answer": "ruke"
+        },
+        {
+          "id": "t3",
+          "text": "stati nekome na ___ (žulj)",
+          "answer": "žulj"
+        },
+        {
+          "id": "t4",
+          "text": "terati mak na ___ (konac)",
+          "answer": "konac"
+        },
+        {
+          "id": "t5",
+          "text": "kopati sebi ___ (jama)",
+          "answer": "jamu"
+        },
+        {
+          "id": "t6",
+          "text": "doći ___ (glava)",
+          "answer": "glave"
+        },
+        {
+          "id": "t7",
+          "text": "biti u ___ (škripac)",
+          "answer": "škripcu"
+        },
+        {
+          "id": "t8",
+          "text": "nositi ___ (krst)",
+          "answer": "krst"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite idiom sa značenjem",
+      "instructionRu": "Соедините идиому с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "baciti rukavicu",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "бросить вызов"
+        },
+        {
+          "id": "t2",
+          "text": "dići ruke od nečega",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "отказаться"
+        },
+        {
+          "id": "t3",
+          "text": "stati nekome na žulj",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "задеть больное место"
+        },
+        {
+          "id": "t4",
+          "text": "terati mak na konac",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "перегибать палку"
+        },
+        {
+          "id": "t5",
+          "text": "kopati sebi jamu",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "вредить себе"
+        },
+        {
+          "id": "t6",
+          "text": "doći glave",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "погубить"
+        },
+        {
+          "id": "t7",
+          "text": "biti u škripcu",
+          "options": [
+            "бросить вызов",
+            "отказаться",
+            "задеть больное место",
+            "перегибать палку",
+            "вредить себе",
+            "погубить",
+            "быть в затруднении",
+            "нести свой крест"
+          ],
+          "answer": "быть в затруднении"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в идиоме.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Bacio je kapu.",
+          "answer": "Bacio je rukavicu."
+        },
+        {
+          "id": "t2",
+          "text": "Diže ruke uvis od posla.",
+          "answer": "Diže ruke od posla."
+        },
+        {
+          "id": "t3",
+          "text": "Stao mu je na nogu.",
+          "answer": "Stao mu je na žulj."
+        },
+        {
+          "id": "t4",
+          "text": "Tera vodu na mlin.",
+          "answer": "Tera mak na konac."
+        },
+        {
+          "id": "t5",
+          "text": "Kopa sebi grob.",
+          "answer": "Kopa sebi jamu."
+        },
+        {
+          "id": "t6",
+          "text": "Ova briga će mu doći kući.",
+          "answer": "Ova briga će mu doći glave."
+        },
+        {
+          "id": "t7",
+          "text": "Bili smo u školi.",
+          "answer": "Bili smo u škripcu."
+        },
+        {
+          "id": "t8",
+          "text": "Nosio je kaput.",
+          "answer": "Nosio je svoj krst."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он бросил мне вызов.",
+          "answer": "Bacio mi je rukavicu."
+        },
+        {
+          "id": "t2",
+          "text": "Не опускай руки.",
+          "answer": "Ne diži ruke."
+        },
+        {
+          "id": "t3",
+          "text": "Ты наступил ему на больную мозоль.",
+          "answer": "Stao si mu na žulj."
+        },
+        {
+          "id": "t4",
+          "text": "Не перегибай палку.",
+          "answer": "Ne teraj mak na konac."
+        },
+        {
+          "id": "t5",
+          "text": "Он копает себе яму.",
+          "answer": "Kopa sebi jamu."
+        },
+        {
+          "id": "t6",
+          "text": "Эта ссора стоила ему жизни.",
+          "answer": "Ta svađa mu je došla glave."
+        },
+        {
+          "id": "t7",
+          "text": "Мы в затруднительном положении.",
+          "answer": "U škripcu smo."
+        }
+      ]
+    }
+  ]
+}

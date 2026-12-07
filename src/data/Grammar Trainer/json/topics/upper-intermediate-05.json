@@ -1,0 +1,377 @@
+{
+  "id": "upper-intermediate-05",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Colloquial Reductions",
+  "titleSr": "Razgovorne redukcije",
+  "titleRu": "Разговорные сокращения",
+  "rule": {
+    "summaryRu": "- В быстром разговоре выпадают гласные и слоги: *hoću → oću, hoćeš → oćeš, hoće → oće.*\n- *hteo → teo, htela → tela, hteli → teli.*\n- *hajde → ajde, hajdemo → ajdemo, idemo → ajmo.*\n- *ovako → vako, onako → nako.*\n- Вопрос *Da li imaš?* в разговоре часто сокращается до *Imaš?*\n- Это **разговорный стиль**: в официальной письменной речи используются полные формы.",
+    "examples": [
+      {
+        "sr": "hoću → oću, hoćeš → oćeš, hoće → oće.",
+        "ru": ""
+      },
+      {
+        "sr": "hteo → teo, htela → tela, hteli → teli.",
+        "ru": ""
+      },
+      {
+        "sr": "hajde → ajde, hajdemo → ajdemo, idemo → ajmo.",
+        "ru": ""
+      },
+      {
+        "sr": "ovako → vako, onako → nako.",
+        "ru": ""
+      },
+      {
+        "sr": "Da li imaš?",
+        "ru": ""
+      },
+      {
+        "sr": "Imaš?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите разговорную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "hoću",
+          "options": [
+            "oću",
+            "hoću",
+            "ću"
+          ],
+          "answer": "oću"
+        },
+        {
+          "id": "t2",
+          "text": "hoćeš",
+          "options": [
+            "oćeš",
+            "hoćeš",
+            "ćeš"
+          ],
+          "answer": "oćeš"
+        },
+        {
+          "id": "t3",
+          "text": "hteo",
+          "options": [
+            "teo",
+            "hteo",
+            "htio"
+          ],
+          "answer": "teo"
+        },
+        {
+          "id": "t4",
+          "text": "hajde",
+          "options": [
+            "ajde",
+            "hajde",
+            "ajdemo"
+          ],
+          "answer": "ajde"
+        },
+        {
+          "id": "t5",
+          "text": "idemo",
+          "options": [
+            "ajmo",
+            "idemo",
+            "ajdemo"
+          ],
+          "answer": "ajmo"
+        },
+        {
+          "id": "t6",
+          "text": "ovako",
+          "options": [
+            "vako",
+            "ovako",
+            "onako"
+          ],
+          "answer": "vako"
+        },
+        {
+          "id": "t7",
+          "text": "onako",
+          "options": [
+            "nako",
+            "onako",
+            "vako"
+          ],
+          "answer": "nako"
+        },
+        {
+          "id": "t8",
+          "text": "Da li imaš?",
+          "options": [
+            "Imaš?",
+            "Da li imaš?",
+            "Imaš li?"
+          ],
+          "answer": "Imaš?"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Сократите формы в разговорном стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "hoću → ___",
+          "answer": "oću"
+        },
+        {
+          "id": "t2",
+          "text": "hoćeš → ___",
+          "answer": "oćeš"
+        },
+        {
+          "id": "t3",
+          "text": "hoće → ___",
+          "answer": "oće"
+        },
+        {
+          "id": "t4",
+          "text": "hteo → ___",
+          "answer": "teo"
+        },
+        {
+          "id": "t5",
+          "text": "hajde → ___",
+          "answer": "ajde"
+        },
+        {
+          "id": "t6",
+          "text": "idemo → ___",
+          "answer": "ajmo"
+        },
+        {
+          "id": "t7",
+          "text": "ovako → ___",
+          "answer": "vako"
+        },
+        {
+          "id": "t8",
+          "text": "onako → ___",
+          "answer": "nako"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite formalni i razgovorni oblik",
+      "instructionRu": "Соедините полную и разговорную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "hoću",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "oću"
+        },
+        {
+          "id": "t2",
+          "text": "hoćeš",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "oćeš"
+        },
+        {
+          "id": "t3",
+          "text": "hteo",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "teo"
+        },
+        {
+          "id": "t4",
+          "text": "hajde",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "ajde"
+        },
+        {
+          "id": "t5",
+          "text": "idemo",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "ajmo"
+        },
+        {
+          "id": "t6",
+          "text": "ovako",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "vako"
+        },
+        {
+          "id": "t7",
+          "text": "onako",
+          "options": [
+            "oću",
+            "oćeš",
+            "teo",
+            "ajde",
+            "ajmo",
+            "vako",
+            "nako",
+            "oće"
+          ],
+          "answer": "nako"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Преобразуйте предложения в разговорный вид.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Hoću da idem.",
+          "answer": "Oću da idem."
+        },
+        {
+          "id": "t2",
+          "text": "Hoćeš li doći?",
+          "answer": "Oćeš doći?"
+        },
+        {
+          "id": "t3",
+          "text": "Hteo sam da te vidim.",
+          "answer": "Teo sam da te vidim."
+        },
+        {
+          "id": "t4",
+          "text": "Hajde da idemo.",
+          "answer": "Ajde da idemo."
+        },
+        {
+          "id": "t5",
+          "text": "Idemo u grad.",
+          "answer": "Ajmo u grad."
+        },
+        {
+          "id": "t6",
+          "text": "Ovako je bolje.",
+          "answer": "Vako je bolje."
+        },
+        {
+          "id": "t7",
+          "text": "Onako je bilo.",
+          "answer": "Nako je bilo."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в разговорном стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я хочу пойти.",
+          "answer": "Oću da idem."
+        },
+        {
+          "id": "t2",
+          "text": "Ты хочешь прийти?",
+          "answer": "Oćeš doći?"
+        },
+        {
+          "id": "t3",
+          "text": "Я хотел тебя видеть.",
+          "answer": "Teo sam da te vidim."
+        },
+        {
+          "id": "t4",
+          "text": "Пойдём в город.",
+          "answer": "Ajmo u grad."
+        },
+        {
+          "id": "t5",
+          "text": "Так лучше.",
+          "answer": "Vako je bolje."
+        },
+        {
+          "id": "t6",
+          "text": "Так было.",
+          "answer": "Nako je bilo."
+        },
+        {
+          "id": "t7",
+          "text": "У тебя есть время?",
+          "answer": "Imaš vremena?"
+        }
+      ]
+    }
+  ]
+}

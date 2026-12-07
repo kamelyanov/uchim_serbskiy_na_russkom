@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "schemaVersion": 1,
   "levels": [
     {
@@ -28,6 +28,33 @@
       "exercises": 130,
       "tasks": 988,
       "file": "pre-intermediate.json"
+    },
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "cefr": "B1+",
+      "topics": 20,
+      "exercises": 100,
+      "tasks": 771,
+      "file": "intermediate.json"
+    },
+    {
+      "id": "upper-intermediate",
+      "title": "Upper-Intermediate",
+      "cefr": "B2",
+      "topics": 15,
+      "exercises": 75,
+      "tasks": 574,
+      "file": "upper-intermediate.json"
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "cefr": "C1",
+      "topics": 12,
+      "exercises": 60,
+      "tasks": 463,
+      "file": "advanced.json"
     }
   ],
   "categories": [
@@ -67,6 +94,11 @@
       "titleRu": "Предложения"
     },
     {
+      "id": "syntax",
+      "titleEn": "Syntax",
+      "titleRu": "Синтаксис"
+    },
+    {
       "id": "word-order",
       "titleEn": "Word order",
       "titleRu": "Порядок слов"
@@ -75,6 +107,36 @@
       "id": "word-formation",
       "titleEn": "Word formation",
       "titleRu": "Словообразование"
+    },
+    {
+      "id": "style",
+      "titleEn": "Style",
+      "titleRu": "Стиль"
+    },
+    {
+      "id": "lexis",
+      "titleEn": "Lexis",
+      "titleRu": "Лексика"
+    },
+    {
+      "id": "discourse",
+      "titleEn": "Discourse",
+      "titleRu": "Дискурс"
+    },
+    {
+      "id": "grammar",
+      "titleEn": "Grammar",
+      "titleRu": "Грамматика"
+    },
+    {
+      "id": "varieties",
+      "titleEn": "Varieties",
+      "titleRu": "Варианты языка"
+    },
+    {
+      "id": "practice",
+      "titleEn": "Practice",
+      "titleRu": "Практика"
     },
     {
       "id": "verbs",

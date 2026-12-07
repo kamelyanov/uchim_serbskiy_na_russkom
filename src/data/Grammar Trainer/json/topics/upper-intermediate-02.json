@@ -1,0 +1,377 @@
+{
+  "id": "upper-intermediate-02",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Ekavian and Ijekavian",
+  "titleSr": "Ekavica i ijekavica",
+  "titleRu": "Экавица и иекавица",
+  "rule": {
+    "summaryRu": "- **Экавица** — основа сербского стандарта в Сербии: *mleko, vreme, lepo, dete, sneg, reka, mesto, belo.*\n- **Иекавица** — стандарт в Боснии, Черногории и Хорватии: *mlijeko, vrijeme, lijepo, dijete, snijeg, rijeka, mjesto, bijelo.*\n- Рефлекс *ě* даёт **ije** или **je**: *mlijeko, vrijeme, dijete,* но *lijepo, mjesto, bijelo.*\n- В одном тексте нельзя смешивать экавицу и иекавицу.\n- Икавица (*miko, vrime, lipo*) — диалектный вариант, не литературная норма.",
+    "examples": [
+      {
+        "sr": "mleko, vreme, lepo, dete, sneg, reka, mesto, belo.",
+        "ru": ""
+      },
+      {
+        "sr": "mlijeko, vrijeme, lijepo, dijete, snijeg, rijeka, mjesto, bijelo.",
+        "ru": ""
+      },
+      {
+        "sr": "ě",
+        "ru": ""
+      },
+      {
+        "sr": "mlijeko, vrijeme, dijete,",
+        "ru": ""
+      },
+      {
+        "sr": "lijepo, mjesto, bijelo.",
+        "ru": ""
+      },
+      {
+        "sr": "miko, vrime, lipo",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите иекавскую форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "mleko",
+          "options": [
+            "mlijeko",
+            "mleko",
+            "mljeko"
+          ],
+          "answer": "mlijeko"
+        },
+        {
+          "id": "t2",
+          "text": "vreme",
+          "options": [
+            "vrijeme",
+            "vreme",
+            "vrieme"
+          ],
+          "answer": "vrijeme"
+        },
+        {
+          "id": "t3",
+          "text": "lepo",
+          "options": [
+            "lijepo",
+            "lepo",
+            "lipo"
+          ],
+          "answer": "lijepo"
+        },
+        {
+          "id": "t4",
+          "text": "dete",
+          "options": [
+            "dijete",
+            "dete",
+            "dite"
+          ],
+          "answer": "dijete"
+        },
+        {
+          "id": "t5",
+          "text": "sneg",
+          "options": [
+            "snijeg",
+            "sneg",
+            "snjeg"
+          ],
+          "answer": "snijeg"
+        },
+        {
+          "id": "t6",
+          "text": "reka",
+          "options": [
+            "rijeka",
+            "reka",
+            "rika"
+          ],
+          "answer": "rijeka"
+        },
+        {
+          "id": "t7",
+          "text": "mesto",
+          "options": [
+            "mjesto",
+            "mesto",
+            "misto"
+          ],
+          "answer": "mjesto"
+        },
+        {
+          "id": "t8",
+          "text": "belo",
+          "options": [
+            "bijelo",
+            "belo",
+            "bilo"
+          ],
+          "answer": "bijelo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Преобразуйте экавскую форму в иекавскую.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "mleko → ___",
+          "answer": "mlijeko"
+        },
+        {
+          "id": "t2",
+          "text": "vreme → ___",
+          "answer": "vrijeme"
+        },
+        {
+          "id": "t3",
+          "text": "lepo → ___",
+          "answer": "lijepo"
+        },
+        {
+          "id": "t4",
+          "text": "dete → ___",
+          "answer": "dijete"
+        },
+        {
+          "id": "t5",
+          "text": "sneg → ___",
+          "answer": "snijeg"
+        },
+        {
+          "id": "t6",
+          "text": "reka → ___",
+          "answer": "rijeka"
+        },
+        {
+          "id": "t7",
+          "text": "mesto → ___",
+          "answer": "mjesto"
+        },
+        {
+          "id": "t8",
+          "text": "belo → ___",
+          "answer": "bijelo"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite ekavicu i ijekavicu",
+      "instructionRu": "Соедините экавскую и иекавскую формы.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "mleko",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "mlijeko"
+        },
+        {
+          "id": "t2",
+          "text": "vreme",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "vrijeme"
+        },
+        {
+          "id": "t3",
+          "text": "lepo",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "lijepo"
+        },
+        {
+          "id": "t4",
+          "text": "dete",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "dijete"
+        },
+        {
+          "id": "t5",
+          "text": "sneg",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "snijeg"
+        },
+        {
+          "id": "t6",
+          "text": "reka",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "rijeka"
+        },
+        {
+          "id": "t7",
+          "text": "mesto",
+          "options": [
+            "mlijeko",
+            "vrijeme",
+            "lijepo",
+            "dijete",
+            "snijeg",
+            "rijeka",
+            "mjesto",
+            "bijelo"
+          ],
+          "answer": "mjesto"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Исправьте экавизмы в иекавском тексте.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "U Sarajevu se pije mleko.",
+          "answer": "U Sarajevu se pije mlijeko."
+        },
+        {
+          "id": "t2",
+          "text": "Vreme je lepo.",
+          "answer": "Vrijeme je lijepo."
+        },
+        {
+          "id": "t3",
+          "text": "Dete se igra na snegu.",
+          "answer": "Dijete se igra na snijegu."
+        },
+        {
+          "id": "t4",
+          "text": "Reka je hladna.",
+          "answer": "Rijeka je hladna."
+        },
+        {
+          "id": "t5",
+          "text": "Idem u mesto.",
+          "answer": "Idem u mjesto."
+        },
+        {
+          "id": "t6",
+          "text": "Belo je boja.",
+          "answer": "Bijelo je boja."
+        },
+        {
+          "id": "t7",
+          "text": "Sve je lepo.",
+          "answer": "Sve je lijepo."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na ijekavicu",
+      "instructionRu": "Переведите на сербский в иекавской норме.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Молоко полезно.",
+          "answer": "Mlijeko je zdravo."
+        },
+        {
+          "id": "t2",
+          "text": "Время идёт.",
+          "answer": "Vrijeme prolazi."
+        },
+        {
+          "id": "t3",
+          "text": "Погода красивая.",
+          "answer": "Vrijeme je lijepo."
+        },
+        {
+          "id": "t4",
+          "text": "Ребёнок играет на снегу.",
+          "answer": "Dijete se igra na snijegu."
+        },
+        {
+          "id": "t5",
+          "text": "Река холодная.",
+          "answer": "Rijeka je hladna."
+        },
+        {
+          "id": "t6",
+          "text": "Мы живём в красивом месте.",
+          "answer": "Živimo na lijepom mjestu."
+        },
+        {
+          "id": "t7",
+          "text": "Белый цвет.",
+          "answer": "Bijela boja."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "id": "advanced-03",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "grammar",
+  "categoryTitleEn": "Grammar",
+  "categoryTitleRu": "Грамматика",
+  "titleEn": "Complex Verb Forms: Passive and Conditional II",
+  "titleSr": "Složeni glagolski oblici: pasiv i kondicional II",
+  "titleRu": "Сложные глагольные формы: пассив и кондиционал II",
+  "rule": {
+    "summaryRu": "- **Пассив:** *biti* + страдательное причастие: *Knjiga je objavljena 1921.* *Roman je preveden na mnoge jezike.*\n- **Пассив с se:** *Knjiga se objavljuje.* *Ovde se govori srpski.*\n- **Kondicional II:** *bio bih* + причастие для нереального прошлого: *Da je bio učio, bio bi položio ispit.*\n- **Pluskvamperfekat:** *bio sam* + причастие для предпрошедшего: *Kad je bio završio studije, vratio se.*\n- **Futur II:** *budem* + причастие в придаточных времени и условия: *Ako bude padala kiša, utakmica će biti odložena.*\n- Причастие согласуется с подлежащим: *roman je preveden, knjiga je objavljena, dela su prevedena.*",
+    "examples": [
+      {
+        "sr": "biti",
+        "ru": ""
+      },
+      {
+        "sr": "Knjiga je objavljena 1921.",
+        "ru": ""
+      },
+      {
+        "sr": "Roman je preveden na mnoge jezike.",
+        "ru": ""
+      },
+      {
+        "sr": "Knjiga se objavljuje.",
+        "ru": ""
+      },
+      {
+        "sr": "Ovde se govori srpski.",
+        "ru": ""
+      },
+      {
+        "sr": "bio bih",
+        "ru": ""
+      },
+      {
+        "sr": "Da je bio učio, bio bi položio ispit.",
+        "ru": ""
+      },
+      {
+        "sr": "bio sam",
+        "ru": ""
+      },
+      {
+        "sr": "Kad je bio završio studije, vratio se.",
+        "ru": ""
+      },
+      {
+        "sr": "budem",
+        "ru": ""
+      },
+      {
+        "sr": "Ako bude padala kiša, utakmica će biti odložena.",
+        "ru": ""
+      },
+      {
+        "sr": "roman je preveden, knjiga je objavljena, dela su prevedena.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную сложную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Da je bio učio, ___ ispit.",
+          "options": [
+            "bio bi položio",
+            "je položio",
+            "položio je"
+          ],
+          "answer": "bio bi položio"
+        },
+        {
+          "id": "t2",
+          "text": "Kad ___ završio studije, vratio se u rodni grad.",
+          "options": [
+            "je bio",
+            "bude",
+            "bi"
+          ],
+          "answer": "je bio"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga je ___ objavljena pre nego što je pisac postao slavan.",
+          "options": [
+            "bila",
+            "biti",
+            "bio"
+          ],
+          "answer": "bila"
+        },
+        {
+          "id": "t4",
+          "text": "Ako ___ kiša, utakmica će biti odložena.",
+          "options": [
+            "bude padala",
+            "je padala",
+            "bi padala"
+          ],
+          "answer": "bude padala"
+        },
+        {
+          "id": "t5",
+          "text": "Bio je toliko umoran da ___ zaspao.",
+          "options": [
+            "je",
+            "bi",
+            "bude"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t6",
+          "text": "Roman je ___ na mnoge jezike.",
+          "options": [
+            "preveden",
+            "prevodio",
+            "prevodi"
+          ],
+          "answer": "preveden"
+        },
+        {
+          "id": "t7",
+          "text": "Da smo znali, ___ drugačije.",
+          "options": [
+            "ćemo postupiti",
+            "bismo bili postupili",
+            "smo postupili"
+          ],
+          "answer": "bismo bili postupili"
+        },
+        {
+          "id": "t8",
+          "text": "On je rekao da ___ već pročitao knjigu.",
+          "options": [
+            "je bio",
+            "bio",
+            "bi bio"
+          ],
+          "answer": "je bio"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в нужную сложную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Da je bio učio, ___ (položiti) ispit.",
+          "answer": "bio bi položio"
+        },
+        {
+          "id": "t2",
+          "text": "Kad ___ (završiti) studije, vratio se.",
+          "answer": "je bio završio"
+        },
+        {
+          "id": "t3",
+          "text": "Knjiga je ___ (objaviti) 1921. godine.",
+          "answer": "objavljena"
+        },
+        {
+          "id": "t4",
+          "text": "Ako ___ (padati) kiša, utakmica će biti odložena.",
+          "answer": "bude padala"
+        },
+        {
+          "id": "t5",
+          "text": "Roman je ___ (prevesti) na mnoge jezike.",
+          "answer": "preveden"
+        },
+        {
+          "id": "t6",
+          "text": "Da smo znali, ___ (postupiti) drugačije.",
+          "answer": "bismo bili postupili"
+        },
+        {
+          "id": "t7",
+          "text": "On je rekao da ___ (pročitati) već knjigu.",
+          "answer": "je bio pročitao"
+        },
+        {
+          "id": "t8",
+          "text": "On je ___ (poslati) pismo pre nego što je došao.",
+          "answer": "bio poslao"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite formu sa značenjem",
+      "instructionRu": "Соедините сложную форму с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "bio bi položio",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "я бы сдал (нереальное прошлое)"
+        },
+        {
+          "id": "t2",
+          "text": "je bio završio",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "он закончил (предпрошедшее)"
+        },
+        {
+          "id": "t3",
+          "text": "je objavljena",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "книга опубликована"
+        },
+        {
+          "id": "t4",
+          "text": "bude padala",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "если пойдёт дождь"
+        },
+        {
+          "id": "t5",
+          "text": "je preveden",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "роман переведён"
+        },
+        {
+          "id": "t6",
+          "text": "bismo bili postupili",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "мы бы поступили (нереальное прошлое)"
+        },
+        {
+          "id": "t7",
+          "text": "je bio pročitao",
+          "options": [
+            "я бы сдал (нереальное прошлое)",
+            "он закончил (предпрошедшее)",
+            "книга опубликована",
+            "если пойдёт дождь",
+            "роман переведён",
+            "мы бы поступили (нереальное прошлое)",
+            "он прочитал (предпрошедшее)",
+            "когда закончу"
+          ],
+          "answer": "он прочитал (предпрошедшее)"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в сложной форме.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Da je bio učio, bi položio ispit.",
+          "answer": "Da je bio učio, bio bi položio ispit."
+        },
+        {
+          "id": "t2",
+          "text": "Knjiga je objavila 1921. godine.",
+          "answer": "Knjiga je objavljena 1921. godine."
+        },
+        {
+          "id": "t3",
+          "text": "Ako padala bude kiša, utakmica će biti odložena.",
+          "answer": "Ako bude padala kiša, utakmica će biti odložena."
+        },
+        {
+          "id": "t4",
+          "text": "Roman je prevodio na mnoge jezike.",
+          "answer": "Roman je preveden na mnoge jezike."
+        },
+        {
+          "id": "t5",
+          "text": "Da smo znali, bismo postupili drugačije.",
+          "answer": "Da smo znali, bismo bili postupili drugačije."
+        },
+        {
+          "id": "t6",
+          "text": "On je rekao da bio je pročitao knjigu.",
+          "answer": "On je rekao da je bio pročitao knjigu."
+        },
+        {
+          "id": "t7",
+          "text": "Kad budem završio studije, vratio sam se.",
+          "answer": "Kad sam bio završio studije, vratio sam se."
+        },
+        {
+          "id": "t8",
+          "text": "Pismo je poslalo pre nego što je došao.",
+          "answer": "Pismo je bilo poslato pre nego što je došao."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Если бы он учил, он бы сдал экзамен.",
+          "answer": "Da je bio učio, bio bi položio ispit."
+        },
+        {
+          "id": "t2",
+          "text": "Когда он закончил учёбу, он вернулся.",
+          "answer": "Kad je bio završio studije, vratio se."
+        },
+        {
+          "id": "t3",
+          "text": "Книга была опубликована в 1921 году.",
+          "answer": "Knjiga je bila objavljena 1921. godine."
+        },
+        {
+          "id": "t4",
+          "text": "Если пойдёт дождь, матч будет отложен.",
+          "answer": "Ako bude padala kiša, utakmica će biti odložena."
+        },
+        {
+          "id": "t5",
+          "text": "Роман переведён на многие языки.",
+          "answer": "Roman je preveden na mnoge jezike."
+        },
+        {
+          "id": "t6",
+          "text": "Если бы мы знали, мы бы поступили иначе.",
+          "answer": "Da smo znali, bismo bili postupili drugačije."
+        },
+        {
+          "id": "t7",
+          "text": "Он сказал, что уже прочитал книгу.",
+          "answer": "On je rekao da je bio pročitao knjigu."
+        },
+        {
+          "id": "t8",
+          "text": "Письмо было отправлено до того, как он пришёл.",
+          "answer": "Pismo je bilo poslato pre nego što je došao."
+        }
+      ]
+    }
+  ]
+}

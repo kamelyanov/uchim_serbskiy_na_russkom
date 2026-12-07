@@ -1,0 +1,391 @@
+{
+  "id": "upper-intermediate-11",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Business Style",
+  "titleSr": "Poslovni stil",
+  "titleRu": "Деловой стиль",
+  "rule": {
+    "summaryRu": "- Деловая речь строится по формулам: *Poštovani, Ovim putem Vas obaveštavamo, Molimo Vas, U prilogu dostavljamo.*\n- Обращение на **Vi** с большой буквы в письме: *Vas, Vaš, Vam.*\n- Просьба оформляется через *Molimo Vas da…*, а не через императив.\n- Благодарность: *Unapred zahvaljujemo.*\n- Завершение: *S poštovanjem.*\n- Готовность помочь: *Stojimo na raspolaganju.*\n- Разговорные *ćao, daj, ono, baš* в деловом письме недопустимы.",
+    "examples": [
+      {
+        "sr": "Poštovani, Ovim putem Vas obaveštavamo, Molimo Vas, U prilogu dostavljamo.",
+        "ru": ""
+      },
+      {
+        "sr": "Vas, Vaš, Vam.",
+        "ru": ""
+      },
+      {
+        "sr": "Molimo Vas da…",
+        "ru": ""
+      },
+      {
+        "sr": "Unapred zahvaljujemo.",
+        "ru": ""
+      },
+      {
+        "sr": "S poštovanjem.",
+        "ru": ""
+      },
+      {
+        "sr": "Stojimo na raspolaganju.",
+        "ru": ""
+      },
+      {
+        "sr": "ćao, daj, ono, baš",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную деловую формулу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Обращение в письме",
+          "options": [
+            "Poštovani,",
+            "Ćao,",
+            "Zdravo,"
+          ],
+          "answer": "Poštovani,"
+        },
+        {
+          "id": "t2",
+          "text": "Начало письма",
+          "options": [
+            "Ovim putem Vas obaveštavamo…",
+            "Samo da ti kažem…",
+            "Ono, javljam se…"
+          ],
+          "answer": "Ovim putem Vas obaveštavamo…"
+        },
+        {
+          "id": "t3",
+          "text": "Просьба",
+          "options": [
+            "Molimo Vas da nam dostavite…",
+            "Daj nam…",
+            "Hoću da mi pošalješ…"
+          ],
+          "answer": "Molimo Vas da nam dostavite…"
+        },
+        {
+          "id": "t4",
+          "text": "Вложение",
+          "options": [
+            "U prilogu dostavljamo…",
+            "Evo ti u prilogu…",
+            "Šaljem ti…"
+          ],
+          "answer": "U prilogu dostavljamo…"
+        },
+        {
+          "id": "t5",
+          "text": "Благодарность",
+          "options": [
+            "Unapred zahvaljujemo.",
+            "Hvala unapred.",
+            "Baš hvala."
+          ],
+          "answer": "Unapred zahvaljujemo."
+        },
+        {
+          "id": "t6",
+          "text": "Заключение",
+          "options": [
+            "S poštovanjem,",
+            "Pozdrav,",
+            "Ćao"
+          ],
+          "answer": "S poštovanjem,"
+        },
+        {
+          "id": "t7",
+          "text": "Готовность помочь",
+          "options": [
+            "Stojimo na raspolaganju.",
+            "Tu smo ako treba.",
+            "Javi se."
+          ],
+          "answer": "Stojimo na raspolaganju."
+        },
+        {
+          "id": "t8",
+          "text": "Ссылка на письмо",
+          "options": [
+            "U vezi sa Vašim dopisom…",
+            "O onom tvom pismu…",
+            "Kad smo već kod pisma…"
+          ],
+          "answer": "U vezi sa Vašim dopisom…"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Дополните деловые формулы.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ Vas obaveštavamo da je sastanak pomeren. (Ovim putem)",
+          "answer": "Ovim putem"
+        },
+        {
+          "id": "t2",
+          "text": "___ Vas da nam dostavite dokumentaciju. (Molimo)",
+          "answer": "Molimo"
+        },
+        {
+          "id": "t3",
+          "text": "U ___ dostavljamo tražene dokumente. (prilog)",
+          "answer": "prilogu"
+        },
+        {
+          "id": "t4",
+          "text": "Unapred ___ . (zahvaljivati)",
+          "answer": "zahvaljujemo"
+        },
+        {
+          "id": "t5",
+          "text": "S ___ , Marko Marković. (poštovanje)",
+          "answer": "poštovanjem"
+        },
+        {
+          "id": "t6",
+          "text": "Stojimo na ___ . (raspolaganje)",
+          "answer": "raspolaganju"
+        },
+        {
+          "id": "t7",
+          "text": "U vezi ___ Vašim dopisom. (sa)",
+          "answer": "sa"
+        },
+        {
+          "id": "t8",
+          "text": "Ovim putem Vas ___ da je sastanak pomeren. (obaveštavati)",
+          "answer": "obaveštavamo"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite formulu sa funkcijom",
+      "instructionRu": "Соедините формулу с её функцией.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Poštovani",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "уважаемый"
+        },
+        {
+          "id": "t2",
+          "text": "Ovim putem Vas obaveštavamo",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "настоящим сообщаем"
+        },
+        {
+          "id": "t3",
+          "text": "Molimo Vas",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "просим Вас"
+        },
+        {
+          "id": "t4",
+          "text": "U prilogu dostavljamo",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "в приложении направляем"
+        },
+        {
+          "id": "t5",
+          "text": "Unapred zahvaljujemo",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "заранее благодарим"
+        },
+        {
+          "id": "t6",
+          "text": "Stojimo na raspolaganju",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "к Вашим услугам"
+        },
+        {
+          "id": "t7",
+          "text": "S poštovanjem",
+          "options": [
+            "уважаемый",
+            "настоящим сообщаем",
+            "просим Вас",
+            "в приложении направляем",
+            "заранее благодарим",
+            "к Вашим услугам",
+            "с уважением",
+            "в связи с"
+          ],
+          "answer": "с уважением"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Замените разговорные элементы деловыми формулами.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ćao, pišem ti u vezi posla.",
+          "answer": "Poštovani, pišem Vam u vezi sa poslom."
+        },
+        {
+          "id": "t2",
+          "text": "Daj mi dokumentaciju.",
+          "answer": "Molimo Vas da nam dostavite dokumentaciju."
+        },
+        {
+          "id": "t3",
+          "text": "Evo ti u prilogu.",
+          "answer": "U prilogu dostavljamo."
+        },
+        {
+          "id": "t4",
+          "text": "Hvala unapred.",
+          "answer": "Unapred zahvaljujemo."
+        },
+        {
+          "id": "t5",
+          "text": "Javi se ako treba.",
+          "answer": "Stojimo na raspolaganju."
+        },
+        {
+          "id": "t6",
+          "text": "Pozdrav.",
+          "answer": "S poštovanjem."
+        },
+        {
+          "id": "t7",
+          "text": "Ono, sastanak je pomeren.",
+          "answer": "Ovim putem Vas obaveštavamo da je sastanak pomeren."
+        },
+        {
+          "id": "t8",
+          "text": "Kad smo već kod pisma…",
+          "answer": "U vezi sa Vašim dopisom…"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в деловом стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Уважаемый, сообщаем Вам, что…",
+          "answer": "Poštovani, ovim putem Vas obaveštavamo da…"
+        },
+        {
+          "id": "t2",
+          "text": "Просим Вас предоставить документы.",
+          "answer": "Molimo Vas da nam dostavite dokumente."
+        },
+        {
+          "id": "t3",
+          "text": "В приложении направляем…",
+          "answer": "U prilogu dostavljamo…"
+        },
+        {
+          "id": "t4",
+          "text": "Заранее благодарим.",
+          "answer": "Unapred zahvaljujemo."
+        },
+        {
+          "id": "t5",
+          "text": "С уважением.",
+          "answer": "S poštovanjem."
+        },
+        {
+          "id": "t6",
+          "text": "К Вашим услугам.",
+          "answer": "Stojimo na raspolaganju."
+        },
+        {
+          "id": "t7",
+          "text": "В связи с Вашим письмом…",
+          "answer": "U vezi sa Vašim dopisom…"
+        },
+        {
+          "id": "t8",
+          "text": "Сообщаем, что встреча перенесена.",
+          "answer": "Obaveštavamo Vas da je sastanak pomeren."
+        }
+      ]
+    }
+  ]
+}

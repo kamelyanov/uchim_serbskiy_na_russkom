@@ -1,0 +1,383 @@
+{
+  "id": "upper-intermediate-13",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "grammar",
+  "categoryTitleEn": "Grammar",
+  "categoryTitleRu": "Грамматика",
+  "titleEn": "Nominalization",
+  "titleSr": "Nominalizacija",
+  "titleRu": "Номинализация",
+  "rule": {
+    "summaryRu": "- Номинализация превращает глагол или прилагательное в существительное: *analizirati → analiza, odlučiti → odluka, razviti → razvoj.*\n- В академическом и деловом стиле глагольные конструкции заменяются именными: *vršiti analizu, doneti odluku, sprovesti istraživanje.*\n- Частые модели: *primeniti → primena, ostvariti → ostvarenje, poboljšati → poboljšanje, postići → postignuće.*\n- Номинализация делает текст официальнее, но может утяжелять речь.\n- В разговорном стиле предпочтительны глаголы: *analiziramo*, а не *vršimo analizu*.",
+    "examples": [
+      {
+        "sr": "analizirati → analiza, odlučiti → odluka, razviti → razvoj.",
+        "ru": ""
+      },
+      {
+        "sr": "vršiti analizu, doneti odluku, sprovesti istraživanje.",
+        "ru": ""
+      },
+      {
+        "sr": "primeniti → primena, ostvariti → ostvarenje, poboljšati → poboljšanje, postići → postignuće.",
+        "ru": ""
+      },
+      {
+        "sr": "analiziramo",
+        "ru": ""
+      },
+      {
+        "sr": "vršimo analizu",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите существительное от глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "analizirati",
+          "options": [
+            "analiza",
+            "analitičar",
+            "analitičan"
+          ],
+          "answer": "analiza"
+        },
+        {
+          "id": "t2",
+          "text": "odlučiti",
+          "options": [
+            "odluka",
+            "odlučnost",
+            "odlučan"
+          ],
+          "answer": "odluka"
+        },
+        {
+          "id": "t3",
+          "text": "razviti",
+          "options": [
+            "razvoj",
+            "razvijenost",
+            "razvijen"
+          ],
+          "answer": "razvoj"
+        },
+        {
+          "id": "t4",
+          "text": "primeniti",
+          "options": [
+            "primena",
+            "primenljiv",
+            "primenjen"
+          ],
+          "answer": "primena"
+        },
+        {
+          "id": "t5",
+          "text": "ostvariti",
+          "options": [
+            "ostvarenje",
+            "ostvariv",
+            "ostvaren"
+          ],
+          "answer": "ostvarenje"
+        },
+        {
+          "id": "t6",
+          "text": "poboljšati",
+          "options": [
+            "poboljšanje",
+            "poboljšan",
+            "poboljšiv"
+          ],
+          "answer": "poboljšanje"
+        },
+        {
+          "id": "t7",
+          "text": "postići",
+          "options": [
+            "postignuće",
+            "postignut",
+            "postizan"
+          ],
+          "answer": "postignuće"
+        },
+        {
+          "id": "t8",
+          "text": "učestvovati",
+          "options": [
+            "učešće",
+            "učesnik",
+            "učestao"
+          ],
+          "answer": "učešće"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Образуйте существительное от глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "analizirati → ___",
+          "answer": "analiza"
+        },
+        {
+          "id": "t2",
+          "text": "odlučiti → ___",
+          "answer": "odluka"
+        },
+        {
+          "id": "t3",
+          "text": "razviti → ___",
+          "answer": "razvoj"
+        },
+        {
+          "id": "t4",
+          "text": "primeniti → ___",
+          "answer": "primena"
+        },
+        {
+          "id": "t5",
+          "text": "ostvariti → ___",
+          "answer": "ostvarenje"
+        },
+        {
+          "id": "t6",
+          "text": "poboljšati → ___",
+          "answer": "poboljšanje"
+        },
+        {
+          "id": "t7",
+          "text": "postići → ___",
+          "answer": "postignuće"
+        },
+        {
+          "id": "t8",
+          "text": "učestvovati → ___",
+          "answer": "učešće"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite glagol i imenicu",
+      "instructionRu": "Соедините глагол и существительное.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "analizirati",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "analiza"
+        },
+        {
+          "id": "t2",
+          "text": "odlučiti",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "odluka"
+        },
+        {
+          "id": "t3",
+          "text": "razviti",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "razvoj"
+        },
+        {
+          "id": "t4",
+          "text": "primeniti",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "primena"
+        },
+        {
+          "id": "t5",
+          "text": "ostvariti",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "ostvarenje"
+        },
+        {
+          "id": "t6",
+          "text": "poboljšati",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "poboljšanje"
+        },
+        {
+          "id": "t7",
+          "text": "postići",
+          "options": [
+            "analiza",
+            "odluka",
+            "razvoj",
+            "primena",
+            "ostvarenje",
+            "poboljšanje",
+            "postignuće",
+            "učešće"
+          ],
+          "answer": "postignuće"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Преобразуйте предложения в номинальный стиль.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Oni analiziraju podatke.",
+          "answer": "Oni vrše analizu podataka."
+        },
+        {
+          "id": "t2",
+          "text": "Vlada je odlučila da poveća poreze.",
+          "answer": "Vlada je donela odluku o povećanju poreza."
+        },
+        {
+          "id": "t3",
+          "text": "Tim razvija novi proizvod.",
+          "answer": "Tim radi na razvoju novog proizvoda."
+        },
+        {
+          "id": "t4",
+          "text": "Oni primenjuju zakon.",
+          "answer": "Oni vrše primenu zakona."
+        },
+        {
+          "id": "t5",
+          "text": "Ostvareni su ciljevi.",
+          "answer": "Došlo je do ostvarenja ciljeva."
+        },
+        {
+          "id": "t6",
+          "text": "Oni poboljšavaju uslove.",
+          "answer": "Oni vrše poboljšanje uslova."
+        },
+        {
+          "id": "t7",
+          "text": "Postignut je rezultat.",
+          "answer": "Došlo je do postizanja rezultata."
+        },
+        {
+          "id": "t8",
+          "text": "Oni učestvuju u projektu.",
+          "answer": "Oni imaju učešće u projektu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в номинальном стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Они проводят анализ данных.",
+          "answer": "Oni vrše analizu podataka."
+        },
+        {
+          "id": "t2",
+          "text": "Правительство приняло решение о повышении налогов.",
+          "answer": "Vlada je donela odluku o povećanju poreza."
+        },
+        {
+          "id": "t3",
+          "text": "Компания работает над развитием продукта.",
+          "answer": "Kompanija radi na razvoju proizvoda."
+        },
+        {
+          "id": "t4",
+          "text": "Они применяют закон.",
+          "answer": "Oni vrše primenu zakona."
+        },
+        {
+          "id": "t5",
+          "text": "Достигнут результат.",
+          "answer": "Došlo je do postizanja rezultata."
+        },
+        {
+          "id": "t6",
+          "text": "Условия улучшаются.",
+          "answer": "Vrši se poboljšanje uslova."
+        },
+        {
+          "id": "t7",
+          "text": "Они участвуют в проекте.",
+          "answer": "Oni imaju učešće u projektu."
+        },
+        {
+          "id": "t8",
+          "text": "Развитие региона важно.",
+          "answer": "Razvoj regiona je važan."
+        }
+      ]
+    }
+  ]
+}

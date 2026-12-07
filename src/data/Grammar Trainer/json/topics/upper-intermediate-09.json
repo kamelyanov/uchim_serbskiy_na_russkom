@@ -1,0 +1,379 @@
+{
+  "id": "upper-intermediate-09",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "Synonymy",
+  "titleSr": "Sinonimija",
+  "titleRu": "Синонимия",
+  "rule": {
+    "summaryRu": "- Синонимы близки по значению, но различаются оттенком, стилем и сочетаемостью.\n- Нейтральные и экспрессивные пары: *velik — ogroman, lep — krasan, brz — hitar.*\n- *važan — bitan, pametan — mudar, hrabar — smeo.*\n- *tužan — žalostan, srećan — radostan.*\n- Синоним нельзя подставлять механически: *ogroman čovek* обычно означает «огромный физически», а не «великий».\n- В официальном стиле чаще выбирают нейтральный вариант, в художественном — экспрессивный.",
+    "examples": [
+      {
+        "sr": "velik — ogroman, lep — krasan, brz — hitar.",
+        "ru": ""
+      },
+      {
+        "sr": "važan — bitan, pametan — mudar, hrabar — smeo.",
+        "ru": ""
+      },
+      {
+        "sr": "tužan — žalostan, srećan — radostan.",
+        "ru": ""
+      },
+      {
+        "sr": "ogroman čovek",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите синоним.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "velik",
+          "options": [
+            "ogroman",
+            "mali",
+            "uzak"
+          ],
+          "answer": "ogroman"
+        },
+        {
+          "id": "t2",
+          "text": "lep",
+          "options": [
+            "krasan",
+            "ružan",
+            "star"
+          ],
+          "answer": "krasan"
+        },
+        {
+          "id": "t3",
+          "text": "brz",
+          "options": [
+            "hitar",
+            "spor",
+            "težak"
+          ],
+          "answer": "hitar"
+        },
+        {
+          "id": "t4",
+          "text": "važan",
+          "options": [
+            "bitan",
+            "nevažan",
+            "lak"
+          ],
+          "answer": "bitan"
+        },
+        {
+          "id": "t5",
+          "text": "pametan",
+          "options": [
+            "mudar",
+            "glup",
+            "mlad"
+          ],
+          "answer": "mudar"
+        },
+        {
+          "id": "t6",
+          "text": "tužan",
+          "options": [
+            "žalostan",
+            "veseo",
+            "ljut"
+          ],
+          "answer": "žalostan"
+        },
+        {
+          "id": "t7",
+          "text": "srećan",
+          "options": [
+            "radostan",
+            "tužan",
+            "umoran"
+          ],
+          "answer": "radostan"
+        },
+        {
+          "id": "t8",
+          "text": "hrabar",
+          "options": [
+            "smeo",
+            "plašljiv",
+            "slab"
+          ],
+          "answer": "smeo"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Замените слово синонимом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "velik → ___",
+          "answer": "ogroman"
+        },
+        {
+          "id": "t2",
+          "text": "lep → ___",
+          "answer": "krasan"
+        },
+        {
+          "id": "t3",
+          "text": "brz → ___",
+          "answer": "hitar"
+        },
+        {
+          "id": "t4",
+          "text": "važan → ___",
+          "answer": "bitan"
+        },
+        {
+          "id": "t5",
+          "text": "pametan → ___",
+          "answer": "mudar"
+        },
+        {
+          "id": "t6",
+          "text": "tužan → ___",
+          "answer": "žalostan"
+        },
+        {
+          "id": "t7",
+          "text": "srećan → ___",
+          "answer": "radostan"
+        },
+        {
+          "id": "t8",
+          "text": "hrabar → ___",
+          "answer": "smeo"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite sinonime",
+      "instructionRu": "Соедините синонимы.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "velik",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "ogroman"
+        },
+        {
+          "id": "t2",
+          "text": "lep",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "krasan"
+        },
+        {
+          "id": "t3",
+          "text": "brz",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "hitar"
+        },
+        {
+          "id": "t4",
+          "text": "važan",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "bitan"
+        },
+        {
+          "id": "t5",
+          "text": "pametan",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "mudar"
+        },
+        {
+          "id": "t6",
+          "text": "tužan",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "žalostan"
+        },
+        {
+          "id": "t7",
+          "text": "srećan",
+          "options": [
+            "ogroman",
+            "krasan",
+            "hitar",
+            "bitan",
+            "mudar",
+            "žalostan",
+            "radostan",
+            "smeo"
+          ],
+          "answer": "radostan"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в согласовании синонима.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je ogromna čovek.",
+          "answer": "On je ogroman čovek."
+        },
+        {
+          "id": "t2",
+          "text": "Ona je krasan devojka.",
+          "answer": "Ona je krasna devojka."
+        },
+        {
+          "id": "t3",
+          "text": "To je bitna pitanje.",
+          "answer": "To je bitno pitanje."
+        },
+        {
+          "id": "t4",
+          "text": "On je mudra čovek.",
+          "answer": "On je mudar čovek."
+        },
+        {
+          "id": "t5",
+          "text": "Bila je žalostan vest.",
+          "answer": "Bila je žalosna vest."
+        },
+        {
+          "id": "t6",
+          "text": "Oni su radostan deca.",
+          "answer": "Oni su radosna deca."
+        },
+        {
+          "id": "t7",
+          "text": "Ona je hitar trkačica.",
+          "answer": "Ona je hitra trkačica."
+        },
+        {
+          "id": "t8",
+          "text": "To su ogroman problemi.",
+          "answer": "To su ogromni problemi."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский, используя синоним в скобках.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он очень большой. (ogroman)",
+          "answer": "On je ogroman."
+        },
+        {
+          "id": "t2",
+          "text": "Она красивая. (krasna)",
+          "answer": "Ona je krasna."
+        },
+        {
+          "id": "t3",
+          "text": "Он быстрый. (hitar)",
+          "answer": "On je hitar."
+        },
+        {
+          "id": "t4",
+          "text": "Это важное дело. (bitno)",
+          "answer": "To je bitno."
+        },
+        {
+          "id": "t5",
+          "text": "Он умный человек. (mudar)",
+          "answer": "On je mudar čovek."
+        },
+        {
+          "id": "t6",
+          "text": "Она грустная. (žalosna)",
+          "answer": "Ona je žalosna."
+        },
+        {
+          "id": "t7",
+          "text": "Они счастливые дети. (radosna)",
+          "answer": "Oni su radosna deca."
+        },
+        {
+          "id": "t8",
+          "text": "Он смелый. (smeo)",
+          "answer": "On je smeo."
+        }
+      ]
+    }
+  ]
+}

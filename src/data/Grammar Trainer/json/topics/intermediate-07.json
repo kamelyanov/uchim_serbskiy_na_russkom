@@ -1,0 +1,402 @@
+{
+  "id": "intermediate-07",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Discourse Markers",
+  "titleSr": "Diskursni markeri",
+  "titleRu": "Дискурсные маркеры",
+  "rule": {
+    "summaryRu": "- Дискурсные маркеры связывают мысли и показывают логику текста.\n- *međutim* — однако, *dakle* — итак, *stoga* — поэтому.\n- *naime* — а именно, *uostalom* — впрочем, *osim toga* — кроме того.\n- *s druge strane* — с другой стороны, *pre svega* — прежде всего.\n- *konačno* — наконец, *na primer* — например.\n- Маркер стоит в начале клаузы и выделяется запятой: *Međutim, rezultati nisu dobri.*",
+    "examples": [
+      {
+        "sr": "međutim",
+        "ru": ""
+      },
+      {
+        "sr": "dakle",
+        "ru": ""
+      },
+      {
+        "sr": "stoga",
+        "ru": ""
+      },
+      {
+        "sr": "naime",
+        "ru": ""
+      },
+      {
+        "sr": "uostalom",
+        "ru": ""
+      },
+      {
+        "sr": "osim toga",
+        "ru": ""
+      },
+      {
+        "sr": "s druge strane",
+        "ru": ""
+      },
+      {
+        "sr": "pre svega",
+        "ru": ""
+      },
+      {
+        "sr": "konačno",
+        "ru": ""
+      },
+      {
+        "sr": "na primer",
+        "ru": ""
+      },
+      {
+        "sr": "Međutim, rezultati nisu dobri.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите подходящий маркер.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Rezultati su dobri; ___, ima i problema.",
+          "options": [
+            "međutim",
+            "dakle",
+            "na primer"
+          ],
+          "answer": "međutim"
+        },
+        {
+          "id": "t2",
+          "text": "Padala je kiša; ___, ostali smo kod kuće.",
+          "options": [
+            "stoga",
+            "međutim",
+            "uostalom"
+          ],
+          "answer": "stoga"
+        },
+        {
+          "id": "t3",
+          "text": "Volim voće; ___, jabuke i kruške.",
+          "options": [
+            "na primer",
+            "dakle",
+            "međutim"
+          ],
+          "answer": "na primer"
+        },
+        {
+          "id": "t4",
+          "text": "___, moramo da počnemo.",
+          "options": [
+            "Pre svega",
+            "Međutim",
+            "Naime"
+          ],
+          "answer": "Pre svega"
+        },
+        {
+          "id": "t5",
+          "text": "On je pametan; ___, vredan je.",
+          "options": [
+            "osim toga",
+            "stoga",
+            "naime"
+          ],
+          "answer": "osim toga"
+        },
+        {
+          "id": "t6",
+          "text": "Nije došao; ___, nije ni pozvan.",
+          "options": [
+            "uostalom",
+            "dakle",
+            "konačno"
+          ],
+          "answer": "uostalom"
+        },
+        {
+          "id": "t7",
+          "text": "___, sve je dobro završilo.",
+          "options": [
+            "Konačno",
+            "Naime",
+            "Pre svega"
+          ],
+          "answer": "Konačno"
+        },
+        {
+          "id": "t8",
+          "text": "On je bolestan; ___, neće doći.",
+          "options": [
+            "dakle",
+            "međutim",
+            "na primer"
+          ],
+          "answer": "dakle"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте подходящий маркер.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Rezultati su dobri; ___, ima i problema. (međutim)",
+          "answer": "međutim"
+        },
+        {
+          "id": "t2",
+          "text": "Padala je kiša; ___, ostali smo kod kuće. (stoga)",
+          "answer": "stoga"
+        },
+        {
+          "id": "t3",
+          "text": "Volim voće; ___, jabuke i kruške. (na primer)",
+          "answer": "na primer"
+        },
+        {
+          "id": "t4",
+          "text": "___, moramo da počnemo. (pre svega)",
+          "answer": "Pre svega"
+        },
+        {
+          "id": "t5",
+          "text": "On je pametan; ___, vredan je. (osim toga)",
+          "answer": "osim toga"
+        },
+        {
+          "id": "t6",
+          "text": "Nije došao; ___, nije ni pozvan. (uostalom)",
+          "answer": "uostalom"
+        },
+        {
+          "id": "t7",
+          "text": "___, sve je dobro završilo. (konačno)",
+          "answer": "Konačno"
+        },
+        {
+          "id": "t8",
+          "text": "On je bolestan; ___, neće doći. (dakle)",
+          "answer": "dakle"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite marker sa funkcijom",
+      "instructionRu": "Соедините маркер с его функцией.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "međutim",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "однако"
+        },
+        {
+          "id": "t2",
+          "text": "dakle",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "итак"
+        },
+        {
+          "id": "t3",
+          "text": "stoga",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "поэтому"
+        },
+        {
+          "id": "t4",
+          "text": "naime",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "а именно"
+        },
+        {
+          "id": "t5",
+          "text": "osim toga",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "кроме того"
+        },
+        {
+          "id": "t6",
+          "text": "s druge strane",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "с другой стороны"
+        },
+        {
+          "id": "t7",
+          "text": "konačno",
+          "options": [
+            "однако",
+            "итак",
+            "поэтому",
+            "а именно",
+            "кроме того",
+            "с другой стороны",
+            "наконец",
+            "например"
+          ],
+          "answer": "наконец"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Замените неверный маркер.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Rezultati su dobri; dakle, ima i problema.",
+          "answer": "Rezultati su dobri; međutim, ima i problema."
+        },
+        {
+          "id": "t2",
+          "text": "Padala je kiša; međutim, ostali smo kod kuće.",
+          "answer": "Padala je kiša; stoga, ostali smo kod kuće."
+        },
+        {
+          "id": "t3",
+          "text": "Volim voće; dakle, jabuke i kruške.",
+          "answer": "Volim voće; na primer, jabuke i kruške."
+        },
+        {
+          "id": "t4",
+          "text": "Međutim, moramo da počnemo.",
+          "answer": "Pre svega, moramo da počnemo."
+        },
+        {
+          "id": "t5",
+          "text": "On je pametan; stoga, vredan je.",
+          "answer": "On je pametan; osim toga, vredan je."
+        },
+        {
+          "id": "t6",
+          "text": "Nije došao; naime, nije ni pozvan.",
+          "answer": "Nije došao; uostalom, nije ni pozvan."
+        },
+        {
+          "id": "t7",
+          "text": "Naime, sve je dobro završilo.",
+          "answer": "Konačno, sve je dobro završilo."
+        },
+        {
+          "id": "t8",
+          "text": "On je bolestan; međutim, neće doći.",
+          "answer": "On je bolestan; dakle, neće doći."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Однако есть и проблемы.",
+          "answer": "Međutim, ima i problema."
+        },
+        {
+          "id": "t2",
+          "text": "Поэтому мы остались дома.",
+          "answer": "Stoga smo ostali kod kuće."
+        },
+        {
+          "id": "t3",
+          "text": "Например, яблоки и груши.",
+          "answer": "Na primer, jabuke i kruške."
+        },
+        {
+          "id": "t4",
+          "text": "Прежде всего, мы должны начать.",
+          "answer": "Pre svega, moramo da počnemo."
+        },
+        {
+          "id": "t5",
+          "text": "Кроме того, он трудолюбивый.",
+          "answer": "Osim toga, on je vredan."
+        },
+        {
+          "id": "t6",
+          "text": "Впрочем, его и не приглашали.",
+          "answer": "Uostalom, nije ni pozvan."
+        },
+        {
+          "id": "t7",
+          "text": "Наконец, всё хорошо закончилось.",
+          "answer": "Konačno, sve je dobro završilo."
+        }
+      ]
+    }
+  ]
+}

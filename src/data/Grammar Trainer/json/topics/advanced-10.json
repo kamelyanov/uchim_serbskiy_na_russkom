@@ -1,0 +1,394 @@
+{
+  "id": "advanced-10",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "varieties",
+  "categoryTitleEn": "Varieties",
+  "categoryTitleRu": "Варианты языка",
+  "titleEn": "Dialects (Shtokavian/Kajkavian/Chakavian)",
+  "titleSr": "Dijalekti (štokavski/kajkavski/čakavski)",
+  "titleRu": "Диалекты (штокавский/кайкавский/чакавский)",
+  "rule": {
+    "summaryRu": "- Три основных наречия сербскохорватского языкового пространства: **штокавское**, **кайкавское**, **чакавское**.\n- **Штокавское** лежит в основе литературного сербского: *što / šta*.\n- **Кайкавское** — север Хорватии, Загреб и окрестности: *kaj, vuz, hiža, došel*.\n- **Чакавское** — Далмация, острова и Хорватское приморье: *ča, va, z*.\n- Рефлексы *ě*: **экавица** (*mleko, vreme*), **иекавица** (*mlijeko, vrijeme*), **икавица** (*mliko, vrime*).\n- Диалекты различаются лексикой: *kuća / hiža*, *vreme / vrime*.\n- Литературный язык не смешивает диалектные формы; диалектизмы допустимы в художественной речи.",
+    "examples": [
+      {
+        "sr": "što / šta",
+        "ru": ""
+      },
+      {
+        "sr": "kaj, vuz, hiža, došel",
+        "ru": ""
+      },
+      {
+        "sr": "ča, va, z",
+        "ru": ""
+      },
+      {
+        "sr": "ě",
+        "ru": ""
+      },
+      {
+        "sr": "mleko, vreme",
+        "ru": ""
+      },
+      {
+        "sr": "mlijeko, vrijeme",
+        "ru": ""
+      },
+      {
+        "sr": "mliko, vrime",
+        "ru": ""
+      },
+      {
+        "sr": "kuća / hiža",
+        "ru": ""
+      },
+      {
+        "sr": "vreme / vrime",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный ответ.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Какое наречие лежит в основе литературного сербского?",
+          "options": [
+            "štokavsko",
+            "kajkavsko",
+            "čakavsko"
+          ],
+          "answer": "štokavsko"
+        },
+        {
+          "id": "t2",
+          "text": "Какое слово характерно для кайкавского?",
+          "options": [
+            "kaj",
+            "ča",
+            "šta"
+          ],
+          "answer": "kaj"
+        },
+        {
+          "id": "t3",
+          "text": "Какое слово характерно для чакавского?",
+          "options": [
+            "ča",
+            "kaj",
+            "što"
+          ],
+          "answer": "ča"
+        },
+        {
+          "id": "t4",
+          "text": "Какая форма относится к икавице?",
+          "options": [
+            "mliko",
+            "mleko",
+            "mlijeko"
+          ],
+          "answer": "mliko"
+        },
+        {
+          "id": "t5",
+          "text": "Какая форма относится к экавице?",
+          "options": [
+            "mleko",
+            "mlijeko",
+            "mliko"
+          ],
+          "answer": "mleko"
+        },
+        {
+          "id": "t6",
+          "text": "Какая форма относится к иекавице?",
+          "options": [
+            "mlijeko",
+            "mleko",
+            "mliko"
+          ],
+          "answer": "mlijeko"
+        },
+        {
+          "id": "t7",
+          "text": "Где распространено кайкавское наречие?",
+          "options": [
+            "sever Hrvatske",
+            "Dalmacija",
+            "Srbija"
+          ],
+          "answer": "sever Hrvatske"
+        },
+        {
+          "id": "t8",
+          "text": "Где распространено чакавское наречие?",
+          "options": [
+            "Dalmacija",
+            "sever Hrvatske",
+            "Vojvodina"
+          ],
+          "answer": "Dalmacija"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте пропущенное слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Literarni srpski počiva na ___ narečju. (štokavsko)",
+          "answer": "štokavskom"
+        },
+        {
+          "id": "t2",
+          "text": "U kajkavskom se kaže ___. (kaj)",
+          "answer": "kaj"
+        },
+        {
+          "id": "t3",
+          "text": "U čakavskom se kaže ___. (ča)",
+          "answer": "ča"
+        },
+        {
+          "id": "t4",
+          "text": "Ikavica: mliko, lipo, ___. (vrime)",
+          "answer": "vrime"
+        },
+        {
+          "id": "t5",
+          "text": "Ekavica: mleko, lepo, ___. (vreme)",
+          "answer": "vreme"
+        },
+        {
+          "id": "t6",
+          "text": "Ijekavica: mlijeko, lijepo, ___. (vrijeme)",
+          "answer": "vrijeme"
+        },
+        {
+          "id": "t7",
+          "text": "Kajkavski se govori na ___ Hrvatske. (sever)",
+          "answer": "severu"
+        },
+        {
+          "id": "t8",
+          "text": "Čakavski se govori u ___. (Dalmacija)",
+          "answer": "Dalmaciji"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite pojam sa objašnjenjem",
+      "instructionRu": "Соедините понятие с объяснением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "štokavsko",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "osnova standarda"
+        },
+        {
+          "id": "t2",
+          "text": "kajkavsko",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "kaj"
+        },
+        {
+          "id": "t3",
+          "text": "čakavsko",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "ča"
+        },
+        {
+          "id": "t4",
+          "text": "ekavica",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "mleko"
+        },
+        {
+          "id": "t5",
+          "text": "ijekavica",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "mlijeko"
+        },
+        {
+          "id": "t6",
+          "text": "ikavica",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "mliko"
+        },
+        {
+          "id": "t7",
+          "text": "dijalekat",
+          "options": [
+            "osnova standarda",
+            "kaj",
+            "ča",
+            "mleko",
+            "mlijeko",
+            "mliko",
+            "mesni govor",
+            "književni jezik"
+          ],
+          "answer": "mesni govor"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Замените диалектизм литературной формой.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Idem v hižu.",
+          "answer": "Idem u kuću."
+        },
+        {
+          "id": "t2",
+          "text": "Vrime je lepo.",
+          "answer": "Vreme je lepo."
+        },
+        {
+          "id": "t3",
+          "text": "On je došel.",
+          "answer": "On je došao."
+        },
+        {
+          "id": "t4",
+          "text": "Kaj delaš?",
+          "answer": "Šta radiš?"
+        },
+        {
+          "id": "t5",
+          "text": "Ča govoriš?",
+          "answer": "Šta govoriš?"
+        },
+        {
+          "id": "t6",
+          "text": "Mliko je zdravo.",
+          "answer": "Mleko je zdravo."
+        },
+        {
+          "id": "t7",
+          "text": "Moja hiža je velika.",
+          "answer": "Moja kuća je velika."
+        },
+        {
+          "id": "t8",
+          "text": "Oni su šli vuz put.",
+          "answer": "Oni su išli putem."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на литературный сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я иду домой.",
+          "answer": "Idem kući."
+        },
+        {
+          "id": "t2",
+          "text": "Погода красивая.",
+          "answer": "Vreme je lepo."
+        },
+        {
+          "id": "t3",
+          "text": "Что ты делаешь?",
+          "answer": "Šta radiš?"
+        },
+        {
+          "id": "t4",
+          "text": "Молоко полезно.",
+          "answer": "Mleko je zdravo."
+        },
+        {
+          "id": "t5",
+          "text": "Мой дом большой.",
+          "answer": "Moja kuća je velika."
+        },
+        {
+          "id": "t6",
+          "text": "Они пошли по дороге.",
+          "answer": "Oni su išli putem."
+        },
+        {
+          "id": "t7",
+          "text": "Он пришёл.",
+          "answer": "On je došao."
+        }
+      ]
+    }
+  ]
+}

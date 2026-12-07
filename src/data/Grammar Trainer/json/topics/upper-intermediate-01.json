@@ -1,0 +1,347 @@
+{
+  "id": "upper-intermediate-01",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Word Order Stylistics",
+  "titleSr": "Stilistika reda reči",
+  "titleRu": "Стилистика порядка слов",
+  "rule": {
+    "summaryRu": "- Нейтральный порядок: **подлежащее + сказуемое + дополнение**. — *Marko je kupio knjigu.*\n- Известное (тема) стоит в начале, новое (рема) — в конце. — *Knjigu je kupio Marko.*\n- Энклитики всегда на втором месте: *Ona mi je dala knjigu.*\n- Обстоятельство времени или места можно вынести в начало: *Juče smo išli u bioskop.*\n- Инверсия используется для эмфазы и в книжном стиле: *Došao je Marko.*\n- Вопрос с *da li* сохраняет порядок энклитик: *Da li si ga video?*",
+    "examples": [
+      {
+        "sr": "Marko je kupio knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Knjigu je kupio Marko.",
+        "ru": ""
+      },
+      {
+        "sr": "Ona mi je dala knjigu.",
+        "ru": ""
+      },
+      {
+        "sr": "Juče smo išli u bioskop.",
+        "ru": ""
+      },
+      {
+        "sr": "Došao je Marko.",
+        "ru": ""
+      },
+      {
+        "sr": "da li",
+        "ru": ""
+      },
+      {
+        "sr": "Da li si ga video?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите стилистически правильный вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Marko je kupio knjigu.",
+            "Marko kupio je knjigu.",
+            "Je Marko kupio knjigu."
+          ],
+          "answer": "Marko je kupio knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Juče smo išli u bioskop.",
+            "Juče smo u bioskop išli.",
+            "Smo juče išli u bioskop."
+          ],
+          "answer": "Juče smo išli u bioskop."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Ona mi je dala knjigu.",
+            "Ona je mi dala knjigu.",
+            "Ona mi dala je knjigu."
+          ],
+          "answer": "Ona mi je dala knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Knjigu je kupio Marko.",
+            "Knjigu kupio je Marko.",
+            "Je knjigu kupio Marko."
+          ],
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "U parku su se deca igrala.",
+            "U parku su deca se igrala.",
+            "U parku deca su se igrala."
+          ],
+          "answer": "U parku su se deca igrala."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Posle ručka smo otišli u grad.",
+            "Posle ručka smo u grad otišli.",
+            "Smo posle ručka otišli u grad."
+          ],
+          "answer": "Posle ručka smo otišli u grad."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Da li si ga video?",
+            "Da li ga si video?",
+            "Da li si video ga?"
+          ],
+          "answer": "Da li si ga video?"
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Ana je rekla da dolazi sutra.",
+            "Ana rekla je da dolazi sutra.",
+            "Ana je rekla da sutra dolazi."
+          ],
+          "answer": "Ana je rekla da dolazi sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "je",
+            "Marko",
+            "kupio",
+            "knjigu"
+          ],
+          "answer": "Marko je kupio knjigu."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "sam",
+            "Juče",
+            "bio",
+            "u",
+            "parku"
+          ],
+          "answer": "Juče sam bio u parku."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "mi",
+            "Ona",
+            "je",
+            "dala",
+            "knjigu"
+          ],
+          "answer": "Ona mi je dala knjigu."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "si",
+            "Da li",
+            "video",
+            "Marka"
+          ],
+          "answer": "Da li si video Marka?"
+        },
+        {
+          "id": "t5",
+          "words": [
+            "je",
+            "Knjigu",
+            "kupio",
+            "Marko"
+          ],
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "smo",
+            "Posle",
+            "ručka",
+            "otišli",
+            "u",
+            "grad"
+          ],
+          "answer": "Posle ručka smo otišli u grad."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "su",
+            "se",
+            "Deca",
+            "igrala",
+            "u",
+            "parku"
+          ],
+          "answer": "Deca su se igrala u parku."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Поставьте объект в начало предложения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je kupio knjigu.",
+          "answer": "Knjigu je Marko kupio."
+        },
+        {
+          "id": "t2",
+          "text": "Ana je pojela kolač.",
+          "answer": "Kolač je Ana pojela."
+        },
+        {
+          "id": "t3",
+          "text": "Mi smo gledali film.",
+          "answer": "Film smo gledali."
+        },
+        {
+          "id": "t4",
+          "text": "On je napisao pismo.",
+          "answer": "Pismo je on napisao."
+        },
+        {
+          "id": "t5",
+          "text": "Deca su čitala knjigu.",
+          "answer": "Knjigu su deca čitala."
+        },
+        {
+          "id": "t6",
+          "text": "Ona je otvorila prozor.",
+          "answer": "Prozor je ona otvorila."
+        },
+        {
+          "id": "t7",
+          "text": "Ja sam video Marka.",
+          "answer": "Marka sam video."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в порядке слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko kupio je knjigu.",
+          "answer": "Marko je kupio knjigu."
+        },
+        {
+          "id": "t2",
+          "text": "Juče smo u bioskop išli.",
+          "answer": "Juče smo išli u bioskop."
+        },
+        {
+          "id": "t3",
+          "text": "Ona je mi dala knjigu.",
+          "answer": "Ona mi je dala knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Knjigu kupio je Marko.",
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t5",
+          "text": "U parku su deca se igrala.",
+          "answer": "U parku su se deca igrala."
+        },
+        {
+          "id": "t6",
+          "text": "Da li video si Marka?",
+          "answer": "Da li si video Marka?"
+        },
+        {
+          "id": "t7",
+          "text": "Smo posle ručka otišli u grad.",
+          "answer": "Posle ručka smo otišli u grad."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Вчера мы пошли в кино.",
+          "answer": "Juče smo išli u bioskop."
+        },
+        {
+          "id": "t2",
+          "text": "Книгу купил Марко.",
+          "answer": "Knjigu je kupio Marko."
+        },
+        {
+          "id": "t3",
+          "text": "Она мне дала книгу.",
+          "answer": "Ona mi je dala knjigu."
+        },
+        {
+          "id": "t4",
+          "text": "Дети играли в парке.",
+          "answer": "Deca su se igrala u parku."
+        },
+        {
+          "id": "t5",
+          "text": "После обеда мы пошли в город.",
+          "answer": "Posle ručka smo otišli u grad."
+        },
+        {
+          "id": "t6",
+          "text": "Ты видел Марко?",
+          "answer": "Da li si video Marka?"
+        },
+        {
+          "id": "t7",
+          "text": "Я купил книгу.",
+          "answer": "Kupio sam knjigu."
+        }
+      ]
+    }
+  ]
+}

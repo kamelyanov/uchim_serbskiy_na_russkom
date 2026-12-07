@@ -1,0 +1,383 @@
+{
+  "id": "upper-intermediate-12",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Journalistic Style",
+  "titleSr": "Novinarski stil",
+  "titleRu": "Новостной стиль",
+  "rule": {
+    "summaryRu": "- Новостной стиль стремится к объективности: *kako navodi, prema pisanju, saopšteno je, u izveštaju se navodi.*\n- Частотны безличные и пассивные конструкции: *očekuje se, došlo je do, u toku je.*\n- Авторство информации указывается: *ministar je izjavio, prema pisanju medija.*\n- Предложения короткие, без разговорных *ono, valjda, baš, super.*\n- Заголовки часто номинативные: *Istraga o uzrocima požara u toku.*\n- Мнение без источника в новости неуместно.",
+    "examples": [
+      {
+        "sr": "kako navodi, prema pisanju, saopšteno je, u izveštaju se navodi.",
+        "ru": ""
+      },
+      {
+        "sr": "očekuje se, došlo je do, u toku je.",
+        "ru": ""
+      },
+      {
+        "sr": "ministar je izjavio, prema pisanju medija.",
+        "ru": ""
+      },
+      {
+        "sr": "ono, valjda, baš, super.",
+        "ru": ""
+      },
+      {
+        "sr": "Istraga o uzrocima požara u toku.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите предложение в новостном стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "Kako navodi ministar, reforma će početi u septembru.",
+            "Ministar je rekao ono, reforma počinje u septembru.",
+            "Reforma, znači, počinje u septembru."
+          ],
+          "answer": "Kako navodi ministar, reforma će početi u septembru."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "U toku je istraga o uzrocima požara.",
+            "Sad se nešto istražuje oko požara.",
+            "Oni istražuju ono, požar."
+          ],
+          "answer": "U toku je istraga o uzrocima požara."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "Došlo je do saobraćajne nesreće.",
+            "Desila se ono, nesreća.",
+            "Bila je neka nesreća."
+          ],
+          "answer": "Došlo je do saobraćajne nesreće."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "Prema pisanju medija, predsednik će posetiti region.",
+            "Piše se ono, predsednik ide tamo.",
+            "Predsednik, valjda, ide u region."
+          ],
+          "answer": "Prema pisanju medija, predsednik će posetiti region."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "Saopšteno je da je sednica odložena.",
+            "Kažu da je sednica odložena.",
+            "Ono, sednica je odložena."
+          ],
+          "answer": "Saopšteno je da je sednica odložena."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "U izveštaju se navodi da je šteta velika.",
+            "U izveštaju piše da je šteta baš velika.",
+            "U izveštaju ono, šteta je velika."
+          ],
+          "answer": "U izveštaju se navodi da je šteta velika."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "Ministar je izjavio da će zakon biti usvojen.",
+            "Ministar je rekao ono, zakon će da prođe.",
+            "Ministar, valjda, kaže da će zakon proći."
+          ],
+          "answer": "Ministar je izjavio da će zakon biti usvojen."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica u novinskom stilu?",
+          "options": [
+            "Očekuje se da će vreme biti promenljivo.",
+            "Izgleda da će vreme da se menja.",
+            "Valjda će biti ono, promenljivo."
+          ],
+          "answer": "Očekuje se da će vreme biti promenljivo."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Дополните новостные формулы.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kako ___ ministar… (navoditi)",
+          "answer": "navodi"
+        },
+        {
+          "id": "t2",
+          "text": "Prema ___ medija… (pisanje)",
+          "answer": "pisanju"
+        },
+        {
+          "id": "t3",
+          "text": "U toku ___ istraga. (je)",
+          "answer": "je"
+        },
+        {
+          "id": "t4",
+          "text": "Došlo ___ do nesreće. (je)",
+          "answer": "je"
+        },
+        {
+          "id": "t5",
+          "text": "Saopšteno ___ da je sednica odložena. (je)",
+          "answer": "je"
+        },
+        {
+          "id": "t6",
+          "text": "U izveštaju se ___ da je šteta velika. (navoditi)",
+          "answer": "navodi"
+        },
+        {
+          "id": "t7",
+          "text": "Očekuje ___ da će vreme biti promenljivo. (se)",
+          "answer": "se"
+        },
+        {
+          "id": "t8",
+          "text": "Ministar je ___ da će zakon biti usvojen. (izjaviti)",
+          "answer": "izjavio"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite formulu sa funkcijom",
+      "instructionRu": "Соедините формулу с её функцией.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "kako navodi",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "как сообщает"
+        },
+        {
+          "id": "t2",
+          "text": "prema pisanju",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "по сообщению"
+        },
+        {
+          "id": "t3",
+          "text": "u toku je",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "идёт"
+        },
+        {
+          "id": "t4",
+          "text": "došlo je do",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "произошло"
+        },
+        {
+          "id": "t5",
+          "text": "saopšteno je",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "было сообщено"
+        },
+        {
+          "id": "t6",
+          "text": "očekuje se",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "ожидается"
+        },
+        {
+          "id": "t7",
+          "text": "izjavio je",
+          "options": [
+            "как сообщает",
+            "по сообщению",
+            "идёт",
+            "произошло",
+            "было сообщено",
+            "ожидается",
+            "заявил",
+            "в связи с"
+          ],
+          "answer": "заявил"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Замените разговорные элементы новостными формулами.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ono, desila se nesreća.",
+          "answer": "Došlo je do nesreće."
+        },
+        {
+          "id": "t2",
+          "text": "Kažu da je sednica odložena.",
+          "answer": "Saopšteno je da je sednica odložena."
+        },
+        {
+          "id": "t3",
+          "text": "Piše se da je šteta baš velika.",
+          "answer": "U izveštaju se navodi da je šteta velika."
+        },
+        {
+          "id": "t4",
+          "text": "Ministar je rekao ono, zakon će da prođe.",
+          "answer": "Ministar je izjavio da će zakon biti usvojen."
+        },
+        {
+          "id": "t5",
+          "text": "Sad se nešto istražuje.",
+          "answer": "U toku je istraga."
+        },
+        {
+          "id": "t6",
+          "text": "Izgleda da će vreme da se menja.",
+          "answer": "Očekuje se da će vreme biti promenljivo."
+        },
+        {
+          "id": "t7",
+          "text": "Valjda predsednik ide tamo.",
+          "answer": "Prema pisanju medija, predsednik će posetiti region."
+        },
+        {
+          "id": "t8",
+          "text": "Bila je neka nesreća.",
+          "answer": "Došlo je do nesreće."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в новостном стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Как сообщает министр, реформа начнётся в сентябре.",
+          "answer": "Kako navodi ministar, reforma će početi u septembru."
+        },
+        {
+          "id": "t2",
+          "text": "По сообщению СМИ, президент посетит регион.",
+          "answer": "Prema pisanju medija, predsednik će posetiti region."
+        },
+        {
+          "id": "t3",
+          "text": "Идёт расследование причин пожара.",
+          "answer": "U toku je istraga o uzrocima požara."
+        },
+        {
+          "id": "t4",
+          "text": "Произошла авария.",
+          "answer": "Došlo je do nesreće."
+        },
+        {
+          "id": "t5",
+          "text": "Было сообщено, что заседание отложено.",
+          "answer": "Saopšteno je da je sednica odložena."
+        },
+        {
+          "id": "t6",
+          "text": "Ожидается, что погода будет переменной.",
+          "answer": "Očekuje se da će vreme biti promenljivo."
+        },
+        {
+          "id": "t7",
+          "text": "Министр заявил, что закон будет принят.",
+          "answer": "Ministar je izjavio da će zakon biti usvojen."
+        },
+        {
+          "id": "t8",
+          "text": "В отчёте указывается, что ущерб велик.",
+          "answer": "U izveštaju se navodi da je šteta velika."
+        }
+      ]
+    }
+  ]
+}

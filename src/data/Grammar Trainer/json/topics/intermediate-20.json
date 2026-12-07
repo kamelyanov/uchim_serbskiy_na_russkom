@@ -1,0 +1,346 @@
+{
+  "id": "intermediate-20",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "modals",
+  "categoryTitleEn": "Modals",
+  "categoryTitleRu": "Модальные глаголы",
+  "titleEn": "Deduction",
+  "titleSr": "Dedukcija",
+  "titleRu": "Дедукция",
+  "rule": {
+    "summaryRu": "- **Дедукция** — вывод на основе фактов: «должно быть», «наверняка».\n- Уверенный вывод: *mora da je* (должно быть), *sigurno je* (наверняка).\n- Отрицательный вывод: *ne može biti da* (не может быть, чтобы), *nije moguće da*.\n- Основание вывода: *sudeći po* (судя по), *po svemu sudeći* (судя по всему).\n- *Trebalo je* (следовало) и *nije trebalo* (не следовало) оценивают прошлое.\n- *Mogao je* (мог) и *nije mogao* (не мог) показывают возможность.\n- После *mora da* глагол стоит в настоящем для вывода о настоящем и в перфекте для вывода о прошлом: *Mora da spava. Mora da je zaspao.*\n- Вывод не равен знанию: *mora da* оставляет небольшую долю сомнения.",
+    "examples": [
+      {
+        "sr": "mora da je",
+        "ru": ""
+      },
+      {
+        "sr": "sigurno je",
+        "ru": ""
+      },
+      {
+        "sr": "ne može biti da",
+        "ru": ""
+      },
+      {
+        "sr": "nije moguće da",
+        "ru": ""
+      },
+      {
+        "sr": "sudeći po",
+        "ru": ""
+      },
+      {
+        "sr": "po svemu sudeći",
+        "ru": ""
+      },
+      {
+        "sr": "Trebalo je",
+        "ru": ""
+      },
+      {
+        "sr": "nije trebalo",
+        "ru": ""
+      },
+      {
+        "sr": "Mogao je",
+        "ru": ""
+      },
+      {
+        "sr": "nije mogao",
+        "ru": ""
+      },
+      {
+        "sr": "mora da",
+        "ru": ""
+      },
+      {
+        "sr": "Mora da spava. Mora da je zaspao.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите подходящую конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svetlo je ugašeno; oni ___ spavaju.",
+          "options": [
+            "mora da",
+            "mora",
+            "moraju"
+          ],
+          "answer": "mora da"
+        },
+        {
+          "id": "t2",
+          "text": "On je već otišao; ___ je zaboravio na sastanak.",
+          "options": [
+            "sigurno",
+            "jedva",
+            "nikako"
+          ],
+          "answer": "sigurno"
+        },
+        {
+          "id": "t3",
+          "text": "___ biti da je on to uradio.",
+          "options": [
+            "Ne može",
+            "Ne treba",
+            "Nije"
+          ],
+          "answer": "Ne može"
+        },
+        {
+          "id": "t4",
+          "text": "Sudeći ___ njegovom izgledu, nije spavao.",
+          "options": [
+            "po",
+            "na",
+            "u"
+          ],
+          "answer": "po"
+        },
+        {
+          "id": "t5",
+          "text": "On je bio tu; ___ je sve video.",
+          "options": [
+            "mora da",
+            "mora",
+            "moraju"
+          ],
+          "answer": "mora da"
+        },
+        {
+          "id": "t6",
+          "text": "Bilo je hladno; ___ si se prehladio.",
+          "options": [
+            "sigurno",
+            "jedva",
+            "nikako"
+          ],
+          "answer": "sigurno"
+        },
+        {
+          "id": "t7",
+          "text": "Ona je znala za to; ___ je ćutala.",
+          "options": [
+            "mora da",
+            "mora",
+            "moraju"
+          ],
+          "answer": "mora da"
+        },
+        {
+          "id": "t8",
+          "text": "___ po kiši, put je bio klizav.",
+          "options": [
+            "Sudeći",
+            "Zahvaljujući",
+            "Uprkos"
+          ],
+          "answer": "Sudeći"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте подходящую конструкцию.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svetlo je ugašeno; oni ___ spavaju. (mora da)",
+          "answer": "mora da"
+        },
+        {
+          "id": "t2",
+          "text": "On je već otišao; ___ je zaboravio na sastanak. (sigurno)",
+          "answer": "sigurno"
+        },
+        {
+          "id": "t3",
+          "text": "___ biti da je on to uradio. (Ne može)",
+          "answer": "Ne može"
+        },
+        {
+          "id": "t4",
+          "text": "Sudeći ___ njegovom izgledu, nije spavao. (po)",
+          "answer": "po"
+        },
+        {
+          "id": "t5",
+          "text": "On je bio tu; ___ je sve video. (mora da)",
+          "answer": "mora da"
+        },
+        {
+          "id": "t6",
+          "text": "Bilo je hladno; ___ si se prehladio. (sigurno)",
+          "answer": "sigurno"
+        },
+        {
+          "id": "t7",
+          "text": "Ona je znala za to; ___ je ćutala. (mora da)",
+          "answer": "mora da"
+        },
+        {
+          "id": "t8",
+          "text": "___ po kiši, put je bio klizav. (Sudeći)",
+          "answer": "Sudeći"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Сделайте вывод из двух фактов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svetlo je ugašeno. Oni spavaju.",
+          "answer": "Oni mora da spavaju."
+        },
+        {
+          "id": "t2",
+          "text": "On je već otišao. Zaboravio je na sastanak.",
+          "answer": "Sigurno je zaboravio na sastanak."
+        },
+        {
+          "id": "t3",
+          "text": "Bilo je hladno. Ti si se prehladio.",
+          "answer": "Sigurno si se prehladio."
+        },
+        {
+          "id": "t4",
+          "text": "Ona je znala za to. Ćutala je.",
+          "answer": "Mora da je ćutala."
+        },
+        {
+          "id": "t5",
+          "text": "On je bio tu. Sve je video.",
+          "answer": "Mora da je sve video."
+        },
+        {
+          "id": "t6",
+          "text": "Padala je kiša. Put je bio klizav.",
+          "answer": "Sudeći po kiši, put je bio klizav."
+        },
+        {
+          "id": "t7",
+          "text": "On je to uradio. To je nemoguće.",
+          "answer": "Ne može biti da je on to uradio."
+        },
+        {
+          "id": "t8",
+          "text": "On nije došao. Bolestan je.",
+          "answer": "Mora da je bolestan."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в конструкции.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svetlo je ugašeno; oni mora spavaju.",
+          "answer": "Svetlo je ugašeno; oni mora da spavaju."
+        },
+        {
+          "id": "t2",
+          "text": "On je već otišao; nikako je zaboravio na sastanak.",
+          "answer": "On je već otišao; sigurno je zaboravio na sastanak."
+        },
+        {
+          "id": "t3",
+          "text": "Ne može biti da on to uradio.",
+          "answer": "Ne može biti da je on to uradio."
+        },
+        {
+          "id": "t4",
+          "text": "Sudeći na njegovom izgledu, nije spavao.",
+          "answer": "Sudeći po njegovom izgledu, nije spavao."
+        },
+        {
+          "id": "t5",
+          "text": "On je bio tu; ne može da sve video.",
+          "answer": "On je bio tu; mora da je sve video."
+        },
+        {
+          "id": "t6",
+          "text": "Bilo je hladno; nikako si se prehladio.",
+          "answer": "Bilo je hladno; sigurno si se prehladio."
+        },
+        {
+          "id": "t7",
+          "text": "Ona je znala za to; mora je ćutala.",
+          "answer": "Ona je znala za to; mora da je ćutala."
+        },
+        {
+          "id": "t8",
+          "text": "Zahvaljujući po kiši, put je bio klizav.",
+          "answer": "Sudeći po kiši, put je bio klizav."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Должно быть, они спят.",
+          "answer": "Oni mora da spavaju."
+        },
+        {
+          "id": "t2",
+          "text": "Он наверняка забыл о встрече.",
+          "answer": "Sigurno je zaboravio na sastanak."
+        },
+        {
+          "id": "t3",
+          "text": "Не может быть, чтобы он это сделал.",
+          "answer": "Ne može biti da je on to uradio."
+        },
+        {
+          "id": "t4",
+          "text": "Судя по его виду, он не спал.",
+          "answer": "Sudeći po njegovom izgledu, nije spavao."
+        },
+        {
+          "id": "t5",
+          "text": "Он был там; наверняка всё видел.",
+          "answer": "On je bio tamo; sigurno je sve video."
+        },
+        {
+          "id": "t6",
+          "text": "Было холодно; ты наверняка простудился.",
+          "answer": "Bilo je hladno; sigurno si se prehladio."
+        },
+        {
+          "id": "t7",
+          "text": "Она знала об этом; должно быть, молчала.",
+          "answer": "Ona je znala za to; mora da je ćutala."
+        },
+        {
+          "id": "t8",
+          "text": "Судя по дождю, дорога была скользкой.",
+          "answer": "Sudeći po kiši, put je bio klizav."
+        }
+      ]
+    }
+  ]
+}

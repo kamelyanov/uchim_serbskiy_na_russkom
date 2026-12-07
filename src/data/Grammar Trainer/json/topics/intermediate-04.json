@@ -1,0 +1,370 @@
+{
+  "id": "intermediate-04",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "syntax",
+  "categoryTitleEn": "Syntax",
+  "categoryTitleRu": "Синтаксис",
+  "titleEn": "Ellipsis",
+  "titleSr": "Elipsa",
+  "titleRu": "Эллипсис",
+  "rule": {
+    "summaryRu": "- **Эллипсис** — пропуск слов, которые легко восстановить из контекста.\n- В сложносочинённом предложении не повторяют сказуемое: *Marko je otišao u školu, a Ana — kući.*\n- Не повторяют вспомогательный глагол: *On je učio, a ona pisala.*\n- В диалоге пропускают целую часть: *Ja ću kafu, a ti?*\n- Пропуск оформляется тире или запятой; смысл должен оставаться ясным.\n- Эллипсис делает речь естественной, но не должен создавать двусмысленность.",
+    "examples": [
+      {
+        "sr": "Marko je otišao u školu, a Ana — kući.",
+        "ru": ""
+      },
+      {
+        "sr": "On je učio, a ona pisala.",
+        "ru": ""
+      },
+      {
+        "sr": "Ja ću kafu, a ti?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите естественное эллиптическое предложение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Marko je otišao u školu, a Ana kući.",
+            "Marko je otišao u školu, a Ana u kući.",
+            "Marko je otišao u školu, a Ana je kući otišla u."
+          ],
+          "answer": "Marko je otišao u školu, a Ana kući."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Ja ću kafu, a ti?",
+            "Ja ću kafu, a ti ćeš kafu?",
+            "Ja ću kafu, a ti kafu ćeš?"
+          ],
+          "answer": "Ja ću kafu, a ti?"
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Kad dođeš, javi mi.",
+            "Kad ti dođeš, ti javi mi.",
+            "Kad dođeš ti, javi mi se ti."
+          ],
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "On je učio, a ona pisala.",
+            "On je učio, a ona je pisala je.",
+            "On učio je, a ona pisala je."
+          ],
+          "answer": "On je učio, a ona pisala."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Hoću da dođem, ali ne mogu.",
+            "Hoću da dođem, ali ne mogu da dođem.",
+            "Hoću da dođem, ali ne mogu da."
+          ],
+          "answer": "Hoću da dođem, ali ne mogu."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Deca su se igrala, a roditelji razgovarali.",
+            "Deca su se igrala, a roditelji su razgovarali su.",
+            "Deca igrala su se, a roditelji razgovarali su."
+          ],
+          "answer": "Deca su se igrala, a roditelji razgovarali."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Kad je došao, rekao mi je istinu.",
+            "Kad je došao, rekao mi je istinu je.",
+            "Kad došao je, rekao mi je istinu."
+          ],
+          "answer": "Kad je došao, rekao mi je istinu."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica prirodna?",
+          "options": [
+            "Bolje ikad nego nikad.",
+            "Bolje ikad nego nikad je.",
+            "Bolje je ikad nego nikad je."
+          ],
+          "answer": "Bolje ikad nego nikad."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Восстановите пропущенную часть.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je otišao u školu, a Ana ___ kući. (je otišla)",
+          "answer": "je otišla"
+        },
+        {
+          "id": "t2",
+          "text": "Ja ću kafu, a ti ___ ? (ćeš kafu)",
+          "answer": "ćeš kafu"
+        },
+        {
+          "id": "t3",
+          "text": "On je učio, a ona ___. (je pisala)",
+          "answer": "je pisala"
+        },
+        {
+          "id": "t4",
+          "text": "Deca su se igrala, a roditelji ___. (su razgovarali)",
+          "answer": "su razgovarali"
+        },
+        {
+          "id": "t5",
+          "text": "Kad dođeš, ___ mi. (javi)",
+          "answer": "javi"
+        },
+        {
+          "id": "t6",
+          "text": "Hoću da dođem, ali ne ___. (mogu)",
+          "answer": "mogu"
+        },
+        {
+          "id": "t7",
+          "text": "Ona je otišla u pozorište, a on ___. (u bioskop)",
+          "answer": "u bioskop"
+        },
+        {
+          "id": "t8",
+          "text": "Bolje ikad ___. (nego nikad)",
+          "answer": "nego nikad"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite rečenicu sa izostavljenim delom",
+      "instructionRu": "Соедините предложение с пропущенной частью.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je otišao u školu, a Ana kući.",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "je otišla"
+        },
+        {
+          "id": "t2",
+          "text": "Ja ću kafu, a ti?",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "ćeš kafu"
+        },
+        {
+          "id": "t3",
+          "text": "On je učio, a ona pisala.",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "je pisala"
+        },
+        {
+          "id": "t4",
+          "text": "Deca su se igrala, a roditelji razgovarali.",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "su razgovarali"
+        },
+        {
+          "id": "t5",
+          "text": "Kad dođeš, javi mi.",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "ti"
+        },
+        {
+          "id": "t6",
+          "text": "Hoću da dođem, ali ne mogu.",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "da dođem"
+        },
+        {
+          "id": "t7",
+          "text": "Bolje ikad nego nikad.",
+          "options": [
+            "je otišla",
+            "ćeš kafu",
+            "je pisala",
+            "su razgovarali",
+            "ti",
+            "da dođem",
+            "je",
+            "nego nikad"
+          ],
+          "answer": "je"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Уберите лишнее повторение.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je otišao u školu, a Ana je otišla kući.",
+          "answer": "Marko je otišao u školu, a Ana kući."
+        },
+        {
+          "id": "t2",
+          "text": "Ja ću kafu, a ti ćeš kafu?",
+          "answer": "Ja ću kafu, a ti?"
+        },
+        {
+          "id": "t3",
+          "text": "On je učio, a ona je pisala.",
+          "answer": "On je učio, a ona pisala."
+        },
+        {
+          "id": "t4",
+          "text": "Deca su se igrala, a roditelji su razgovarali.",
+          "answer": "Deca su se igrala, a roditelji razgovarali."
+        },
+        {
+          "id": "t5",
+          "text": "Hoću da dođem, ali ne mogu da dođem.",
+          "answer": "Hoću da dođem, ali ne mogu."
+        },
+        {
+          "id": "t6",
+          "text": "Kad dođeš, ti mi javi.",
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t7",
+          "text": "Bolje je ikad nego nikad je.",
+          "answer": "Bolje ikad nego nikad."
+        },
+        {
+          "id": "t8",
+          "text": "Ona je otišla u pozorište, a on je otišao u bioskop.",
+          "answer": "Ona je otišla u pozorište, a on u bioskop."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Марко пошёл в школу, а Ана — домой.",
+          "answer": "Marko je otišao u školu, a Ana kući."
+        },
+        {
+          "id": "t2",
+          "text": "Я буду кофе, а ты?",
+          "answer": "Ja ću kafu, a ti?"
+        },
+        {
+          "id": "t3",
+          "text": "Он учился, а она писала.",
+          "answer": "On je učio, a ona pisala."
+        },
+        {
+          "id": "t4",
+          "text": "Дети играли, а родители разговаривали.",
+          "answer": "Deca su se igrala, a roditelji razgovarali."
+        },
+        {
+          "id": "t5",
+          "text": "Когда придёшь, сообщи мне.",
+          "answer": "Kad dođeš, javi mi."
+        },
+        {
+          "id": "t6",
+          "text": "Я хочу прийти, но не могу.",
+          "answer": "Hoću da dođem, ali ne mogu."
+        },
+        {
+          "id": "t7",
+          "text": "Лучше когда-нибудь, чем никогда.",
+          "answer": "Bolje ikad nego nikad."
+        }
+      ]
+    }
+  ]
+}

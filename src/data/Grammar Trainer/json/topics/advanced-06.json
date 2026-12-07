@@ -1,0 +1,480 @@
+{
+  "id": "advanced-06",
+  "level": "advanced",
+  "cefr": "C1",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Formal Letters and Documents",
+  "titleSr": "Formalno pismo i dokumenti",
+  "titleRu": "Официальное письмо и документы",
+  "rule": {
+    "summaryRu": "- Структура официального письма: шапка (отправитель и получатель), место и дата, тема (*Predmet:*), обращение (*Poštovani,*), текст, заключение (*S poštovanjem,*), подпись, приложения (*Prilog:*).\n- Просьба: *Molim Vas da mi izdate…*; *Ljubazno Vas molim…*\n- Направление документов: *U prilogu dostavljam…*; *Dostavljam Vam na uvid…*\n- Благодарность: *Unapred zahvaljujem.*; *Zahvaljujem na razumevanju.*\n- *molba* — прошение, *žalba* — жалоба, *prijava* — заявление, *odjava* — снятие с учёта, *punomoć* — доверенность, *uverenje* — справка, *potvrda* — подтверждение.\n- Обращение к адресату — *Vi* с заглавной буквы: *Vas, Vaš, Vam.*\n- Разговорные *ćao, daj, ono, baš* в документах недопустимы.",
+    "examples": [
+      {
+        "sr": "Predmet:",
+        "ru": ""
+      },
+      {
+        "sr": "Poštovani,",
+        "ru": ""
+      },
+      {
+        "sr": "S poštovanjem,",
+        "ru": ""
+      },
+      {
+        "sr": "Prilog:",
+        "ru": ""
+      },
+      {
+        "sr": "Molim Vas da mi izdate…",
+        "ru": ""
+      },
+      {
+        "sr": "Ljubazno Vas molim…",
+        "ru": ""
+      },
+      {
+        "sr": "U prilogu dostavljam…",
+        "ru": ""
+      },
+      {
+        "sr": "Dostavljam Vam na uvid…",
+        "ru": ""
+      },
+      {
+        "sr": "Unapred zahvaljujem.",
+        "ru": ""
+      },
+      {
+        "sr": "Zahvaljujem na razumevanju.",
+        "ru": ""
+      },
+      {
+        "sr": "molba",
+        "ru": ""
+      },
+      {
+        "sr": "žalba",
+        "ru": ""
+      },
+      {
+        "sr": "prijava",
+        "ru": ""
+      },
+      {
+        "sr": "odjava",
+        "ru": ""
+      },
+      {
+        "sr": "punomoć",
+        "ru": ""
+      },
+      {
+        "sr": "uverenje",
+        "ru": ""
+      },
+      {
+        "sr": "potvrda",
+        "ru": ""
+      },
+      {
+        "sr": "Vi",
+        "ru": ""
+      },
+      {
+        "sr": "Vas, Vaš, Vam.",
+        "ru": ""
+      },
+      {
+        "sr": "ćao, daj, ono, baš",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную формулу или термин.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Обращение в письме",
+          "options": [
+            "Poštovani,",
+            "Ćao,",
+            "Zdravo,"
+          ],
+          "answer": "Poštovani,"
+        },
+        {
+          "id": "t2",
+          "text": "Просьба",
+          "options": [
+            "Molim Vas da mi izdate uverenje.",
+            "Daj mi uverenje.",
+            "Hoću uverenje."
+          ],
+          "answer": "Molim Vas da mi izdate uverenje."
+        },
+        {
+          "id": "t3",
+          "text": "Вложение",
+          "options": [
+            "U prilogu dostavljam dokumentaciju.",
+            "Evo ti dokumentacija.",
+            "Šaljem ti nešto."
+          ],
+          "answer": "U prilogu dostavljam dokumentaciju."
+        },
+        {
+          "id": "t4",
+          "text": "Заключение",
+          "options": [
+            "S poštovanjem,",
+            "Pozdrav,",
+            "Ćao"
+          ],
+          "answer": "S poštovanjem,"
+        },
+        {
+          "id": "t5",
+          "text": "Прошение",
+          "options": [
+            "molba",
+            "žalba",
+            "prijava"
+          ],
+          "answer": "molba"
+        },
+        {
+          "id": "t6",
+          "text": "Жалоба",
+          "options": [
+            "žalba",
+            "molba",
+            "potvrda"
+          ],
+          "answer": "žalba"
+        },
+        {
+          "id": "t7",
+          "text": "Доверенность",
+          "options": [
+            "punomoć",
+            "uverenje",
+            "prijava"
+          ],
+          "answer": "punomoć"
+        },
+        {
+          "id": "t8",
+          "text": "Справка",
+          "options": [
+            "uverenje",
+            "molba",
+            "odjava"
+          ],
+          "answer": "uverenje"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Дополните официальные формулы.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ Vas da mi izdate uverenje. (Molim)",
+          "answer": "Molim"
+        },
+        {
+          "id": "t2",
+          "text": "U ___ dostavljam traženu dokumentaciju. (prilog)",
+          "answer": "prilogu"
+        },
+        {
+          "id": "t3",
+          "text": "Unapred ___. (zahvaljivati)",
+          "answer": "zahvaljujem"
+        },
+        {
+          "id": "t4",
+          "text": "S ___ , Petar Petrović. (poštovanje)",
+          "answer": "poštovanjem"
+        },
+        {
+          "id": "t5",
+          "text": "Dostavljam Vam na ___. (uvid)",
+          "answer": "uvid"
+        },
+        {
+          "id": "t6",
+          "text": "Zahvaljujem na ___. (razumevanje)",
+          "answer": "razumevanje"
+        },
+        {
+          "id": "t7",
+          "text": "Predmet: ___ za izdavanje uverenja. (molba)",
+          "answer": "molba"
+        },
+        {
+          "id": "t8",
+          "text": "Stojim Vam na ___. (raspolaganje)",
+          "answer": "raspolaganju"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite dokument sa namenom",
+      "instructionRu": "Соедините документ с его назначением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "molba",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "прошение"
+        },
+        {
+          "id": "t2",
+          "text": "žalba",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "жалоба"
+        },
+        {
+          "id": "t3",
+          "text": "prijava",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "заявление"
+        },
+        {
+          "id": "t4",
+          "text": "odjava",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "снятие с учёта"
+        },
+        {
+          "id": "t5",
+          "text": "punomoć",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "доверенность"
+        },
+        {
+          "id": "t6",
+          "text": "uverenje",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "справка"
+        },
+        {
+          "id": "t7",
+          "text": "potvrda",
+          "options": [
+            "прошение",
+            "жалоба",
+            "заявление",
+            "снятие с учёта",
+            "доверенность",
+            "справка",
+            "подтверждение",
+            "приложение"
+          ],
+          "answer": "подтверждение"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u delovima pisma",
+      "instructionRu": "Составьте фразы официального письма из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "Poštovani,",
+            "molim Vas",
+            "da mi izdate",
+            "uverenje o državljanstvu."
+          ],
+          "answer": "Poštovani, molim Vas da mi izdate uverenje o državljanstvu."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "U prilogu",
+            "Vam",
+            "dostavljam",
+            "traženu dokumentaciju."
+          ],
+          "answer": "U prilogu Vam dostavljam traženu dokumentaciju."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "Unapred",
+            "zahvaljujem",
+            "na",
+            "razumevanju."
+          ],
+          "answer": "Unapred zahvaljujem na razumevanju."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "S",
+            "poštovanjem,",
+            "Petar",
+            "Petrović"
+          ],
+          "answer": "S poštovanjem, Petar Petrović"
+        },
+        {
+          "id": "t5",
+          "words": [
+            "Predmet:",
+            "molba",
+            "za",
+            "izdavanje",
+            "uverenja"
+          ],
+          "answer": "Predmet: molba za izdavanje uverenja"
+        },
+        {
+          "id": "t6",
+          "words": [
+            "Dostavljam",
+            "Vam",
+            "na",
+            "uvid",
+            "ugovor."
+          ],
+          "answer": "Dostavljam Vam na uvid ugovor."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "Stojim",
+            "Vam",
+            "na",
+            "raspolaganju."
+          ],
+          "answer": "Stojim Vam na raspolaganju."
+        },
+        {
+          "id": "t8",
+          "words": [
+            "Zahvaljujem",
+            "na",
+            "brzom",
+            "odgovoru."
+          ],
+          "answer": "Zahvaljujem na brzom odgovoru."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский в официальном стиле.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Уважаемый, прошу Вас выдать мне справку.",
+          "answer": "Poštovani, molim Vas da mi izdate uverenje."
+        },
+        {
+          "id": "t2",
+          "text": "В приложении направляю запрошенные документы.",
+          "answer": "U prilogu dostavljam tražene dokumente."
+        },
+        {
+          "id": "t3",
+          "text": "Заранее благодарю за понимание.",
+          "answer": "Unapred zahvaljujem na razumevanju."
+        },
+        {
+          "id": "t4",
+          "text": "С уважением, Пётр Петрович.",
+          "answer": "S poštovanjem, Petar Petrović."
+        },
+        {
+          "id": "t5",
+          "text": "Направляю Вам на ознакомление договор.",
+          "answer": "Dostavljam Vam na uvid ugovor."
+        },
+        {
+          "id": "t6",
+          "text": "К Вашим услугам.",
+          "answer": "Stojim Vam na raspolaganju."
+        },
+        {
+          "id": "t7",
+          "text": "Благодарю за быстрый ответ.",
+          "answer": "Zahvaljujem na brzom odgovoru."
+        }
+      ]
+    }
+  ]
+}

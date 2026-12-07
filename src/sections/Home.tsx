@@ -121,7 +121,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               </span>
             </button>
           </div>
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--gold-deep))]" title="Streak">
               <Flame className="h-4 w-4 fill-current" aria-hidden="true" />
               {progress.streak}
@@ -156,26 +156,28 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
         </div>
       </header>
 
-      {/* Tabs: segmented control */}
+      {/* Tabs: segmented control (прокручивается по горизонтали на узком экране) */}
       <div className="sticky top-[calc(3rem+2px)] z-30 -mx-4 border-b border-border bg-background/95 px-4 py-2 backdrop-blur">
-        <div className="flex gap-1 rounded-full bg-secondary p-1">
-          {[
-            { onClick: onOpenVocab, icon: BookMarked, label: 'Слова' },
-            { onClick: onOpenGrammar, icon: Library, label: 'Грамматика' },
-            { onClick: onOpenTrainer, icon: Dumbbell, label: 'Тренажёр' },
-            { onClick: onOpenReading, icon: Newspaper, label: 'Чтение' },
-            { onClick: onOpenLab, icon: Beaker, label: 'Лаборатория' },
-          ].map(({ onClick, icon: TabIcon, label }) => (
-            <button
-              key={label}
-              type="button"
-              onClick={onClick}
-              className="flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full px-2 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
-            >
-              <TabIcon className="h-3.5 w-3.5" aria-hidden="true" />
-              <span className="hidden min-[420px]:inline">{label}</span>
-            </button>
-          ))}
+        <div className="overflow-x-auto scrollbar-none">
+          <div className="flex w-max min-w-full gap-1 rounded-full bg-secondary p-1">
+            {[
+              { onClick: onOpenVocab, icon: BookMarked, label: 'Слова' },
+              { onClick: onOpenGrammar, icon: Library, label: 'Грамматика' },
+              { onClick: onOpenTrainer, icon: Dumbbell, label: 'Тренажёр' },
+              { onClick: onOpenReading, icon: Newspaper, label: 'Чтение' },
+              { onClick: onOpenLab, icon: Beaker, label: 'Лаборатория' },
+            ].map(({ onClick, icon: TabIcon, label }) => (
+              <button
+                key={label}
+                type="button"
+                onClick={onClick}
+                className="flex flex-1 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-2 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-card hover:text-foreground"
+              >
+                <TabIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span className="hidden min-[420px]:inline">{label}</span>
+              </button>
+            ))}
+          </div>
         </div>
       </div>
 

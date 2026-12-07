@@ -1,0 +1,418 @@
+{
+  "id": "intermediate-18",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "prepositions",
+  "categoryTitleEn": "Prepositions",
+  "categoryTitleRu": "Предлоги",
+  "titleEn": "Prepositions in Idioms",
+  "titleSr": "Predlozi u idiomima",
+  "titleRu": "Предлоги в идиомах",
+  "rule": {
+    "summaryRu": "- В идиомах предлог закреплён традицией и не переводится буквально.\n- *izaći na kraj* (s nečim) — справиться с чем-то.\n- *pri ruci* — под рукой; *ni na kraj pameti* — и в мыслях не было.\n- *doći sebi* — прийти в себя; *na svoju ruku* — на свой страх и риск.\n- *držati do nečega* — дорожить чем-то; *u najmanju ruku* — по меньшей мере.\n- *kao iz rukava* — как из рога изобилия; *biti u toku* — быть в курсе.\n- Нельзя менять предлог или падеж: *pri ruci*, а не *pri ruka*.\n- Идиомы делают речь естественной, но их нужно употреблять к месту.",
+    "examples": [
+      {
+        "sr": "izaći na kraj",
+        "ru": ""
+      },
+      {
+        "sr": "pri ruci",
+        "ru": ""
+      },
+      {
+        "sr": "ni na kraj pameti",
+        "ru": ""
+      },
+      {
+        "sr": "doći sebi",
+        "ru": ""
+      },
+      {
+        "sr": "na svoju ruku",
+        "ru": ""
+      },
+      {
+        "sr": "držati do nečega",
+        "ru": ""
+      },
+      {
+        "sr": "u najmanju ruku",
+        "ru": ""
+      },
+      {
+        "sr": "kao iz rukava",
+        "ru": ""
+      },
+      {
+        "sr": "biti u toku",
+        "ru": ""
+      },
+      {
+        "sr": "pri ruka",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный предлог или форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ne mogu da izađem ___ kraj s tim problemom.",
+          "options": [
+            "na",
+            "u",
+            "s"
+          ],
+          "answer": "na"
+        },
+        {
+          "id": "t2",
+          "text": "On mi je uvek pri ___.",
+          "options": [
+            "ruci",
+            "ruka",
+            "ruke"
+          ],
+          "answer": "ruci"
+        },
+        {
+          "id": "t3",
+          "text": "To mi nije bilo ni ___ kraj pameti.",
+          "options": [
+            "na",
+            "u",
+            "s"
+          ],
+          "answer": "na"
+        },
+        {
+          "id": "t4",
+          "text": "Došao je sebi ___ nekoliko minuta.",
+          "options": [
+            "za",
+            "po",
+            "iz"
+          ],
+          "answer": "za"
+        },
+        {
+          "id": "t5",
+          "text": "Ona je sve uradila ___ svoju ruku.",
+          "options": [
+            "na",
+            "u",
+            "pod"
+          ],
+          "answer": "na"
+        },
+        {
+          "id": "t6",
+          "text": "Držim ___ svoje reči.",
+          "options": [
+            "do",
+            "na",
+            "u"
+          ],
+          "answer": "do"
+        },
+        {
+          "id": "t7",
+          "text": "Uradili smo to u najmanju ___.",
+          "options": [
+            "ruku",
+            "ruka",
+            "ruci"
+          ],
+          "answer": "ruku"
+        },
+        {
+          "id": "t8",
+          "text": "Posao mu ide kao iz ___.",
+          "options": [
+            "rukava",
+            "ruke",
+            "ruku"
+          ],
+          "answer": "rukava"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте пропущенный предлог или форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ne mogu da izađem ___ kraj s tim problemom. (na)",
+          "answer": "na"
+        },
+        {
+          "id": "t2",
+          "text": "On mi je uvek pri ___. (ruci)",
+          "answer": "ruci"
+        },
+        {
+          "id": "t3",
+          "text": "To mi nije bilo ni ___ kraj pameti. (na)",
+          "answer": "na"
+        },
+        {
+          "id": "t4",
+          "text": "Došao je sebi ___ nekoliko minuta. (za)",
+          "answer": "za"
+        },
+        {
+          "id": "t5",
+          "text": "Ona je sve uradila ___ svoju ruku. (na)",
+          "answer": "na"
+        },
+        {
+          "id": "t6",
+          "text": "Držim ___ svoje reči. (do)",
+          "answer": "do"
+        },
+        {
+          "id": "t7",
+          "text": "Uradili smo to u najmanju ___. (ruku)",
+          "answer": "ruku"
+        },
+        {
+          "id": "t8",
+          "text": "Posao mu ide kao iz ___. (rukava)",
+          "answer": "rukava"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite idiom sa značenjem",
+      "instructionRu": "Соедините идиому с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "izaći na kraj",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "справиться"
+        },
+        {
+          "id": "t2",
+          "text": "pri ruci",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "под рукой"
+        },
+        {
+          "id": "t3",
+          "text": "ni na kraj pameti",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "и в мыслях не было"
+        },
+        {
+          "id": "t4",
+          "text": "na svoju ruku",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "на свой страх и риск"
+        },
+        {
+          "id": "t5",
+          "text": "držati do",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "дорожить"
+        },
+        {
+          "id": "t6",
+          "text": "u najmanju ruku",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "по меньшей мере"
+        },
+        {
+          "id": "t7",
+          "text": "kao iz rukava",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "как из рога изобилия"
+        },
+        {
+          "id": "t8",
+          "text": "biti u toku",
+          "options": [
+            "справиться",
+            "под рукой",
+            "и в мыслях не было",
+            "на свой страх и риск",
+            "дорожить",
+            "по меньшей мере",
+            "как из рога изобилия",
+            "быть в курсе"
+          ],
+          "answer": "быть в курсе"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в идиоме.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ne mogu da izađem u kraj s tim problemom.",
+          "answer": "Ne mogu da izađem na kraj s tim problemom."
+        },
+        {
+          "id": "t2",
+          "text": "On mi je uvek pri ruka.",
+          "answer": "On mi je uvek pri ruci."
+        },
+        {
+          "id": "t3",
+          "text": "To mi nije bilo ni u kraj pameti.",
+          "answer": "To mi nije bilo ni na kraj pameti."
+        },
+        {
+          "id": "t4",
+          "text": "Došao je sebi na nekoliko minuta.",
+          "answer": "Došao je sebi za nekoliko minuta."
+        },
+        {
+          "id": "t5",
+          "text": "Ona je sve uradila u svoju ruku.",
+          "answer": "Ona je sve uradila na svoju ruku."
+        },
+        {
+          "id": "t6",
+          "text": "Držim na svoje reči.",
+          "answer": "Držim do svoje reči."
+        },
+        {
+          "id": "t7",
+          "text": "Uradili smo to u najmanju ruka.",
+          "answer": "Uradili smo to u najmanju ruku."
+        },
+        {
+          "id": "t8",
+          "text": "Posao mu ide kao iz ruke.",
+          "answer": "Posao mu ide kao iz rukava."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я не могу справиться с этой проблемой.",
+          "answer": "Ne mogu da izađem na kraj s tim problemom."
+        },
+        {
+          "id": "t2",
+          "text": "Он всегда у меня под рукой.",
+          "answer": "On mi je uvek pri ruci."
+        },
+        {
+          "id": "t3",
+          "text": "Мне это и в мыслях не было.",
+          "answer": "To mi nije bilo ni na kraj pameti."
+        },
+        {
+          "id": "t4",
+          "text": "Он пришёл в себя через несколько минут.",
+          "answer": "Došao je sebi za nekoliko minuta."
+        },
+        {
+          "id": "t5",
+          "text": "Она всё сделала на свой страх и риск.",
+          "answer": "Ona je sve uradila na svoju ruku."
+        },
+        {
+          "id": "t6",
+          "text": "Я дорожу своим словом.",
+          "answer": "Držim do svoje reči."
+        },
+        {
+          "id": "t7",
+          "text": "Мы сделали это по меньшей мере.",
+          "answer": "Uradili smo to u najmanju ruku."
+        },
+        {
+          "id": "t8",
+          "text": "У него всё идёт как из рога изобилия.",
+          "answer": "Sve mu ide kao iz rukava."
+        }
+      ]
+    }
+  ]
+}

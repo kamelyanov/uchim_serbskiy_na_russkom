@@ -1,0 +1,337 @@
+{
+  "id": "intermediate-05",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "syntax",
+  "categoryTitleEn": "Syntax",
+  "categoryTitleRu": "Синтаксис",
+  "titleEn": "Inversion",
+  "titleSr": "Inverzija",
+  "titleRu": "Инверсия",
+  "rule": {
+    "summaryRu": "- **Инверсия** — обратный порядок: сказуемое перед подлежащим.\n- В книжном и повествовательном стиле: *Došao je Marko.* *Bio je jednom jedan car.*\n- После обстоятельства в начале: *Tada je Marko ustao.* *U sobu je ušao čovek.*\n- В вопросах: *Je li Marko došao?*\n- Энклитики сохраняют второе место в клаузе: *Došao je Marko.*\n- Инверсия используется для эмфазы и в сказках, но не должна разрывать энклитики.",
+    "examples": [
+      {
+        "sr": "Došao je Marko.",
+        "ru": ""
+      },
+      {
+        "sr": "Bio je jednom jedan car.",
+        "ru": ""
+      },
+      {
+        "sr": "Tada je Marko ustao.",
+        "ru": ""
+      },
+      {
+        "sr": "U sobu je ušao čovek.",
+        "ru": ""
+      },
+      {
+        "sr": "Je li Marko došao?",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную реченицу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Došao je Marko.",
+            "Došao Marko je.",
+            "Je došao Marko."
+          ],
+          "answer": "Došao je Marko."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Bio je jednom jedan car.",
+            "Bio jednom je jedan car.",
+            "Je bio jednom jedan car."
+          ],
+          "answer": "Bio je jednom jedan car."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Je li Marko došao?",
+            "Li je Marko došao?",
+            "Je Marko li došao?"
+          ],
+          "answer": "Je li Marko došao?"
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Tada je Marko ustao.",
+            "Tada Marko je ustao.",
+            "Tada je ustao Marko je."
+          ],
+          "answer": "Tada je Marko ustao."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Lepo je vreme.",
+            "Lepo vreme je.",
+            "Je lepo vreme."
+          ],
+          "answer": "Lepo je vreme."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "U sobu je ušao čovek.",
+            "U sobu ušao je čovek.",
+            "U sobu je čovek ušao je."
+          ],
+          "answer": "U sobu je ušao čovek."
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Došla su deca.",
+            "Došli deca su.",
+            "Su došla deca."
+          ],
+          "answer": "Došla su deca."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica ispravna?",
+          "options": [
+            "Marko je došao.",
+            "Marko došao je.",
+            "Je Marko došao."
+          ],
+          "answer": "Marko je došao."
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "je",
+            "Došao",
+            "Marko"
+          ],
+          "answer": "Došao je Marko."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "je",
+            "Bio",
+            "jednom",
+            "jedan",
+            "car"
+          ],
+          "answer": "Bio je jednom jedan car."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "je",
+            "U",
+            "sobu",
+            "ušao",
+            "čovek"
+          ],
+          "answer": "U sobu je ušao čovek."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "su",
+            "Došla",
+            "deca"
+          ],
+          "answer": "Došla su deca."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "je",
+            "Tada",
+            "Marko",
+            "ustao"
+          ],
+          "answer": "Tada je Marko ustao."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "li",
+            "Je",
+            "Marko",
+            "došao"
+          ],
+          "answer": "Je li Marko došao?"
+        },
+        {
+          "id": "t7",
+          "words": [
+            "je",
+            "Lepo",
+            "vreme"
+          ],
+          "answer": "Lepo je vreme."
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Измените порядок слов, вынеся сказуемое вперёд.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Marko je došao.",
+          "answer": "Došao je Marko."
+        },
+        {
+          "id": "t2",
+          "text": "Jedan car je bio jednom.",
+          "answer": "Bio je jednom jedan car."
+        },
+        {
+          "id": "t3",
+          "text": "Čovek je ušao u sobu.",
+          "answer": "U sobu je ušao čovek."
+        },
+        {
+          "id": "t4",
+          "text": "Deca su došla.",
+          "answer": "Došla su deca."
+        },
+        {
+          "id": "t5",
+          "text": "Marko je tada ustao.",
+          "answer": "Tada je Marko ustao."
+        },
+        {
+          "id": "t6",
+          "text": "Vreme je lepo.",
+          "answer": "Lepo je vreme."
+        },
+        {
+          "id": "t7",
+          "text": "Ana je otvorila vrata.",
+          "answer": "Vrata je otvorila Ana."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в порядке слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Došao Marko je.",
+          "answer": "Došao je Marko."
+        },
+        {
+          "id": "t2",
+          "text": "Bio jednom je jedan car.",
+          "answer": "Bio je jednom jedan car."
+        },
+        {
+          "id": "t3",
+          "text": "Li je Marko došao?",
+          "answer": "Je li Marko došao?"
+        },
+        {
+          "id": "t4",
+          "text": "U sobu ušao je čovek.",
+          "answer": "U sobu je ušao čovek."
+        },
+        {
+          "id": "t5",
+          "text": "Došli deca su.",
+          "answer": "Došla su deca."
+        },
+        {
+          "id": "t6",
+          "text": "Tada Marko je ustao.",
+          "answer": "Tada je Marko ustao."
+        },
+        {
+          "id": "t7",
+          "text": "Lepo vreme je.",
+          "answer": "Lepo je vreme."
+        },
+        {
+          "id": "t8",
+          "text": "Je Marko došao.",
+          "answer": "Marko je došao."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Пришёл Марко.",
+          "answer": "Došao je Marko."
+        },
+        {
+          "id": "t2",
+          "text": "Жил-был один цар.",
+          "answer": "Bio je jednom jedan car."
+        },
+        {
+          "id": "t3",
+          "text": "В комнату вошёл человек.",
+          "answer": "U sobu je ušao čovek."
+        },
+        {
+          "id": "t4",
+          "text": "Пришли дети.",
+          "answer": "Došla su deca."
+        },
+        {
+          "id": "t5",
+          "text": "Тогда Марко встал.",
+          "answer": "Tada je Marko ustao."
+        },
+        {
+          "id": "t6",
+          "text": "Погода красивая.",
+          "answer": "Lepo je vreme."
+        },
+        {
+          "id": "t7",
+          "text": "Марко пришёл?",
+          "answer": "Je li Marko došao?"
+        }
+      ]
+    }
+  ]
+}

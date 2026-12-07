@@ -1,0 +1,390 @@
+{
+  "id": "upper-intermediate-06",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "Idioms",
+  "titleSr": "Idiomi",
+  "titleRu": "Идиомы",
+  "rule": {
+    "summaryRu": "- Идиома — устойчивое выражение, смысл которого не выводится из суммы слов.\n- *biti u sedmom nebu* — быть на седьмом небе.\n- *praviti od muve slona* — делать из мухи слона.\n- *kupiti mačku u vreći* — купить кота в мешке.\n- *držati jezik za zubima* — держать язык за зубами.\n- *ne videti dalje od nosa* — не видеть дальше своего носа.\n- *nemati dlake na jeziku* — говорить прямо, не стесняясь.\n- *gledati kroz prste* — смотреть сквозь пальцы.\n- *kao pas i mačka* — как кошка с собакой.",
+    "examples": [
+      {
+        "sr": "biti u sedmom nebu",
+        "ru": ""
+      },
+      {
+        "sr": "praviti od muve slona",
+        "ru": ""
+      },
+      {
+        "sr": "kupiti mačku u vreći",
+        "ru": ""
+      },
+      {
+        "sr": "držati jezik za zubima",
+        "ru": ""
+      },
+      {
+        "sr": "ne videti dalje od nosa",
+        "ru": ""
+      },
+      {
+        "sr": "nemati dlake na jeziku",
+        "ru": ""
+      },
+      {
+        "sr": "gledati kroz prste",
+        "ru": ""
+      },
+      {
+        "sr": "kao pas i mačka",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную идиому.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ничего не видеть дальше своего носа",
+          "options": [
+            "ne videti dalje od nosa",
+            "ne videti ispod nosa",
+            "ne videti preko nosa"
+          ],
+          "answer": "ne videti dalje od nosa"
+        },
+        {
+          "id": "t2",
+          "text": "Быть на седьмом небе",
+          "options": [
+            "biti u sedmom nebu",
+            "biti na sedmom nebu",
+            "biti pod sedmim nebom"
+          ],
+          "answer": "biti u sedmom nebu"
+        },
+        {
+          "id": "t3",
+          "text": "Делать из мухи слона",
+          "options": [
+            "praviti od muve slona",
+            "praviti od slona muvu",
+            "praviti muvi slona"
+          ],
+          "answer": "praviti od muve slona"
+        },
+        {
+          "id": "t4",
+          "text": "Купить кота в мешке",
+          "options": [
+            "kupiti mačku u vreći",
+            "kupiti psa u vreći",
+            "kupiti mačku u torbi"
+          ],
+          "answer": "kupiti mačku u vreći"
+        },
+        {
+          "id": "t5",
+          "text": "Держать язык за зубами",
+          "options": [
+            "držati jezik za zubima",
+            "držati zube za jezikom",
+            "držati jezik u ustima"
+          ],
+          "answer": "držati jezik za zubima"
+        },
+        {
+          "id": "t6",
+          "text": "Как кошка с собакой",
+          "options": [
+            "kao pas i mačka",
+            "kao mačka i miš",
+            "kao pas i konj"
+          ],
+          "answer": "kao pas i mačka"
+        },
+        {
+          "id": "t7",
+          "text": "Говорить прямо",
+          "options": [
+            "nemati dlake na jeziku",
+            "nemati zuba na jeziku",
+            "nemati reči na jeziku"
+          ],
+          "answer": "nemati dlake na jeziku"
+        },
+        {
+          "id": "t8",
+          "text": "Смотреть сквозь пальцы",
+          "options": [
+            "gledati kroz prste",
+            "gledati kroz ruke",
+            "gledati kroz oči"
+          ],
+          "answer": "gledati kroz prste"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте пропущенное слово в идиому.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "biti u sedmom ___ (nebo)",
+          "answer": "nebu"
+        },
+        {
+          "id": "t2",
+          "text": "praviti od muve ___ (slon)",
+          "answer": "slona"
+        },
+        {
+          "id": "t3",
+          "text": "kupiti mačku u ___ (vreća)",
+          "answer": "vreći"
+        },
+        {
+          "id": "t4",
+          "text": "držati jezik za ___ (zubi)",
+          "answer": "zubima"
+        },
+        {
+          "id": "t5",
+          "text": "ne videti dalje od ___ (nos)",
+          "answer": "nosa"
+        },
+        {
+          "id": "t6",
+          "text": "nemati dlake na ___ (jezik)",
+          "answer": "jeziku"
+        },
+        {
+          "id": "t7",
+          "text": "gledati kroz ___ (prsti)",
+          "answer": "prste"
+        },
+        {
+          "id": "t8",
+          "text": "kao pas i ___ (mačka)",
+          "answer": "mačka"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite idiom sa značenjem",
+      "instructionRu": "Соедините идиому с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "biti u sedmom nebu",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "быть на седьмом небе"
+        },
+        {
+          "id": "t2",
+          "text": "praviti od muve slona",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "делать из мухи слона"
+        },
+        {
+          "id": "t3",
+          "text": "kupiti mačku u vreći",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "купить кота в мешке"
+        },
+        {
+          "id": "t4",
+          "text": "držati jezik za zubima",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "держать язык за зубами"
+        },
+        {
+          "id": "t5",
+          "text": "ne videti dalje od nosa",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "не видеть дальше своего носа"
+        },
+        {
+          "id": "t6",
+          "text": "nemati dlake na jeziku",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "говорить прямо"
+        },
+        {
+          "id": "t7",
+          "text": "gledati kroz prste",
+          "options": [
+            "быть на седьмом небе",
+            "делать из мухи слона",
+            "купить кота в мешке",
+            "держать язык за зубами",
+            "не видеть дальше своего носа",
+            "говорить прямо",
+            "смотреть сквозь пальцы",
+            "как кошка с собакой"
+          ],
+          "answer": "смотреть сквозь пальцы"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в идиоме.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je na sedmom nebu.",
+          "answer": "On je u sedmom nebu."
+        },
+        {
+          "id": "t2",
+          "text": "Pravimo od slona muvu.",
+          "answer": "Pravimo od muve slona."
+        },
+        {
+          "id": "t3",
+          "text": "Kupio je mačku u torbi.",
+          "answer": "Kupio je mačku u vreći."
+        },
+        {
+          "id": "t4",
+          "text": "Drži jezik pod zubima.",
+          "answer": "Drži jezik za zubima."
+        },
+        {
+          "id": "t5",
+          "text": "Ne vidi dalje od prsta.",
+          "answer": "Ne vidi dalje od nosa."
+        },
+        {
+          "id": "t6",
+          "text": "On nema dlake na zubu.",
+          "answer": "On nema dlake na jeziku."
+        },
+        {
+          "id": "t7",
+          "text": "Gleda kroz ruke.",
+          "answer": "Gleda kroz prste."
+        },
+        {
+          "id": "t8",
+          "text": "Kao mačka i pas.",
+          "answer": "Kao pas i mačka."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Он на седьмом небе.",
+          "answer": "On je u sedmom nebu."
+        },
+        {
+          "id": "t2",
+          "text": "Не делай из мухи слона.",
+          "answer": "Ne pravi od muve slona."
+        },
+        {
+          "id": "t3",
+          "text": "Он купил кота в мешке.",
+          "answer": "Kupio je mačku u vreći."
+        },
+        {
+          "id": "t4",
+          "text": "Держи язык за зубами.",
+          "answer": "Drži jezik za zubima."
+        },
+        {
+          "id": "t5",
+          "text": "Она не видит дальше своего носа.",
+          "answer": "Ona ne vidi dalje od nosa."
+        },
+        {
+          "id": "t6",
+          "text": "Он говорит прямо.",
+          "answer": "On nema dlake na jeziku."
+        },
+        {
+          "id": "t7",
+          "text": "Смотреть сквозь пальцы.",
+          "answer": "Gledati kroz prste."
+        }
+      ]
+    }
+  ]
+}

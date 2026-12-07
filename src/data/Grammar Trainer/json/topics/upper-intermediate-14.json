@@ -1,0 +1,403 @@
+{
+  "id": "upper-intermediate-14",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "grammar",
+  "categoryTitleEn": "Grammar",
+  "categoryTitleRu": "Грамматика",
+  "titleEn": "Complex Verb Forms",
+  "titleSr": "Složeni glagolski oblici",
+  "titleRu": "Сложные глагольные формы",
+  "rule": {
+    "summaryRu": "- **Futur II:** *budem* + причастие: *Kad budem završio, javiću ti.*\n- **Pluskvamperfekat:** *bio sam* + причастие: *On je rekao da je bio došao ranije.*\n- **Kondicional II:** *bio bih* + причастие: *Da sam znao, bio bih došao.*\n- **Пассив:** *biti* + страдательное причастие: *Kuća je izgrađena.*\n- В сложных формах причастие согласуется с подлежащим: *bio/bila/bili.*\n- Futur II употребляется в придаточных времени и условия после *kad, ako, dok.*",
+    "examples": [
+      {
+        "sr": "budem",
+        "ru": ""
+      },
+      {
+        "sr": "Kad budem završio, javiću ti.",
+        "ru": ""
+      },
+      {
+        "sr": "bio sam",
+        "ru": ""
+      },
+      {
+        "sr": "On je rekao da je bio došao ranije.",
+        "ru": ""
+      },
+      {
+        "sr": "bio bih",
+        "ru": ""
+      },
+      {
+        "sr": "Da sam znao, bio bih došao.",
+        "ru": ""
+      },
+      {
+        "sr": "biti",
+        "ru": ""
+      },
+      {
+        "sr": "Kuća je izgrađena.",
+        "ru": ""
+      },
+      {
+        "sr": "bio/bila/bili.",
+        "ru": ""
+      },
+      {
+        "sr": "kad, ako, dok.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную сложную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ završio posao, javiću ti.",
+          "options": [
+            "budem",
+            "sam",
+            "bih"
+          ],
+          "answer": "budem"
+        },
+        {
+          "id": "t2",
+          "text": "On je rekao da ___ došao ranije.",
+          "options": [
+            "je bio",
+            "bio",
+            "bi bio"
+          ],
+          "answer": "je bio"
+        },
+        {
+          "id": "t3",
+          "text": "Da sam znao, ___ došao.",
+          "options": [
+            "bio bih",
+            "bih bio",
+            "sam bio"
+          ],
+          "answer": "bio bih"
+        },
+        {
+          "id": "t4",
+          "text": "Kuća ___ izgrađena prošle godine.",
+          "options": [
+            "je",
+            "je bila",
+            "bila"
+          ],
+          "answer": "je"
+        },
+        {
+          "id": "t5",
+          "text": "Ako ___ kiša, ostaćemo.",
+          "options": [
+            "bude padala",
+            "padala",
+            "bi padala"
+          ],
+          "answer": "bude padala"
+        },
+        {
+          "id": "t6",
+          "text": "On je rekao da ___ već otišao.",
+          "options": [
+            "je bio",
+            "bio",
+            "bi bio"
+          ],
+          "answer": "je bio"
+        },
+        {
+          "id": "t7",
+          "text": "Da smo krenuli ranije, ___ stigli.",
+          "options": [
+            "bismo bili",
+            "smo",
+            "ćemo"
+          ],
+          "answer": "bismo bili"
+        },
+        {
+          "id": "t8",
+          "text": "Pismo ___ napisano juče.",
+          "options": [
+            "je",
+            "je bilo",
+            "bilo"
+          ],
+          "answer": "je"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в нужную сложную форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad ___ (završiti) posao, javiću ti.",
+          "answer": "budem završio"
+        },
+        {
+          "id": "t2",
+          "text": "On je rekao da ___ (doći) ranije.",
+          "answer": "je bio došao"
+        },
+        {
+          "id": "t3",
+          "text": "Da sam znao, ___ (doći).",
+          "answer": "bio bih došao"
+        },
+        {
+          "id": "t4",
+          "text": "Kuća ___ (izgraditi) prošle godine.",
+          "answer": "je izgrađena"
+        },
+        {
+          "id": "t5",
+          "text": "Ako ___ (padati) kiša, ostaćemo.",
+          "answer": "bude padala"
+        },
+        {
+          "id": "t6",
+          "text": "On je rekao da ___ (otići) već.",
+          "answer": "je bio otišao"
+        },
+        {
+          "id": "t7",
+          "text": "Da smo krenuli ranije, ___ (stići).",
+          "answer": "bismo bili stigli"
+        },
+        {
+          "id": "t8",
+          "text": "Pismo ___ (napisati) juče.",
+          "answer": "je napisano"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite formu sa značenjem",
+      "instructionRu": "Соедините сложную форму с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad budem završio",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "когда закончу"
+        },
+        {
+          "id": "t2",
+          "text": "Bio sam završio",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "я закончил (предпрошедшее)"
+        },
+        {
+          "id": "t3",
+          "text": "Bio bih završio",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "я бы закончил (нереальное прошлое)"
+        },
+        {
+          "id": "t4",
+          "text": "Kuća je izgrađena",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "дом построен"
+        },
+        {
+          "id": "t5",
+          "text": "Ako bude padala kiša",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "если пойдёт дождь"
+        },
+        {
+          "id": "t6",
+          "text": "Bili bismo stigli",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "мы бы успели"
+        },
+        {
+          "id": "t7",
+          "text": "Pismo je napisano",
+          "options": [
+            "когда закончу",
+            "я закончил (предпрошедшее)",
+            "я бы закончил (нереальное прошлое)",
+            "дом построен",
+            "если пойдёт дождь",
+            "мы бы успели",
+            "письмо написано",
+            "когда закончишь"
+          ],
+          "answer": "письмо написано"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в сложной форме.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Kad sam završio posao, javiću ti.",
+          "answer": "Kad budem završio posao, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "On je rekao da bio je došao ranije.",
+          "answer": "On je rekao da je bio došao ranije."
+        },
+        {
+          "id": "t3",
+          "text": "Da sam znao, bih bio došao.",
+          "answer": "Da sam znao, bio bih došao."
+        },
+        {
+          "id": "t4",
+          "text": "Kuća je izgradila prošle godine.",
+          "answer": "Kuća je izgrađena prošle godine."
+        },
+        {
+          "id": "t5",
+          "text": "Ako padala bude kiša, ostaćemo.",
+          "answer": "Ako bude padala kiša, ostaćemo."
+        },
+        {
+          "id": "t6",
+          "text": "On je rekao da bio je otišao već.",
+          "answer": "On je rekao da je bio otišao već."
+        },
+        {
+          "id": "t7",
+          "text": "Da smo krenuli ranije, bismo bili stigli.",
+          "answer": "Da smo krenuli ranije, bili bismo stigli."
+        },
+        {
+          "id": "t8",
+          "text": "Pismo je napisala juče.",
+          "answer": "Pismo je napisano juče."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Когда закончу работу, я сообщу тебе.",
+          "answer": "Kad budem završio posao, javiću ti."
+        },
+        {
+          "id": "t2",
+          "text": "Он сказал, что пришёл раньше.",
+          "answer": "On je rekao da je bio došao ranije."
+        },
+        {
+          "id": "t3",
+          "text": "Если бы я знал, я бы пришёл.",
+          "answer": "Da sam znao, bio bih došao."
+        },
+        {
+          "id": "t4",
+          "text": "Дом был построен в прошлом году.",
+          "answer": "Kuća je bila izgrađena prošle godine."
+        },
+        {
+          "id": "t5",
+          "text": "Если пойдёт дождь, мы останемся.",
+          "answer": "Ako bude padala kiša, ostaćemo."
+        },
+        {
+          "id": "t6",
+          "text": "Он сказал, что уже ушёл.",
+          "answer": "On je rekao da je bio otišao."
+        },
+        {
+          "id": "t7",
+          "text": "Если бы мы вышли раньше, мы бы успели.",
+          "answer": "Da smo krenuli ranije, bili bismo stigli."
+        },
+        {
+          "id": "t8",
+          "text": "Письмо было написано вчера.",
+          "answer": "Pismo je bilo napisano juče."
+        }
+      ]
+    }
+  ]
+}

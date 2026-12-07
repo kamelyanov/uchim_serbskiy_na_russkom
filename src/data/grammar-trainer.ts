@@ -1,4 +1,10 @@
-export type TrainerLevelId = 'beginner' | 'elementary' | 'pre-intermediate';
+export type TrainerLevelId =
+  | 'beginner'
+  | 'elementary'
+  | 'pre-intermediate'
+  | 'intermediate'
+  | 'upper-intermediate'
+  | 'advanced';
 
 export interface TrainerLevelMeta {
   id: TrainerLevelId;
@@ -105,7 +111,14 @@ export async function loadAllTrainerTopicMetas(): Promise<TrainerTopicMeta[]> {
     const t = ((mod as unknown as { default?: TrainerTopic }).default ?? mod) as TrainerTopic;
     return t;
   }));
-  const levelTitle: Record<string, string> = { beginner: 'Beginner', elementary: 'Elementary', 'pre-intermediate': 'Pre-Intermediate' };
+  const levelTitle: Record<string, string> = {
+    beginner: 'Beginner',
+    elementary: 'Elementary',
+    'pre-intermediate': 'Pre-Intermediate',
+    intermediate: 'Intermediate',
+    'upper-intermediate': 'Upper-Intermediate',
+    advanced: 'Advanced',
+  };
   return topics.map((t) => ({
     id: t.id,
     level: t.level,
@@ -122,9 +135,19 @@ export async function loadAllTrainerTopicMetas(): Promise<TrainerTopicMeta[]> {
   }));
 }
 
-export const LEVEL_ORDER: TrainerLevelId[] = ['beginner', 'elementary', 'pre-intermediate'];
+export const LEVEL_ORDER: TrainerLevelId[] = [
+  'beginner',
+  'elementary',
+  'pre-intermediate',
+  'intermediate',
+  'upper-intermediate',
+  'advanced',
+];
 export const LEVEL_LABELS: Record<TrainerLevelId, string> = {
   beginner: 'Beginner (A1)',
   elementary: 'Elementary (A2)',
   'pre-intermediate': 'Pre-Intermediate (B1)',
+  intermediate: 'Intermediate (B1+)',
+  'upper-intermediate': 'Upper-Intermediate (B2)',
+  advanced: 'Advanced (C1)',
 };

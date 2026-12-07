@@ -1,0 +1,337 @@
+{
+  "id": "upper-intermediate-03",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "style",
+  "categoryTitleEn": "Style",
+  "categoryTitleRu": "Стиль",
+  "titleEn": "Spelling: č and ć",
+  "titleSr": "Pravopis: č i ć",
+  "titleRu": "Правописание: č и ć",
+  "rule": {
+    "summaryRu": "- **č** — твёрдое шипящее, **ć** — мягкое. Это разные буквы, и их нельзя заменять друг другом.\n- **č** пишется в словах: *čovek, čitati, čaj, čarapa, čekati, čudan, četiri, čist.*\n- **ć** пишется в словах: *noć, moć, pomoć, reći, doći, kuća, voće, peć, sveća.*\n- Часто встречаются пары: *ča — ća, ču — ću, či — ći*.\n- В формах будущего времени пишется **ć**: *doći ću, reći ćeš, videćeš.*",
+    "examples": [
+      {
+        "sr": "čovek, čitati, čaj, čarapa, čekati, čudan, četiri, čist.",
+        "ru": ""
+      },
+      {
+        "sr": "noć, moć, pomoć, reći, doći, kuća, voće, peć, sveća.",
+        "ru": ""
+      },
+      {
+        "sr": "ča — ća, ču — ću, či — ći",
+        "ru": ""
+      },
+      {
+        "sr": "doći ću, reći ćeš, videćeš.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильную букву.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ovek",
+          "options": [
+            "č",
+            "ć",
+            "dž"
+          ],
+          "answer": "č"
+        },
+        {
+          "id": "t2",
+          "text": "no___",
+          "options": [
+            "ć",
+            "č",
+            "dž"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t3",
+          "text": "___itati",
+          "options": [
+            "č",
+            "ć",
+            "dž"
+          ],
+          "answer": "č"
+        },
+        {
+          "id": "t4",
+          "text": "ku___a",
+          "options": [
+            "ć",
+            "č",
+            "dž"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t5",
+          "text": "re___i",
+          "options": [
+            "ć",
+            "č",
+            "dž"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t6",
+          "text": "___aj",
+          "options": [
+            "č",
+            "ć",
+            "dž"
+          ],
+          "answer": "č"
+        },
+        {
+          "id": "t7",
+          "text": "mo___",
+          "options": [
+            "ć",
+            "č",
+            "dž"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t8",
+          "text": "___arapa",
+          "options": [
+            "č",
+            "ć",
+            "dž"
+          ],
+          "answer": "č"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте č или ć.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ovek",
+          "answer": "čovek"
+        },
+        {
+          "id": "t2",
+          "text": "no___",
+          "answer": "noć"
+        },
+        {
+          "id": "t3",
+          "text": "___itati",
+          "answer": "čitati"
+        },
+        {
+          "id": "t4",
+          "text": "ku___a",
+          "answer": "kuća"
+        },
+        {
+          "id": "t5",
+          "text": "re___i",
+          "answer": "reći"
+        },
+        {
+          "id": "t6",
+          "text": "___aj",
+          "answer": "čaj"
+        },
+        {
+          "id": "t7",
+          "text": "mo___",
+          "answer": "moć"
+        },
+        {
+          "id": "t8",
+          "text": "___arapa",
+          "answer": "čarapa"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite reč sa slovom",
+      "instructionRu": "Определите, с какой буквой пишется слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "čovek",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "č"
+        },
+        {
+          "id": "t2",
+          "text": "noć",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t3",
+          "text": "čaj",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "č"
+        },
+        {
+          "id": "t4",
+          "text": "kuća",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t5",
+          "text": "čitati",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "č"
+        },
+        {
+          "id": "t6",
+          "text": "reći",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "ć"
+        },
+        {
+          "id": "t7",
+          "text": "moć",
+          "options": [
+            "č",
+            "ć"
+          ],
+          "answer": "ć"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в написании č/ć.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Ćovek je došao.",
+          "answer": "Čovek je došao."
+        },
+        {
+          "id": "t2",
+          "text": "Noč je bila hladna.",
+          "answer": "Noć je bila hladna."
+        },
+        {
+          "id": "t3",
+          "text": "Kuča je velika.",
+          "answer": "Kuća je velika."
+        },
+        {
+          "id": "t4",
+          "text": "Moč je velika.",
+          "answer": "Moć je velika."
+        },
+        {
+          "id": "t5",
+          "text": "Reči mi istinu.",
+          "answer": "Reci mi istinu."
+        },
+        {
+          "id": "t6",
+          "text": "Ćekam autobus.",
+          "answer": "Čekam autobus."
+        },
+        {
+          "id": "t7",
+          "text": "Voče je zdravo.",
+          "answer": "Voće je zdravo."
+        },
+        {
+          "id": "t8",
+          "text": "Peč je topla.",
+          "answer": "Peć je topla."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "человек",
+          "answer": "čovek"
+        },
+        {
+          "id": "t2",
+          "text": "ночь",
+          "answer": "noć"
+        },
+        {
+          "id": "t3",
+          "text": "читать",
+          "answer": "čitati"
+        },
+        {
+          "id": "t4",
+          "text": "дом",
+          "answer": "kuća"
+        },
+        {
+          "id": "t5",
+          "text": "сказать",
+          "answer": "reći"
+        },
+        {
+          "id": "t6",
+          "text": "чай",
+          "answer": "čaj"
+        },
+        {
+          "id": "t7",
+          "text": "помощь",
+          "answer": "pomoć"
+        },
+        {
+          "id": "t8",
+          "text": "носок",
+          "answer": "čarapa"
+        }
+      ]
+    }
+  ]
+}

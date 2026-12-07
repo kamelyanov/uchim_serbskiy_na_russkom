@@ -1,0 +1,5653 @@
+{
+  "level": "upper-intermediate",
+  "title": "Upper-Intermediate",
+  "cefr": "B2",
+  "topicsCount": 15,
+  "exercisesCount": 75,
+  "tasksCount": 574,
+  "topics": [
+    {
+      "id": "upper-intermediate-01",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "style",
+      "categoryTitleEn": "Style",
+      "categoryTitleRu": "Стиль",
+      "titleEn": "Word Order Stylistics",
+      "titleSr": "Stilistika reda reči",
+      "titleRu": "Стилистика порядка слов",
+      "rule": {
+        "summaryRu": "- Нейтральный порядок: **подлежащее + сказуемое + дополнение**. — *Marko je kupio knjigu.*\n- Известное (тема) стоит в начале, новое (рема) — в конце. — *Knjigu je kupio Marko.*\n- Энклитики всегда на втором месте: *Ona mi je dala knjigu.*\n- Обстоятельство времени или места можно вынести в начало: *Juče smo išli u bioskop.*\n- Инверсия используется для эмфазы и в книжном стиле: *Došao je Marko.*\n- Вопрос с *da li* сохраняет порядок энклитик: *Da li si ga video?*",
+        "examples": [
+          {
+            "sr": "Marko je kupio knjigu.",
+            "ru": ""
+          },
+          {
+            "sr": "Knjigu je kupio Marko.",
+            "ru": ""
+          },
+          {
+            "sr": "Ona mi je dala knjigu.",
+            "ru": ""
+          },
+          {
+            "sr": "Juče smo išli u bioskop.",
+            "ru": ""
+          },
+          {
+            "sr": "Došao je Marko.",
+            "ru": ""
+          },
+          {
+            "sr": "da li",
+            "ru": ""
+          },
+          {
+            "sr": "Da li si ga video?",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите стилистически правильный вариант.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Marko je kupio knjigu.",
+                "Marko kupio je knjigu.",
+                "Je Marko kupio knjigu."
+              ],
+              "answer": "Marko je kupio knjigu."
+            },
+            {
+              "id": "t2",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Juče smo išli u bioskop.",
+                "Juče smo u bioskop išli.",
+                "Smo juče išli u bioskop."
+              ],
+              "answer": "Juče smo išli u bioskop."
+            },
+            {
+              "id": "t3",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Ona mi je dala knjigu.",
+                "Ona je mi dala knjigu.",
+                "Ona mi dala je knjigu."
+              ],
+              "answer": "Ona mi je dala knjigu."
+            },
+            {
+              "id": "t4",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Knjigu je kupio Marko.",
+                "Knjigu kupio je Marko.",
+                "Je knjigu kupio Marko."
+              ],
+              "answer": "Knjigu je kupio Marko."
+            },
+            {
+              "id": "t5",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "U parku su se deca igrala.",
+                "U parku su deca se igrala.",
+                "U parku deca su se igrala."
+              ],
+              "answer": "U parku su se deca igrala."
+            },
+            {
+              "id": "t6",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Posle ručka smo otišli u grad.",
+                "Posle ručka smo u grad otišli.",
+                "Smo posle ručka otišli u grad."
+              ],
+              "answer": "Posle ručka smo otišli u grad."
+            },
+            {
+              "id": "t7",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Da li si ga video?",
+                "Da li ga si video?",
+                "Da li si video ga?"
+              ],
+              "answer": "Da li si ga video?"
+            },
+            {
+              "id": "t8",
+              "text": "Koja je rečenica ispravna?",
+              "options": [
+                "Ana je rekla da dolazi sutra.",
+                "Ana rekla je da dolazi sutra.",
+                "Ana je rekla da sutra dolazi."
+              ],
+              "answer": "Ana je rekla da dolazi sutra."
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "order",
+          "titleEn": "Poređajte reči u ispravan red",
+          "instructionRu": "Составьте предложение из слов.",
+          "tasks": [
+            {
+              "id": "t1",
+              "words": [
+                "je",
+                "Marko",
+                "kupio",
+                "knjigu"
+              ],
+              "answer": "Marko je kupio knjigu."
+            },
+            {
+              "id": "t2",
+              "words": [
+                "sam",
+                "Juče",
+                "bio",
+                "u",
+                "parku"
+              ],
+              "answer": "Juče sam bio u parku."
+            },
+            {
+              "id": "t3",
+              "words": [
+                "mi",
+                "Ona",
+                "je",
+                "dala",
+                "knjigu"
+              ],
+              "answer": "Ona mi je dala knjigu."
+            },
+            {
+              "id": "t4",
+              "words": [
+                "si",
+                "Da li",
+                "video",
+                "Marka"
+              ],
+              "answer": "Da li si video Marka?"
+            },
+            {
+              "id": "t5",
+              "words": [
+                "je",
+                "Knjigu",
+                "kupio",
+                "Marko"
+              ],
+              "answer": "Knjigu je kupio Marko."
+            },
+            {
+              "id": "t6",
+              "words": [
+                "smo",
+                "Posle",
+                "ručka",
+                "otišli",
+                "u",
+                "grad"
+              ],
+              "answer": "Posle ručka smo otišli u grad."
+            },
+            {
+              "id": "t7",
+              "words": [
+                "su",
+                "se",
+                "Deca",
+                "igrala",
+                "u",
+                "parku"
+              ],
+              "answer": "Deca su se igrala u parku."
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "transform",
+          "titleEn": "Pretvorite rečenice",
+          "instructionRu": "Поставьте объект в начало предложения.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko je kupio knjigu.",
+              "answer": "Knjigu je Marko kupio."
+            },
+            {
+              "id": "t2",
+              "text": "Ana je pojela kolač.",
+              "answer": "Kolač je Ana pojela."
+            },
+            {
+              "id": "t3",
+              "text": "Mi smo gledali film.",
+              "answer": "Film smo gledali."
+            },
+            {
+              "id": "t4",
+              "text": "On je napisao pismo.",
+              "answer": "Pismo je on napisao."
+            },
+            {
+              "id": "t5",
+              "text": "Deca su čitala knjigu.",
+              "answer": "Knjigu su deca čitala."
+            },
+            {
+              "id": "t6",
+              "text": "Ona je otvorila prozor.",
+              "answer": "Prozor je ona otvorila."
+            },
+            {
+              "id": "t7",
+              "text": "Ja sam video Marka.",
+              "answer": "Marka sam video."
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в порядке слов.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko kupio je knjigu.",
+              "answer": "Marko je kupio knjigu."
+            },
+            {
+              "id": "t2",
+              "text": "Juče smo u bioskop išli.",
+              "answer": "Juče smo išli u bioskop."
+            },
+            {
+              "id": "t3",
+              "text": "Ona je mi dala knjigu.",
+              "answer": "Ona mi je dala knjigu."
+            },
+            {
+              "id": "t4",
+              "text": "Knjigu kupio je Marko.",
+              "answer": "Knjigu je kupio Marko."
+            },
+            {
+              "id": "t5",
+              "text": "U parku su deca se igrala.",
+              "answer": "U parku su se deca igrala."
+            },
+            {
+              "id": "t6",
+              "text": "Da li video si Marka?",
+              "answer": "Da li si video Marka?"
+            },
+            {
+              "id": "t7",
+              "text": "Smo posle ručka otišli u grad.",
+              "answer": "Posle ručka smo otišli u grad."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Вчера мы пошли в кино.",
+              "answer": "Juče smo išli u bioskop."
+            },
+            {
+              "id": "t2",
+              "text": "Книгу купил Марко.",
+              "answer": "Knjigu je kupio Marko."
+            },
+            {
+              "id": "t3",
+              "text": "Она мне дала книгу.",
+              "answer": "Ona mi je dala knjigu."
+            },
+            {
+              "id": "t4",
+              "text": "Дети играли в парке.",
+              "answer": "Deca su se igrala u parku."
+            },
+            {
+              "id": "t5",
+              "text": "После обеда мы пошли в город.",
+              "answer": "Posle ručka smo otišli u grad."
+            },
+            {
+              "id": "t6",
+              "text": "Ты видел Марко?",
+              "answer": "Da li si video Marka?"
+            },
+            {
+              "id": "t7",
+              "text": "Я купил книгу.",
+              "answer": "Kupio sam knjigu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-02",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "style",
+      "categoryTitleEn": "Style",
+      "categoryTitleRu": "Стиль",
+      "titleEn": "Ekavian and Ijekavian",
+      "titleSr": "Ekavica i ijekavica",
+      "titleRu": "Экавица и иекавица",
+      "rule": {
+        "summaryRu": "- **Экавица** — основа сербского стандарта в Сербии: *mleko, vreme, lepo, dete, sneg, reka, mesto, belo.*\n- **Иекавица** — стандарт в Боснии, Черногории и Хорватии: *mlijeko, vrijeme, lijepo, dijete, snijeg, rijeka, mjesto, bijelo.*\n- Рефлекс *ě* даёт **ije** или **je**: *mlijeko, vrijeme, dijete,* но *lijepo, mjesto, bijelo.*\n- В одном тексте нельзя смешивать экавицу и иекавицу.\n- Икавица (*miko, vrime, lipo*) — диалектный вариант, не литературная норма.",
+        "examples": [
+          {
+            "sr": "mleko, vreme, lepo, dete, sneg, reka, mesto, belo.",
+            "ru": ""
+          },
+          {
+            "sr": "mlijeko, vrijeme, lijepo, dijete, snijeg, rijeka, mjesto, bijelo.",
+            "ru": ""
+          },
+          {
+            "sr": "ě",
+            "ru": ""
+          },
+          {
+            "sr": "mlijeko, vrijeme, dijete,",
+            "ru": ""
+          },
+          {
+            "sr": "lijepo, mjesto, bijelo.",
+            "ru": ""
+          },
+          {
+            "sr": "miko, vrime, lipo",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите иекавскую форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "mleko",
+              "options": [
+                "mlijeko",
+                "mleko",
+                "mljeko"
+              ],
+              "answer": "mlijeko"
+            },
+            {
+              "id": "t2",
+              "text": "vreme",
+              "options": [
+                "vrijeme",
+                "vreme",
+                "vrieme"
+              ],
+              "answer": "vrijeme"
+            },
+            {
+              "id": "t3",
+              "text": "lepo",
+              "options": [
+                "lijepo",
+                "lepo",
+                "lipo"
+              ],
+              "answer": "lijepo"
+            },
+            {
+              "id": "t4",
+              "text": "dete",
+              "options": [
+                "dijete",
+                "dete",
+                "dite"
+              ],
+              "answer": "dijete"
+            },
+            {
+              "id": "t5",
+              "text": "sneg",
+              "options": [
+                "snijeg",
+                "sneg",
+                "snjeg"
+              ],
+              "answer": "snijeg"
+            },
+            {
+              "id": "t6",
+              "text": "reka",
+              "options": [
+                "rijeka",
+                "reka",
+                "rika"
+              ],
+              "answer": "rijeka"
+            },
+            {
+              "id": "t7",
+              "text": "mesto",
+              "options": [
+                "mjesto",
+                "mesto",
+                "misto"
+              ],
+              "answer": "mjesto"
+            },
+            {
+              "id": "t8",
+              "text": "belo",
+              "options": [
+                "bijelo",
+                "belo",
+                "bilo"
+              ],
+              "answer": "bijelo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Преобразуйте экавскую форму в иекавскую.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "mleko → ___",
+              "answer": "mlijeko"
+            },
+            {
+              "id": "t2",
+              "text": "vreme → ___",
+              "answer": "vrijeme"
+            },
+            {
+              "id": "t3",
+              "text": "lepo → ___",
+              "answer": "lijepo"
+            },
+            {
+              "id": "t4",
+              "text": "dete → ___",
+              "answer": "dijete"
+            },
+            {
+              "id": "t5",
+              "text": "sneg → ___",
+              "answer": "snijeg"
+            },
+            {
+              "id": "t6",
+              "text": "reka → ___",
+              "answer": "rijeka"
+            },
+            {
+              "id": "t7",
+              "text": "mesto → ___",
+              "answer": "mjesto"
+            },
+            {
+              "id": "t8",
+              "text": "belo → ___",
+              "answer": "bijelo"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite ekavicu i ijekavicu",
+          "instructionRu": "Соедините экавскую и иекавскую формы.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "mleko",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "mlijeko"
+            },
+            {
+              "id": "t2",
+              "text": "vreme",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "vrijeme"
+            },
+            {
+              "id": "t3",
+              "text": "lepo",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "lijepo"
+            },
+            {
+              "id": "t4",
+              "text": "dete",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "dijete"
+            },
+            {
+              "id": "t5",
+              "text": "sneg",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "snijeg"
+            },
+            {
+              "id": "t6",
+              "text": "reka",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "rijeka"
+            },
+            {
+              "id": "t7",
+              "text": "mesto",
+              "options": [
+                "mlijeko",
+                "vrijeme",
+                "lijepo",
+                "dijete",
+                "snijeg",
+                "rijeka",
+                "mjesto",
+                "bijelo"
+              ],
+              "answer": "mjesto"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Исправьте экавизмы в иекавском тексте.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "U Sarajevu se pije mleko.",
+              "answer": "U Sarajevu se pije mlijeko."
+            },
+            {
+              "id": "t2",
+              "text": "Vreme je lepo.",
+              "answer": "Vrijeme je lijepo."
+            },
+            {
+              "id": "t3",
+              "text": "Dete se igra na snegu.",
+              "answer": "Dijete se igra na snijegu."
+            },
+            {
+              "id": "t4",
+              "text": "Reka je hladna.",
+              "answer": "Rijeka je hladna."
+            },
+            {
+              "id": "t5",
+              "text": "Idem u mesto.",
+              "answer": "Idem u mjesto."
+            },
+            {
+              "id": "t6",
+              "text": "Belo je boja.",
+              "answer": "Bijelo je boja."
+            },
+            {
+              "id": "t7",
+              "text": "Sve je lepo.",
+              "answer": "Sve je lijepo."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na ijekavicu",
+          "instructionRu": "Переведите на сербский в иекавской норме.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Молоко полезно.",
+              "answer": "Mlijeko je zdravo."
+            },
+            {
+              "id": "t2",
+              "text": "Время идёт.",
+              "answer": "Vrijeme prolazi."
+            },
+            {
+              "id": "t3",
+              "text": "Погода красивая.",
+              "answer": "Vrijeme je lijepo."
+            },
+            {
+              "id": "t4",
+              "text": "Ребёнок играет на снегу.",
+              "answer": "Dijete se igra na snijegu."
+            },
+            {
+              "id": "t5",
+              "text": "Река холодная.",
+              "answer": "Rijeka je hladna."
+            },
+            {
+              "id": "t6",
+              "text": "Мы живём в красивом месте.",
+              "answer": "Živimo na lijepom mjestu."
+            },
+            {
+              "id": "t7",
+              "text": "Белый цвет.",
+              "answer": "Bijela boja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-03",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "style",
+      "categoryTitleEn": "Style",
+      "categoryTitleRu": "Стиль",
+      "titleEn": "Spelling: č and ć",
+      "titleSr": "Pravopis: č i ć",
+      "titleRu": "Правописание: č и ć",
+      "rule": {
+        "summaryRu": "- **č** — твёрдое шипящее, **ć** — мягкое. Это разные буквы, и их нельзя заменять друг другом.\n- **č** пишется в словах: *čovek, čitati, čaj, čarapa, čekati, čudan, četiri, čist.*\n- **ć** пишется в словах: *noć, moć, pomoć, reći, doći, kuća, voće, peć, sveća.*\n- Часто встречаются пары: *ča — ća, ču — ću, či — ći*.\n- В формах будущего времени пишется **ć**: *doći ću, reći ćeš, videćeš.*",
+        "examples": [
+          {
+            "sr": "čovek, čitati, čaj, čarapa, čekati, čudan, četiri, čist.",
+            "ru": ""
+          },
+          {
+            "sr": "noć, moć, pomoć, reći, doći, kuća, voće, peć, sveća.",
+            "ru": ""
+          },
+          {
+            "sr": "ča — ća, ču — ću, či — ći",
+            "ru": ""
+          },
+          {
+            "sr": "doći ću, reći ćeš, videćeš.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную букву.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ovek",
+              "options": [
+                "č",
+                "ć",
+                "dž"
+              ],
+              "answer": "č"
+            },
+            {
+              "id": "t2",
+              "text": "no___",
+              "options": [
+                "ć",
+                "č",
+                "dž"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t3",
+              "text": "___itati",
+              "options": [
+                "č",
+                "ć",
+                "dž"
+              ],
+              "answer": "č"
+            },
+            {
+              "id": "t4",
+              "text": "ku___a",
+              "options": [
+                "ć",
+                "č",
+                "dž"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t5",
+              "text": "re___i",
+              "options": [
+                "ć",
+                "č",
+                "dž"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t6",
+              "text": "___aj",
+              "options": [
+                "č",
+                "ć",
+                "dž"
+              ],
+              "answer": "č"
+            },
+            {
+              "id": "t7",
+              "text": "mo___",
+              "options": [
+                "ć",
+                "č",
+                "dž"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t8",
+              "text": "___arapa",
+              "options": [
+                "č",
+                "ć",
+                "dž"
+              ],
+              "answer": "č"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Вставьте č или ć.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ovek",
+              "answer": "čovek"
+            },
+            {
+              "id": "t2",
+              "text": "no___",
+              "answer": "noć"
+            },
+            {
+              "id": "t3",
+              "text": "___itati",
+              "answer": "čitati"
+            },
+            {
+              "id": "t4",
+              "text": "ku___a",
+              "answer": "kuća"
+            },
+            {
+              "id": "t5",
+              "text": "re___i",
+              "answer": "reći"
+            },
+            {
+              "id": "t6",
+              "text": "___aj",
+              "answer": "čaj"
+            },
+            {
+              "id": "t7",
+              "text": "mo___",
+              "answer": "moć"
+            },
+            {
+              "id": "t8",
+              "text": "___arapa",
+              "answer": "čarapa"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite reč sa slovom",
+          "instructionRu": "Определите, с какой буквой пишется слово.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "čovek",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "č"
+            },
+            {
+              "id": "t2",
+              "text": "noć",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t3",
+              "text": "čaj",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "č"
+            },
+            {
+              "id": "t4",
+              "text": "kuća",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t5",
+              "text": "čitati",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "č"
+            },
+            {
+              "id": "t6",
+              "text": "reći",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "ć"
+            },
+            {
+              "id": "t7",
+              "text": "moć",
+              "options": [
+                "č",
+                "ć"
+              ],
+              "answer": "ć"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в написании č/ć.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ćovek je došao.",
+              "answer": "Čovek je došao."
+            },
+            {
+              "id": "t2",
+              "text": "Noč je bila hladna.",
+              "answer": "Noć je bila hladna."
+            },
+            {
+              "id": "t3",
+              "text": "Kuča je velika.",
+              "answer": "Kuća je velika."
+            },
+            {
+              "id": "t4",
+              "text": "Moč je velika.",
+              "answer": "Moć je velika."
+            },
+            {
+              "id": "t5",
+              "text": "Reči mi istinu.",
+              "answer": "Reci mi istinu."
+            },
+            {
+              "id": "t6",
+              "text": "Ćekam autobus.",
+              "answer": "Čekam autobus."
+            },
+            {
+              "id": "t7",
+              "text": "Voče je zdravo.",
+              "answer": "Voće je zdravo."
+            },
+            {
+              "id": "t8",
+              "text": "Peč je topla.",
+              "answer": "Peć je topla."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "человек",
+              "answer": "čovek"
+            },
+            {
+              "id": "t2",
+              "text": "ночь",
+              "answer": "noć"
+            },
+            {
+              "id": "t3",
+              "text": "читать",
+              "answer": "čitati"
+            },
+            {
+              "id": "t4",
+              "text": "дом",
+              "answer": "kuća"
+            },
+            {
+              "id": "t5",
+              "text": "сказать",
+              "answer": "reći"
+            },
+            {
+              "id": "t6",
+              "text": "чай",
+              "answer": "čaj"
+            },
+            {
+              "id": "t7",
+              "text": "помощь",
+              "answer": "pomoć"
+            },
+            {
+              "id": "t8",
+              "text": "носок",
+              "answer": "čarapa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-04",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "style",
+      "categoryTitleEn": "Style",
+      "categoryTitleRu": "Стиль",
+      "titleEn": "Punctuation",
+      "titleSr": "Interpunkcija",
+      "titleRu": "Пунктуация",
+      "rule": {
+        "summaryRu": "- Запятая ставится перед придаточным: *Kad dođeš, javi mi.* *Ako padne kiša, ostaćemo.*\n- Обращение выделяется запятыми: *Marko, dođi ovamo.*\n- Приложение выделяется запятыми: *Beograd, glavni grad Srbije, je velik.*\n- Однородные члены разделяются запятыми, но перед *i, ni, ili* запятая обычно не ставится: *jabuke, kruške i šljive.*\n- Вводные слова выделяются: *Naravno, doći ću.* *Međutim, on nije došao.*\n- Нераспространённое относительное придаточное может не выделяться запятой; распространённое — выделяется.",
+        "examples": [
+          {
+            "sr": "Kad dođeš, javi mi.",
+            "ru": ""
+          },
+          {
+            "sr": "Ako padne kiša, ostaćemo.",
+            "ru": ""
+          },
+          {
+            "sr": "Marko, dođi ovamo.",
+            "ru": ""
+          },
+          {
+            "sr": "Beograd, glavni grad Srbije, je velik.",
+            "ru": ""
+          },
+          {
+            "sr": "i, ni, ili",
+            "ru": ""
+          },
+          {
+            "sr": "jabuke, kruške i šljive.",
+            "ru": ""
+          },
+          {
+            "sr": "Naravno, doći ću.",
+            "ru": ""
+          },
+          {
+            "sr": "Međutim, on nije došao.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите предложение с правильной пунктуацией.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Marko, dođi ovamo.",
+                "Marko dođi, ovamo.",
+                "Marko dođi ovamo."
+              ],
+              "answer": "Marko, dođi ovamo."
+            },
+            {
+              "id": "t2",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Kad dođeš, javi mi.",
+                "Kad dođeš javi mi.",
+                "Kad, dođeš javi mi."
+              ],
+              "answer": "Kad dođeš, javi mi."
+            },
+            {
+              "id": "t3",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Volim jabuke, kruške i šljive.",
+                "Volim jabuke kruške, i šljive.",
+                "Volim, jabuke, kruške i šljive."
+              ],
+              "answer": "Volim jabuke, kruške i šljive."
+            },
+            {
+              "id": "t4",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Beograd, glavni grad Srbije, je velik.",
+                "Beograd glavni, grad Srbije je velik.",
+                "Beograd glavni grad Srbije je, velik."
+              ],
+              "answer": "Beograd, glavni grad Srbije, je velik."
+            },
+            {
+              "id": "t5",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "On je rekao da dolazi sutra.",
+                "On je rekao, da dolazi sutra.",
+                "On je, rekao da dolazi sutra."
+              ],
+              "answer": "On je rekao da dolazi sutra."
+            },
+            {
+              "id": "t6",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Ako padne kiša, ostaćemo kod kuće.",
+                "Ako padne kiša ostaćemo, kod kuće.",
+                "Ako, padne kiša ostaćemo kod kuće."
+              ],
+              "answer": "Ako padne kiša, ostaćemo kod kuće."
+            },
+            {
+              "id": "t7",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Naravno, doći ću.",
+                "Naravno doći, ću.",
+                "Naravno doći ću."
+              ],
+              "answer": "Naravno, doći ću."
+            },
+            {
+              "id": "t8",
+              "text": "Koja je rečenica pravilno napisana?",
+              "options": [
+                "Marko, koji je moj brat, dolazi sutra.",
+                "Marko koji je moj brat, dolazi sutra.",
+                "Marko, koji je moj brat dolazi sutra."
+              ],
+              "answer": "Marko, koji je moj brat, dolazi sutra."
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Расставьте запятые.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko dođi ovamo.",
+              "answer": "Marko, dođi ovamo."
+            },
+            {
+              "id": "t2",
+              "text": "Kad dođeš javi mi.",
+              "answer": "Kad dođeš, javi mi."
+            },
+            {
+              "id": "t3",
+              "text": "Volim jabuke kruške i šljive.",
+              "answer": "Volim jabuke, kruške i šljive."
+            },
+            {
+              "id": "t4",
+              "text": "Beograd glavni grad Srbije je velik.",
+              "answer": "Beograd, glavni grad Srbije, je velik."
+            },
+            {
+              "id": "t5",
+              "text": "Ako padne kiša ostaćemo kod kuće.",
+              "answer": "Ako padne kiša, ostaćemo kod kuće."
+            },
+            {
+              "id": "t6",
+              "text": "Naravno doći ću.",
+              "answer": "Naravno, doći ću."
+            },
+            {
+              "id": "t7",
+              "text": "Marko koji je moj brat dolazi sutra.",
+              "answer": "Marko, koji je moj brat, dolazi sutra."
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте пунктуационную ошибку.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko dođi ovamo.",
+              "answer": "Marko, dođi ovamo."
+            },
+            {
+              "id": "t2",
+              "text": "Kad dođeš javi mi.",
+              "answer": "Kad dođeš, javi mi."
+            },
+            {
+              "id": "t3",
+              "text": "Volim jabuke kruške i šljive.",
+              "answer": "Volim jabuke, kruške i šljive."
+            },
+            {
+              "id": "t4",
+              "text": "Beograd glavni grad Srbije je velik.",
+              "answer": "Beograd, glavni grad Srbije, je velik."
+            },
+            {
+              "id": "t5",
+              "text": "Ako padne kiša ostaćemo kod kuće.",
+              "answer": "Ako padne kiša, ostaćemo kod kuće."
+            },
+            {
+              "id": "t6",
+              "text": "Naravno doći ću.",
+              "answer": "Naravno, doći ću."
+            },
+            {
+              "id": "t7",
+              "text": "Marko koji je moj brat dolazi sutra.",
+              "answer": "Marko, koji je moj brat, dolazi sutra."
+            },
+            {
+              "id": "t8",
+              "text": "On je rekao da dolazi, sutra.",
+              "answer": "On je rekao da dolazi sutra."
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Sastavite rečenice",
+          "instructionRu": "Соедините предложения с помощью относительного придаточного и запятых.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Marko dolazi sutra. On je moj brat.",
+              "answer": "Marko, koji je moj brat, dolazi sutra."
+            },
+            {
+              "id": "t2",
+              "text": "Beograd je velik. On je glavni grad Srbije.",
+              "answer": "Beograd, koji je glavni grad Srbije, je velik."
+            },
+            {
+              "id": "t3",
+              "text": "Ana je došla. Ona je moja sestra.",
+              "answer": "Ana, koja je moja sestra, je došla."
+            },
+            {
+              "id": "t4",
+              "text": "Knjiga je zanimljiva. Ja sam je pročitao.",
+              "answer": "Knjiga, koju sam pročitao, je zanimljiva."
+            },
+            {
+              "id": "t5",
+              "text": "Film je dobar. Mi smo ga gledali.",
+              "answer": "Film, koji smo gledali, je dobar."
+            },
+            {
+              "id": "t6",
+              "text": "Grad je lep. U njemu živim.",
+              "answer": "Grad, u kojem živim, je lep."
+            },
+            {
+              "id": "t7",
+              "text": "Devojka je Ana. Ja sam joj dao knjigu.",
+              "answer": "Devojka, kojoj sam dao knjigu, je Ana."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Марко, иди сюда.",
+              "answer": "Marko, dođi ovamo."
+            },
+            {
+              "id": "t2",
+              "text": "Когда придёшь, сообщи мне.",
+              "answer": "Kad dođeš, javi mi."
+            },
+            {
+              "id": "t3",
+              "text": "Я люблю яблоки, груши и сливы.",
+              "answer": "Volim jabuke, kruške i šljive."
+            },
+            {
+              "id": "t4",
+              "text": "Белград, столица Сербии, большой.",
+              "answer": "Beograd, glavni grad Srbije, je velik."
+            },
+            {
+              "id": "t5",
+              "text": "Если пойдёт дождь, мы останемся дома.",
+              "answer": "Ako padne kiša, ostaćemo kod kuće."
+            },
+            {
+              "id": "t6",
+              "text": "Конечно, я приду.",
+              "answer": "Naravno, doći ću."
+            },
+            {
+              "id": "t7",
+              "text": "Марко, который мой брат, приходит завтра.",
+              "answer": "Marko, koji je moj brat, dolazi sutra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-05",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "style",
+      "categoryTitleEn": "Style",
+      "categoryTitleRu": "Стиль",
+      "titleEn": "Colloquial Reductions",
+      "titleSr": "Razgovorne redukcije",
+      "titleRu": "Разговорные сокращения",
+      "rule": {
+        "summaryRu": "- В быстром разговоре выпадают гласные и слоги: *hoću → oću, hoćeš → oćeš, hoće → oće.*\n- *hteo → teo, htela → tela, hteli → teli.*\n- *hajde → ajde, hajdemo → ajdemo, idemo → ajmo.*\n- *ovako → vako, onako → nako.*\n- Вопрос *Da li imaš?* в разговоре часто сокращается до *Imaš?*\n- Это **разговорный стиль**: в официальной письменной речи используются полные формы.",
+        "examples": [
+          {
+            "sr": "hoću → oću, hoćeš → oćeš, hoće → oće.",
+            "ru": ""
+          },
+          {
+            "sr": "hteo → teo, htela → tela, hteli → teli.",
+            "ru": ""
+          },
+          {
+            "sr": "hajde → ajde, hajdemo → ajdemo, idemo → ajmo.",
+            "ru": ""
+          },
+          {
+            "sr": "ovako → vako, onako → nako.",
+            "ru": ""
+          },
+          {
+            "sr": "Da li imaš?",
+            "ru": ""
+          },
+          {
+            "sr": "Imaš?",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите разговорную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "hoću",
+              "options": [
+                "oću",
+                "hoću",
+                "ću"
+              ],
+              "answer": "oću"
+            },
+            {
+              "id": "t2",
+              "text": "hoćeš",
+              "options": [
+                "oćeš",
+                "hoćeš",
+                "ćeš"
+              ],
+              "answer": "oćeš"
+            },
+            {
+              "id": "t3",
+              "text": "hteo",
+              "options": [
+                "teo",
+                "hteo",
+                "htio"
+              ],
+              "answer": "teo"
+            },
+            {
+              "id": "t4",
+              "text": "hajde",
+              "options": [
+                "ajde",
+                "hajde",
+                "ajdemo"
+              ],
+              "answer": "ajde"
+            },
+            {
+              "id": "t5",
+              "text": "idemo",
+              "options": [
+                "ajmo",
+                "idemo",
+                "ajdemo"
+              ],
+              "answer": "ajmo"
+            },
+            {
+              "id": "t6",
+              "text": "ovako",
+              "options": [
+                "vako",
+                "ovako",
+                "onako"
+              ],
+              "answer": "vako"
+            },
+            {
+              "id": "t7",
+              "text": "onako",
+              "options": [
+                "nako",
+                "onako",
+                "vako"
+              ],
+              "answer": "nako"
+            },
+            {
+              "id": "t8",
+              "text": "Da li imaš?",
+              "options": [
+                "Imaš?",
+                "Da li imaš?",
+                "Imaš li?"
+              ],
+              "answer": "Imaš?"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Сократите формы в разговорном стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "hoću → ___",
+              "answer": "oću"
+            },
+            {
+              "id": "t2",
+              "text": "hoćeš → ___",
+              "answer": "oćeš"
+            },
+            {
+              "id": "t3",
+              "text": "hoće → ___",
+              "answer": "oće"
+            },
+            {
+              "id": "t4",
+              "text": "hteo → ___",
+              "answer": "teo"
+            },
+            {
+              "id": "t5",
+              "text": "hajde → ___",
+              "answer": "ajde"
+            },
+            {
+              "id": "t6",
+              "text": "idemo → ___",
+              "answer": "ajmo"
+            },
+            {
+              "id": "t7",
+              "text": "ovako → ___",
+              "answer": "vako"
+            },
+            {
+              "id": "t8",
+              "text": "onako → ___",
+              "answer": "nako"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite formalni i razgovorni oblik",
+          "instructionRu": "Соедините полную и разговорную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "hoću",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "oću"
+            },
+            {
+              "id": "t2",
+              "text": "hoćeš",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "oćeš"
+            },
+            {
+              "id": "t3",
+              "text": "hteo",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "teo"
+            },
+            {
+              "id": "t4",
+              "text": "hajde",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "ajde"
+            },
+            {
+              "id": "t5",
+              "text": "idemo",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "ajmo"
+            },
+            {
+              "id": "t6",
+              "text": "ovako",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "vako"
+            },
+            {
+              "id": "t7",
+              "text": "onako",
+              "options": [
+                "oću",
+                "oćeš",
+                "teo",
+                "ajde",
+                "ajmo",
+                "vako",
+                "nako",
+                "oće"
+              ],
+              "answer": "nako"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Pretvorite rečenice",
+          "instructionRu": "Преобразуйте предложения в разговорный вид.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Hoću da idem.",
+              "answer": "Oću da idem."
+            },
+            {
+              "id": "t2",
+              "text": "Hoćeš li doći?",
+              "answer": "Oćeš doći?"
+            },
+            {
+              "id": "t3",
+              "text": "Hteo sam da te vidim.",
+              "answer": "Teo sam da te vidim."
+            },
+            {
+              "id": "t4",
+              "text": "Hajde da idemo.",
+              "answer": "Ajde da idemo."
+            },
+            {
+              "id": "t5",
+              "text": "Idemo u grad.",
+              "answer": "Ajmo u grad."
+            },
+            {
+              "id": "t6",
+              "text": "Ovako je bolje.",
+              "answer": "Vako je bolje."
+            },
+            {
+              "id": "t7",
+              "text": "Onako je bilo.",
+              "answer": "Nako je bilo."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский в разговорном стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Я хочу пойти.",
+              "answer": "Oću da idem."
+            },
+            {
+              "id": "t2",
+              "text": "Ты хочешь прийти?",
+              "answer": "Oćeš doći?"
+            },
+            {
+              "id": "t3",
+              "text": "Я хотел тебя видеть.",
+              "answer": "Teo sam da te vidim."
+            },
+            {
+              "id": "t4",
+              "text": "Пойдём в город.",
+              "answer": "Ajmo u grad."
+            },
+            {
+              "id": "t5",
+              "text": "Так лучше.",
+              "answer": "Vako je bolje."
+            },
+            {
+              "id": "t6",
+              "text": "Так было.",
+              "answer": "Nako je bilo."
+            },
+            {
+              "id": "t7",
+              "text": "У тебя есть время?",
+              "answer": "Imaš vremena?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-06",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "lexis",
+      "categoryTitleEn": "Lexis",
+      "categoryTitleRu": "Лексика",
+      "titleEn": "Idioms",
+      "titleSr": "Idiomi",
+      "titleRu": "Идиомы",
+      "rule": {
+        "summaryRu": "- Идиома — устойчивое выражение, смысл которого не выводится из суммы слов.\n- *biti u sedmom nebu* — быть на седьмом небе.\n- *praviti od muve slona* — делать из мухи слона.\n- *kupiti mačku u vreći* — купить кота в мешке.\n- *držati jezik za zubima* — держать язык за зубами.\n- *ne videti dalje od nosa* — не видеть дальше своего носа.\n- *nemati dlake na jeziku* — говорить прямо, не стесняясь.\n- *gledati kroz prste* — смотреть сквозь пальцы.\n- *kao pas i mačka* — как кошка с собакой.",
+        "examples": [
+          {
+            "sr": "biti u sedmom nebu",
+            "ru": ""
+          },
+          {
+            "sr": "praviti od muve slona",
+            "ru": ""
+          },
+          {
+            "sr": "kupiti mačku u vreći",
+            "ru": ""
+          },
+          {
+            "sr": "držati jezik za zubima",
+            "ru": ""
+          },
+          {
+            "sr": "ne videti dalje od nosa",
+            "ru": ""
+          },
+          {
+            "sr": "nemati dlake na jeziku",
+            "ru": ""
+          },
+          {
+            "sr": "gledati kroz prste",
+            "ru": ""
+          },
+          {
+            "sr": "kao pas i mačka",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную идиому.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ничего не видеть дальше своего носа",
+              "options": [
+                "ne videti dalje od nosa",
+                "ne videti ispod nosa",
+                "ne videti preko nosa"
+              ],
+              "answer": "ne videti dalje od nosa"
+            },
+            {
+              "id": "t2",
+              "text": "Быть на седьмом небе",
+              "options": [
+                "biti u sedmom nebu",
+                "biti na sedmom nebu",
+                "biti pod sedmim nebom"
+              ],
+              "answer": "biti u sedmom nebu"
+            },
+            {
+              "id": "t3",
+              "text": "Делать из мухи слона",
+              "options": [
+                "praviti od muve slona",
+                "praviti od slona muvu",
+                "praviti muvi slona"
+              ],
+              "answer": "praviti od muve slona"
+            },
+            {
+              "id": "t4",
+              "text": "Купить кота в мешке",
+              "options": [
+                "kupiti mačku u vreći",
+                "kupiti psa u vreći",
+                "kupiti mačku u torbi"
+              ],
+              "answer": "kupiti mačku u vreći"
+            },
+            {
+              "id": "t5",
+              "text": "Держать язык за зубами",
+              "options": [
+                "držati jezik za zubima",
+                "držati zube za jezikom",
+                "držati jezik u ustima"
+              ],
+              "answer": "držati jezik za zubima"
+            },
+            {
+              "id": "t6",
+              "text": "Как кошка с собакой",
+              "options": [
+                "kao pas i mačka",
+                "kao mačka i miš",
+                "kao pas i konj"
+              ],
+              "answer": "kao pas i mačka"
+            },
+            {
+              "id": "t7",
+              "text": "Говорить прямо",
+              "options": [
+                "nemati dlake na jeziku",
+                "nemati zuba na jeziku",
+                "nemati reči na jeziku"
+              ],
+              "answer": "nemati dlake na jeziku"
+            },
+            {
+              "id": "t8",
+              "text": "Смотреть сквозь пальцы",
+              "options": [
+                "gledati kroz prste",
+                "gledati kroz ruke",
+                "gledati kroz oči"
+              ],
+              "answer": "gledati kroz prste"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Вставьте пропущенное слово в идиому.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "biti u sedmom ___ (nebo)",
+              "answer": "nebu"
+            },
+            {
+              "id": "t2",
+              "text": "praviti od muve ___ (slon)",
+              "answer": "slona"
+            },
+            {
+              "id": "t3",
+              "text": "kupiti mačku u ___ (vreća)",
+              "answer": "vreći"
+            },
+            {
+              "id": "t4",
+              "text": "držati jezik za ___ (zubi)",
+              "answer": "zubima"
+            },
+            {
+              "id": "t5",
+              "text": "ne videti dalje od ___ (nos)",
+              "answer": "nosa"
+            },
+            {
+              "id": "t6",
+              "text": "nemati dlake na ___ (jezik)",
+              "answer": "jeziku"
+            },
+            {
+              "id": "t7",
+              "text": "gledati kroz ___ (prsti)",
+              "answer": "prste"
+            },
+            {
+              "id": "t8",
+              "text": "kao pas i ___ (mačka)",
+              "answer": "mačka"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite idiom sa značenjem",
+          "instructionRu": "Соедините идиому с её значением.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "biti u sedmom nebu",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "быть на седьмом небе"
+            },
+            {
+              "id": "t2",
+              "text": "praviti od muve slona",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "делать из мухи слона"
+            },
+            {
+              "id": "t3",
+              "text": "kupiti mačku u vreći",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "купить кота в мешке"
+            },
+            {
+              "id": "t4",
+              "text": "držati jezik za zubima",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "держать язык за зубами"
+            },
+            {
+              "id": "t5",
+              "text": "ne videti dalje od nosa",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "не видеть дальше своего носа"
+            },
+            {
+              "id": "t6",
+              "text": "nemati dlake na jeziku",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "говорить прямо"
+            },
+            {
+              "id": "t7",
+              "text": "gledati kroz prste",
+              "options": [
+                "быть на седьмом небе",
+                "делать из мухи слона",
+                "купить кота в мешке",
+                "держать язык за зубами",
+                "не видеть дальше своего носа",
+                "говорить прямо",
+                "смотреть сквозь пальцы",
+                "как кошка с собакой"
+              ],
+              "answer": "смотреть сквозь пальцы"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в идиоме.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "On je na sedmom nebu.",
+              "answer": "On je u sedmom nebu."
+            },
+            {
+              "id": "t2",
+              "text": "Pravimo od slona muvu.",
+              "answer": "Pravimo od muve slona."
+            },
+            {
+              "id": "t3",
+              "text": "Kupio je mačku u torbi.",
+              "answer": "Kupio je mačku u vreći."
+            },
+            {
+              "id": "t4",
+              "text": "Drži jezik pod zubima.",
+              "answer": "Drži jezik za zubima."
+            },
+            {
+              "id": "t5",
+              "text": "Ne vidi dalje od prsta.",
+              "answer": "Ne vidi dalje od nosa."
+            },
+            {
+              "id": "t6",
+              "text": "On nema dlake na zubu.",
+              "answer": "On nema dlake na jeziku."
+            },
+            {
+              "id": "t7",
+              "text": "Gleda kroz ruke.",
+              "answer": "Gleda kroz prste."
+            },
+            {
+              "id": "t8",
+              "text": "Kao mačka i pas.",
+              "answer": "Kao pas i mačka."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Он на седьмом небе.",
+              "answer": "On je u sedmom nebu."
+            },
+            {
+              "id": "t2",
+              "text": "Не делай из мухи слона.",
+              "answer": "Ne pravi od muve slona."
+            },
+            {
+              "id": "t3",
+              "text": "Он купил кота в мешке.",
+              "answer": "Kupio je mačku u vreći."
+            },
+            {
+              "id": "t4",
+              "text": "Держи язык за зубами.",
+              "answer": "Drži jezik za zubima."
+            },
+            {
+              "id": "t5",
+              "text": "Она не видит дальше своего носа.",
+              "answer": "Ona ne vidi dalje od nosa."
+            },
+            {
+              "id": "t6",
+              "text": "Он говорит прямо.",
+              "answer": "On nema dlake na jeziku."
+            },
+            {
+              "id": "t7",
+              "text": "Смотреть сквозь пальцы.",
+              "answer": "Gledati kroz prste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-07",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "lexis",
+      "categoryTitleEn": "Lexis",
+      "categoryTitleRu": "Лексика",
+      "titleEn": "Collocations",
+      "titleSr": "Kolokacije",
+      "titleRu": "Коллокации",
+      "rule": {
+        "summaryRu": "- Коллокация — устойчивое сочетание слов, которое звучит естественно только с определённым глаголом или существительным.\n- *doneti odluku* — принять решение.\n- *voditi računa* — заботиться, учитывать.\n- *igrati ulogu* — играть роль.\n- *praviti razliku* — делать различие.\n- *postaviti pitanje* — задать вопрос.\n- *dati odgovor* — дать ответ.\n- *izraziti mišljenje* — выразить мнение.\n- *ostaviti utisak* — произвести впечатление.\n- *preuzeti odgovornost* — взять на себя ответственность.",
+        "examples": [
+          {
+            "sr": "doneti odluku",
+            "ru": ""
+          },
+          {
+            "sr": "voditi računa",
+            "ru": ""
+          },
+          {
+            "sr": "igrati ulogu",
+            "ru": ""
+          },
+          {
+            "sr": "praviti razliku",
+            "ru": ""
+          },
+          {
+            "sr": "postaviti pitanje",
+            "ru": ""
+          },
+          {
+            "sr": "dati odgovor",
+            "ru": ""
+          },
+          {
+            "sr": "izraziti mišljenje",
+            "ru": ""
+          },
+          {
+            "sr": "ostaviti utisak",
+            "ru": ""
+          },
+          {
+            "sr": "preuzeti odgovornost",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный глагол.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ odluku",
+              "options": [
+                "doneti",
+                "uzeti",
+                "napraviti"
+              ],
+              "answer": "doneti"
+            },
+            {
+              "id": "t2",
+              "text": "___ računa",
+              "options": [
+                "voditi",
+                "držati",
+                "praviti"
+              ],
+              "answer": "voditi"
+            },
+            {
+              "id": "t3",
+              "text": "___ ulogu",
+              "options": [
+                "igrati",
+                "raditi",
+                "voditi"
+              ],
+              "answer": "igrati"
+            },
+            {
+              "id": "t4",
+              "text": "___ razliku",
+              "options": [
+                "praviti",
+                "doneti",
+                "davati"
+              ],
+              "answer": "praviti"
+            },
+            {
+              "id": "t5",
+              "text": "___ pitanje",
+              "options": [
+                "postaviti",
+                "staviti",
+                "napraviti"
+              ],
+              "answer": "postaviti"
+            },
+            {
+              "id": "t6",
+              "text": "___ odgovor",
+              "options": [
+                "dati",
+                "reći",
+                "postaviti"
+              ],
+              "answer": "dati"
+            },
+            {
+              "id": "t7",
+              "text": "___ mišljenje",
+              "options": [
+                "izraziti",
+                "reći",
+                "napraviti"
+              ],
+              "answer": "izraziti"
+            },
+            {
+              "id": "t8",
+              "text": "___ utisak",
+              "options": [
+                "ostaviti",
+                "napraviti",
+                "dati"
+              ],
+              "answer": "ostaviti"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Дополните коллокацию нужным глаголом.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ odluku (doneti)",
+              "answer": "doneti"
+            },
+            {
+              "id": "t2",
+              "text": "___ računa (voditi)",
+              "answer": "voditi"
+            },
+            {
+              "id": "t3",
+              "text": "___ ulogu (igrati)",
+              "answer": "igrati"
+            },
+            {
+              "id": "t4",
+              "text": "___ razliku (praviti)",
+              "answer": "praviti"
+            },
+            {
+              "id": "t5",
+              "text": "___ pitanje (postaviti)",
+              "answer": "postaviti"
+            },
+            {
+              "id": "t6",
+              "text": "___ odgovor (dati)",
+              "answer": "dati"
+            },
+            {
+              "id": "t7",
+              "text": "___ mišljenje (izraziti)",
+              "answer": "izraziti"
+            },
+            {
+              "id": "t8",
+              "text": "___ utisak (ostaviti)",
+              "answer": "ostaviti"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite kolokaciju sa značenjem",
+          "instructionRu": "Соедините коллокацию с её значением.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "doneti odluku",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "принять решение"
+            },
+            {
+              "id": "t2",
+              "text": "voditi računa",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "заботиться"
+            },
+            {
+              "id": "t3",
+              "text": "igrati ulogu",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "играть роль"
+            },
+            {
+              "id": "t4",
+              "text": "praviti razliku",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "делать различие"
+            },
+            {
+              "id": "t5",
+              "text": "postaviti pitanje",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "задать вопрос"
+            },
+            {
+              "id": "t6",
+              "text": "dati odgovor",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "дать ответ"
+            },
+            {
+              "id": "t7",
+              "text": "ostaviti utisak",
+              "options": [
+                "принять решение",
+                "заботиться",
+                "играть роль",
+                "делать различие",
+                "задать вопрос",
+                "дать ответ",
+                "произвести впечатление",
+                "выразить мнение"
+              ],
+              "answer": "произвести впечатление"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в коллокации.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Uzeo je odluku.",
+              "answer": "Doneo je odluku."
+            },
+            {
+              "id": "t2",
+              "text": "Drži računa o deci.",
+              "answer": "Vodi računa o deci."
+            },
+            {
+              "id": "t3",
+              "text": "Radi ulogu.",
+              "answer": "Igra ulogu."
+            },
+            {
+              "id": "t4",
+              "text": "Donosi razliku.",
+              "answer": "Pravi razliku."
+            },
+            {
+              "id": "t5",
+              "text": "Stavio je pitanje.",
+              "answer": "Postavio je pitanje."
+            },
+            {
+              "id": "t6",
+              "text": "Rekao je odgovor.",
+              "answer": "Dao je odgovor."
+            },
+            {
+              "id": "t7",
+              "text": "Napravio je utisak.",
+              "answer": "Ostavio je utisak."
+            },
+            {
+              "id": "t8",
+              "text": "Vodio je mišljenje.",
+              "answer": "Izrazio je mišljenje."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Мы должны принять решение.",
+              "answer": "Moramo da donesemo odluku."
+            },
+            {
+              "id": "t2",
+              "text": "Он заботится о детях.",
+              "answer": "On vodi računa o deci."
+            },
+            {
+              "id": "t3",
+              "text": "Она играет важную роль.",
+              "answer": "Ona igra važnu ulogu."
+            },
+            {
+              "id": "t4",
+              "text": "Это делает различие.",
+              "answer": "To pravi razliku."
+            },
+            {
+              "id": "t5",
+              "text": "Он задал вопрос.",
+              "answer": "On je postavio pitanje."
+            },
+            {
+              "id": "t6",
+              "text": "Она дала ответ.",
+              "answer": "Ona je dala odgovor."
+            },
+            {
+              "id": "t7",
+              "text": "Это произвело впечатление.",
+              "answer": "To je ostavilo utisak."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-08",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "lexis",
+      "categoryTitleEn": "Lexis",
+      "categoryTitleRu": "Лексика",
+      "titleEn": "Set Phrases with Prepositions",
+      "titleSr": "Frazeologizmi",
+      "titleRu": "Фразеологизмы",
+      "rule": {
+        "summaryRu": "- *u skladu sa* + творительный — в соответствии с.\n- *s obzirom na* + винительный — учитывая.\n- *u vezi sa* + творительный — в связи с.\n- *na osnovu* + родительный — на основании.\n- *u toku* + родительный — в течение.\n- *pod uslovom da* + презенс — при условии что.\n- *bez obzira na* + винительный — несмотря на.\n- *zahvaljujući* + датив — благодаря.\n- *uprkos* + датив — вопреки.\n- *kada je reč o* + локатив — когда речь о.",
+        "examples": [
+          {
+            "sr": "u skladu sa",
+            "ru": ""
+          },
+          {
+            "sr": "s obzirom na",
+            "ru": ""
+          },
+          {
+            "sr": "u vezi sa",
+            "ru": ""
+          },
+          {
+            "sr": "na osnovu",
+            "ru": ""
+          },
+          {
+            "sr": "u toku",
+            "ru": ""
+          },
+          {
+            "sr": "pod uslovom da",
+            "ru": ""
+          },
+          {
+            "sr": "bez obzira na",
+            "ru": ""
+          },
+          {
+            "sr": "zahvaljujući",
+            "ru": ""
+          },
+          {
+            "sr": "uprkos",
+            "ru": ""
+          },
+          {
+            "sr": "kada je reč o",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный предлог.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ zakonu",
+              "options": [
+                "u skladu sa",
+                "u skladu od",
+                "u skladu na"
+              ],
+              "answer": "u skladu sa"
+            },
+            {
+              "id": "t2",
+              "text": "___ okolnosti",
+              "options": [
+                "s obzirom na",
+                "s obzirom o",
+                "s obzirom u"
+              ],
+              "answer": "s obzirom na"
+            },
+            {
+              "id": "t3",
+              "text": "___ problemom",
+              "options": [
+                "u vezi sa",
+                "u vezi od",
+                "u vezi na"
+              ],
+              "answer": "u vezi sa"
+            },
+            {
+              "id": "t4",
+              "text": "___ podataka",
+              "options": [
+                "na osnovu",
+                "u osnovu",
+                "s osnovom"
+              ],
+              "answer": "na osnovu"
+            },
+            {
+              "id": "t5",
+              "text": "___ nedelje",
+              "options": [
+                "u toku",
+                "na toku",
+                "po toku"
+              ],
+              "answer": "u toku"
+            },
+            {
+              "id": "t6",
+              "text": "___ da dođeš",
+              "options": [
+                "pod uslovom",
+                "po uslovu",
+                "u uslovu"
+              ],
+              "answer": "pod uslovom"
+            },
+            {
+              "id": "t7",
+              "text": "___ kiše",
+              "options": [
+                "bez obzira na",
+                "bez obzira od",
+                "bez obzira u"
+              ],
+              "answer": "bez obzira na"
+            },
+            {
+              "id": "t8",
+              "text": "___ tebi",
+              "options": [
+                "zahvaljujući",
+                "zahvalno",
+                "zahvaljujući od"
+              ],
+              "answer": "zahvaljujući"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Вставьте нужный предлог или форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "u skladu ___ zakonom",
+              "answer": "sa"
+            },
+            {
+              "id": "t2",
+              "text": "s obzirom ___ okolnosti",
+              "answer": "na"
+            },
+            {
+              "id": "t3",
+              "text": "u vezi ___ problemom",
+              "answer": "sa"
+            },
+            {
+              "id": "t4",
+              "text": "na osnovu ___ (podaci)",
+              "answer": "podataka"
+            },
+            {
+              "id": "t5",
+              "text": "u toku ___ (nedelja)",
+              "answer": "nedelje"
+            },
+            {
+              "id": "t6",
+              "text": "pod uslovom ___ dođeš",
+              "answer": "da"
+            },
+            {
+              "id": "t7",
+              "text": "bez obzira ___ kišu",
+              "answer": "na"
+            },
+            {
+              "id": "t8",
+              "text": "uprkos ___ (teškoće)",
+              "answer": "teškoćama"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite frazeologizam sa značenjem",
+          "instructionRu": "Соедините устойчивое выражение с его значением.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "u skladu sa",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "в соответствии с"
+            },
+            {
+              "id": "t2",
+              "text": "s obzirom na",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "учитывая"
+            },
+            {
+              "id": "t3",
+              "text": "u vezi sa",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "в связи с"
+            },
+            {
+              "id": "t4",
+              "text": "na osnovu",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "на основании"
+            },
+            {
+              "id": "t5",
+              "text": "u toku",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "в течение"
+            },
+            {
+              "id": "t6",
+              "text": "bez obzira na",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "несмотря на"
+            },
+            {
+              "id": "t7",
+              "text": "zahvaljujući",
+              "options": [
+                "в соответствии с",
+                "учитывая",
+                "в связи с",
+                "на основании",
+                "в течение",
+                "несмотря на",
+                "благодаря",
+                "вопреки"
+              ],
+              "answer": "благодаря"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в предлоге или падеже.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "u skladu od zakonom",
+              "answer": "u skladu sa zakonom"
+            },
+            {
+              "id": "t2",
+              "text": "s obzirom o okolnosti",
+              "answer": "s obzirom na okolnosti"
+            },
+            {
+              "id": "t3",
+              "text": "u vezi od problemom",
+              "answer": "u vezi sa problemom"
+            },
+            {
+              "id": "t4",
+              "text": "na osnovu od podataka",
+              "answer": "na osnovu podataka"
+            },
+            {
+              "id": "t5",
+              "text": "u toku od nedelje",
+              "answer": "u toku nedelje"
+            },
+            {
+              "id": "t6",
+              "text": "bez obzira od kiše",
+              "answer": "bez obzira na kišu"
+            },
+            {
+              "id": "t7",
+              "text": "uprkos teškoća",
+              "answer": "uprkos teškoćama"
+            },
+            {
+              "id": "t8",
+              "text": "zahvaljujući od tebe",
+              "answer": "zahvaljujući tebi"
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "В соответствии с законом.",
+              "answer": "U skladu sa zakonom."
+            },
+            {
+              "id": "t2",
+              "text": "Учитывая обстоятельства.",
+              "answer": "S obzirom na okolnosti."
+            },
+            {
+              "id": "t3",
+              "text": "В связи с проблемой.",
+              "answer": "U vezi sa problemom."
+            },
+            {
+              "id": "t4",
+              "text": "На основании данных.",
+              "answer": "Na osnovu podataka."
+            },
+            {
+              "id": "t5",
+              "text": "В течение недели.",
+              "answer": "U toku nedelje."
+            },
+            {
+              "id": "t6",
+              "text": "Несмотря на дождь.",
+              "answer": "Bez obzira na kišu."
+            },
+            {
+              "id": "t7",
+              "text": "Благодаря тебе.",
+              "answer": "Zahvaljujući tebi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-09",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "lexis",
+      "categoryTitleEn": "Lexis",
+      "categoryTitleRu": "Лексика",
+      "titleEn": "Synonymy",
+      "titleSr": "Sinonimija",
+      "titleRu": "Синонимия",
+      "rule": {
+        "summaryRu": "- Синонимы близки по значению, но различаются оттенком, стилем и сочетаемостью.\n- Нейтральные и экспрессивные пары: *velik — ogroman, lep — krasan, brz — hitar.*\n- *važan — bitan, pametan — mudar, hrabar — smeo.*\n- *tužan — žalostan, srećan — radostan.*\n- Синоним нельзя подставлять механически: *ogroman čovek* обычно означает «огромный физически», а не «великий».\n- В официальном стиле чаще выбирают нейтральный вариант, в художественном — экспрессивный.",
+        "examples": [
+          {
+            "sr": "velik — ogroman, lep — krasan, brz — hitar.",
+            "ru": ""
+          },
+          {
+            "sr": "važan — bitan, pametan — mudar, hrabar — smeo.",
+            "ru": ""
+          },
+          {
+            "sr": "tužan — žalostan, srećan — radostan.",
+            "ru": ""
+          },
+          {
+            "sr": "ogroman čovek",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите синоним.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "velik",
+              "options": [
+                "ogroman",
+                "mali",
+                "uzak"
+              ],
+              "answer": "ogroman"
+            },
+            {
+              "id": "t2",
+              "text": "lep",
+              "options": [
+                "krasan",
+                "ružan",
+                "star"
+              ],
+              "answer": "krasan"
+            },
+            {
+              "id": "t3",
+              "text": "brz",
+              "options": [
+                "hitar",
+                "spor",
+                "težak"
+              ],
+              "answer": "hitar"
+            },
+            {
+              "id": "t4",
+              "text": "važan",
+              "options": [
+                "bitan",
+                "nevažan",
+                "lak"
+              ],
+              "answer": "bitan"
+            },
+            {
+              "id": "t5",
+              "text": "pametan",
+              "options": [
+                "mudar",
+                "glup",
+                "mlad"
+              ],
+              "answer": "mudar"
+            },
+            {
+              "id": "t6",
+              "text": "tužan",
+              "options": [
+                "žalostan",
+                "veseo",
+                "ljut"
+              ],
+              "answer": "žalostan"
+            },
+            {
+              "id": "t7",
+              "text": "srećan",
+              "options": [
+                "radostan",
+                "tužan",
+                "umoran"
+              ],
+              "answer": "radostan"
+            },
+            {
+              "id": "t8",
+              "text": "hrabar",
+              "options": [
+                "smeo",
+                "plašljiv",
+                "slab"
+              ],
+              "answer": "smeo"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Замените слово синонимом.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "velik → ___",
+              "answer": "ogroman"
+            },
+            {
+              "id": "t2",
+              "text": "lep → ___",
+              "answer": "krasan"
+            },
+            {
+              "id": "t3",
+              "text": "brz → ___",
+              "answer": "hitar"
+            },
+            {
+              "id": "t4",
+              "text": "važan → ___",
+              "answer": "bitan"
+            },
+            {
+              "id": "t5",
+              "text": "pametan → ___",
+              "answer": "mudar"
+            },
+            {
+              "id": "t6",
+              "text": "tužan → ___",
+              "answer": "žalostan"
+            },
+            {
+              "id": "t7",
+              "text": "srećan → ___",
+              "answer": "radostan"
+            },
+            {
+              "id": "t8",
+              "text": "hrabar → ___",
+              "answer": "smeo"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite sinonime",
+          "instructionRu": "Соедините синонимы.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "velik",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "ogroman"
+            },
+            {
+              "id": "t2",
+              "text": "lep",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "krasan"
+            },
+            {
+              "id": "t3",
+              "text": "brz",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "hitar"
+            },
+            {
+              "id": "t4",
+              "text": "važan",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "bitan"
+            },
+            {
+              "id": "t5",
+              "text": "pametan",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "mudar"
+            },
+            {
+              "id": "t6",
+              "text": "tužan",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "žalostan"
+            },
+            {
+              "id": "t7",
+              "text": "srećan",
+              "options": [
+                "ogroman",
+                "krasan",
+                "hitar",
+                "bitan",
+                "mudar",
+                "žalostan",
+                "radostan",
+                "smeo"
+              ],
+              "answer": "radostan"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в согласовании синонима.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "On je ogromna čovek.",
+              "answer": "On je ogroman čovek."
+            },
+            {
+              "id": "t2",
+              "text": "Ona je krasan devojka.",
+              "answer": "Ona je krasna devojka."
+            },
+            {
+              "id": "t3",
+              "text": "To je bitna pitanje.",
+              "answer": "To je bitno pitanje."
+            },
+            {
+              "id": "t4",
+              "text": "On je mudra čovek.",
+              "answer": "On je mudar čovek."
+            },
+            {
+              "id": "t5",
+              "text": "Bila je žalostan vest.",
+              "answer": "Bila je žalosna vest."
+            },
+            {
+              "id": "t6",
+              "text": "Oni su radostan deca.",
+              "answer": "Oni su radosna deca."
+            },
+            {
+              "id": "t7",
+              "text": "Ona je hitar trkačica.",
+              "answer": "Ona je hitra trkačica."
+            },
+            {
+              "id": "t8",
+              "text": "To su ogroman problemi.",
+              "answer": "To su ogromni problemi."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский, используя синоним в скобках.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Он очень большой. (ogroman)",
+              "answer": "On je ogroman."
+            },
+            {
+              "id": "t2",
+              "text": "Она красивая. (krasna)",
+              "answer": "Ona je krasna."
+            },
+            {
+              "id": "t3",
+              "text": "Он быстрый. (hitar)",
+              "answer": "On je hitar."
+            },
+            {
+              "id": "t4",
+              "text": "Это важное дело. (bitno)",
+              "answer": "To je bitno."
+            },
+            {
+              "id": "t5",
+              "text": "Он умный человек. (mudar)",
+              "answer": "On je mudar čovek."
+            },
+            {
+              "id": "t6",
+              "text": "Она грустная. (žalosna)",
+              "answer": "Ona je žalosna."
+            },
+            {
+              "id": "t7",
+              "text": "Они счастливые дети. (radosna)",
+              "answer": "Oni su radosna deca."
+            },
+            {
+              "id": "t8",
+              "text": "Он смелый. (smeo)",
+              "answer": "On je smeo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-10",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "discourse",
+      "categoryTitleEn": "Discourse",
+      "categoryTitleRu": "Дискурс",
+      "titleEn": "Academic Style",
+      "titleSr": "Akademski stil",
+      "titleRu": "Академический стиль",
+      "rule": {
+        "summaryRu": "- Академический стиль тяготеет к безличности: *može se primetiti, smatra se, istraživanja pokazuju.*\n- Номинализация: *vršiti analizu* вместо *analizirati*, *donošenje odluke* вместо *odlučiti.*\n- Связки: *s obzirom na, u vezi sa, prema tome, međutim, stoga.*\n- Хеджирование: *može se pretpostaviti, čini se, verovatno.*\n- Разговорные слова *baš, strašno, ono, super, ok* в академическом тексте неуместны.",
+        "examples": [
+          {
+            "sr": "može se primetiti, smatra se, istraživanja pokazuju.",
+            "ru": ""
+          },
+          {
+            "sr": "vršiti analizu",
+            "ru": ""
+          },
+          {
+            "sr": "analizirati",
+            "ru": ""
+          },
+          {
+            "sr": "donošenje odluke",
+            "ru": ""
+          },
+          {
+            "sr": "odlučiti.",
+            "ru": ""
+          },
+          {
+            "sr": "s obzirom na, u vezi sa, prema tome, međutim, stoga.",
+            "ru": ""
+          },
+          {
+            "sr": "može se pretpostaviti, čini se, verovatno.",
+            "ru": ""
+          },
+          {
+            "sr": "baš, strašno, ono, super, ok",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите предложение в академическом стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "Može se primetiti da rezultati variraju.",
+                "Baš se vidi da rezultati variraju.",
+                "Ono, rezultati variraju."
+              ],
+              "answer": "Može se primetiti da rezultati variraju."
+            },
+            {
+              "id": "t2",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "Istraživanja pokazuju da je pojava česta.",
+                "Istraživanja kažu da je pojava strašno česta.",
+                "Istraživanja ono, pokazuju da je pojava česta."
+              ],
+              "answer": "Istraživanja pokazuju da je pojava česta."
+            },
+            {
+              "id": "t3",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "S obzirom na dobijene rezultate, može se zaključiti da je hipoteza potvrđena.",
+                "Zbog rezultata, ono, zaključujemo da je hipoteza potvrđena.",
+                "Rezultati su super, pa je hipoteza potvrđena."
+              ],
+              "answer": "S obzirom na dobijene rezultate, može se zaključiti da je hipoteza potvrđena."
+            },
+            {
+              "id": "t4",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "U radu se analiziraju uzroci pojave.",
+                "U radu analiziramo uzroke ono, pojave.",
+                "U radu pričamo o uzrocima pojave."
+              ],
+              "answer": "U radu se analiziraju uzroci pojave."
+            },
+            {
+              "id": "t5",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "Prema tome, hipoteza se može prihvatiti.",
+                "Znači, hipoteza je ok.",
+                "Pa, hipoteza može da prođe."
+              ],
+              "answer": "Prema tome, hipoteza se može prihvatiti."
+            },
+            {
+              "id": "t6",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "Međutim, rezultati nisu jednoznačni.",
+                "Ali, rezultati nisu baš jasni.",
+                "Ono, rezultati nisu jednoznačni."
+              ],
+              "answer": "Međutim, rezultati nisu jednoznačni."
+            },
+            {
+              "id": "t7",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "Čini se da je uticaj značajan.",
+                "Izgleda da utiče baš jako.",
+                "Valjda utiče."
+              ],
+              "answer": "Čini se da je uticaj značajan."
+            },
+            {
+              "id": "t8",
+              "text": "Koja je rečenica u akademskom stilu?",
+              "options": [
+                "Stoga se predlaže dalje istraživanje.",
+                "Zato predlažemo da se još istražuje.",
+                "Pa, treba još da se istražuje."
+              ],
+              "answer": "Stoga se predlaže dalje istraživanje."
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Дополните академические конструкции.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "može se ___ (primetiti)",
+              "answer": "primetiti"
+            },
+            {
+              "id": "t2",
+              "text": "istraživanja ___ (pokazivati)",
+              "answer": "pokazuju"
+            },
+            {
+              "id": "t3",
+              "text": "s obzirom ___ rezultate",
+              "answer": "na"
+            },
+            {
+              "id": "t4",
+              "text": "u vezi ___ problemom",
+              "answer": "sa"
+            },
+            {
+              "id": "t5",
+              "text": "prema ___ (tome)",
+              "answer": "tome"
+            },
+            {
+              "id": "t6",
+              "text": "može se ___ (pretpostaviti)",
+              "answer": "pretpostaviti"
+            },
+            {
+              "id": "t7",
+              "text": "čini ___ da je uticaj značajan",
+              "answer": "se"
+            },
+            {
+              "id": "t8",
+              "text": "stoga se ___ (predlagati) dalje istraživanje",
+              "answer": "predlaže"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite konektor sa funkcijom",
+          "instructionRu": "Соедините связку с её функцией.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "međutim",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "однако"
+            },
+            {
+              "id": "t2",
+              "text": "stoga",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "поэтому"
+            },
+            {
+              "id": "t3",
+              "text": "s obzirom na",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "учитывая"
+            },
+            {
+              "id": "t4",
+              "text": "u vezi sa",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "в связи с"
+            },
+            {
+              "id": "t5",
+              "text": "prema tome",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "следовательно"
+            },
+            {
+              "id": "t6",
+              "text": "čini se",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "кажется"
+            },
+            {
+              "id": "t7",
+              "text": "istraživanja pokazuju",
+              "options": [
+                "однако",
+                "поэтому",
+                "учитывая",
+                "в связи с",
+                "следовательно",
+                "кажется",
+                "исследования показывают",
+                "кроме того"
+              ],
+              "answer": "исследования показывают"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Замените разговорные элементы академическими.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Baš se vidi da rezultati variraju.",
+              "answer": "Može se primetiti da rezultati variraju."
+            },
+            {
+              "id": "t2",
+              "text": "Istraživanja kažu da je pojava strašno česta.",
+              "answer": "Istraživanja pokazuju da je pojava veoma česta."
+            },
+            {
+              "id": "t3",
+              "text": "Rezultati su super.",
+              "answer": "Rezultati su zadovoljavajući."
+            },
+            {
+              "id": "t4",
+              "text": "Ono, hipoteza je ok.",
+              "answer": "Hipoteza se može prihvatiti."
+            },
+            {
+              "id": "t5",
+              "text": "Pa, zaključujemo da je hipoteza potvrđena.",
+              "answer": "Stoga zaključujemo da je hipoteza potvrđena."
+            },
+            {
+              "id": "t6",
+              "text": "Izgleda da utiče baš jako.",
+              "answer": "Čini se da je uticaj značajan."
+            },
+            {
+              "id": "t7",
+              "text": "Treba još da se istražuje.",
+              "answer": "Predlaže se dalje istraživanje."
+            },
+            {
+              "id": "t8",
+              "text": "Ali, rezultati nisu baš jasni.",
+              "answer": "Međutim, rezultati nisu jednoznačni."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский в академическом стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Можно заметить, что результаты различаются.",
+              "answer": "Može se primetiti da rezultati variraju."
+            },
+            {
+              "id": "t2",
+              "text": "Исследования показывают, что явление частое.",
+              "answer": "Istraživanja pokazuju da je pojava česta."
+            },
+            {
+              "id": "t3",
+              "text": "Учитывая полученные результаты, можно сделать вывод.",
+              "answer": "S obzirom na dobijene rezultate, može se zaključiti."
+            },
+            {
+              "id": "t4",
+              "text": "В работе анализируются причины явления.",
+              "answer": "U radu se analiziraju uzroci pojave."
+            },
+            {
+              "id": "t5",
+              "text": "Следовательно, гипотезу можно принять.",
+              "answer": "Prema tome, hipoteza se može prihvatiti."
+            },
+            {
+              "id": "t6",
+              "text": "Однако результаты неоднозначны.",
+              "answer": "Međutim, rezultati nisu jednoznačni."
+            },
+            {
+              "id": "t7",
+              "text": "Кажется, что влияние значительное.",
+              "answer": "Čini se da je uticaj značajan."
+            },
+            {
+              "id": "t8",
+              "text": "Поэтому предлагается дальнейшее исследование.",
+              "answer": "Stoga se predlaže dalje istraživanje."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-11",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "discourse",
+      "categoryTitleEn": "Discourse",
+      "categoryTitleRu": "Дискурс",
+      "titleEn": "Business Style",
+      "titleSr": "Poslovni stil",
+      "titleRu": "Деловой стиль",
+      "rule": {
+        "summaryRu": "- Деловая речь строится по формулам: *Poštovani, Ovim putem Vas obaveštavamo, Molimo Vas, U prilogu dostavljamo.*\n- Обращение на **Vi** с большой буквы в письме: *Vas, Vaš, Vam.*\n- Просьба оформляется через *Molimo Vas da…*, а не через императив.\n- Благодарность: *Unapred zahvaljujemo.*\n- Завершение: *S poštovanjem.*\n- Готовность помочь: *Stojimo na raspolaganju.*\n- Разговорные *ćao, daj, ono, baš* в деловом письме недопустимы.",
+        "examples": [
+          {
+            "sr": "Poštovani, Ovim putem Vas obaveštavamo, Molimo Vas, U prilogu dostavljamo.",
+            "ru": ""
+          },
+          {
+            "sr": "Vas, Vaš, Vam.",
+            "ru": ""
+          },
+          {
+            "sr": "Molimo Vas da…",
+            "ru": ""
+          },
+          {
+            "sr": "Unapred zahvaljujemo.",
+            "ru": ""
+          },
+          {
+            "sr": "S poštovanjem.",
+            "ru": ""
+          },
+          {
+            "sr": "Stojimo na raspolaganju.",
+            "ru": ""
+          },
+          {
+            "sr": "ćao, daj, ono, baš",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную деловую формулу.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Обращение в письме",
+              "options": [
+                "Poštovani,",
+                "Ćao,",
+                "Zdravo,"
+              ],
+              "answer": "Poštovani,"
+            },
+            {
+              "id": "t2",
+              "text": "Начало письма",
+              "options": [
+                "Ovim putem Vas obaveštavamo…",
+                "Samo da ti kažem…",
+                "Ono, javljam se…"
+              ],
+              "answer": "Ovim putem Vas obaveštavamo…"
+            },
+            {
+              "id": "t3",
+              "text": "Просьба",
+              "options": [
+                "Molimo Vas da nam dostavite…",
+                "Daj nam…",
+                "Hoću da mi pošalješ…"
+              ],
+              "answer": "Molimo Vas da nam dostavite…"
+            },
+            {
+              "id": "t4",
+              "text": "Вложение",
+              "options": [
+                "U prilogu dostavljamo…",
+                "Evo ti u prilogu…",
+                "Šaljem ti…"
+              ],
+              "answer": "U prilogu dostavljamo…"
+            },
+            {
+              "id": "t5",
+              "text": "Благодарность",
+              "options": [
+                "Unapred zahvaljujemo.",
+                "Hvala unapred.",
+                "Baš hvala."
+              ],
+              "answer": "Unapred zahvaljujemo."
+            },
+            {
+              "id": "t6",
+              "text": "Заключение",
+              "options": [
+                "S poštovanjem,",
+                "Pozdrav,",
+                "Ćao"
+              ],
+              "answer": "S poštovanjem,"
+            },
+            {
+              "id": "t7",
+              "text": "Готовность помочь",
+              "options": [
+                "Stojimo na raspolaganju.",
+                "Tu smo ako treba.",
+                "Javi se."
+              ],
+              "answer": "Stojimo na raspolaganju."
+            },
+            {
+              "id": "t8",
+              "text": "Ссылка на письмо",
+              "options": [
+                "U vezi sa Vašim dopisom…",
+                "O onom tvom pismu…",
+                "Kad smo već kod pisma…"
+              ],
+              "answer": "U vezi sa Vašim dopisom…"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Дополните деловые формулы.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "___ Vas obaveštavamo da je sastanak pomeren. (Ovim putem)",
+              "answer": "Ovim putem"
+            },
+            {
+              "id": "t2",
+              "text": "___ Vas da nam dostavite dokumentaciju. (Molimo)",
+              "answer": "Molimo"
+            },
+            {
+              "id": "t3",
+              "text": "U ___ dostavljamo tražene dokumente. (prilog)",
+              "answer": "prilogu"
+            },
+            {
+              "id": "t4",
+              "text": "Unapred ___ . (zahvaljivati)",
+              "answer": "zahvaljujemo"
+            },
+            {
+              "id": "t5",
+              "text": "S ___ , Marko Marković. (poštovanje)",
+              "answer": "poštovanjem"
+            },
+            {
+              "id": "t6",
+              "text": "Stojimo na ___ . (raspolaganje)",
+              "answer": "raspolaganju"
+            },
+            {
+              "id": "t7",
+              "text": "U vezi ___ Vašim dopisom. (sa)",
+              "answer": "sa"
+            },
+            {
+              "id": "t8",
+              "text": "Ovim putem Vas ___ da je sastanak pomeren. (obaveštavati)",
+              "answer": "obaveštavamo"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite formulu sa funkcijom",
+          "instructionRu": "Соедините формулу с её функцией.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Poštovani",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "уважаемый"
+            },
+            {
+              "id": "t2",
+              "text": "Ovim putem Vas obaveštavamo",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "настоящим сообщаем"
+            },
+            {
+              "id": "t3",
+              "text": "Molimo Vas",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "просим Вас"
+            },
+            {
+              "id": "t4",
+              "text": "U prilogu dostavljamo",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "в приложении направляем"
+            },
+            {
+              "id": "t5",
+              "text": "Unapred zahvaljujemo",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "заранее благодарим"
+            },
+            {
+              "id": "t6",
+              "text": "Stojimo na raspolaganju",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "к Вашим услугам"
+            },
+            {
+              "id": "t7",
+              "text": "S poštovanjem",
+              "options": [
+                "уважаемый",
+                "настоящим сообщаем",
+                "просим Вас",
+                "в приложении направляем",
+                "заранее благодарим",
+                "к Вашим услугам",
+                "с уважением",
+                "в связи с"
+              ],
+              "answer": "с уважением"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Замените разговорные элементы деловыми формулами.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ćao, pišem ti u vezi posla.",
+              "answer": "Poštovani, pišem Vam u vezi sa poslom."
+            },
+            {
+              "id": "t2",
+              "text": "Daj mi dokumentaciju.",
+              "answer": "Molimo Vas da nam dostavite dokumentaciju."
+            },
+            {
+              "id": "t3",
+              "text": "Evo ti u prilogu.",
+              "answer": "U prilogu dostavljamo."
+            },
+            {
+              "id": "t4",
+              "text": "Hvala unapred.",
+              "answer": "Unapred zahvaljujemo."
+            },
+            {
+              "id": "t5",
+              "text": "Javi se ako treba.",
+              "answer": "Stojimo na raspolaganju."
+            },
+            {
+              "id": "t6",
+              "text": "Pozdrav.",
+              "answer": "S poštovanjem."
+            },
+            {
+              "id": "t7",
+              "text": "Ono, sastanak je pomeren.",
+              "answer": "Ovim putem Vas obaveštavamo da je sastanak pomeren."
+            },
+            {
+              "id": "t8",
+              "text": "Kad smo već kod pisma…",
+              "answer": "U vezi sa Vašim dopisom…"
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский в деловом стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Уважаемый, сообщаем Вам, что…",
+              "answer": "Poštovani, ovim putem Vas obaveštavamo da…"
+            },
+            {
+              "id": "t2",
+              "text": "Просим Вас предоставить документы.",
+              "answer": "Molimo Vas da nam dostavite dokumente."
+            },
+            {
+              "id": "t3",
+              "text": "В приложении направляем…",
+              "answer": "U prilogu dostavljamo…"
+            },
+            {
+              "id": "t4",
+              "text": "Заранее благодарим.",
+              "answer": "Unapred zahvaljujemo."
+            },
+            {
+              "id": "t5",
+              "text": "С уважением.",
+              "answer": "S poštovanjem."
+            },
+            {
+              "id": "t6",
+              "text": "К Вашим услугам.",
+              "answer": "Stojimo na raspolaganju."
+            },
+            {
+              "id": "t7",
+              "text": "В связи с Вашим письмом…",
+              "answer": "U vezi sa Vašim dopisom…"
+            },
+            {
+              "id": "t8",
+              "text": "Сообщаем, что встреча перенесена.",
+              "answer": "Obaveštavamo Vas da je sastanak pomeren."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-12",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "discourse",
+      "categoryTitleEn": "Discourse",
+      "categoryTitleRu": "Дискурс",
+      "titleEn": "Journalistic Style",
+      "titleSr": "Novinarski stil",
+      "titleRu": "Новостной стиль",
+      "rule": {
+        "summaryRu": "- Новостной стиль стремится к объективности: *kako navodi, prema pisanju, saopšteno je, u izveštaju se navodi.*\n- Частотны безличные и пассивные конструкции: *očekuje se, došlo je do, u toku je.*\n- Авторство информации указывается: *ministar je izjavio, prema pisanju medija.*\n- Предложения короткие, без разговорных *ono, valjda, baš, super.*\n- Заголовки часто номинативные: *Istraga o uzrocima požara u toku.*\n- Мнение без источника в новости неуместно.",
+        "examples": [
+          {
+            "sr": "kako navodi, prema pisanju, saopšteno je, u izveštaju se navodi.",
+            "ru": ""
+          },
+          {
+            "sr": "očekuje se, došlo je do, u toku je.",
+            "ru": ""
+          },
+          {
+            "sr": "ministar je izjavio, prema pisanju medija.",
+            "ru": ""
+          },
+          {
+            "sr": "ono, valjda, baš, super.",
+            "ru": ""
+          },
+          {
+            "sr": "Istraga o uzrocima požara u toku.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите предложение в новостном стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "Kako navodi ministar, reforma će početi u septembru.",
+                "Ministar je rekao ono, reforma počinje u septembru.",
+                "Reforma, znači, počinje u septembru."
+              ],
+              "answer": "Kako navodi ministar, reforma će početi u septembru."
+            },
+            {
+              "id": "t2",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "U toku je istraga o uzrocima požara.",
+                "Sad se nešto istražuje oko požara.",
+                "Oni istražuju ono, požar."
+              ],
+              "answer": "U toku je istraga o uzrocima požara."
+            },
+            {
+              "id": "t3",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "Došlo je do saobraćajne nesreće.",
+                "Desila se ono, nesreća.",
+                "Bila je neka nesreća."
+              ],
+              "answer": "Došlo je do saobraćajne nesreće."
+            },
+            {
+              "id": "t4",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "Prema pisanju medija, predsednik će posetiti region.",
+                "Piše se ono, predsednik ide tamo.",
+                "Predsednik, valjda, ide u region."
+              ],
+              "answer": "Prema pisanju medija, predsednik će posetiti region."
+            },
+            {
+              "id": "t5",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "Saopšteno je da je sednica odložena.",
+                "Kažu da je sednica odložena.",
+                "Ono, sednica je odložena."
+              ],
+              "answer": "Saopšteno je da je sednica odložena."
+            },
+            {
+              "id": "t6",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "U izveštaju se navodi da je šteta velika.",
+                "U izveštaju piše da je šteta baš velika.",
+                "U izveštaju ono, šteta je velika."
+              ],
+              "answer": "U izveštaju se navodi da je šteta velika."
+            },
+            {
+              "id": "t7",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "Ministar je izjavio da će zakon biti usvojen.",
+                "Ministar je rekao ono, zakon će da prođe.",
+                "Ministar, valjda, kaže da će zakon proći."
+              ],
+              "answer": "Ministar je izjavio da će zakon biti usvojen."
+            },
+            {
+              "id": "t8",
+              "text": "Koja je rečenica u novinskom stilu?",
+              "options": [
+                "Očekuje se da će vreme biti promenljivo.",
+                "Izgleda da će vreme da se menja.",
+                "Valjda će biti ono, promenljivo."
+              ],
+              "answer": "Očekuje se da će vreme biti promenljivo."
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Дополните новостные формулы.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Kako ___ ministar… (navoditi)",
+              "answer": "navodi"
+            },
+            {
+              "id": "t2",
+              "text": "Prema ___ medija… (pisanje)",
+              "answer": "pisanju"
+            },
+            {
+              "id": "t3",
+              "text": "U toku ___ istraga. (je)",
+              "answer": "je"
+            },
+            {
+              "id": "t4",
+              "text": "Došlo ___ do nesreće. (je)",
+              "answer": "je"
+            },
+            {
+              "id": "t5",
+              "text": "Saopšteno ___ da je sednica odložena. (je)",
+              "answer": "je"
+            },
+            {
+              "id": "t6",
+              "text": "U izveštaju se ___ da je šteta velika. (navoditi)",
+              "answer": "navodi"
+            },
+            {
+              "id": "t7",
+              "text": "Očekuje ___ da će vreme biti promenljivo. (se)",
+              "answer": "se"
+            },
+            {
+              "id": "t8",
+              "text": "Ministar je ___ da će zakon biti usvojen. (izjaviti)",
+              "answer": "izjavio"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite formulu sa funkcijom",
+          "instructionRu": "Соедините формулу с её функцией.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "kako navodi",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "как сообщает"
+            },
+            {
+              "id": "t2",
+              "text": "prema pisanju",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "по сообщению"
+            },
+            {
+              "id": "t3",
+              "text": "u toku je",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "идёт"
+            },
+            {
+              "id": "t4",
+              "text": "došlo je do",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "произошло"
+            },
+            {
+              "id": "t5",
+              "text": "saopšteno je",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "было сообщено"
+            },
+            {
+              "id": "t6",
+              "text": "očekuje se",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "ожидается"
+            },
+            {
+              "id": "t7",
+              "text": "izjavio je",
+              "options": [
+                "как сообщает",
+                "по сообщению",
+                "идёт",
+                "произошло",
+                "было сообщено",
+                "ожидается",
+                "заявил",
+                "в связи с"
+              ],
+              "answer": "заявил"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Замените разговорные элементы новостными формулами.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Ono, desila se nesreća.",
+              "answer": "Došlo je do nesreće."
+            },
+            {
+              "id": "t2",
+              "text": "Kažu da je sednica odložena.",
+              "answer": "Saopšteno je da je sednica odložena."
+            },
+            {
+              "id": "t3",
+              "text": "Piše se da je šteta baš velika.",
+              "answer": "U izveštaju se navodi da je šteta velika."
+            },
+            {
+              "id": "t4",
+              "text": "Ministar je rekao ono, zakon će da prođe.",
+              "answer": "Ministar je izjavio da će zakon biti usvojen."
+            },
+            {
+              "id": "t5",
+              "text": "Sad se nešto istražuje.",
+              "answer": "U toku je istraga."
+            },
+            {
+              "id": "t6",
+              "text": "Izgleda da će vreme da se menja.",
+              "answer": "Očekuje se da će vreme biti promenljivo."
+            },
+            {
+              "id": "t7",
+              "text": "Valjda predsednik ide tamo.",
+              "answer": "Prema pisanju medija, predsednik će posetiti region."
+            },
+            {
+              "id": "t8",
+              "text": "Bila je neka nesreća.",
+              "answer": "Došlo je do nesreće."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский в новостном стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Как сообщает министр, реформа начнётся в сентябре.",
+              "answer": "Kako navodi ministar, reforma će početi u septembru."
+            },
+            {
+              "id": "t2",
+              "text": "По сообщению СМИ, президент посетит регион.",
+              "answer": "Prema pisanju medija, predsednik će posetiti region."
+            },
+            {
+              "id": "t3",
+              "text": "Идёт расследование причин пожара.",
+              "answer": "U toku je istraga o uzrocima požara."
+            },
+            {
+              "id": "t4",
+              "text": "Произошла авария.",
+              "answer": "Došlo je do nesreće."
+            },
+            {
+              "id": "t5",
+              "text": "Было сообщено, что заседание отложено.",
+              "answer": "Saopšteno je da je sednica odložena."
+            },
+            {
+              "id": "t6",
+              "text": "Ожидается, что погода будет переменной.",
+              "answer": "Očekuje se da će vreme biti promenljivo."
+            },
+            {
+              "id": "t7",
+              "text": "Министр заявил, что закон будет принят.",
+              "answer": "Ministar je izjavio da će zakon biti usvojen."
+            },
+            {
+              "id": "t8",
+              "text": "В отчёте указывается, что ущерб велик.",
+              "answer": "U izveštaju se navodi da je šteta velika."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-13",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "grammar",
+      "categoryTitleEn": "Grammar",
+      "categoryTitleRu": "Грамматика",
+      "titleEn": "Nominalization",
+      "titleSr": "Nominalizacija",
+      "titleRu": "Номинализация",
+      "rule": {
+        "summaryRu": "- Номинализация превращает глагол или прилагательное в существительное: *analizirati → analiza, odlučiti → odluka, razviti → razvoj.*\n- В академическом и деловом стиле глагольные конструкции заменяются именными: *vršiti analizu, doneti odluku, sprovesti istraživanje.*\n- Частые модели: *primeniti → primena, ostvariti → ostvarenje, poboljšati → poboljšanje, postići → postignuće.*\n- Номинализация делает текст официальнее, но может утяжелять речь.\n- В разговорном стиле предпочтительны глаголы: *analiziramo*, а не *vršimo analizu*.",
+        "examples": [
+          {
+            "sr": "analizirati → analiza, odlučiti → odluka, razviti → razvoj.",
+            "ru": ""
+          },
+          {
+            "sr": "vršiti analizu, doneti odluku, sprovesti istraživanje.",
+            "ru": ""
+          },
+          {
+            "sr": "primeniti → primena, ostvariti → ostvarenje, poboljšati → poboljšanje, postići → postignuće.",
+            "ru": ""
+          },
+          {
+            "sr": "analiziramo",
+            "ru": ""
+          },
+          {
+            "sr": "vršimo analizu",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите существительное от глагола.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "analizirati",
+              "options": [
+                "analiza",
+                "analitičar",
+                "analitičan"
+              ],
+              "answer": "analiza"
+            },
+            {
+              "id": "t2",
+              "text": "odlučiti",
+              "options": [
+                "odluka",
+                "odlučnost",
+                "odlučan"
+              ],
+              "answer": "odluka"
+            },
+            {
+              "id": "t3",
+              "text": "razviti",
+              "options": [
+                "razvoj",
+                "razvijenost",
+                "razvijen"
+              ],
+              "answer": "razvoj"
+            },
+            {
+              "id": "t4",
+              "text": "primeniti",
+              "options": [
+                "primena",
+                "primenljiv",
+                "primenjen"
+              ],
+              "answer": "primena"
+            },
+            {
+              "id": "t5",
+              "text": "ostvariti",
+              "options": [
+                "ostvarenje",
+                "ostvariv",
+                "ostvaren"
+              ],
+              "answer": "ostvarenje"
+            },
+            {
+              "id": "t6",
+              "text": "poboljšati",
+              "options": [
+                "poboljšanje",
+                "poboljšan",
+                "poboljšiv"
+              ],
+              "answer": "poboljšanje"
+            },
+            {
+              "id": "t7",
+              "text": "postići",
+              "options": [
+                "postignuće",
+                "postignut",
+                "postizan"
+              ],
+              "answer": "postignuće"
+            },
+            {
+              "id": "t8",
+              "text": "učestvovati",
+              "options": [
+                "učešće",
+                "učesnik",
+                "učestao"
+              ],
+              "answer": "učešće"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Образуйте существительное от глагола.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "analizirati → ___",
+              "answer": "analiza"
+            },
+            {
+              "id": "t2",
+              "text": "odlučiti → ___",
+              "answer": "odluka"
+            },
+            {
+              "id": "t3",
+              "text": "razviti → ___",
+              "answer": "razvoj"
+            },
+            {
+              "id": "t4",
+              "text": "primeniti → ___",
+              "answer": "primena"
+            },
+            {
+              "id": "t5",
+              "text": "ostvariti → ___",
+              "answer": "ostvarenje"
+            },
+            {
+              "id": "t6",
+              "text": "poboljšati → ___",
+              "answer": "poboljšanje"
+            },
+            {
+              "id": "t7",
+              "text": "postići → ___",
+              "answer": "postignuće"
+            },
+            {
+              "id": "t8",
+              "text": "učestvovati → ___",
+              "answer": "učešće"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite glagol i imenicu",
+          "instructionRu": "Соедините глагол и существительное.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "analizirati",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "analiza"
+            },
+            {
+              "id": "t2",
+              "text": "odlučiti",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "odluka"
+            },
+            {
+              "id": "t3",
+              "text": "razviti",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "razvoj"
+            },
+            {
+              "id": "t4",
+              "text": "primeniti",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "primena"
+            },
+            {
+              "id": "t5",
+              "text": "ostvariti",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "ostvarenje"
+            },
+            {
+              "id": "t6",
+              "text": "poboljšati",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "poboljšanje"
+            },
+            {
+              "id": "t7",
+              "text": "postići",
+              "options": [
+                "analiza",
+                "odluka",
+                "razvoj",
+                "primena",
+                "ostvarenje",
+                "poboljšanje",
+                "postignuće",
+                "učešće"
+              ],
+              "answer": "postignuće"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "transform",
+          "titleEn": "Pretvorite rečenice",
+          "instructionRu": "Преобразуйте предложения в номинальный стиль.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Oni analiziraju podatke.",
+              "answer": "Oni vrše analizu podataka."
+            },
+            {
+              "id": "t2",
+              "text": "Vlada je odlučila da poveća poreze.",
+              "answer": "Vlada je donela odluku o povećanju poreza."
+            },
+            {
+              "id": "t3",
+              "text": "Tim razvija novi proizvod.",
+              "answer": "Tim radi na razvoju novog proizvoda."
+            },
+            {
+              "id": "t4",
+              "text": "Oni primenjuju zakon.",
+              "answer": "Oni vrše primenu zakona."
+            },
+            {
+              "id": "t5",
+              "text": "Ostvareni su ciljevi.",
+              "answer": "Došlo je do ostvarenja ciljeva."
+            },
+            {
+              "id": "t6",
+              "text": "Oni poboljšavaju uslove.",
+              "answer": "Oni vrše poboljšanje uslova."
+            },
+            {
+              "id": "t7",
+              "text": "Postignut je rezultat.",
+              "answer": "Došlo je do postizanja rezultata."
+            },
+            {
+              "id": "t8",
+              "text": "Oni učestvuju u projektu.",
+              "answer": "Oni imaju učešće u projektu."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский в номинальном стиле.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Они проводят анализ данных.",
+              "answer": "Oni vrše analizu podataka."
+            },
+            {
+              "id": "t2",
+              "text": "Правительство приняло решение о повышении налогов.",
+              "answer": "Vlada je donela odluku o povećanju poreza."
+            },
+            {
+              "id": "t3",
+              "text": "Компания работает над развитием продукта.",
+              "answer": "Kompanija radi na razvoju proizvoda."
+            },
+            {
+              "id": "t4",
+              "text": "Они применяют закон.",
+              "answer": "Oni vrše primenu zakona."
+            },
+            {
+              "id": "t5",
+              "text": "Достигнут результат.",
+              "answer": "Došlo je do postizanja rezultata."
+            },
+            {
+              "id": "t6",
+              "text": "Условия улучшаются.",
+              "answer": "Vrši se poboljšanje uslova."
+            },
+            {
+              "id": "t7",
+              "text": "Они участвуют в проекте.",
+              "answer": "Oni imaju učešće u projektu."
+            },
+            {
+              "id": "t8",
+              "text": "Развитие региона важно.",
+              "answer": "Razvoj regiona je važan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-14",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "grammar",
+      "categoryTitleEn": "Grammar",
+      "categoryTitleRu": "Грамматика",
+      "titleEn": "Complex Verb Forms",
+      "titleSr": "Složeni glagolski oblici",
+      "titleRu": "Сложные глагольные формы",
+      "rule": {
+        "summaryRu": "- **Futur II:** *budem* + причастие: *Kad budem završio, javiću ti.*\n- **Pluskvamperfekat:** *bio sam* + причастие: *On je rekao da je bio došao ranije.*\n- **Kondicional II:** *bio bih* + причастие: *Da sam znao, bio bih došao.*\n- **Пассив:** *biti* + страдательное причастие: *Kuća je izgrađena.*\n- В сложных формах причастие согласуется с подлежащим: *bio/bila/bili.*\n- Futur II употребляется в придаточных времени и условия после *kad, ako, dok.*",
+        "examples": [
+          {
+            "sr": "budem",
+            "ru": ""
+          },
+          {
+            "sr": "Kad budem završio, javiću ti.",
+            "ru": ""
+          },
+          {
+            "sr": "bio sam",
+            "ru": ""
+          },
+          {
+            "sr": "On je rekao da je bio došao ranije.",
+            "ru": ""
+          },
+          {
+            "sr": "bio bih",
+            "ru": ""
+          },
+          {
+            "sr": "Da sam znao, bio bih došao.",
+            "ru": ""
+          },
+          {
+            "sr": "biti",
+            "ru": ""
+          },
+          {
+            "sr": "Kuća je izgrađena.",
+            "ru": ""
+          },
+          {
+            "sr": "bio/bila/bili.",
+            "ru": ""
+          },
+          {
+            "sr": "kad, ako, dok.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильную сложную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Kad ___ završio posao, javiću ti.",
+              "options": [
+                "budem",
+                "sam",
+                "bih"
+              ],
+              "answer": "budem"
+            },
+            {
+              "id": "t2",
+              "text": "On je rekao da ___ došao ranije.",
+              "options": [
+                "je bio",
+                "bio",
+                "bi bio"
+              ],
+              "answer": "je bio"
+            },
+            {
+              "id": "t3",
+              "text": "Da sam znao, ___ došao.",
+              "options": [
+                "bio bih",
+                "bih bio",
+                "sam bio"
+              ],
+              "answer": "bio bih"
+            },
+            {
+              "id": "t4",
+              "text": "Kuća ___ izgrađena prošle godine.",
+              "options": [
+                "je",
+                "je bila",
+                "bila"
+              ],
+              "answer": "je"
+            },
+            {
+              "id": "t5",
+              "text": "Ako ___ kiša, ostaćemo.",
+              "options": [
+                "bude padala",
+                "padala",
+                "bi padala"
+              ],
+              "answer": "bude padala"
+            },
+            {
+              "id": "t6",
+              "text": "On je rekao da ___ već otišao.",
+              "options": [
+                "je bio",
+                "bio",
+                "bi bio"
+              ],
+              "answer": "je bio"
+            },
+            {
+              "id": "t7",
+              "text": "Da smo krenuli ranije, ___ stigli.",
+              "options": [
+                "bismo bili",
+                "smo",
+                "ćemo"
+              ],
+              "answer": "bismo bili"
+            },
+            {
+              "id": "t8",
+              "text": "Pismo ___ napisano juče.",
+              "options": [
+                "je",
+                "je bilo",
+                "bilo"
+              ],
+              "answer": "je"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Поставьте глагол в нужную сложную форму.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Kad ___ (završiti) posao, javiću ti.",
+              "answer": "budem završio"
+            },
+            {
+              "id": "t2",
+              "text": "On je rekao da ___ (doći) ranije.",
+              "answer": "je bio došao"
+            },
+            {
+              "id": "t3",
+              "text": "Da sam znao, ___ (doći).",
+              "answer": "bio bih došao"
+            },
+            {
+              "id": "t4",
+              "text": "Kuća ___ (izgraditi) prošle godine.",
+              "answer": "je izgrađena"
+            },
+            {
+              "id": "t5",
+              "text": "Ako ___ (padati) kiša, ostaćemo.",
+              "answer": "bude padala"
+            },
+            {
+              "id": "t6",
+              "text": "On je rekao da ___ (otići) već.",
+              "answer": "je bio otišao"
+            },
+            {
+              "id": "t7",
+              "text": "Da smo krenuli ranije, ___ (stići).",
+              "answer": "bismo bili stigli"
+            },
+            {
+              "id": "t8",
+              "text": "Pismo ___ (napisati) juče.",
+              "answer": "je napisano"
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "match",
+          "titleEn": "Povežite formu sa značenjem",
+          "instructionRu": "Соедините сложную форму с её значением.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Kad budem završio",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "когда закончу"
+            },
+            {
+              "id": "t2",
+              "text": "Bio sam završio",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "я закончил (предпрошедшее)"
+            },
+            {
+              "id": "t3",
+              "text": "Bio bih završio",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "я бы закончил (нереальное прошлое)"
+            },
+            {
+              "id": "t4",
+              "text": "Kuća je izgrađena",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "дом построен"
+            },
+            {
+              "id": "t5",
+              "text": "Ako bude padala kiša",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "если пойдёт дождь"
+            },
+            {
+              "id": "t6",
+              "text": "Bili bismo stigli",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "мы бы успели"
+            },
+            {
+              "id": "t7",
+              "text": "Pismo je napisano",
+              "options": [
+                "когда закончу",
+                "я закончил (предпрошедшее)",
+                "я бы закончил (нереальное прошлое)",
+                "дом построен",
+                "если пойдёт дождь",
+                "мы бы успели",
+                "письмо написано",
+                "когда закончишь"
+              ],
+              "answer": "письмо написано"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в сложной форме.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Kad sam završio posao, javiću ti.",
+              "answer": "Kad budem završio posao, javiću ti."
+            },
+            {
+              "id": "t2",
+              "text": "On je rekao da bio je došao ranije.",
+              "answer": "On je rekao da je bio došao ranije."
+            },
+            {
+              "id": "t3",
+              "text": "Da sam znao, bih bio došao.",
+              "answer": "Da sam znao, bio bih došao."
+            },
+            {
+              "id": "t4",
+              "text": "Kuća je izgradila prošle godine.",
+              "answer": "Kuća je izgrađena prošle godine."
+            },
+            {
+              "id": "t5",
+              "text": "Ako padala bude kiša, ostaćemo.",
+              "answer": "Ako bude padala kiša, ostaćemo."
+            },
+            {
+              "id": "t6",
+              "text": "On je rekao da bio je otišao već.",
+              "answer": "On je rekao da je bio otišao već."
+            },
+            {
+              "id": "t7",
+              "text": "Da smo krenuli ranije, bismo bili stigli.",
+              "answer": "Da smo krenuli ranije, bili bismo stigli."
+            },
+            {
+              "id": "t8",
+              "text": "Pismo je napisala juče.",
+              "answer": "Pismo je napisano juče."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Когда закончу работу, я сообщу тебе.",
+              "answer": "Kad budem završio posao, javiću ti."
+            },
+            {
+              "id": "t2",
+              "text": "Он сказал, что пришёл раньше.",
+              "answer": "On je rekao da je bio došao ranije."
+            },
+            {
+              "id": "t3",
+              "text": "Если бы я знал, я бы пришёл.",
+              "answer": "Da sam znao, bio bih došao."
+            },
+            {
+              "id": "t4",
+              "text": "Дом был построен в прошлом году.",
+              "answer": "Kuća je bila izgrađena prošle godine."
+            },
+            {
+              "id": "t5",
+              "text": "Если пойдёт дождь, мы останемся.",
+              "answer": "Ako bude padala kiša, ostaćemo."
+            },
+            {
+              "id": "t6",
+              "text": "Он сказал, что уже ушёл.",
+              "answer": "On je rekao da je bio otišao."
+            },
+            {
+              "id": "t7",
+              "text": "Если бы мы вышли раньше, мы бы успели.",
+              "answer": "Da smo krenuli ranije, bili bismo stigli."
+            },
+            {
+              "id": "t8",
+              "text": "Письмо было написано вчера.",
+              "answer": "Pismo je bilo napisano juče."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upper-intermediate-15",
+      "level": "upper-intermediate",
+      "cefr": "B2",
+      "category": "grammar",
+      "categoryTitleEn": "Grammar",
+      "categoryTitleRu": "Грамматика",
+      "titleEn": "Complex Clitic Clusters",
+      "titleSr": "Složene enklitike",
+      "titleRu": "Сложные энклитики",
+      "rule": {
+        "summaryRu": "порядок энклитик в кластере фиксирован.\n1. **li**\n2. вспомогательный глагол: *sam, si, je, smo, ste, su; ću, ćeš…; bih, bi…*\n3. датив: *mi, ti, mu, joj, nam, vam, im*\n4. аккузатив: *me, te, ga, je, nas, vas, ih*\n5. **se**\n6. **je** (3-е лицо ед. ч. среднего рода)\n\n- *Dao sam mu ga.*\n- *Ona mu ga je dala.*\n- *Nisam ga se setio.*\n- *Da li si mu ga dao?*\n- *On mi se javio.*\n- *Poklonila mi ga je.*",
+        "examples": [
+          {
+            "sr": "sam, si, je, smo, ste, su; ću, ćeš…; bih, bi…",
+            "ru": ""
+          },
+          {
+            "sr": "mi, ti, mu, joj, nam, vam, im",
+            "ru": ""
+          },
+          {
+            "sr": "me, te, ga, je, nas, vas, ih",
+            "ru": ""
+          },
+          {
+            "sr": "Dao sam mu ga.",
+            "ru": ""
+          },
+          {
+            "sr": "Ona mu ga je dala.",
+            "ru": ""
+          },
+          {
+            "sr": "Nisam ga se setio.",
+            "ru": ""
+          },
+          {
+            "sr": "Da li si mu ga dao?",
+            "ru": ""
+          },
+          {
+            "sr": "On mi se javio.",
+            "ru": ""
+          },
+          {
+            "sr": "Poklonila mi ga je.",
+            "ru": ""
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "ex1",
+          "type": "choice",
+          "titleEn": "Izaberite ispravnu opciju",
+          "instructionRu": "Выберите правильный порядок энклитик.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Dao ___ mu ga.",
+              "options": [
+                "sam",
+                "se",
+                "je"
+              ],
+              "answer": "sam"
+            },
+            {
+              "id": "t2",
+              "text": "Ona ___ dala.",
+              "options": [
+                "mu ga je",
+                "mu je ga",
+                "ga mu je"
+              ],
+              "answer": "mu ga je"
+            },
+            {
+              "id": "t3",
+              "text": "Nisam ___ setio.",
+              "options": [
+                "ga se",
+                "se ga",
+                "ga je"
+              ],
+              "answer": "ga se"
+            },
+            {
+              "id": "t4",
+              "text": "Da li ___ video?",
+              "options": [
+                "si ga",
+                "ga si",
+                "si se"
+              ],
+              "answer": "si ga"
+            },
+            {
+              "id": "t5",
+              "text": "On ___ javio.",
+              "options": [
+                "mi se",
+                "se mi",
+                "mi je"
+              ],
+              "answer": "mi se"
+            },
+            {
+              "id": "t6",
+              "text": "Rekao ___ je.",
+              "options": [
+                "mi",
+                "me",
+                "se"
+              ],
+              "answer": "mi"
+            },
+            {
+              "id": "t7",
+              "text": "Oni ___ igrali.",
+              "options": [
+                "su se",
+                "se su",
+                "su je"
+              ],
+              "answer": "su se"
+            },
+            {
+              "id": "t8",
+              "text": "Ona ___ poklonila.",
+              "options": [
+                "mi ga je",
+                "mi je ga",
+                "ga mi je"
+              ],
+              "answer": "mi ga je"
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "type": "order",
+          "titleEn": "Poređajte reči u ispravan red",
+          "instructionRu": "Составьте предложение из слов.",
+          "tasks": [
+            {
+              "id": "t1",
+              "words": [
+                "sam",
+                "Dao",
+                "mu",
+                "ga"
+              ],
+              "answer": "Dao sam mu ga."
+            },
+            {
+              "id": "t2",
+              "words": [
+                "mi",
+                "On",
+                "se",
+                "javio"
+              ],
+              "answer": "On mi se javio."
+            },
+            {
+              "id": "t3",
+              "words": [
+                "ga",
+                "Nisam",
+                "se",
+                "setio"
+              ],
+              "answer": "Nisam ga se setio."
+            },
+            {
+              "id": "t4",
+              "words": [
+                "mi",
+                "Rekao",
+                "je"
+              ],
+              "answer": "Rekao mi je."
+            },
+            {
+              "id": "t5",
+              "words": [
+                "si",
+                "Da li",
+                "ga",
+                "video"
+              ],
+              "answer": "Da li si ga video?"
+            },
+            {
+              "id": "t6",
+              "words": [
+                "mu",
+                "ga",
+                "Ona",
+                "je",
+                "dala"
+              ],
+              "answer": "Ona mu ga je dala."
+            },
+            {
+              "id": "t7",
+              "words": [
+                "su",
+                "se",
+                "Oni",
+                "igrali"
+              ],
+              "answer": "Oni su se igrali."
+            },
+            {
+              "id": "t8",
+              "words": [
+                "mi",
+                "ga",
+                "je",
+                "Poklonila"
+              ],
+              "answer": "Poklonila mi ga je."
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "type": "fill",
+          "titleEn": "Dopunite rečenice ispravnim oblikom",
+          "instructionRu": "Вставьте энклитики в правильном порядке.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Dao ___ . (ja, on, auto)",
+              "answer": "sam mu ga"
+            },
+            {
+              "id": "t2",
+              "text": "On ___ javio. (ja, on)",
+              "answer": "mi se"
+            },
+            {
+              "id": "t3",
+              "text": "Nisam ___ setio. (ja, on)",
+              "answer": "ga se"
+            },
+            {
+              "id": "t4",
+              "text": "Rekao ___ . (on, ja)",
+              "answer": "mi je"
+            },
+            {
+              "id": "t5",
+              "text": "Ona ___ dala. (on, on, auto)",
+              "answer": "mu ga je"
+            },
+            {
+              "id": "t6",
+              "text": "Da li ___ video? (ti, on)",
+              "answer": "si ga"
+            },
+            {
+              "id": "t7",
+              "text": "Oni ___ igrali. (se)",
+              "answer": "su se"
+            },
+            {
+              "id": "t8",
+              "text": "Poklonila ___ . (ona, ja, on)",
+              "answer": "mi ga je"
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "type": "correct",
+          "titleEn": "Nađite i ispravite grešku",
+          "instructionRu": "Найдите и исправьте ошибку в порядке энклитик.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Dao sam ga mu.",
+              "answer": "Dao sam mu ga."
+            },
+            {
+              "id": "t2",
+              "text": "On se mi javio.",
+              "answer": "On mi se javio."
+            },
+            {
+              "id": "t3",
+              "text": "Nisam se ga setio.",
+              "answer": "Nisam ga se setio."
+            },
+            {
+              "id": "t4",
+              "text": "Rekao je mi.",
+              "answer": "Rekao mi je."
+            },
+            {
+              "id": "t5",
+              "text": "Da li ga si video?",
+              "answer": "Da li si ga video?"
+            },
+            {
+              "id": "t6",
+              "text": "Ona mu je ga dala.",
+              "answer": "Ona mu ga je dala."
+            },
+            {
+              "id": "t7",
+              "text": "Video ga sam.",
+              "answer": "Video sam ga."
+            },
+            {
+              "id": "t8",
+              "text": "Poklonila mi je ga.",
+              "answer": "Poklonila mi ga je."
+            }
+          ]
+        },
+        {
+          "id": "ex5",
+          "type": "translate",
+          "titleEn": "Prevedite na srpski",
+          "instructionRu": "Переведите на сербский.",
+          "tasks": [
+            {
+              "id": "t1",
+              "text": "Я дал ему её.",
+              "answer": "Dao sam mu je."
+            },
+            {
+              "id": "t2",
+              "text": "Он мне позвонил.",
+              "answer": "On mi se javio."
+            },
+            {
+              "id": "t3",
+              "text": "Я его не помнил.",
+              "answer": "Nisam ga se setio."
+            },
+            {
+              "id": "t4",
+              "text": "Он мне сказал.",
+              "answer": "Rekao mi je."
+            },
+            {
+              "id": "t5",
+              "text": "Ты его видел?",
+              "answer": "Da li si ga video?"
+            },
+            {
+              "id": "t6",
+              "text": "Она ему его дала.",
+              "answer": "Ona mu ga je dala."
+            },
+            {
+              "id": "t7",
+              "text": "Они играли.",
+              "answer": "Oni su se igrali."
+            },
+            {
+              "id": "t8",
+              "text": "Она подарила мне его.",
+              "answer": "Poklonila mi ga je."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

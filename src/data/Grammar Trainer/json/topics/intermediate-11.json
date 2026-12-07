@@ -1,0 +1,386 @@
+{
+  "id": "intermediate-11",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "tenses-aspect",
+  "categoryTitleEn": "Tenses & Aspect",
+  "categoryTitleRu": "Времена и вид",
+  "titleEn": "Aspect: Nuances",
+  "titleSr": "Vid: nijanse",
+  "titleRu": "Вид: нюансы",
+  "rule": {
+    "summaryRu": "- **Несовершенный вид** показывает процесс, повторяемость, длительность: *čitam, pisao sam, idem.*\n- **Совершенный вид** показывает завершённость, результат, однократность: *pročitam, napisao sam, otići ću.*\n- Пары: *čitati — pročitati, pisati — napisati, ići — otići, pevati — otpevati, govoriti — reći.*\n- Приставочные глаголы часто совершенные: *pisati → napisati, prepisati.*\n- Вторичные несовершенные: *prepisati → prepisivati.*\n- С *svakog dana, često* обычно несовершенный вид; с *juče, za pola sata* — совершенный.",
+    "examples": [
+      {
+        "sr": "čitam, pisao sam, idem.",
+        "ru": ""
+      },
+      {
+        "sr": "pročitam, napisao sam, otići ću.",
+        "ru": ""
+      },
+      {
+        "sr": "čitati — pročitati, pisati — napisati, ići — otići, pevati — otpevati, govoriti — reći.",
+        "ru": ""
+      },
+      {
+        "sr": "pisati → napisati, prepisati.",
+        "ru": ""
+      },
+      {
+        "sr": "prepisati → prepisivati.",
+        "ru": ""
+      },
+      {
+        "sr": "svakog dana, često",
+        "ru": ""
+      },
+      {
+        "sr": "juče, za pola sata",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный вид глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svakog dana ___ knjigu po pola sata.",
+          "options": [
+            "čitam",
+            "pročitam",
+            "pročitavam"
+          ],
+          "answer": "čitam"
+        },
+        {
+          "id": "t2",
+          "text": "Juče sam ___ tu knjigu do kraja.",
+          "options": [
+            "pročitao",
+            "čitao",
+            "čitavao"
+          ],
+          "answer": "pročitao"
+        },
+        {
+          "id": "t3",
+          "text": "On je ___ pismo celo veče.",
+          "options": [
+            "pisao",
+            "napisao",
+            "ispisao"
+          ],
+          "answer": "pisao"
+        },
+        {
+          "id": "t4",
+          "text": "On je ___ pismo za pola sata.",
+          "options": [
+            "napisao",
+            "pisao",
+            "pisavao"
+          ],
+          "answer": "napisao"
+        },
+        {
+          "id": "t5",
+          "text": "Često ___ u grad.",
+          "options": [
+            "idem",
+            "odem",
+            "otišao"
+          ],
+          "answer": "idem"
+        },
+        {
+          "id": "t6",
+          "text": "Sutra ću ___ u grad.",
+          "options": [
+            "otići",
+            "otišao",
+            "otišli"
+          ],
+          "answer": "otići"
+        },
+        {
+          "id": "t7",
+          "text": "Ona je ___ pesmu do kraja.",
+          "options": [
+            "otpevala",
+            "pevala",
+            "pevavala"
+          ],
+          "answer": "otpevala"
+        },
+        {
+          "id": "t8",
+          "text": "Dok je ___ pesmu, ušao je Marko.",
+          "options": [
+            "pevala",
+            "otpevala",
+            "zapevala"
+          ],
+          "answer": "pevala"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "match",
+      "titleEn": "Povežite nesvršeni i svršeni glagol",
+      "instructionRu": "Соедините несовершенный и совершенный вид.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "čitati",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "pročitati"
+        },
+        {
+          "id": "t2",
+          "text": "pisati",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "napisati"
+        },
+        {
+          "id": "t3",
+          "text": "ići",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "otići"
+        },
+        {
+          "id": "t4",
+          "text": "pevati",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "otpevati"
+        },
+        {
+          "id": "t5",
+          "text": "govoriti",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "reći"
+        },
+        {
+          "id": "t6",
+          "text": "raditi",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "uraditi"
+        },
+        {
+          "id": "t7",
+          "text": "kupovati",
+          "options": [
+            "pročitati",
+            "napisati",
+            "otići",
+            "otpevati",
+            "reći",
+            "uraditi",
+            "kupiti",
+            "prodati"
+          ],
+          "answer": "kupiti"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Поставьте глагол в нужном виде.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svakog dana ___ (čitati) knjigu.",
+          "answer": "čitam"
+        },
+        {
+          "id": "t2",
+          "text": "Juče sam ___ (pročitati) tu knjigu.",
+          "answer": "pročitao"
+        },
+        {
+          "id": "t3",
+          "text": "On je ___ (pisati) pismo celo veče.",
+          "answer": "pisao"
+        },
+        {
+          "id": "t4",
+          "text": "On je ___ (napisati) pismo za pola sata.",
+          "answer": "napisao"
+        },
+        {
+          "id": "t5",
+          "text": "Često ___ (ići) u grad.",
+          "answer": "idem"
+        },
+        {
+          "id": "t6",
+          "text": "Sutra ću ___ (otići) u grad.",
+          "answer": "otići"
+        },
+        {
+          "id": "t7",
+          "text": "Ona je ___ (otpevati) pesmu.",
+          "answer": "otpevala"
+        },
+        {
+          "id": "t8",
+          "text": "Dok je ___ (pevati) pesmu, ušao je Marko.",
+          "answer": "pevala"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в виде глагола.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Svakog dana pročitam knjigu po pola sata.",
+          "answer": "Svakog dana čitam knjigu po pola sata."
+        },
+        {
+          "id": "t2",
+          "text": "Juče sam čitao tu knjigu do kraja.",
+          "answer": "Juče sam pročitao tu knjigu do kraja."
+        },
+        {
+          "id": "t3",
+          "text": "On je napisao pismo celo veče.",
+          "answer": "On je pisao pismo celo veče."
+        },
+        {
+          "id": "t4",
+          "text": "On je pisao pismo za pola sata.",
+          "answer": "On je napisao pismo za pola sata."
+        },
+        {
+          "id": "t5",
+          "text": "Ona je pevala pesmu do kraja.",
+          "answer": "Ona je otpevala pesmu do kraja."
+        },
+        {
+          "id": "t6",
+          "text": "Dok je otpevala pesmu, ušao je Marko.",
+          "answer": "Dok je pevala pesmu, ušao je Marko."
+        },
+        {
+          "id": "t7",
+          "text": "Često je otišao u grad.",
+          "answer": "Često je išao u grad."
+        },
+        {
+          "id": "t8",
+          "text": "Svakog dana je pročitao knjigu.",
+          "answer": "Svakog dana je čitao knjigu."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Я читаю книгу каждый день.",
+          "answer": "Čitam knjigu svakog dana."
+        },
+        {
+          "id": "t2",
+          "text": "Вчера я прочитал эту книгу.",
+          "answer": "Juče sam pročitao tu knjigu."
+        },
+        {
+          "id": "t3",
+          "text": "Он писал письмо весь вечер.",
+          "answer": "On je pisao pismo celo veče."
+        },
+        {
+          "id": "t4",
+          "text": "Он написал письмо за полчаса.",
+          "answer": "On je napisao pismo za pola sata."
+        },
+        {
+          "id": "t5",
+          "text": "Я часто хожу в город.",
+          "answer": "Često idem u grad."
+        },
+        {
+          "id": "t6",
+          "text": "Завтра я пойду в город.",
+          "answer": "Sutra ću otići u grad."
+        },
+        {
+          "id": "t7",
+          "text": "Она спела песню.",
+          "answer": "Ona je otpevala pesmu."
+        }
+      ]
+    }
+  ]
+}

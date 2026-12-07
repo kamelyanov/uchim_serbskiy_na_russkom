@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, X } from 'lucide-react';
 import type { Script } from '../types';
 import { sr } from '../lib/transliterate';
+import { RuleText } from '../components/RuleText';
 import { cn } from '@/lib/utils';
 import {
   grammarTrainerManifest,
@@ -13,6 +14,7 @@ import {
   type TrainerTopicMeta,
   type TrainerTopic,
   type TrainerExercise,
+  type TrainerExerciseType,
   type TrainerTask,
 } from '../data/grammar-trainer';
 
@@ -23,13 +25,16 @@ interface Props {
 
 type Phase = 'list' | 'topic';
 
-interface FlatTask {
-  key: string;
-  exercise: TrainerExercise;
-  task: TrainerTask;
-  index: number;
-  total: number;
-}
+const EXERCISE_TYPE_LABELS: Record<TrainerExerciseType, string> = {
+  choice: 'Выберите правильный вариант',
+  fill: 'Вставьте слово',
+  transform: 'Преобразуйте',
+  match: 'Выберите соответствие',
+  translate: 'Переведите',
+  order: 'Расставьте слова',
+  short: 'Краткий ответ',
+  correct: 'Исправьте ошибку',
+};
 
 function normalizeAnswer(s: string): string {
   return s
@@ -220,17 +225,13 @@ function TopicRunner({
   onBack: () => void;
   onFinish: (topicId: string, correct: number, total: number) => void;
 }) {
-  const tasks: FlatTask[] = useMemo(() => {
-    const flat: FlatTask[] = [];
-    for (const ex of topic.exercises) {
-      for (const task of ex.tasks) {
-        flat.push({ key: `${ex.id}-${task.id}`, exercise: ex, task, index: 0, total: 0 });
-      }
-    }
-    return flat.map((t, i) => ({ ...t, index: i, total: flat.length }));
-  }, [topic]);
+  type Stage = 'rule' | 'menu' | 'exercise';
+  const totalTasks = topic.exercises.reduce((n, e) => n + e.tasks.length, 0);
 
-  const [pos, setPos] = useState(0);
+  const [stage, setStage] = useState<Stage>('menu');
+  const [exIdx, setExIdx] = useState(0);
+  const [taskIdx, setTaskIdx] = useState(0);
+  const [done, setDone] = useState<boolean[]>(() => topic.exercises.map(() => false));
   const [selected, setSelected] = useState<string | null>(null);
   const [textInput, setTextInput] = useState('');
   const [orderPick, setOrderPick] = useState<string[]>([]);
@@ -238,10 +239,11 @@ function TopicRunner({
   const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [mistakes, setMistakes] = useState(0);
-  const [showRule, setShowRule] = useState(true);
+  const [showRule, setShowRule] = useState(false);
   const [finished, setFinished] = useState(false);
 
-  const cur = tasks[pos];
+  const exercise = topic.exercises[exIdx];
+  const cur = stage === 'exercise' ? exercise.tasks[taskIdx] : undefined;
 
   const resetAnswer = () => {
     setSelected(null);
@@ -251,9 +253,17 @@ function TopicRunner({
     setChecked(null);
   };
 
+  const startExercise = (i: number) => {
+    setExIdx(i);
+    setTaskIdx(0);
+    resetAnswer();
+    setShowRule(false);
+    setStage('exercise');
+  };
+
   const canCheck = (): boolean => {
     if (!cur || checked !== null) return false;
-    const t = cur.exercise.type;
+    const t = exercise.type;
     if (t === 'choice' || t === 'match') return selected !== null;
     if (t === 'order') return orderPick.length > 0;
     return textInput.trim().length > 0;
@@ -261,34 +271,45 @@ function TopicRunner({
 
   const check = () => {
     if (!cur) return;
-    const t = cur.exercise.type;
+    const t = exercise.type;
     let ok = false;
     if (t === 'choice' || t === 'match') {
-      ok = selected !== null && normalizeAnswer(selected) === normalizeAnswer(cur.task.answer);
+      ok = selected !== null && normalizeAnswer(selected) === normalizeAnswer(cur.answer);
     } else if (t === 'order') {
-      ok = normalizeAnswer(orderPick.join(' ')) === normalizeAnswer(cur.task.answer);
+      ok = normalizeAnswer(orderPick.join(' ')) === normalizeAnswer(cur.answer);
     } else {
-      ok = isCorrectAnswer(textInput, cur.task);
+      ok = isCorrectAnswer(textInput, cur);
     }
     setChecked(ok ? 'correct' : 'wrong');
     if (ok) setCorrectCount((n) => n + 1);
     else setMistakes((n) => n + 1);
   };
 
-  // ensure we record finish when finishing via last-next
   const handleNext = () => {
-    if (pos + 1 >= tasks.length) {
-      // correctCount already updated in check()
-      onFinish(topic.id, correctCount, tasks.length);
+    if (stage === 'rule') {
+      setStage('menu');
+      return;
+    }
+    if (taskIdx + 1 < exercise.tasks.length) {
+      setTaskIdx((i) => i + 1);
+      resetAnswer();
+      return;
+    }
+    // упражнение завершено
+    const nextDone = done.map((d, i) => (i === exIdx ? true : d));
+    setDone(nextDone);
+    resetAnswer();
+    if (nextDone.every(Boolean)) {
+      // correctCount уже учитывает последнее задание (обновлён в check())
+      onFinish(topic.id, correctCount, totalTasks);
       setFinished(true);
       return;
     }
-    setPos((p) => p + 1);
-    resetAnswer();
+    setStage('menu');
   };
 
   if (finished) {
-    const pct = tasks.length ? Math.round((correctCount / tasks.length) * 100) : 0;
+    const pct = totalTasks ? Math.round((correctCount / totalTasks) * 100) : 0;
     return (
       <div className="mx-auto flex min-h-dvh w-full max-w-xl flex-col items-center justify-center gap-5 px-6 text-center">
         <div className="flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]">
@@ -299,7 +320,7 @@ function TopicRunner({
           {topic.titleRu || topic.titleEn}
         </p>
         <p className="text-lg font-medium">
-          {correctCount} из {tasks.length} правильно · {pct}%
+          {correctCount} из {totalTasks} правильно · {pct}%
         </p>
         {mistakes > 0 && (
           <p className="text-sm text-muted-foreground">Ошибок: {mistakes}. Можно пройти тему ещё раз для закрепления.</p>
@@ -308,7 +329,12 @@ function TopicRunner({
           <button
             type="button"
             className="btn-push bg-[hsl(var(--primary))] px-6 py-3 text-[hsl(var(--primary-foreground))]"
-            onClick={() => { setPos(0); setCorrectCount(0); setMistakes(0); setFinished(false); resetAnswer(); setShowRule(true); }}
+            onClick={() => {
+              setStage('menu'); setExIdx(0); setTaskIdx(0);
+              setDone(topic.exercises.map(() => false));
+              setCorrectCount(0); setMistakes(0); setFinished(false);
+              resetAnswer(); setShowRule(false);
+            }}
           >
             Пройти ещё раз
           </button>
@@ -324,6 +350,16 @@ function TopicRunner({
     );
   }
 
+  const doneExCount = done.filter(Boolean).length;
+  const progress =
+    stage === 'rule' ? 0 :
+    stage === 'menu' ? doneExCount / Math.max(1, topic.exercises.length) :
+    (exIdx + taskIdx / Math.max(1, exercise.tasks.length)) / topic.exercises.length;
+  const counter =
+    stage === 'rule' ? 'Правило' :
+    stage === 'menu' ? `${doneExCount}/${topic.exercises.length}` :
+    `${taskIdx + 1}/${exercise.tasks.length}`;
+
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
       <header className="sticky top-0 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
@@ -338,29 +374,24 @@ function TopicRunner({
           </button>
           <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-medium">{topic.titleRu || topic.titleEn}</p>
-            <p className="truncate text-xs text-muted-foreground">{sr(topic.titleSr || '', script)}</p>
+            <p className="truncate text-xs text-muted-foreground">
+              {stage === 'exercise'
+                ? `${EXERCISE_TYPE_LABELS[exercise.type]} · ${exercise.tasks.length} заданий`
+                : sr(topic.titleSr || '', script)}
+            </p>
           </div>
-          <span className="text-sm font-medium text-muted-foreground">{pos + 1}/{tasks.length}</span>
+          <span className="shrink-0 text-sm font-medium text-muted-foreground">{counter}</span>
         </div>
-        <div className="mt-2 h-2 overflow-hidden rounded-full bg-secondary" role="progressbar" aria-valuenow={pos + (checked ? 1 : 0)} aria-valuemin={0} aria-valuemax={tasks.length}>
-          <div className="h-full rounded-full bg-[hsl(var(--primary))] transition-all" style={{ width: `${((pos + (checked ? 1 : 0)) / tasks.length) * 100}%` }} />
+        <div className="mt-2 h-2 overflow-hidden rounded-full bg-secondary" role="progressbar" aria-valuenow={Math.round(progress * 100)} aria-valuemin={0} aria-valuemax={100}>
+          <div className="h-full rounded-full bg-[hsl(var(--primary))] transition-all" style={{ width: `${progress * 100}%` }} />
         </div>
       </header>
 
       <div className="mx-auto w-full py-4 lg:w-[680px]">
-        <button
-          type="button"
-          onClick={() => setShowRule((v) => !v)}
-          className="mb-4 inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1.5 text-xs font-medium text-secondary-foreground hover:bg-muted"
-        >
-          <BookOpen className="h-3.5 w-3.5" />
-          {showRule ? 'Скрыть правило' : 'Показать правило'}
-        </button>
-
-        {showRule && (
-          <div className="mb-5 rounded-xl border border-border bg-card px-4 py-3">
-            <p className="mb-1 text-xs font-medium uppercase tracking-wider text-muted-foreground">Правило</p>
-            <div className="whitespace-pre-line text-sm leading-relaxed">{topic.rule.summaryRu}</div>
+        {stage === 'rule' && (
+          <div className="rounded-xl border border-border bg-card px-4 py-4">
+            <p className="mb-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">Правило</p>
+            <RuleText text={topic.rule.summaryRu} />
             {topic.rule.examples?.length > 0 && (
               <ul className="mt-3 space-y-1">
                 {topic.rule.examples.map((ex, i) => (
@@ -374,11 +405,74 @@ function TopicRunner({
           </div>
         )}
 
+        {stage === 'menu' && (
+          <div className="overflow-hidden rounded-xl border border-border">
+            <button
+              type="button"
+              onClick={() => { resetAnswer(); setShowRule(false); setStage('rule'); }}
+              className="flex w-full items-center gap-3 border-t border-border px-4 py-3 text-left transition-colors first:border-t-0 hover:bg-secondary"
+            >
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-secondary text-muted-foreground">
+                <BookOpen className="h-4 w-4" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-sm font-medium">Правило</span>
+                <span className="block truncate text-xs text-muted-foreground">
+                  Описание темы с примерами
+                </span>
+              </span>
+              <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+            </button>
+            {topic.exercises.map((ex, i) => (
+              <button
+                key={ex.id}
+                type="button"
+                onClick={() => startExercise(i)}
+                className="flex w-full items-center gap-3 border-t border-border px-4 py-3 text-left transition-colors hover:bg-secondary"
+              >
+                <span className={cn(
+                  'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-bold',
+                  done[i] ? 'bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]' : 'bg-secondary text-muted-foreground'
+                )}>
+                  {done[i] ? <Check className="h-4 w-4" /> : i + 1}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm font-medium">
+                    {ex.instructionRu || EXERCISE_TYPE_LABELS[ex.type]}
+                  </span>
+                  <span className="block truncate text-xs text-muted-foreground">
+                    {EXERCISE_TYPE_LABELS[ex.type]} · {ex.tasks.length} заданий
+                  </span>
+                </span>
+                <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+              </button>
+            ))}
+          </div>
+        )}
+
+        {stage === 'exercise' && (
+          <button
+            type="button"
+            onClick={() => setShowRule((v) => !v)}
+            className="mb-4 inline-flex items-center gap-2 rounded-full bg-secondary px-3 py-1.5 text-xs font-medium text-secondary-foreground hover:bg-muted"
+          >
+            <BookOpen className="h-3.5 w-3.5" />
+            {showRule ? 'Скрыть правило' : 'Показать правило'}
+          </button>
+        )}
+
+        {stage === 'exercise' && showRule && (
+          <div className="mb-5 rounded-xl border border-border bg-card px-4 py-3">
+            <p className="mb-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">Правило</p>
+            <RuleText text={topic.rule.summaryRu} />
+          </div>
+        )}
+
         {cur && (
           <TaskView
-            key={cur.key}
-            exercise={cur.exercise}
-            task={cur.task}
+            key={`${exercise.id}-${cur.id}`}
+            exercise={exercise}
+            task={cur}
             script={script}
             selected={selected}
             onSelect={setSelected}
@@ -403,13 +497,25 @@ function TopicRunner({
                 {checked === 'correct' ? <Check className="mt-0.5 h-4 w-4 shrink-0" /> : <X className="mt-0.5 h-4 w-4 shrink-0" />}
                 <span>
                   {checked === 'correct' ? 'Правильно!' : (
-                    <>Не совсем. Правильный ответ: <span className="font-semibold">{cur?.task.answer}</span></>
+                    <>Не совсем. Правильный ответ: <span className="font-semibold">{cur?.answer}</span></>
                   )}
                 </span>
               </div>
             )}
           </div>
-          {checked === null ? (
+          {stage === 'rule' ? (
+            <button
+              type="button"
+              className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))]"
+              onClick={handleNext}
+            >
+              К упражнениям
+            </button>
+          ) : stage === 'menu' ? (
+            <p className="py-3 text-center text-sm text-muted-foreground">
+              Выберите упражнение, чтобы начать. Каждое можно пройти в любом порядке.
+            </p>
+          ) : checked === null ? (
             <button
               type="button"
               className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))] disabled:opacity-50"
@@ -424,7 +530,7 @@ function TopicRunner({
               className={cn('btn-push w-full px-5 py-3 text-white', checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]')}
               onClick={handleNext}
             >
-              {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
+              {taskIdx + 1 >= exercise.tasks.length ? 'Завершить упражнение' : 'Дальше'}
             </button>
           )}
         </div>
@@ -477,6 +583,13 @@ function TaskView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [exercise.id, task.id, t]);
 
+  // Shuffle choice/match options once per task so the right answer isn't always first
+  const choiceOptions = useMemo(() => {
+    if (!isChoiceLike) return [] as string[];
+    return shuffle(task.options ?? []);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [exercise.id, task.id, isChoiceLike]);
+
   return (
     <div className="w-full">
       <p className="mb-1 text-xs font-medium uppercase tracking-wider text-muted-foreground">
@@ -496,7 +609,7 @@ function TaskView({
 
       {isChoiceLike && (
         <div className="grid gap-3">
-          {(task.options ?? []).map((opt) => {
+          {choiceOptions.map((opt) => {
             const isSelected = selected === opt;
             const isAnswer = normalizeAnswer(opt) === normalizeAnswer(task.answer);
             const showCorrect = checked !== null && isAnswer;

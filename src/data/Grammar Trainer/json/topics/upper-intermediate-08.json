@@ -1,0 +1,398 @@
+{
+  "id": "upper-intermediate-08",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "Set Phrases with Prepositions",
+  "titleSr": "Frazeologizmi",
+  "titleRu": "Фразеологизмы",
+  "rule": {
+    "summaryRu": "- *u skladu sa* + творительный — в соответствии с.\n- *s obzirom na* + винительный — учитывая.\n- *u vezi sa* + творительный — в связи с.\n- *na osnovu* + родительный — на основании.\n- *u toku* + родительный — в течение.\n- *pod uslovom da* + презенс — при условии что.\n- *bez obzira na* + винительный — несмотря на.\n- *zahvaljujući* + датив — благодаря.\n- *uprkos* + датив — вопреки.\n- *kada je reč o* + локатив — когда речь о.",
+    "examples": [
+      {
+        "sr": "u skladu sa",
+        "ru": ""
+      },
+      {
+        "sr": "s obzirom na",
+        "ru": ""
+      },
+      {
+        "sr": "u vezi sa",
+        "ru": ""
+      },
+      {
+        "sr": "na osnovu",
+        "ru": ""
+      },
+      {
+        "sr": "u toku",
+        "ru": ""
+      },
+      {
+        "sr": "pod uslovom da",
+        "ru": ""
+      },
+      {
+        "sr": "bez obzira na",
+        "ru": ""
+      },
+      {
+        "sr": "zahvaljujući",
+        "ru": ""
+      },
+      {
+        "sr": "uprkos",
+        "ru": ""
+      },
+      {
+        "sr": "kada je reč o",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный предлог.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ zakonu",
+          "options": [
+            "u skladu sa",
+            "u skladu od",
+            "u skladu na"
+          ],
+          "answer": "u skladu sa"
+        },
+        {
+          "id": "t2",
+          "text": "___ okolnosti",
+          "options": [
+            "s obzirom na",
+            "s obzirom o",
+            "s obzirom u"
+          ],
+          "answer": "s obzirom na"
+        },
+        {
+          "id": "t3",
+          "text": "___ problemom",
+          "options": [
+            "u vezi sa",
+            "u vezi od",
+            "u vezi na"
+          ],
+          "answer": "u vezi sa"
+        },
+        {
+          "id": "t4",
+          "text": "___ podataka",
+          "options": [
+            "na osnovu",
+            "u osnovu",
+            "s osnovom"
+          ],
+          "answer": "na osnovu"
+        },
+        {
+          "id": "t5",
+          "text": "___ nedelje",
+          "options": [
+            "u toku",
+            "na toku",
+            "po toku"
+          ],
+          "answer": "u toku"
+        },
+        {
+          "id": "t6",
+          "text": "___ da dođeš",
+          "options": [
+            "pod uslovom",
+            "po uslovu",
+            "u uslovu"
+          ],
+          "answer": "pod uslovom"
+        },
+        {
+          "id": "t7",
+          "text": "___ kiše",
+          "options": [
+            "bez obzira na",
+            "bez obzira od",
+            "bez obzira u"
+          ],
+          "answer": "bez obzira na"
+        },
+        {
+          "id": "t8",
+          "text": "___ tebi",
+          "options": [
+            "zahvaljujući",
+            "zahvalno",
+            "zahvaljujući od"
+          ],
+          "answer": "zahvaljujući"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте нужный предлог или форму.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "u skladu ___ zakonom",
+          "answer": "sa"
+        },
+        {
+          "id": "t2",
+          "text": "s obzirom ___ okolnosti",
+          "answer": "na"
+        },
+        {
+          "id": "t3",
+          "text": "u vezi ___ problemom",
+          "answer": "sa"
+        },
+        {
+          "id": "t4",
+          "text": "na osnovu ___ (podaci)",
+          "answer": "podataka"
+        },
+        {
+          "id": "t5",
+          "text": "u toku ___ (nedelja)",
+          "answer": "nedelje"
+        },
+        {
+          "id": "t6",
+          "text": "pod uslovom ___ dođeš",
+          "answer": "da"
+        },
+        {
+          "id": "t7",
+          "text": "bez obzira ___ kišu",
+          "answer": "na"
+        },
+        {
+          "id": "t8",
+          "text": "uprkos ___ (teškoće)",
+          "answer": "teškoćama"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite frazeologizam sa značenjem",
+      "instructionRu": "Соедините устойчивое выражение с его значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "u skladu sa",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "в соответствии с"
+        },
+        {
+          "id": "t2",
+          "text": "s obzirom na",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "учитывая"
+        },
+        {
+          "id": "t3",
+          "text": "u vezi sa",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "в связи с"
+        },
+        {
+          "id": "t4",
+          "text": "na osnovu",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "на основании"
+        },
+        {
+          "id": "t5",
+          "text": "u toku",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "в течение"
+        },
+        {
+          "id": "t6",
+          "text": "bez obzira na",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "несмотря на"
+        },
+        {
+          "id": "t7",
+          "text": "zahvaljujući",
+          "options": [
+            "в соответствии с",
+            "учитывая",
+            "в связи с",
+            "на основании",
+            "в течение",
+            "несмотря на",
+            "благодаря",
+            "вопреки"
+          ],
+          "answer": "благодаря"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в предлоге или падеже.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "u skladu od zakonom",
+          "answer": "u skladu sa zakonom"
+        },
+        {
+          "id": "t2",
+          "text": "s obzirom o okolnosti",
+          "answer": "s obzirom na okolnosti"
+        },
+        {
+          "id": "t3",
+          "text": "u vezi od problemom",
+          "answer": "u vezi sa problemom"
+        },
+        {
+          "id": "t4",
+          "text": "na osnovu od podataka",
+          "answer": "na osnovu podataka"
+        },
+        {
+          "id": "t5",
+          "text": "u toku od nedelje",
+          "answer": "u toku nedelje"
+        },
+        {
+          "id": "t6",
+          "text": "bez obzira od kiše",
+          "answer": "bez obzira na kišu"
+        },
+        {
+          "id": "t7",
+          "text": "uprkos teškoća",
+          "answer": "uprkos teškoćama"
+        },
+        {
+          "id": "t8",
+          "text": "zahvaljujući od tebe",
+          "answer": "zahvaljujući tebi"
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "В соответствии с законом.",
+          "answer": "U skladu sa zakonom."
+        },
+        {
+          "id": "t2",
+          "text": "Учитывая обстоятельства.",
+          "answer": "S obzirom na okolnosti."
+        },
+        {
+          "id": "t3",
+          "text": "В связи с проблемой.",
+          "answer": "U vezi sa problemom."
+        },
+        {
+          "id": "t4",
+          "text": "На основании данных.",
+          "answer": "Na osnovu podataka."
+        },
+        {
+          "id": "t5",
+          "text": "В течение недели.",
+          "answer": "U toku nedelje."
+        },
+        {
+          "id": "t6",
+          "text": "Несмотря на дождь.",
+          "answer": "Bez obzira na kišu."
+        },
+        {
+          "id": "t7",
+          "text": "Благодаря тебе.",
+          "answer": "Zahvaljujući tebi."
+        }
+      ]
+    }
+  ]
+}

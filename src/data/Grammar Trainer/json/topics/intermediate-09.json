@@ -1,0 +1,363 @@
+{
+  "id": "intermediate-09",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "discourse",
+  "categoryTitleEn": "Discourse",
+  "categoryTitleRu": "Дискурс",
+  "titleEn": "Emphasis",
+  "titleSr": "Emfaza",
+  "titleRu": "Эмфаза",
+  "rule": {
+    "summaryRu": "- **Эмфаза** выделяет важную информацию.\n- Частицы: *baš* (именно, очень), *upravo* (как раз), *čak* (даже), *nikako* (никак), *zaista* (действительно), *jeste* (да, именно).\n- Вынесение в начало: *Ono što me iznenađuje je njegova hrabrost.*\n- Повтор: *Došao je, došao!*\n- Эмфаза не должна ломать порядок энклитик: *Baš mi se sviđa.*",
+    "examples": [
+      {
+        "sr": "baš",
+        "ru": ""
+      },
+      {
+        "sr": "upravo",
+        "ru": ""
+      },
+      {
+        "sr": "čak",
+        "ru": ""
+      },
+      {
+        "sr": "nikako",
+        "ru": ""
+      },
+      {
+        "sr": "zaista",
+        "ru": ""
+      },
+      {
+        "sr": "jeste",
+        "ru": ""
+      },
+      {
+        "sr": "Ono što me iznenađuje je njegova hrabrost.",
+        "ru": ""
+      },
+      {
+        "sr": "Došao je, došao!",
+        "ru": ""
+      },
+      {
+        "sr": "Baš mi se sviđa.",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите эмфатический вариант.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Baš mi se sviđa.",
+            "Sviđa mi se.",
+            "Mi se sviđa."
+          ],
+          "answer": "Baš mi se sviđa."
+        },
+        {
+          "id": "t2",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Čak i on je došao.",
+            "I on je došao.",
+            "On je došao."
+          ],
+          "answer": "Čak i on je došao."
+        },
+        {
+          "id": "t3",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Upravo sam to hteo.",
+            "Hteo sam to.",
+            "To sam hteo."
+          ],
+          "answer": "Upravo sam to hteo."
+        },
+        {
+          "id": "t4",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Nikako ne mogu da dođem.",
+            "Ne mogu da dođem.",
+            "Mogu da ne dođem."
+          ],
+          "answer": "Nikako ne mogu da dođem."
+        },
+        {
+          "id": "t5",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "On je zaista pametan.",
+            "On je pametan.",
+            "On pametan je."
+          ],
+          "answer": "On je zaista pametan."
+        },
+        {
+          "id": "t6",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Jeste, došao je!",
+            "Da, došao je.",
+            "Došao je."
+          ],
+          "answer": "Jeste, došao je!"
+        },
+        {
+          "id": "t7",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Ono što me iznenađuje je njegova hrabrost.",
+            "Njegova hrabrost me iznenađuje.",
+            "Iznenađuje me njegova hrabrost."
+          ],
+          "answer": "Ono što me iznenađuje je njegova hrabrost."
+        },
+        {
+          "id": "t8",
+          "text": "Koja je rečenica emfatična?",
+          "options": [
+            "Došao je, došao!",
+            "Došao je.",
+            "On je došao."
+          ],
+          "answer": "Došao je, došao!"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте усилительную частицу.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ mi se sviđa. (baš)",
+          "answer": "Baš"
+        },
+        {
+          "id": "t2",
+          "text": "___ i on je došao. (čak)",
+          "answer": "Čak"
+        },
+        {
+          "id": "t3",
+          "text": "___ sam to hteo. (upravo)",
+          "answer": "Upravo"
+        },
+        {
+          "id": "t4",
+          "text": "___ ne mogu da dođem. (nikako)",
+          "answer": "Nikako"
+        },
+        {
+          "id": "t5",
+          "text": "On je ___ pametan. (zaista)",
+          "answer": "zaista"
+        },
+        {
+          "id": "t6",
+          "text": "___, došao je! (jeste)",
+          "answer": "Jeste"
+        },
+        {
+          "id": "t7",
+          "text": "Ono ___ me iznenađuje je njegova hrabrost. (što)",
+          "answer": "što"
+        },
+        {
+          "id": "t8",
+          "text": "Došao je, ___! (došao)",
+          "answer": "došao"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Усильте высказывание с помощью слова в скобках.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Sviđa mi se. (baš)",
+          "answer": "Baš mi se sviđa."
+        },
+        {
+          "id": "t2",
+          "text": "I on je došao. (čak)",
+          "answer": "Čak i on je došao."
+        },
+        {
+          "id": "t3",
+          "text": "Hteo sam to. (upravo)",
+          "answer": "Upravo sam to hteo."
+        },
+        {
+          "id": "t4",
+          "text": "Ne mogu da dođem. (nikako)",
+          "answer": "Nikako ne mogu da dođem."
+        },
+        {
+          "id": "t5",
+          "text": "On je pametan. (zaista)",
+          "answer": "On je zaista pametan."
+        },
+        {
+          "id": "t6",
+          "text": "Došao je. (jeste)",
+          "answer": "Jeste, došao je!"
+        },
+        {
+          "id": "t7",
+          "text": "Njegova hrabrost me iznenađuje. (ono što)",
+          "answer": "Ono što me iznenađuje je njegova hrabrost."
+        },
+        {
+          "id": "t8",
+          "text": "On je došao. (baš)",
+          "answer": "Baš je došao."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте эмфатическое предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "mi",
+            "Baš",
+            "se",
+            "sviđa"
+          ],
+          "answer": "Baš mi se sviđa."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "i",
+            "Čak",
+            "on",
+            "je",
+            "došao"
+          ],
+          "answer": "Čak i on je došao."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "sam",
+            "Upravo",
+            "to",
+            "hteo"
+          ],
+          "answer": "Upravo sam to hteo."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "ne",
+            "Nikako",
+            "mogu",
+            "da",
+            "dođem"
+          ],
+          "answer": "Nikako ne mogu da dođem."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "je",
+            "On",
+            "zaista",
+            "pametan"
+          ],
+          "answer": "On je zaista pametan."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "došao",
+            "Jeste,",
+            "je"
+          ],
+          "answer": "Jeste, došao je!"
+        },
+        {
+          "id": "t7",
+          "words": [
+            "što",
+            "Ono",
+            "me",
+            "iznenađuje",
+            "je",
+            "njegova",
+            "hrabrost"
+          ],
+          "answer": "Ono što me iznenađuje je njegova hrabrost."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Мне это очень нравится.",
+          "answer": "Baš mi se sviđa."
+        },
+        {
+          "id": "t2",
+          "text": "Даже он пришёл.",
+          "answer": "Čak i on je došao."
+        },
+        {
+          "id": "t3",
+          "text": "Именно это я и хотел.",
+          "answer": "Upravo sam to hteo."
+        },
+        {
+          "id": "t4",
+          "text": "Я никак не могу прийти.",
+          "answer": "Nikako ne mogu da dođem."
+        },
+        {
+          "id": "t5",
+          "text": "Он действительно умный.",
+          "answer": "On je zaista pametan."
+        },
+        {
+          "id": "t6",
+          "text": "Да, он пришёл!",
+          "answer": "Jeste, došao je!"
+        },
+        {
+          "id": "t7",
+          "text": "Меня удивляет его смелость.",
+          "answer": "Njegova hrabrost me iznenađuje."
+        }
+      ]
+    }
+  ]
+}

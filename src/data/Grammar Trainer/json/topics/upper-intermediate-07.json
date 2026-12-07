@@ -1,0 +1,394 @@
+{
+  "id": "upper-intermediate-07",
+  "level": "upper-intermediate",
+  "cefr": "B2",
+  "category": "lexis",
+  "categoryTitleEn": "Lexis",
+  "categoryTitleRu": "Лексика",
+  "titleEn": "Collocations",
+  "titleSr": "Kolokacije",
+  "titleRu": "Коллокации",
+  "rule": {
+    "summaryRu": "- Коллокация — устойчивое сочетание слов, которое звучит естественно только с определённым глаголом или существительным.\n- *doneti odluku* — принять решение.\n- *voditi računa* — заботиться, учитывать.\n- *igrati ulogu* — играть роль.\n- *praviti razliku* — делать различие.\n- *postaviti pitanje* — задать вопрос.\n- *dati odgovor* — дать ответ.\n- *izraziti mišljenje* — выразить мнение.\n- *ostaviti utisak* — произвести впечатление.\n- *preuzeti odgovornost* — взять на себя ответственность.",
+    "examples": [
+      {
+        "sr": "doneti odluku",
+        "ru": ""
+      },
+      {
+        "sr": "voditi računa",
+        "ru": ""
+      },
+      {
+        "sr": "igrati ulogu",
+        "ru": ""
+      },
+      {
+        "sr": "praviti razliku",
+        "ru": ""
+      },
+      {
+        "sr": "postaviti pitanje",
+        "ru": ""
+      },
+      {
+        "sr": "dati odgovor",
+        "ru": ""
+      },
+      {
+        "sr": "izraziti mišljenje",
+        "ru": ""
+      },
+      {
+        "sr": "ostaviti utisak",
+        "ru": ""
+      },
+      {
+        "sr": "preuzeti odgovornost",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите правильный глагол.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ odluku",
+          "options": [
+            "doneti",
+            "uzeti",
+            "napraviti"
+          ],
+          "answer": "doneti"
+        },
+        {
+          "id": "t2",
+          "text": "___ računa",
+          "options": [
+            "voditi",
+            "držati",
+            "praviti"
+          ],
+          "answer": "voditi"
+        },
+        {
+          "id": "t3",
+          "text": "___ ulogu",
+          "options": [
+            "igrati",
+            "raditi",
+            "voditi"
+          ],
+          "answer": "igrati"
+        },
+        {
+          "id": "t4",
+          "text": "___ razliku",
+          "options": [
+            "praviti",
+            "doneti",
+            "davati"
+          ],
+          "answer": "praviti"
+        },
+        {
+          "id": "t5",
+          "text": "___ pitanje",
+          "options": [
+            "postaviti",
+            "staviti",
+            "napraviti"
+          ],
+          "answer": "postaviti"
+        },
+        {
+          "id": "t6",
+          "text": "___ odgovor",
+          "options": [
+            "dati",
+            "reći",
+            "postaviti"
+          ],
+          "answer": "dati"
+        },
+        {
+          "id": "t7",
+          "text": "___ mišljenje",
+          "options": [
+            "izraziti",
+            "reći",
+            "napraviti"
+          ],
+          "answer": "izraziti"
+        },
+        {
+          "id": "t8",
+          "text": "___ utisak",
+          "options": [
+            "ostaviti",
+            "napraviti",
+            "dati"
+          ],
+          "answer": "ostaviti"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Дополните коллокацию нужным глаголом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ odluku (doneti)",
+          "answer": "doneti"
+        },
+        {
+          "id": "t2",
+          "text": "___ računa (voditi)",
+          "answer": "voditi"
+        },
+        {
+          "id": "t3",
+          "text": "___ ulogu (igrati)",
+          "answer": "igrati"
+        },
+        {
+          "id": "t4",
+          "text": "___ razliku (praviti)",
+          "answer": "praviti"
+        },
+        {
+          "id": "t5",
+          "text": "___ pitanje (postaviti)",
+          "answer": "postaviti"
+        },
+        {
+          "id": "t6",
+          "text": "___ odgovor (dati)",
+          "answer": "dati"
+        },
+        {
+          "id": "t7",
+          "text": "___ mišljenje (izraziti)",
+          "answer": "izraziti"
+        },
+        {
+          "id": "t8",
+          "text": "___ utisak (ostaviti)",
+          "answer": "ostaviti"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "match",
+      "titleEn": "Povežite kolokaciju sa značenjem",
+      "instructionRu": "Соедините коллокацию с её значением.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "doneti odluku",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "принять решение"
+        },
+        {
+          "id": "t2",
+          "text": "voditi računa",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "заботиться"
+        },
+        {
+          "id": "t3",
+          "text": "igrati ulogu",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "играть роль"
+        },
+        {
+          "id": "t4",
+          "text": "praviti razliku",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "делать различие"
+        },
+        {
+          "id": "t5",
+          "text": "postaviti pitanje",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "задать вопрос"
+        },
+        {
+          "id": "t6",
+          "text": "dati odgovor",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "дать ответ"
+        },
+        {
+          "id": "t7",
+          "text": "ostaviti utisak",
+          "options": [
+            "принять решение",
+            "заботиться",
+            "играть роль",
+            "делать различие",
+            "задать вопрос",
+            "дать ответ",
+            "произвести впечатление",
+            "выразить мнение"
+          ],
+          "answer": "произвести впечатление"
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "correct",
+      "titleEn": "Nađite i ispravite grešku",
+      "instructionRu": "Найдите и исправьте ошибку в коллокации.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Uzeo je odluku.",
+          "answer": "Doneo je odluku."
+        },
+        {
+          "id": "t2",
+          "text": "Drži računa o deci.",
+          "answer": "Vodi računa o deci."
+        },
+        {
+          "id": "t3",
+          "text": "Radi ulogu.",
+          "answer": "Igra ulogu."
+        },
+        {
+          "id": "t4",
+          "text": "Donosi razliku.",
+          "answer": "Pravi razliku."
+        },
+        {
+          "id": "t5",
+          "text": "Stavio je pitanje.",
+          "answer": "Postavio je pitanje."
+        },
+        {
+          "id": "t6",
+          "text": "Rekao je odgovor.",
+          "answer": "Dao je odgovor."
+        },
+        {
+          "id": "t7",
+          "text": "Napravio je utisak.",
+          "answer": "Ostavio je utisak."
+        },
+        {
+          "id": "t8",
+          "text": "Vodio je mišljenje.",
+          "answer": "Izrazio je mišljenje."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Мы должны принять решение.",
+          "answer": "Moramo da donesemo odluku."
+        },
+        {
+          "id": "t2",
+          "text": "Он заботится о детях.",
+          "answer": "On vodi računa o deci."
+        },
+        {
+          "id": "t3",
+          "text": "Она играет важную роль.",
+          "answer": "Ona igra važnu ulogu."
+        },
+        {
+          "id": "t4",
+          "text": "Это делает различие.",
+          "answer": "To pravi razliku."
+        },
+        {
+          "id": "t5",
+          "text": "Он задал вопрос.",
+          "answer": "On je postavio pitanje."
+        },
+        {
+          "id": "t6",
+          "text": "Она дала ответ.",
+          "answer": "Ona je dala odgovor."
+        },
+        {
+          "id": "t7",
+          "text": "Это произвело впечатление.",
+          "answer": "To je ostavilo utisak."
+        }
+      ]
+    }
+  ]
+}

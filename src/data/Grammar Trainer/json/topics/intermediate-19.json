@@ -1,0 +1,410 @@
+{
+  "id": "intermediate-19",
+  "level": "intermediate",
+  "cefr": "B1+",
+  "category": "modals",
+  "categoryTitleEn": "Modals",
+  "categoryTitleRu": "Модальные глаголы",
+  "titleEn": "Modality: Speculation",
+  "titleSr": "Modalnost: spekulacija",
+  "titleRu": "Модальность: предположение",
+  "rule": {
+    "summaryRu": "- **Спекуляция** — предположение о настоящем или будущем.\n- Уверенность: *sigurno* (наверняка), *zasigurno*, *bez sumnje*.\n- Вероятность: *verovatno* (вероятно), *po svoj prilici* (по всей вероятности).\n- Возможность: *možda* (может быть), *moguće je da* (возможно, что), *sasvim je moguće da* (вполне возможно, что).\n- Осторожное предположение: *izgleda da* (похоже, что), *čini se da* (кажется, что), *ne bih rekao da* (не сказал бы, что).\n- Сомнение: *teško da* (вряд ли), *nema šanse da* (нет шансов, что).\n- *Trebalo bi* и *mogao bi* смягчают совет и предположение.\n- Маркер стоит в начале клаузы или после глагола и не разрушает порядок энклитик.",
+    "examples": [
+      {
+        "sr": "sigurno",
+        "ru": ""
+      },
+      {
+        "sr": "zasigurno",
+        "ru": ""
+      },
+      {
+        "sr": "bez sumnje",
+        "ru": ""
+      },
+      {
+        "sr": "verovatno",
+        "ru": ""
+      },
+      {
+        "sr": "po svoj prilici",
+        "ru": ""
+      },
+      {
+        "sr": "možda",
+        "ru": ""
+      },
+      {
+        "sr": "moguće je da",
+        "ru": ""
+      },
+      {
+        "sr": "sasvim je moguće da",
+        "ru": ""
+      },
+      {
+        "sr": "izgleda da",
+        "ru": ""
+      },
+      {
+        "sr": "čini se da",
+        "ru": ""
+      },
+      {
+        "sr": "ne bih rekao da",
+        "ru": ""
+      },
+      {
+        "sr": "teško da",
+        "ru": ""
+      },
+      {
+        "sr": "nema šanse da",
+        "ru": ""
+      },
+      {
+        "sr": "Trebalo bi",
+        "ru": ""
+      },
+      {
+        "sr": "mogao bi",
+        "ru": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex1",
+      "type": "choice",
+      "titleEn": "Izaberite ispravnu opciju",
+      "instructionRu": "Выберите подходящее средство выражения предположения.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ će sutra padati kiša. (вероятно)",
+          "options": [
+            "Verovatno",
+            "Nikako",
+            "Jedva"
+          ],
+          "answer": "Verovatno"
+        },
+        {
+          "id": "t2",
+          "text": "On je ___ već stigao. (наверняка)",
+          "options": [
+            "sigurno",
+            "možda",
+            "teško"
+          ],
+          "answer": "sigurno"
+        },
+        {
+          "id": "t3",
+          "text": "___ je da je otišao. (возможно)",
+          "options": [
+            "Moguće",
+            "Nemoguće",
+            "Sigurno"
+          ],
+          "answer": "Moguće"
+        },
+        {
+          "id": "t4",
+          "text": "___ da je u pravu. (похоже)",
+          "options": [
+            "Izgleda",
+            "Izgledati",
+            "Izgled"
+          ],
+          "answer": "Izgleda"
+        },
+        {
+          "id": "t5",
+          "text": "Ne bih ___ da je to istina. (сказал)",
+          "options": [
+            "rekao",
+            "reći",
+            "rekao bih"
+          ],
+          "answer": "rekao"
+        },
+        {
+          "id": "t6",
+          "text": "___ je moguće da će doći. (вполне)",
+          "options": [
+            "Sasvim",
+            "Jedva",
+            "Nikako"
+          ],
+          "answer": "Sasvim"
+        },
+        {
+          "id": "t7",
+          "text": "Nema ___ da stigne na vreme. (шансов)",
+          "options": [
+            "šanse",
+            "sreće",
+            "volje"
+          ],
+          "answer": "šanse"
+        },
+        {
+          "id": "t8",
+          "text": "On bi ___ doći sutra. (мог)",
+          "options": [
+            "mogao",
+            "morao",
+            "znao"
+          ],
+          "answer": "mogao"
+        }
+      ]
+    },
+    {
+      "id": "ex2",
+      "type": "fill",
+      "titleEn": "Dopunite rečenice ispravnim oblikom",
+      "instructionRu": "Вставьте подходящее слово.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "___ će sutra padati kiša. (Verovatno)",
+          "answer": "Verovatno"
+        },
+        {
+          "id": "t2",
+          "text": "On je ___ već stigao. (sigurno)",
+          "answer": "sigurno"
+        },
+        {
+          "id": "t3",
+          "text": "___ je da je otišao. (Moguće)",
+          "answer": "Moguće"
+        },
+        {
+          "id": "t4",
+          "text": "___ da je u pravu. (Izgleda)",
+          "answer": "Izgleda"
+        },
+        {
+          "id": "t5",
+          "text": "Ne bih ___ da je to istina. (rekao)",
+          "answer": "rekao"
+        },
+        {
+          "id": "t6",
+          "text": "___ je moguće da će doći. (Sasvim)",
+          "answer": "Sasvim"
+        },
+        {
+          "id": "t7",
+          "text": "Nema ___ da stigne na vreme. (šanse)",
+          "answer": "šanse"
+        },
+        {
+          "id": "t8",
+          "text": "On bi ___ doći sutra. (mogao)",
+          "answer": "mogao"
+        }
+      ]
+    },
+    {
+      "id": "ex3",
+      "type": "transform",
+      "titleEn": "Pretvorite rečenice",
+      "instructionRu": "Преобразуйте утверждение в предположение с данным словом.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "On je u pravu. (izgleda da)",
+          "answer": "Izgleda da je u pravu."
+        },
+        {
+          "id": "t2",
+          "text": "Ona će doći. (verovatno)",
+          "answer": "Verovatno će doći."
+        },
+        {
+          "id": "t3",
+          "text": "On je otišao. (moguće je da)",
+          "answer": "Moguće je da je otišao."
+        },
+        {
+          "id": "t4",
+          "text": "Oni su stigli. (sigurno)",
+          "answer": "Sigurno su stigli."
+        },
+        {
+          "id": "t5",
+          "text": "To je istina. (ne bih rekao da)",
+          "answer": "Ne bih rekao da je to istina."
+        },
+        {
+          "id": "t6",
+          "text": "On će doći. (sasvim je moguće da)",
+          "answer": "Sasvim je moguće da će doći."
+        },
+        {
+          "id": "t7",
+          "text": "Ona zna odgovor. (možda)",
+          "answer": "Možda zna odgovor."
+        },
+        {
+          "id": "t8",
+          "text": "On je kriv. (teško da)",
+          "answer": "Teško da je kriv."
+        }
+      ]
+    },
+    {
+      "id": "ex4",
+      "type": "order",
+      "titleEn": "Poređajte reči u ispravan red",
+      "instructionRu": "Составьте предложение из слов.",
+      "tasks": [
+        {
+          "id": "t1",
+          "words": [
+            "Verovatno",
+            "će",
+            "sutra",
+            "padati",
+            "kiša"
+          ],
+          "answer": "Verovatno će sutra padati kiša."
+        },
+        {
+          "id": "t2",
+          "words": [
+            "je",
+            "On",
+            "sigurno",
+            "već",
+            "stigao"
+          ],
+          "answer": "On je sigurno već stigao."
+        },
+        {
+          "id": "t3",
+          "words": [
+            "je",
+            "Moguće",
+            "da",
+            "je",
+            "otišao"
+          ],
+          "answer": "Moguće je da je otišao."
+        },
+        {
+          "id": "t4",
+          "words": [
+            "da",
+            "Izgleda",
+            "je",
+            "u",
+            "pravu"
+          ],
+          "answer": "Izgleda da je u pravu."
+        },
+        {
+          "id": "t5",
+          "words": [
+            "bih",
+            "Ne",
+            "rekao",
+            "da",
+            "je",
+            "to",
+            "istina"
+          ],
+          "answer": "Ne bih rekao da je to istina."
+        },
+        {
+          "id": "t6",
+          "words": [
+            "je",
+            "Sasvim",
+            "moguće",
+            "da",
+            "će",
+            "doći"
+          ],
+          "answer": "Sasvim je moguće da će doći."
+        },
+        {
+          "id": "t7",
+          "words": [
+            "šanse",
+            "Nema",
+            "da",
+            "stigne",
+            "na",
+            "vreme"
+          ],
+          "answer": "Nema šanse da stigne na vreme."
+        },
+        {
+          "id": "t8",
+          "words": [
+            "bi",
+            "On",
+            "mogao",
+            "doći",
+            "sutra"
+          ],
+          "answer": "On bi mogao doći sutra."
+        }
+      ]
+    },
+    {
+      "id": "ex5",
+      "type": "translate",
+      "titleEn": "Prevedite na srpski",
+      "instructionRu": "Переведите на сербский.",
+      "tasks": [
+        {
+          "id": "t1",
+          "text": "Вероятно, завтра будет дождь.",
+          "answer": "Verovatno će sutra padati kiša."
+        },
+        {
+          "id": "t2",
+          "text": "Он наверняка уже пришёл.",
+          "answer": "On je sigurno već stigao."
+        },
+        {
+          "id": "t3",
+          "text": "Возможно, он ушёл.",
+          "answer": "Moguće je da je otišao."
+        },
+        {
+          "id": "t4",
+          "text": "Похоже, что он прав.",
+          "answer": "Izgleda da je u pravu."
+        },
+        {
+          "id": "t5",
+          "text": "Я бы не сказал, что это правда.",
+          "answer": "Ne bih rekao da je to istina."
+        },
+        {
+          "id": "t6",
+          "text": "Вполне возможно, что он придёт.",
+          "answer": "Sasvim je moguće da će doći."
+        },
+        {
+          "id": "t7",
+          "text": "Нет шансов, что он успеет вовремя.",
+          "answer": "Nema šanse da stigne na vreme."
+        },
+        {
+          "id": "t8",
+          "text": "Он мог бы прийти завтра.",
+          "answer": "On bi mogao doći sutra."
+        }
+      ]
+    }
+  ]
+}
