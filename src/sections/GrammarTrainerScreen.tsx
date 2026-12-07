@@ -416,8 +416,8 @@ function TopicRunner({
         <div className="flex items-center gap-2">
           <button
             type="button"
-            onClick={onBack}
-            aria-label="К списку тем"
+            onClick={() => { if (stage === 'rule') setStage('menu'); else onBack(); }}
+            aria-label={stage === 'rule' ? 'К упражнениям' : 'К списку тем'}
             className="cursor-pointer rounded-full p-2 text-muted-foreground transition-colors hover:bg-secondary"
           >
             <ArrowLeft className="h-5 w-5" />
