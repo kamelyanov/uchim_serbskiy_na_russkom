@@ -10,7 +10,7 @@ const DEFAULT_BY_SECTION: Record<string, string> = {
   s4: 'glagoli-kondicional',
   s5: 'slozene-recenice',
   s6: 'tvorba-reci',
-  s7: 'glagoli-kondicional',
+  s7: 'veznici-recce-uzvici',
   s8: 'slozene-recenice',
 };
 
@@ -196,24 +196,57 @@ const OVERRIDES: Record<string, string> = {
   s6u1l48: 'veznici', // аргументы
   s6u1l51: 'grafika-fonetika', // финал ekavica/ijekavica
 
-  // Модуль 7 (B2, условное)
-  s7u1l10: 'glagoli-futur', // predict
-  s7u1l14: 'glagoli-futur', // future
-  s7u1l23: 'zamenice-prisvojne-pokazne', // belongings
-  s7u1l26: 'glagoli-perfekat', // narrate past events
-  s7u1l32: 'glagoli-kondicional', // regrets
-  s7u1l36: 'glagoli-kondicional', // hypotheticals
-  s7u1l16: 'glagoli-aorist', // reminisce
+  // Модуль 8 (B2→C1, мнение и аргументация) — новая пересборка
+  s7u2l14: 'veznici', // тезис
+  s7u2l15: 'veznici', // jer/zato što
+  s7u2l16: 'veznici', // пример
+  s7u2l17: 'veznici', // stoga/dakle
+  s7u2l18: 'veznici', // međutim/ipak
+  s7u2l19: 'veznici', // iako/ма kako
+  s7u2l20: 'veznici', // вопрос-возражение
+  s7u2l21: 'veznici', // да, ali
+  s7u2l22: 'veznici', // резюме
+  s7u2l23: 'veznici', // дискуссия
+  s7u2l24: 'veznici', // письменная аргументация
+  s7u2l25: 'veznici', // тренировка связок
+  s7u2l26: 'veznici', // обзор
+  s7u4l40: 'glagoli-kondicional', // kondicional II
+  s7u4l41: 'glagoli-kondicional', // da sam znao
+  s7u4l42: 'glagoli-kondicional', // šta bi bilo
+  s7u4l43: 'glagoli-kondicional', // kad bi samo
+  s7u4l44: 'glagoli-kondicional', // совет задним числом
+  s7u4l45: 'glagoli-kondicional', // ako bude
+  s7u4l46: 'glagoli-kondicional', // будущее в прошлом
+  s7u4l47: 'glagoli-kondicional', // мягкие просьбы
+  s7u4l48: 'glagoli-kondicional', // предположение о прошлом
+  s7u4l49: 'glagoli-kondicional', // гипотетика в споре
+  s7u4l50: 'glagoli-kondicional', // тренировка
+  s7u4l51: 'glagoli-kondicional', // гипотетика в письме
+  s7u4l52: 'glagoli-kondicional', // обзор
 
-  // Модуль 8 (B2, сложные конструкции)
-  s8u1l5: 'slozene-recenice', // repeat what someone said
-  s8u1l6: 'glagoli-vid', // present perfect progressive
-  s8u1l12: 'glagoli-kondicional', // conclusions and deductions
-  s8u1l13: 'pasiv-bezlicne', // passive voice
-  s8u1l21: 'glagoli-futur', // future perfect progressive
-  s8u1l24: 'glagoli-imperativ', // command or request
-  s8u1l28: 'pasiv-bezlicne', // past perfect passive
-  s8u1l32: 'glagoli-kondicional', // speculate
+  // Модуль 9 (C1, культура речи и беглость) — новая пересборка
+  s8u1l1: 'pravopis-interpunkcija', // норма
+  s8u1l3: 'veznici-recce-uzvici', // согласованное отрицание
+  s8u1l8: 'veznici-recce-uzvici', // вежливая поправка
+  s8u1l9: 'veznici-recce-uzvici', // тавтология
+  s8u1l10: 'veznici-recce-uzvici', // связки речи
+  s8u2l14: 'veznici-recce-uzvici', // дискурс
+  s8u2l15: 'veznici-recce-uzvici', // передать слово
+  s8u2l16: 'veznici-recce-uzvici', // слушание
+  s8u2l17: 'veznici-recce-uzvici', // реакции
+  s8u2l18: 'slozene-recenice', // уточнить
+  s8u2l19: 'veznici-recce-uzvici', // переспрос
+  s8u2l20: 'veznici-recce-uzvici', // завершить
+  s8u2l21: 'veznici', // уступка
+  s8u2l22: 'veznici-recce-uzvici', // перебить
+  s8u2l23: 'veznici-recce-uzvici', // телефон
+  s8u2l24: 'slozene-recenice', // пересказ
+  s8u3l31: 'tvorba-reci', // nadimak
+  s8u3l34: 'grafika-fonetika', // pesma/pjesma
+  s8u4l43: 'slozene-recenice', // пересказ
+  s8u4l46: 'slozene-recenice', // рассказ о себе
+  s8u4l48: 'slozene-recenice', // решить проблему
+  s8u4l51: 'slozene-recenice', // итог грамматики
 };
 
 /** Тема грамматики для урока (id вида «s4u1l10»). */
