@@ -283,6 +283,106 @@ export const wordLabRoots: WordLabRoot[] = [
       { word: 'svetlo', ru: 'светло', parts: ['svet', 'lo'] },
     ],
   },
+  {
+    id: 'gled',
+    root: 'gled',
+    gloss: 'гляд- (смотреть)',
+    insight:
+      'Один из самых продуктивных корней: gledati — «смотреть», pogledati — «посмотреть», pregledati — «просмотреть/осмотреть», izgled — «вид, наружность». Izgledati — «выглядеть»: Izgleda da... — «Похоже, что...» (уже знакомая связка!).',
+    members: [
+      { word: 'gledati', ru: 'смотреть', parts: ['gled', 'ati'] },
+      { word: 'pogledati', ru: 'посмотреть', parts: ['po', 'gled', 'ati'] },
+      { word: 'pregledati', ru: 'просмотреть; осмотреть', parts: ['pre', 'gled', 'ati'] },
+      { word: 'izgled', ru: 'вид; наружность', parts: ['iz', 'gled'] },
+      { word: 'izgledati', ru: 'выглядеть; казаться', parts: ['iz', 'gled', 'ati'] },
+      { word: 'gledalac', ru: 'зритель', parts: ['gled', 'alac'] },
+      { word: 'gledanje', ru: 'просмотр (ТВ)', parts: ['gled', 'anje'] },
+    ],
+  },
+  {
+    id: 'slus',
+    root: 'sluš',
+    gloss: 'слуш- (слушать)',
+    insight:
+      'slušati — «слушать», poslušati — «послушать». Slušalica — «наушник» (буквально «слушалочка», деминутив!). Суффикс -alac/-alica знаком по čitalac, a слово slušanje — «аудирование».',
+    members: [
+      { word: 'slušati', ru: 'слушать', parts: ['sluš', 'ati'] },
+      { word: 'poslušati', ru: 'послушать', parts: ['po', 'sluš', 'ati'] },
+      { word: 'slušalac', ru: 'слушатель', parts: ['sluš', 'alac'] },
+      { word: 'slušalica', ru: 'наушник', parts: ['sluš', 'alica'] },
+      { word: 'slušanje', ru: 'слушание; аудирование', parts: ['sluš', 'anje'] },
+    ],
+  },
+  {
+    id: 'vid',
+    root: 'vid',
+    gloss: 'вид- (видеть)',
+    insight:
+      'videti — «видеть», vidik — «вид, горизонт», vidljiv — «видимый». Приставки: predvideti — «предвидеть», uvod? нет — uvideti — «увидеть, понять». Videti/vidjeti — глагол-эталон для ekavica/ijekavica (Модуль 7).',
+    members: [
+      { word: 'videti', ru: 'видеть', parts: ['vid', 'eti'] },
+      { word: 'vidik', ru: 'вид; горизонт', parts: ['vid', 'ik'] },
+      { word: 'vidljiv', ru: 'видимый', parts: ['vid', 'ljiv'] },
+      { word: 'predvideti', ru: 'предвидеть', parts: ['pred', 'vid', 'eti'] },
+      { word: 'uvideti', ru: 'увидеть; понять', parts: ['u', 'vid', 'eti'] },
+      { word: 'viđenje', ru: 'видение; мнение', parts: ['viđ', 'enje'] },
+    ],
+  },
+  {
+    id: 'vrat',
+    root: 'vrat',
+    gloss: 'врат- (вернуть)',
+    insight:
+      'vratiti — «вернуть», povratak — «возвращение» (суффикс -atak как в «возврат»). Vrata — «дверь» (мн.ч.; единственное «врата» — книжное). Один корень — и возврат, и двери: славянская многозначность.',
+    members: [
+      { word: 'vratiti', ru: 'вернуть', parts: ['vrat', 'iti'] },
+      { word: 'povratak', ru: 'возвращение', parts: ['po', 'vrat', 'ak'] },
+      { word: 'vraćati', ru: 'возвращать (несов. вид)', parts: ['vrać', 'ati'] },
+      { word: 'vrata', ru: 'дверь; врата', parts: ['vrat', 'a'] },
+    ],
+  },
+  {
+    id: 'mer',
+    root: 'mer',
+    gloss: 'мер- (мерить)',
+    insight:
+      'meriti — «мерить», mera — «мера», merenje — «измерение». Сложное: primerno — «примерно» (primer + -no). Как в русском: без меры не разберёшь.',
+    members: [
+      { word: 'meriti', ru: 'мерить', parts: ['mer', 'iti'] },
+      { word: 'izmeriti', ru: 'измерить', parts: ['iz', 'mer', 'iti'] },
+      { word: 'mera', ru: 'мера', parts: ['mer', 'a'] },
+      { word: 'merenje', ru: 'измерение', parts: ['mer', 'enje'] },
+      { word: 'primerno', ru: 'примерно', parts: ['primer', 'no'] },
+    ],
+  },
+  {
+    id: 'kljuc',
+    root: 'ključ',
+    gloss: 'ключ- (ключ)',
+    insight:
+      'ključ — и «ключ», и «кран» (водоключ!). Zaključati — «запереть», otključati — «отпереть» (как в русском «заключить/открыть ключом»). Ključan — «ключевой, решающий».',
+    members: [
+      { word: 'ključ', ru: 'ключ; кран', parts: ['ključ'] },
+      { word: 'zaključati', ru: 'запереть; заключить', parts: ['za', 'ključ', 'ati'] },
+      { word: 'otključati', ru: 'отпереть; открыть (ключом)', parts: ['ot', 'ključ', 'ati'] },
+      { word: 'ključan', ru: 'ключевой; решающий', parts: ['ključ', 'an'] },
+    ],
+  },
+  {
+    id: 'dan',
+    root: 'dan',
+    gloss: 'дн- (день)',
+    insight:
+      'dan — «день», dnevni — «дневной, ежедневный», dnevnik — «дневник». Današnji — «сегодняшний» (данас «сегодня» + -šnji). Суффикс -šnji образует «сегодняшний/вчерашний» — как в русском.',
+    members: [
+      { word: 'dan', ru: 'день', parts: ['dan'] },
+      { word: 'dnevni', ru: 'дневной; ежедневный', parts: ['dnev', 'ni'] },
+      { word: 'dnevnik', ru: 'дневник', parts: ['dnev', 'nik'] },
+      { word: 'današnji', ru: 'сегодняшний', parts: ['današnj', 'i'] },
+      { word: 'jučerašnji', ru: 'вчерашний', parts: ['jučerašnj', 'i'] },
+      { word: 'danas', ru: 'сегодня', parts: ['dan', 'as'] },
+    ],
+  },
 ];
 
 /** Общий пул морфем-отвлекателей для тренажёра лаборатории. */
