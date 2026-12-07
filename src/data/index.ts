@@ -300,11 +300,12 @@ export function findLesson(lessonId: string): LessonLocation | null {
   return lessonById.get(lessonId) ?? null;
 }
 
-/** First lesson in global order that is not yet completed. */
+/** First lesson in global order that is not yet completed (hidden excluded). */
 export function findNextLessonId(completedLessons: string[]): string | null {
   for (const loc of allLessons) {
-    const id = loc.theme.lessons[loc.lessonIndex].id;
-    if (!completedLessons.includes(id)) return id;
+    const lesson = loc.theme.lessons[loc.lessonIndex];
+    if (lesson.hidden) continue;
+    if (!completedLessons.includes(lesson.id)) return lesson.id;
   }
   return null;
 }
@@ -315,6 +316,7 @@ export function firstIncompleteInSection(sectionIndex: number, completedLessons:
   if (!section) return null;
   for (const unit of section.units) {
     for (const lesson of unit.lessons) {
+      if (lesson.hidden) continue;
       if (!completedLessons.includes(lesson.id)) return lesson.id;
     }
   }

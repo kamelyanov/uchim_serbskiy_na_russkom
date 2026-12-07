@@ -23,7 +23,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import type { Progress, Script, Theme } from '../types';
-import { sections, findLesson, findNextLessonId, firstIncompleteInSection } from '../data';
+import { sections, findLesson, findNextLessonId, firstIncompleteInSection, allLessons } from '../data';
 import { sr } from '../lib/transliterate';
 import { TipsSheet } from '../components/TipsSheet';
 import { Owl } from '../components/Owl';
@@ -77,6 +77,16 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
 
   const nextLessonId = useMemo(
     () => findNextLessonId(progress.completedLessons),
+    [progress.completedLessons]
+  );
+
+  // Секретные уроки (hidden) открываются, когда весь курс пройден.
+  const courseDone = useMemo(
+    () =>
+      allLessons.every((loc) => {
+        const lesson = loc.theme.lessons[loc.lessonIndex];
+        return lesson.hidden || progress.completedLessons.includes(lesson.id);
+      }),
     [progress.completedLessons]
   );
 
@@ -230,10 +240,11 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           {/* Units */}
           {section.units.map((unit) => {
             const Icon = ICONS[unit.icon] ?? Star;
-            const completedCount = unit.lessons.filter((l) =>
+            const visibleLessons = unit.lessons.filter((l) => !l.hidden);
+            const completedCount = visibleLessons.filter((l) =>
               progress.completedLessons.includes(l.id)
             ).length;
-            const unitDone = completedCount === unit.lessons.length;
+            const unitDone = completedCount === visibleLessons.length;
             return (
               <div key={unit.id} className="mb-4">
                 {/* Unit header card */}
@@ -247,7 +258,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-sm font-semibold leading-tight">{unit.titleRu}</p>
                     <p className="truncate text-xs text-muted-foreground">
-                      {sr(unit.titleSr, script)} · {completedCount}/{unit.lessons.length}
+                      {sr(unit.titleSr, script)} · {completedCount}/{visibleLessons.length}
                       {unitDone && ' · пройдено ★'}
                     </p>
                   </div>
@@ -265,9 +276,10 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                 {/* Lesson list cards */}
                 <div className="mx-auto flex w-4/5 flex-col gap-2.5">
                   {unit.lessons.map((lesson, li) => {
+                    if (lesson.hidden && !courseDone) return null;
                     const done = progress.completedLessons.includes(lesson.id);
                     const unlocked = isUnlocked(lesson.id);
-                    const clickable = done || unlocked;
+                    const clickable = done || (lesson.hidden ? courseDone : unlocked);
                     const isNext = lesson.id === nextLessonId;
                     return (
                       <button
@@ -298,6 +310,11 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                         >
                           <Icon className="h-4 w-4" aria-hidden="true" />
                         </span>
+                        {lesson.hidden && (
+                          <span className="shrink-0 rounded-full bg-[hsl(var(--error-bg))] px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-[hsl(var(--error))]">
+                            18+
+                          </span>
+                        )}
                         <span className="min-w-0 flex-1">
                           <span className="block text-[11px] leading-tight text-muted-foreground">
                             Урок {li + 1} · {sr(lesson.titleSr, script)}

@@ -62,6 +62,7 @@ export function buildMarathon(
   const lessonsToComplete: string[] = [];
   for (const loc of allLessons.slice(from, endIdx + 1)) {
     const lesson = loc.theme.lessons[loc.lessonIndex];
+    if (lesson.hidden) continue;
     pool.push(...lesson.exercises);
     if (!completed.includes(lesson.id)) lessonsToComplete.push(lesson.id);
   }
@@ -102,6 +103,7 @@ export function buildWeakMarathon(
   const pool: Exercise[] = [];
   for (const loc of allLessons) {
     const lesson = loc.theme.lessons[loc.lessonIndex];
+    if (lesson.hidden) continue;
     const topic = grammarTopicForLesson(lesson.id);
     if (topic && weakTopics.includes(topic)) pool.push(...lesson.exercises);
   }

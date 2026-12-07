@@ -1249,6 +1249,29 @@ export const section8Units: Theme[] = [
           { type: 'transform', sr: 'Završili smo.', ru: 'Мы закончили.', instruction: 'Скажите «Браво! Каждая честь!»', options: ['Svaka čast!', 'Sva tuga!', 'Sve je čast!', 'Čast je sva!'], answer: 0 },
         ],
       },
+      {
+        id: 's8u4l53',
+        titleRu: 'Секретный урок: мат (понимать, но не говорить!)',
+        titleSr: 'Psovke: razumeti, ne govoriti',
+        hidden: true,
+        insight:
+          '⚠️ Предупреждение: этот урок — только для ПОНИМАНИЯ. Мат в Сербии (psovke, od psovati «проклинать») повсюду: на улице, в кино, среди друзей. «Jebote» для многих — просто запятая-усилитель, а не буквальное оскорбление. Но с незнакомыми, в деловой речи, с «Vi» — это табу и оскорбление. Правило C1: узнавайте мгновенно, не употребляйте никогда.',
+        exercises: [
+          { type: 'choice', prompt: '«Jebote» в разговоре чаще всего — это…', promptLang: 'ru', options: ['междометие-усилитель («чёрт возьми»), не буквальный смысл', 'буквальное оскорбление собеседника', 'приветствие', 'прощание'], answer: 0 },
+          { type: 'choice', prompt: 'Dođavola!', promptLang: 'sr', options: ['Чёрт возьми! (мягкое)', 'Иди к чёрту! (букв.)', 'Привет, чёрт!', 'До свидания!'], answer: 0 },
+          { type: 'match', pairs: [
+            { sr: 'jebote', ru: 'усилитель («чёрт»), грубо' },
+            { sr: 'kurac — nema kurca', ru: '«член» → «ничего нет» (грубо)' },
+            { sr: 'govno / sranje', ru: '«дерьмо» → «дрянь»' },
+            { sr: 'pička', ru: 'крайне грубое о женщине (табу)' },
+            { sr: 'dođavola / prokletstvo', ru: 'мягкие замены («чёрт»)' },
+          ] },
+          { type: 'blank', ru: '«Чёрт возьми, как холодно!» (мягко)', before: '', after: ', kako je hladno!', answer: 'Dođavola', options: ['Dođavola', 'Jebote', 'Pička', 'Kurac'] },
+          { type: 'transform', sr: 'Jebote, hladno je!', ru: 'Чёрт, как холодно! (грубо)', instruction: 'Смягчите до вежливого «чёрт возьми»', options: ['Dođavola, hladno je!', 'Jebote, jebote!', 'Pička, hladno!', 'Kurac je hladno!'], answer: 0 },
+          { type: 'choice', prompt: 'Где мат КАТЕГОРИЧЕСКИ недопустим?', promptLang: 'ru', options: ['В деловой речи и с незнакомыми людьми', 'Среди близких друзей за пивом', 'В раздражении на себя', 'В кино и песнях'], answer: 0 },
+          { type: 'build', ru: 'Проклятие! Опять дождь.', sr: 'Prokletstvo! Opet kiša.', extra: ['jebote', 'slava'] },
+        ],
+      },
     ],
   },
 ];
