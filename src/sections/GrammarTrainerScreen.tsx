@@ -3,7 +3,8 @@ import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, Target, X } from 'l
 import type { Script } from '../types';
 import { sr } from '../lib/transliterate';
 import { RuleText } from '../components/RuleText';
-import { buildWeakTrainerSet, type WeakSet } from '../lib/trainer-weak';
+import { buildWeakTrainerSet, weakGrammarTopics, type WeakSet } from '../lib/trainer-weak';
+import { grammarSections } from '../data/grammar';
 import { cn } from '@/lib/utils';
 import {
   grammarTrainerManifest,
@@ -18,6 +19,7 @@ import {
   type TrainerExerciseType,
   type TrainerTask,
 } from '../data/grammar-trainer';
+import { MainMenu, type MainSection } from '../components/MainMenu';
 
 interface Props {
   script: Script;
@@ -26,6 +28,8 @@ interface Props {
   errorStats?: Record<string, number>;
   /** Гасит одну ошибку по теме после верного ответа в тренировке слабых мест. */
   onFixError?: (grammarTopic: string) => void;
+  /** Навигация по основным разделам (меню под шапкой). */
+  onNavigate?: (section: MainSection) => void;
 }
 
 type Phase = 'list' | 'topic';
@@ -68,6 +72,11 @@ function shuffle<T>(arr: T[]): T[] {
 
 const PROGRESS_KEY = 'ucimo-srpski-trainer-v1';
 
+/** Названия грамматических тем (id из errorStats) для чипов слабых мест. */
+const GRAMMAR_TOPIC_TITLES: Record<string, string> = Object.fromEntries(
+  grammarSections.flatMap((section) => section.topics.map((topic) => [topic.id, topic.titleRu]))
+);
+
 function loadTrainerProgress(): Record<string, { done: number; total: number; best: number }> {
   try {
     const raw = localStorage.getItem(PROGRESS_KEY);
@@ -82,7 +91,7 @@ function saveTrainerProgress(p: Record<string, { done: number; total: number; be
   try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); } catch { /* ignore */ }
 }
 
-export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }: Props) {
+export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError, onNavigate }: Props) {
   const [phase, setPhase] = useState<Phase>('list');
   const [metas, setMetas] = useState<TrainerTopicMeta[] | null>(null);
   const [activeLevel, setActiveLevel] = useState<TrainerLevelId>('beginner');
@@ -90,7 +99,7 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
   const [loadingTopic, setLoadingTopic] = useState(false);
   const [tProgress, setTProgress] = useState<Record<string, { done: number; total: number; best: number }>>(loadTrainerProgress);
   const [weakSet, setWeakSet] = useState<WeakSet | null>(null);
-  const [weakLoading, setWeakLoading] = useState(false);
+  const [weakLoading, setWeakLoading] = useState<string | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -143,24 +152,24 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
     );
   }
 
-  const startWeakTraining = async () => {
+  const startWeakTraining = async (onlyTopic?: string) => {
     if (!errorStats) return;
-    setWeakLoading(true);
-    const set = await buildWeakTrainerSet(errorStats);
-    setWeakLoading(false);
+    setWeakLoading(onlyTopic ?? 'all');
+    const set = await buildWeakTrainerSet(errorStats, 10, onlyTopic);
+    setWeakLoading(null);
     if (set && set.tasks.length > 0) setWeakSet(set);
   };
 
-  const weakTopicCount = errorStats
-    ? Object.values(errorStats).filter((n) => n >= 2).length
-    : 0;
+  const weakTopics = errorStats ? weakGrammarTopics(errorStats) : [];
+  const weakTopicCount = weakTopics.length;
 
   const levelsPresent = LEVEL_ORDER.filter((l) => grammarTrainerManifest.levels.some((x) => x.id === l));
   const shown = (metas ?? []).filter((m) => m.level === activeLevel);
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
-      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
+      <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -176,29 +185,46 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
           </h1>
         </div>
       </header>
+      {onNavigate && <MainMenu current="trainer" onNavigate={onNavigate} />}
+      </div>
 
       <p className="mb-4 text-sm font-semibold text-muted-foreground">
         Интерактивные упражнения по темам: правило + тренировка. Выберите тему и решайте задания по порядку.
       </p>
 
       {weakTopicCount > 0 && (
-        <button
-          type="button"
-          disabled={weakLoading}
-          onClick={startWeakTraining}
-          className="mb-4 flex w-full items-center gap-3 rounded-xl border border-[hsl(var(--error)/0.4)] bg-[hsl(var(--error-bg))] px-4 py-3 text-left transition-colors hover:bg-[hsl(var(--error)/0.15)] disabled:opacity-60"
-        >
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[hsl(var(--error)/0.15)] text-[hsl(var(--error))]">
-            <Target className="h-4 w-4" aria-hidden="true" />
-          </span>
-          <span className="min-w-0 flex-1">
-            <span className="block text-sm font-medium">Тренировать слабые места</span>
-            <span className="block text-xs text-muted-foreground">
-              {weakTopicCount} {weakTopicCount === 1 ? 'тема' : weakTopicCount < 5 ? 'темы' : 'тем'} с ошибками из уроков · сет из 10 заданий
+        <div className="mb-4 rounded-xl border border-[hsl(var(--error)/0.4)] bg-[hsl(var(--error-bg))] px-4 py-3">
+          <button
+            type="button"
+            disabled={weakLoading !== null}
+            onClick={() => startWeakTraining()}
+            className="flex w-full cursor-pointer items-center gap-3 text-left disabled:opacity-60"
+          >
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[hsl(var(--error)/0.15)] text-[hsl(var(--error))]">
+              <Target className="h-4 w-4" aria-hidden="true" />
             </span>
-          </span>
-          <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
-        </button>
+            <span className="min-w-0 flex-1">
+              <span className="block text-sm font-medium">Тренировать слабые места</span>
+              <span className="block text-xs text-muted-foreground">
+                {weakTopicCount} {weakTopicCount === 1 ? 'тема' : weakTopicCount < 5 ? 'темы' : 'тем'} с ошибками из уроков · сет из 10 заданий
+              </span>
+            </span>
+            <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+          </button>
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            {weakTopics.slice(0, 5).map(([id, count]) => (
+              <button
+                key={id}
+                type="button"
+                disabled={weakLoading !== null}
+                onClick={() => startWeakTraining(id)}
+                className="cursor-pointer rounded-full border border-[hsl(var(--error)/0.35)] bg-card px-2.5 py-1 text-xs font-medium transition-colors hover:bg-secondary disabled:opacity-60"
+              >
+                {GRAMMAR_TOPIC_TITLES[id] ?? id} · {count}
+              </button>
+            ))}
+          </div>
+        </div>
       )}
 
       <div className="mb-4 flex flex-wrap gap-2">

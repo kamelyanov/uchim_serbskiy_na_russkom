@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BookOpenCheck, Check, Layers, RotateCcw, X, Zap } from 'lucide-react';
+import { ArrowLeft, BookOpenCheck, Check, Layers, RotateCcw, Search, X, Zap } from 'lucide-react';
 import type { Script } from '../types';
 import {
   allVocabWords,
@@ -8,11 +8,13 @@ import {
   coreCognateWords,
   extraVocabThemes,
   extraVocabWords,
+  vocabThemes,
   type VocabTheme,
   type VocabWord,
 } from '../data/vocab';
 import { sr } from '../lib/transliterate';
 import { SpeakerButton } from '../components/SpeakerButton';
+import { MainMenu, type MainSection } from '../components/MainMenu';
 import { cn } from '@/lib/utils';
 
 const LESSON_MIN = 25;
@@ -29,11 +31,123 @@ function shuffle<T>(input: T[]): T[] {
   return arr;
 }
 
+// ---------------------------------------------------------------- поиск
+
+type VocabFilter = 'all' | 'core' | 'extra' | 'cognate';
+
+const SEARCH_FILTERS: { id: VocabFilter; label: string }[] = [
+  { id: 'all', label: 'Все' },
+  { id: 'core', label: 'Ядро' },
+  { id: 'extra', label: 'Ещё больше' },
+  { id: 'cognate', label: 'Когнаты' },
+];
+
+interface VocabSearchEntry {
+  word: VocabWord;
+  themeTitle: string;
+  collection: VocabTheme['collection'];
+  /** Нормализованные сербский (латиница + кириллица) и русский варианты. */
+  srNorm: string;
+  srCyrNorm: string;
+  ruNorm: string;
+  /** Исходные формы в нижнем регистре — для точного совпадения с диакритикой. */
+  srRaw: string;
+  srCyrRaw: string;
+}
+
+/** Приводит текст к виду без диакритики и лишней пунктуации. */
+function normalizeForSearch(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[čć]/g, 'c')
+    .replace(/đ/g, 'd')
+    .replace(/š/g, 's')
+    .replace(/ž/g, 'z')
+    // Сербские кириллические буквы (ћђљњџј) вне русского диапазона а-я.
+    .replace(/[^a-z0-9а-яёћђљњџј\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+let vocabSearchIndex: VocabSearchEntry[] | null = null;
+
+/** Индекс строится один раз, при первом поиске (18k слов). */
+function getVocabSearchIndex(): VocabSearchEntry[] {
+  if (vocabSearchIndex) return vocabSearchIndex;
+  vocabSearchIndex = vocabThemes.flatMap((theme) =>
+    theme.words.map((word) => {
+      const cyr = sr(word.sr, 'cyrillic');
+      return {
+        word,
+        themeTitle: theme.titleRu,
+        collection: theme.collection,
+        srNorm: normalizeForSearch(word.sr),
+        srCyrNorm: normalizeForSearch(cyr),
+        ruNorm: normalizeForSearch(word.ru),
+        srRaw: word.sr.toLowerCase(),
+        srCyrRaw: cyr.toLowerCase(),
+      };
+    })
+  );
+  return vocabSearchIndex;
+}
+
+/** 0 — нет совпадения; 5 — целое слово, 3 — начало слова, 1 — внутри. */
+function tokenScore(haystack: string, token: string): number {
+  const at = haystack.indexOf(token);
+  if (at === -1) return 0;
+  const before = at === 0 ? ' ' : haystack[at - 1];
+  const after = haystack[at + token.length] ?? ' ';
+  return before === ' ' && after === ' ' ? 5 : before === ' ' ? 3 : 1;
+}
+
+function searchVocab(query: string, filter: VocabFilter): { total: number; items: VocabSearchEntry[] } {
+  const tokens = normalizeForSearch(query).split(' ').filter(Boolean);
+  if (!tokens.length) return { total: 0, items: [] };
+  const rawQuery = query.trim().toLowerCase();
+
+  const matches: { entry: VocabSearchEntry; score: number }[] = [];
+  for (const entry of getVocabSearchIndex()) {
+    if (filter === 'core' && entry.collection !== 'core') continue;
+    if (filter === 'extra' && entry.collection !== 'extra') continue;
+    if (filter === 'cognate' && !entry.word.cognate) continue;
+
+    let score = 0;
+    let matchedAll = true;
+    for (const token of tokens) {
+      const srScore = Math.max(
+        tokenScore(entry.srNorm, token),
+        tokenScore(entry.srCyrNorm, token)
+      );
+      const ruScore = tokenScore(entry.ruNorm, token);
+      if (!srScore && !ruScore) {
+        matchedAll = false;
+        break;
+      }
+      // Сербская часть важнее перевода; точное слово-статья — ещё важнее.
+      score += srScore * 2 + ruScore;
+      if (entry.srNorm === token || entry.srCyrNorm === token) score += 10;
+    }
+    if (!matchedAll) continue;
+    // Совпадение с оригиналом (с диакритикой) — выше «voda» → «vođa».
+    if (entry.srRaw === rawQuery || entry.srCyrRaw === rawQuery) score += 20;
+    matches.push({ entry, score });
+  }
+
+  matches.sort(
+    (a, b) => b.score - a.score || a.entry.word.sr.localeCompare(b.entry.word.sr)
+  );
+  return { total: matches.length, items: matches.slice(0, 100).map((m) => m.entry) };
+}
+
+
 interface Props {
   script: Script;
   learnedWords: string[];
   onMarkLearned: (wordId: string) => void;
   onBack: () => void;
+  /** Навигация по основным разделам (меню под шапкой). */
+  onNavigate?: (section: MainSection) => void;
 }
 
 interface ThemeListProps {
@@ -110,7 +224,7 @@ function ThemeList({
   );
 }
 
-export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Props) {
+export function VocabScreen({ script, learnedWords, onMarkLearned, onBack, onNavigate }: Props) {
   const [mode, setMode] = useState<'themes' | 'session'>('themes');
   const [openThemeId, setOpenThemeId] = useState<string | null>(null);
   const [pool, setPool] = useState<VocabWord[]>([]);
@@ -123,6 +237,8 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
   const [dragX, setDragX] = useState(0);
   const [hintSwipe, setHintSwipe] = useState(false);
   const [exitDir, setExitDir] = useState<'left' | 'right' | null>(null);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchFilter, setSearchFilter] = useState<VocabFilter>('all');
   const dragRef = useRef<{ startX: number; dx: number; moved: boolean } | null>(null);
 
   // Блокировка «резинового» скролла iOS Safari при свайпе карточки:
@@ -239,6 +355,12 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
   };
 
   const learnedCount = useMemo(() => learnedWords.length, [learnedWords]);
+
+  const searchActive = searchQuery.trim().length >= 2;
+  const searchResults = useMemo(
+    () => (searchActive ? searchVocab(searchQuery, searchFilter) : null),
+    [searchActive, searchQuery, searchFilter]
+  );
 
   // ---------------------------------------------------------------- session
 
@@ -434,7 +556,8 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
-      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
+      <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -450,7 +573,113 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
           </span>
         </div>
       </header>
+      {onNavigate && <MainMenu current="vocab" onNavigate={onNavigate} />}
+      </div>
 
+      <div className="relative mb-3">
+        <Search
+          className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+          aria-hidden="true"
+        />
+        <input
+          type="search"
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
+          placeholder="Поиск по сербскому или русскому…"
+          aria-label="Поиск по словарю"
+          className="w-full rounded-xl border border-border bg-card py-2.5 pl-9 pr-9 text-[15px] outline-none transition-colors placeholder:text-muted-foreground focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))] [&::-webkit-search-cancel-button]:hidden"
+        />
+        {searchQuery && (
+          <button
+            type="button"
+            onClick={() => setSearchQuery('')}
+            aria-label="Очистить поиск"
+            className="absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer rounded-full p-1.5 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        )}
+      </div>
+
+      {searchActive && searchResults ? (
+        <section aria-label="Результаты поиска">
+          <div className="mb-3 flex flex-wrap gap-2">
+            {SEARCH_FILTERS.map(({ id, label }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => setSearchFilter(id)}
+                aria-pressed={searchFilter === id}
+                className={cn(
+                  'cursor-pointer rounded-full px-3 py-1.5 text-sm font-medium transition-colors',
+                  searchFilter === id
+                    ? 'bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))]'
+                    : 'bg-secondary text-secondary-foreground hover:bg-muted'
+                )}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <p className="mb-2 text-xs font-medium text-muted-foreground" aria-live="polite">
+            {searchResults.total === 0
+              ? 'Ничего не найдено'
+              : `Найдено: ${searchResults.total.toLocaleString('ru-RU')}`}
+            {searchResults.total > searchResults.items.length && ' · показаны первые 100'}
+          </p>
+
+          {searchResults.total === 0 ? (
+            <div className="rounded-xl border border-dashed border-border px-4 py-8 text-center text-sm text-muted-foreground">
+              Попробуйте другое слово — сербское (латиницей или кириллицей) или русское.
+            </div>
+          ) : (
+            <ul className="space-y-2">
+              {searchResults.items.map(({ word, themeTitle, collection }) => {
+                const learned = learnedWords.includes(word.id);
+                return (
+                  <li
+                    key={word.id}
+                    className="flex items-start gap-2 rounded-xl border border-border bg-card px-3 py-2.5"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-center gap-2">
+                        <span className="truncate font-display text-lg leading-tight text-[hsl(var(--primary))]">
+                          {sr(word.sr, script)}
+                        </span>
+                        {word.cognate && (
+                          <span title="Когнат — знакомый корень" className="shrink-0 text-[hsl(var(--gold-deep))]">
+                            <Zap className="h-3.5 w-3.5" aria-hidden="true" />
+                          </span>
+                        )}
+                        {learned && (
+                          <span title="Выучено" className="shrink-0 text-[hsl(var(--success))]">
+                            <Check className="h-4 w-4" aria-hidden="true" />
+                          </span>
+                        )}
+                      </div>
+                      <div className="text-sm">{word.ru}</div>
+                      {word.example && (
+                        <div className="mt-0.5 text-xs text-muted-foreground">{sr(word.example, script)}</div>
+                      )}
+                      <div className="mt-1 flex items-center gap-2 text-[11px] text-muted-foreground">
+                        <span className="truncate">{themeTitle}</span>
+                        {collection === 'extra' && (
+                          <span className="shrink-0 rounded-full bg-secondary px-1.5 py-0.5">ещё</span>
+                        )}
+                      </div>
+                    </div>
+                    <SpeakerButton text={word.sr} size="sm" rate={0.8} />
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+      ) : searchQuery.trim().length === 1 ? (
+        <p className="mb-3 text-sm text-muted-foreground">Введите хотя бы 2 символа.</p>
+      ) : (
+        <>
       <button
         type="button"
         onClick={() => startSession(coreVocabWords)}
@@ -518,6 +747,8 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
             onReview={startReview}
           />
         </section>
+      )}
+        </>
       )}
     </div>
   );

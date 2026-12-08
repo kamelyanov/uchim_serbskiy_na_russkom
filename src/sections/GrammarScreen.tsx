@@ -3,12 +3,15 @@ import { ArrowLeft, BookOpen, ChevronRight } from 'lucide-react';
 import type { Script } from '../types';
 import { grammarSections, type GrammarBlock } from '../data/grammar';
 import { sr } from '../lib/transliterate';
+import { MainMenu, type MainSection } from '../components/MainMenu';
 
 interface Props {
   script: Script;
   onBack: () => void;
   /** Тема, к которой нужно проскроллить при открытии (из урока). */
   initialTopicId?: string;
+  /** Навигация по основным разделам (меню под шапкой). */
+  onNavigate?: (section: MainSection) => void;
 }
 
 function Block({ block, script }: { block: GrammarBlock; script: Script }) {
@@ -69,8 +72,10 @@ function Block({ block, script }: { block: GrammarBlock; script: Script }) {
   );
 }
 
-export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
+export function GrammarScreen({ script, onBack, initialTopicId, onNavigate }: Props) {
   const [tocOpen, setTocOpen] = useState(!initialTopicId);
+  // С меню под шапкой sticky-хром выше — якоря прокручиваем с запасом.
+  const anchorClass = onNavigate ? 'scroll-mt-32' : 'scroll-mt-20';
   const tocRef = useRef<HTMLElement>(null);
   const articlesRef = useRef<HTMLDivElement>(null);
 
@@ -115,7 +120,8 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
       {/* Sticky header */}
-      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
+      <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -139,10 +145,12 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
           </button>
         </div>
       </header>
+      {onNavigate && <MainMenu current="grammar" onNavigate={onNavigate} />}
+      </div>
 
       {/* Оглавление по секциям */}
       {tocOpen && (
-        <nav ref={tocRef} className="mb-5 scroll-mt-20 space-y-4">
+        <nav ref={tocRef} className={`mb-5 space-y-4 ${anchorClass}`}>
           {grammarSections.map((section) => (
             <div key={section.id}>
               <p className="mb-1.5 text-xs font-medium uppercase tracking-widest text-muted-foreground">
@@ -167,7 +175,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
       )}
 
       {/* Статьи */}
-      <div ref={articlesRef} className="scroll-mt-20">
+      <div ref={articlesRef} className={anchorClass}>
       {grammarSections.map((section, sIdx) => (
         <div key={section.id} className="mb-4">
           <h2 className="mb-4 border-b border-border pb-2 text-[17px] font-semibold">
@@ -177,7 +185,7 @@ export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
             <article
               key={topic.id}
               id={`grammar-topic-${topic.id}`}
-              className="mb-4 scroll-mt-20 rounded-[20px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]"
+              className={`mb-4 rounded-[20px] border border-border bg-card p-5 shadow-[var(--shadow-sm)] ${anchorClass}`}
             >
               <div className="mb-3 flex items-center gap-2.5">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--totem-lavender-bg))] text-[hsl(var(--totem-lavender-fg))]">

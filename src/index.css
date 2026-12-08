@@ -51,6 +51,7 @@
     --shadow-md: 0 6px 16px rgb(15 23 42 / 8%);
     --shadow-lg: 0 12px 32px rgb(15 23 42 / 12%);
     --locked-opacity: 0.6;
+    --locked-bg: 214 32% 90%; /* фон неактивных (закрытых) карточек — чуть темнее модуля */
     --page-end: 226 100% 97%; /* градиент фона #F7F8FA -> #EEF3FF */
     --brand-grad: linear-gradient(135deg, hsl(var(--forest)), hsl(var(--forest-deep)));
     /* Тотемы-иконки: один цвет = один тип контента */
@@ -84,6 +85,7 @@
     --shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
     --shadow-md: 0 6px 16px rgb(0 0 0 / 40%);
     --shadow-lg: 0 12px 32px rgb(0 0 0 / 40%);
+    --locked-bg: 217 33% 13%; /* темнее tint-модуля, «утопленная» карточка */
     --page-end: 230 50% 14%;
     --totem-mint-bg: 160 45% 14%; --totem-mint-fg: 160 70% 55%;
     --totem-peach-bg: 25 60% 15%; --totem-peach-fg: 25 95% 63%;
@@ -116,6 +118,7 @@
     --shadow-md: 0 6px 16px rgb(61 51 39 / 8%);
     --shadow-lg: 0 12px 32px rgb(61 51 39 / 8%);
     --locked-opacity: 0.65;
+    --locked-bg: 38 34% 82%; /* тёплый фон неактивных карточек */
     --page-end: 38 89% 92%;
     --brand-grad: hsl(var(--forest)); /* solid brand, без градиентов */
     --totem-mint-bg: 84 45% 88%; --totem-mint-fg: 84 79% 27%;
@@ -148,6 +151,7 @@
     --shadow-sm: none;
     --shadow-md: none;
     --shadow-lg: none;
+    --locked-bg: 0 0% 2%; /* почти чёрный фон неактивных карточек */
     --page-end: 0 0% 0%;
     --totem-mint-bg: 160 50% 8%; --totem-mint-fg: 160 70% 55%;
     --totem-peach-bg: 25 60% 10%; --totem-peach-fg: 25 95% 63%;
@@ -180,6 +184,7 @@
     --shadow-md: 0 6px 16px rgb(0 0 0 / 25%);
     --shadow-lg: 0 12px 32px rgb(0 0 0 / 25%);
     --locked-opacity: 1;
+    --locked-bg: 0 0% 90%; /* серый фон неактивных карточек */
     --page-end: 0 0% 100%;
     --brand-grad: hsl(var(--forest)); /* solid brand, без градиентов */
     --totem-mint-bg: 120 37% 90%; --totem-mint-fg: 120 100% 20%;

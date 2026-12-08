@@ -243,7 +243,7 @@ export default function App() {
       />
     );
   } else if (view === 'grammar') {
-    content = <GrammarScreen script={script} onBack={() => setView('home')} />;
+    content = <GrammarScreen script={script} onBack={() => setView('home')} onNavigate={(section) => setView(section)} />;
   } else if (view === 'vocab') {
     content = (
       <VocabScreen
@@ -251,14 +251,15 @@ export default function App() {
         learnedWords={progress.learnedWords}
         onMarkLearned={markWordLearned}
         onBack={() => setView('home')}
+        onNavigate={(section) => setView(section)}
       />
     );
   } else if (view === 'reading') {
-    content = <ReadingScreen script={script} onBack={() => setView('home')} />;
+    content = <ReadingScreen script={script} onBack={() => setView('home')} onNavigate={(section) => setView(section)} />;
   } else if (view === 'lab') {
-    content = <WordLabScreen script={script} onBack={() => setView('home')} />;
+    content = <WordLabScreen script={script} onBack={() => setView('home')} onNavigate={(section) => setView(section)} />;
   } else if (view === 'trainer') {
-    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} />;
+    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} onNavigate={(section) => setView(section)} />;
   } else {
     content = (
       <Home
@@ -274,11 +275,7 @@ export default function App() {
         onImportProgress={importProgress}
         onStartWeakMarathon={startWeakMarathon}
         hasWeakSpots={Object.values(progress.errorStats).some((n) => n >= 2)}
-        onOpenGrammar={() => setView('grammar')}
-        onOpenVocab={() => setView('vocab')}
-        onOpenReading={() => setView('reading')}
-        onOpenLab={() => setView('lab')}
-        onOpenTrainer={() => setView('trainer')}
+        onNavigate={(section) => setView(section)}
       />
     );
   }

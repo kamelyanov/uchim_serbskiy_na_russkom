@@ -71,14 +71,21 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-/** Собрать сет из слабых тем (≥2 ошибок). null — если тренировать нечего. */
+/** Слабые темы грамматики (≥1 ошибки), которые вообще можно тренировать. */
+export function weakGrammarTopics(errorStats: Record<string, number>): [string, number][] {
+  return Object.entries(errorStats)
+    .filter(([g, n]) => n >= 1 && Boolean(GRAMMAR_TO_CATEGORY[g]))
+    .sort((a, b) => b[1] - a[1]);
+}
+
+/** Собрать сет из слабых тем (≥1 ошибки). null — если тренировать нечего. */
 export async function buildWeakTrainerSet(
   errorStats: Record<string, number>,
-  size = 10
+  size = 10,
+  onlyGrammarTopic?: string
 ): Promise<WeakSet | null> {
-  const weak = Object.entries(errorStats)
-    .filter(([, n]) => n >= 2)
-    .sort((a, b) => b[1] - a[1])
+  const allWeak = weakGrammarTopics(errorStats);
+  const weak = (onlyGrammarTopic ? allWeak.filter(([g]) => g === onlyGrammarTopic) : allWeak)
     .slice(0, 3);
   if (weak.length === 0) return null;
 

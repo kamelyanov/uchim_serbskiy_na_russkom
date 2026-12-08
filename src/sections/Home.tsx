@@ -16,10 +16,8 @@ import {
   ClipboardCheck, Sprout, Route, Gavel, CloudRain, Flag, Shield, Radio,
   ThumbsDown, Swords, CloudLightning, Brain, HelpCircle, BadgeCheck, Ban,
   Feather, Percent, Globe, Home as HomeIcon, Play, RotateCcw,
-  Download, Upload,
-  BookMarked, Library,
-  Dumbbell,
-  Volume2, Type, Beaker, Gift,
+  Download, Upload, ChevronRight,
+  Volume2, Type,
   type LucideIcon,
 } from 'lucide-react';
 import type { Progress, Script, Theme } from '../types';
@@ -27,6 +25,7 @@ import { sections, findLesson, findNextLessonId, firstIncompleteInSection, allLe
 import { sr } from '../lib/transliterate';
 import { TipsSheet } from '../components/TipsSheet';
 import { Owl } from '../components/Owl';
+import { MainMenu, type MainSection } from '../components/MainMenu';
 import { PALETTE_NAMES, PALETTE_SWATCH, PALETTES, nextPalette, type Palette } from '../lib/palettes';
 import { cn } from '@/lib/utils';
 
@@ -64,14 +63,10 @@ interface Props {
   onStartWeakMarathon: () => void;
   /** Есть ли накопленные слабые темы для персонального марафона. */
   hasWeakSpots: boolean;
-  onOpenGrammar: () => void;
-  onOpenVocab: () => void;
-  onOpenReading: () => void;
-  onOpenLab: () => void;
-  onOpenTrainer: () => void;
+  onNavigate: (section: MainSection) => void;
 }
 
-export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onOpenGrammar, onOpenVocab, onOpenReading, onOpenLab, onOpenTrainer }: Props) {
+export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onNavigate }: Props) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
 
@@ -111,8 +106,9 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-14">
-      {/* Sticky header */}
-      <header className="screen-header sticky top-0 z-40 -mx-5 px-4 py-2">
+      {/* Sticky header + меню разделов */}
+      <div className="pointer-events-none sticky top-0 z-40 -mx-5">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-2">
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2">
             <button
@@ -165,30 +161,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
           </div>
         </div>
       </header>
-
-      {/* Tabs: segmented control (прокручивается по горизонтали на узком экране) */}
-      <div className="screen-header sticky top-[calc(3rem+2px)] z-30 -mx-5 px-4 py-2">
-        <div className="overflow-x-auto scrollbar-none">
-          <div className="flex w-full gap-1 rounded-full bg-secondary p-1">
-            {[
-              { onClick: onOpenVocab, icon: BookMarked, label: 'Слова' },
-              { onClick: onOpenGrammar, icon: Library, label: 'Грамматика' },
-              { onClick: onOpenTrainer, icon: Dumbbell, label: 'Тренажёр' },
-              { onClick: onOpenReading, icon: Newspaper, label: 'Чтение' },
-              { onClick: onOpenLab, icon: Beaker, label: 'Лаборатория' },
-            ].map(({ onClick, icon: TabIcon, label }) => (
-              <button
-                key={label}
-                type="button"
-                onClick={onClick}
-                className="group flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-2xl px-1 py-1.5 text-[hsl(215_20%_65%)] transition-colors hover:bg-card hover:text-[hsl(var(--primary))]"
-              >
-                <TabIcon className="h-4 w-4 shrink-0 transition-all group-hover:stroke-2" strokeWidth={1.75} aria-hidden="true" />
-                <span className="max-w-full truncate text-[10px] font-medium leading-none">{label}</span>
-              </button>
-            ))}
-          </div>
-        </div>
+      <MainMenu onNavigate={onNavigate} />
       </div>
 
       {sections.map((section, sIdx) => {
@@ -310,9 +283,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                             <Check className="check-pop h-4 w-4 text-[hsl(var(--success))]" />
                           ) : isNext ? (
                             <span className="pulse-dot" />
-                          ) : (
-                            <Gift className="h-3.5 w-3.5 text-muted-foreground" />
-                          )}
+                          ) : null}
                         </span>
                         <button
                           type="button"
@@ -325,7 +296,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                             clickable && 'lift cursor-pointer bg-card',
                             !clickable && 'cursor-default',
                             isNext ? 'border-2 border-[hsl(var(--primary))] bg-card shadow-[var(--shadow-md)]' : 'border-border',
-                            locked && 'lesson-locked dash-quiet bg-transparent opacity-[var(--locked-opacity)]'
+                            locked && 'lesson-locked dash-quiet bg-[hsl(var(--locked-bg))] opacity-[var(--locked-opacity)]'
                           )}
                         >
                           <span
@@ -382,8 +353,10 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                             </span>
                           ) : done ? (
                             <Check className="check-pop h-5 w-5 shrink-0 text-[hsl(var(--success))]" aria-hidden="true" />
+                          ) : locked ? (
+                            <Lock className="h-4 w-4 shrink-0 text-muted-foreground" strokeWidth={1.75} aria-hidden="true" />
                           ) : (
-                            <Gift className="h-4 w-4 shrink-0 text-muted-foreground" strokeWidth={1.75} aria-hidden="true" />
+                            <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" strokeWidth={1.75} aria-hidden="true" />
                           )}
                         </button>
                       </li>
@@ -400,9 +373,9 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               {section.plannedUnits.map((u, i) => (
                 <div
                   key={i}
-                  className="dash-quiet flex items-center gap-2.5 rounded-xl px-3.5 py-2.5 text-muted-foreground"
+                  className="dash-quiet flex items-center gap-2.5 rounded-xl bg-[hsl(var(--locked-bg))] px-3.5 py-2.5 text-muted-foreground"
                 >
-                  <Gift className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                  <Lock className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
                   <span className="text-sm font-medium">{u.titleRu}</span>
                 </div>
               ))}
