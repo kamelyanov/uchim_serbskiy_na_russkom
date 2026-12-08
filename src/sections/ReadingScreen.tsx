@@ -48,7 +48,7 @@ function Paragraph({
         line.heading ? (
           <h2
             key={i}
-            className="mt-4 mb-3 font-display text-xl text-[hsl(var(--primary))] first:mt-0"
+            className="mt-4 mb-3 font-display text-2xl text-[hsl(var(--primary))] first:mt-0"
           >
             {renderWords(line.sr, line.ru)}
           </h2>
@@ -78,8 +78,8 @@ function TextView({
   };
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
+      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -89,13 +89,13 @@ function TextView({
           >
             <ArrowLeft className="h-5 w-5" />
           </button>
-          <h1 className="min-w-0 truncate font-display text-lg text-[hsl(var(--primary))]">
+          <h1 className="min-w-0 truncate font-display text-2xl text-[hsl(var(--primary))]">
             {text.titleRu}
           </h1>
         </div>
       </header>
 
-      <div className="pb-14">
+      <div className="mb-14 rounded-[28px] border border-border bg-card p-5 text-[17px] leading-[1.7] shadow-[var(--shadow-sm)]">
         {text.paragraphs.map((p, pi) => (
           <Paragraph key={pi} lines={p.lines} script={script} onWord={onWord} />
         ))}
@@ -115,7 +115,7 @@ function TextView({
             <div className="mb-3 flex items-start justify-between gap-3">
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
-                  <p className="font-display text-xl text-[hsl(var(--primary))]">
+                  <p className="font-display text-2xl text-[hsl(var(--primary))]">
                     {srTrans(banner.word, script)}
                   </p>
                   <SpeakerButton text={banner.word} size="sm" rate={0.8} />
@@ -160,8 +160,8 @@ export function ReadingScreen({ script, onBack }: Props) {
   }
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
+      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -171,31 +171,38 @@ export function ReadingScreen({ script, onBack }: Props) {
           >
             <ArrowLeft className="h-5 w-5" />
           </button>
-          <h1 className="font-display text-lg text-[hsl(var(--primary))]">Чтение</h1>
+          <h1 className="font-display text-2xl text-[hsl(var(--primary))]">Чтение</h1>
         </div>
       </header>
 
       {readingTexts.length === 0 ? (
         <div className="flex min-h-[60dvh] flex-col items-center justify-center gap-5 text-center">
-          <BookOpen className="h-16 w-16 text-[hsl(var(--primary))]" aria-hidden="true" />
-          <h2 className="font-display text-2xl">Здесь будут тексты для чтения</h2>
-          <p className="max-w-sm font-semibold text-muted-foreground">
+          <span className="flex h-24 w-24 items-center justify-center rounded-full bg-[hsl(var(--totem-blue-bg))] text-[hsl(var(--totem-blue-fg))]">
+            <BookOpen className="h-10 w-10" strokeWidth={1.75} aria-hidden="true" />
+          </span>
+          <h2 className="text-[17px] font-semibold">Здесь будут тексты для чтения</h2>
+          <p className="max-w-sm text-sm text-muted-foreground">
             Короткие сербские тексты с переводом по предложениям — скоро.
           </p>
         </div>
       ) : (
-        <div className="space-y-2">
-          {readingTexts.map((t) => (
+        <div className="overflow-hidden rounded-[20px] border border-border bg-card shadow-[var(--shadow-sm)]">
+          {readingTexts.map((t, i) => (
             <button
               key={t.id}
               type="button"
               onClick={() => setActiveId(t.id)}
-              className="flex w-full cursor-pointer items-center gap-3 rounded-xl border border-border bg-card px-4 py-3 text-left transition-colors hover:bg-secondary"
+              className="lift flex w-full cursor-pointer items-center gap-3 border-t border-border px-4 py-3 text-left first:border-t-0"
             >
-              <BookOpen className="h-5 w-5 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--totem-blue-bg))] text-[hsl(var(--totem-blue-fg))]">
+                <BookOpen className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
+              </span>
               <span className="min-w-0">
-                <span className="block truncate font-medium">{t.titleRu}</span>
-                <span className="block text-xs font-semibold text-muted-foreground">
+                <span className="block text-[11px] font-semibold uppercase leading-tight tracking-[0.04em] text-[hsl(var(--ink3))]">
+                  Текст {i + 1}
+                </span>
+                <span className="block truncate text-[15px] font-medium">{t.titleRu}</span>
+                <span className="block text-[13px] text-muted-foreground">
                   {t.paragraphs.length} абз.
                 </span>
               </span>

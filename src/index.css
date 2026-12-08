@@ -1,20 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Noto+Sans:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
-  /* Белая схема с лавандовым акцентом (по умолчанию).
-     Переключение — атрибут data-palette на <html>.
-     Пять равнозначных схем: white, dark, green, blue, purple. */
+  /* Дизайн-система: 8pt grid, радиусы 8/16/24/999, тени sm/md/lg.
+     Пять тем: light (по умолчанию), dark, sepia, amoled, contrast.
+     Переключение — атрибут data-theme на <html>. */
   :root {
-    --mint: 255 25% 97%; /* фон: белый с лёгким лавандовым подтоном */
-    --forest: 255 48% 48%; /* лавандовый акцент, глубже для контраста */
-    --forest-deep: 255 50% 38%;
-    --gold: 40 75% 52%; /* приглушённое золото (геймификация) */
-    --gold-deep: 38 70% 40%;
-    --ink: 255 18% 16%; /* тёмный графитовый текст с холодным подтоном */
-    --paper: 0 0% 100%;
+    --mint: 220 14% 97%; /* bg #F7F8FA */
+    --paper: 0 0% 100%; /* surface #FFFFFF */
+    --forest: 243 75% 59%; /* brand #4F46E5 */
+    --forest-deep: 262 83% 58%; /* brand2 #7C3AED */
+    --tint: 226 100% 97%; /* brand tint #EEF2FF */
+    --gold: 38 92% 50%; /* warning #F59E0B (геймификация) */
+    --gold-deep: 38 92% 38%;
+    --ink: 222 47% 11%; /* ink #0F172A */
+    --ink2: 215 16% 40%; /* ink2 #64748B, затемнён до 4.5:1 */
+    --ink3: 215 20% 65%; /* ink3 #94A3B8 — служебные подписи */
+    --on-brand: 0 0% 100%;
 
     --background: var(--mint);
     --foreground: var(--ink);
@@ -23,84 +27,165 @@
     --popover: var(--paper);
     --popover-foreground: var(--ink);
     --primary: var(--forest);
-    --primary-foreground: 255 40% 98%;
-    --secondary: 255 30% 93%;
+    --primary-foreground: var(--on-brand);
+    --secondary: 214 32% 95%; /* surface2 #EEF2F7 */
     --secondary-foreground: var(--ink);
-    --muted: 255 22% 95%;
-    --muted-foreground: 255 12% 34%;
+    --muted: 214 32% 95%;
+    --muted-foreground: var(--ink2);
     --accent: var(--gold);
     --accent-foreground: var(--ink);
-    --destructive: 4 65% 50%;
+    --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
-    --border: 255 14% 80%; /* тонкая, но заметная обводка */
-    --input: 255 14% 80%;
+    --border: 214 32% 91%; /* #E2E8F0 */
+    --dash: 0 0% 82%; /* светло-серый пунктир: чем светлее, тем тоньше кажется */
+    --input: 214 32% 91%;
     --ring: var(--forest);
-    --radius: 0.625rem; /* 10px, строже */
+    --radius: 1rem; /* sm=12, lg=16 (строки/чипы), xl=20 (карточки); модуль=28 явно */
 
-    --success: 150 35% 36%;
-    --success-bg: 140 35% 92%;
-    --error: 4 65% 48%;
-    --error-bg: 8 55% 93%;
+    --success: 160 84% 32%; /* #10B981, затемнён для текста */
+    --success-bg: 149 80% 90%;
+    --error: 0 72% 51%; /* #EF4444 */
+    --error-bg: 0 86% 95%;
+
+    --shadow-sm: 0 1px 2px rgb(15 23 42 / 5%);
+    --shadow-md: 0 6px 16px rgb(15 23 42 / 8%);
+    --shadow-lg: 0 12px 32px rgb(15 23 42 / 12%);
+    --locked-opacity: 0.6;
+    --page-end: 226 100% 97%; /* градиент фона #F7F8FA -> #EEF3FF */
+    --brand-grad: linear-gradient(135deg, hsl(var(--forest)), hsl(var(--forest-deep)));
+    /* Тотемы-иконки: один цвет = один тип контента */
+    --totem-mint-bg: 149 80% 90%; --totem-mint-fg: 161 94% 30%;   /* звук/произношение */
+    --totem-peach-bg: 33 100% 92%; --totem-peach-fg: 21 90% 48%;  /* письмо/азбука */
+    --totem-lavender-bg: 251 95% 94%; --totem-lavender-fg: 262 83% 58%; /* грамматика/теория */
+    --totem-blue-bg: 214 95% 93%; --totem-blue-fg: 221 83% 53%;   /* чтение/тексты */
   }
 
-  /* Голубая схема: пыльный небесно-голубой + приглушённый индиго */
-  :root[data-palette='blue'] {
-    --mint: 210 45% 95%;
-    --forest: 212 65% 42%;
-    --forest-deep: 215 68% 32%;
-    --primary-foreground: 210 50% 97%;
-    --secondary: 210 40% 91%;
-    --muted: 210 35% 93%;
-    --muted-foreground: 215 26% 33%;
-    --border: 210 28% 79%;
-    --input: 210 28% 79%;
+  /* DARK — мягкая ночь, не чистый чёрный */
+  :root[data-theme='dark'] {
+    --mint: 222 47% 11%; /* #0F172A */
+    --paper: 217 33% 17%; /* #1E293B */
+    --forest: 234 89% 74%; /* #818CF8 */
+    --forest-deep: 255 92% 76%; /* #A78BFA */
+    --tint: 244 47% 20%; /* #1E1B4B */
+    --gold: 43 96% 56%; /* #FBBF24 */
+    --gold-deep: 43 96% 62%;
+    --ink: 210 40% 96%; /* #F1F5F9 */
+    --ink2: 215 20% 65%; /* #94A3B8 */
+    --ink3: 215 16% 47%; /* #64748B */
+    --on-brand: 222 47% 11%;
+    --secondary: 215 25% 27%; /* #334155 */
+    --border: 215 25% 27%;
+    --dash: 215 25% 27%;
+    --input: 215 25% 27%;
+    --success: 158 64% 52%; /* #34D399 */
+    --success-bg: 163 94% 16%;
+    --error: 0 91% 71%; /* #F87171 */
+    --error-bg: 0 45% 18%;
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
+    --shadow-md: 0 6px 16px rgb(0 0 0 / 40%);
+    --shadow-lg: 0 12px 32px rgb(0 0 0 / 40%);
+    --page-end: 230 50% 14%;
+    --totem-mint-bg: 160 45% 14%; --totem-mint-fg: 160 70% 55%;
+    --totem-peach-bg: 25 60% 15%; --totem-peach-fg: 25 95% 63%;
+    --totem-lavender-bg: 262 50% 18%; --totem-lavender-fg: 262 90% 76%;
+    --totem-blue-bg: 221 60% 17%; --totem-blue-fg: 217 90% 68%;
   }
 
-  /* Зелёная схема: шалфейный и мятный */
-  :root[data-palette='green'] {
-    --mint: 130 32% 95%;
-    --forest: 152 42% 30%;
-    --forest-deep: 152 45% 22%;
-    --primary-foreground: 130 45% 97%;
-    --secondary: 135 30% 91%;
-    --muted: 130 25% 93%;
-    --muted-foreground: 135 20% 31%;
-    --border: 130 20% 78%;
-    --input: 130 20% 78%;
+  /* SEPIA — тёплая бумага для долгого чтения; solid brand без градиентов */
+  :root[data-theme='sepia'] {
+    --mint: 40 46% 92%; /* #F5EFE3 */
+    --paper: 42 76% 97%; /* #FDF9F0 */
+    --forest: 26 91% 37%; /* #B45309 */
+    --forest-deep: 26 91% 37%;
+    --tint: 38 89% 92%; /* #FBF0DC */
+    --gold: 41 96% 40%; /* #CA8A04 */
+    --gold-deep: 41 96% 32%;
+    --ink: 33 22% 19%; /* #3D3327 */
+    --ink2: 33 18% 40%; /* #7A6A55 */
+    --ink3: 34 21% 50%; /* #A8987F, затемнён для читаемости */
+    --on-brand: 42 76% 97%;
+    --secondary: 38 38% 88%; /* #EDE4D3 */
+    --border: 40 34% 83%; /* #E2D8C4 */
+    --dash: 33 6% 78%; /* светлый тёплый серый под бумагу */
+    --input: 40 34% 83%;
+    --success: 84 79% 27%; /* #4D7C0F */
+    --success-bg: 79 50% 89%;
+    --error: 0 74% 42%; /* #B91C1C */
+    --error-bg: 0 60% 93%;
+    --shadow-sm: 0 1px 2px rgb(61 51 39 / 8%);
+    --shadow-md: 0 6px 16px rgb(61 51 39 / 8%);
+    --shadow-lg: 0 12px 32px rgb(61 51 39 / 8%);
+    --locked-opacity: 0.65;
+    --page-end: 38 89% 92%;
+    --brand-grad: hsl(var(--forest)); /* solid brand, без градиентов */
+    --totem-mint-bg: 84 45% 88%; --totem-mint-fg: 84 79% 27%;
+    --totem-peach-bg: 33 90% 89%; --totem-peach-fg: 21 90% 40%;
+    --totem-lavender-bg: 262 30% 90%; --totem-lavender-fg: 262 45% 42%;
+    --totem-blue-bg: 214 45% 90%; --totem-blue-fg: 221 60% 38%;
   }
 
-  /* Фиолетовая схема: лавандово-фиолетовый + пыльный сиреневый */
-  :root[data-palette='purple'] {
-    --mint: 270 40% 96%;
-    --forest: 265 50% 45%;
-    --forest-deep: 265 54% 34%;
-    --primary-foreground: 270 50% 97%;
-    --secondary: 265 35% 93%;
-    --muted: 265 30% 95%;
-    --muted-foreground: 265 22% 35%;
-    --border: 265 20% 80%;
-    --input: 265 20% 80%;
+  /* AMOLED — чистый чёрный, тени заменены тонкими обводками */
+  :root[data-theme='amoled'] {
+    --mint: 0 0% 0%; /* #000000 */
+    --paper: 0 0% 4%; /* #0A0A0A */
+    --forest: 213 94% 68%; /* #60A5FA */
+    --forest-deep: 234 89% 74%; /* #818CF8 */
+    --tint: 222 53% 9%; /* #0B1224 */
+    --gold: 48 96% 53%; /* #FACC15 */
+    --gold-deep: 48 96% 60%;
+    --ink: 0 0% 98%; /* #FAFAFA */
+    --ink2: 0 0% 64%; /* #A3A3A3 */
+    --ink3: 0 0% 45%; /* #525252 -> светлее для OLED-читаемости */
+    --on-brand: 0 0% 0%;
+    --secondary: 0 0% 9%; /* #171717 */
+    --border: 0 0% 12%; /* #1F1F1F */
+    --dash: 0 0% 12%;
+    --input: 0 0% 12%;
+    --success: 142 71% 45%; /* #22C55E */
+    --success-bg: 145 80% 10%;
+    --error: 0 84% 60%; /* #EF4444 */
+    --error-bg: 0 45% 14%;
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+    --page-end: 0 0% 0%;
+    --totem-mint-bg: 160 50% 8%; --totem-mint-fg: 160 70% 55%;
+    --totem-peach-bg: 25 60% 10%; --totem-peach-fg: 25 95% 63%;
+    --totem-lavender-bg: 262 45% 12%; --totem-lavender-fg: 262 90% 76%;
+    --totem-blue-bg: 221 55% 12%; --totem-blue-fg: 217 90% 68%;
   }
 
-  /* Тёмная схема: графитово-синий фон #1C1F26, карточки #242833 */
-  :root[data-palette='dark'] {
-    --mint: 222 17% 13%; /* #1C1F26 */
-    --paper: 224 16% 17%; /* #242833 */
-    --forest: 216 75% 66%; /* пастельный голубой */
-    --forest-deep: 216 60% 58%;
-    --gold: 42 78% 60%;
-    --gold-deep: 42 72% 66%;
-    --ink: 220 18% 92%; /* мягкий белый, не чистый */
-    --primary-foreground: 222 20% 14%;
-    --secondary: 224 25% 25%;
-    --muted: 224 22% 22%;
-    --muted-foreground: 220 14% 72%; /* светло-серый */
-    --border: 224 14% 38%; /* заметная обводка */
-    --input: 224 14% 38%;
-    --success: 150 50% 55%;
-    --success-bg: 150 30% 18%;
-    --error: 4 70% 64%;
-    --error-bg: 4 35% 19%;
+  /* CONTRAST — WCAG AAA, текст ≥ 7:1, запрет прозрачности у контента */
+  :root[data-theme='contrast'] {
+    --mint: 0 0% 100%;
+    --paper: 0 0% 100%;
+    --forest: 225 100% 40%; /* #0033CC */
+    --forest-deep: 225 100% 40%; /* solid brand, без градиентов */
+    --tint: 226 100% 94%; /* #E0E8FF */
+    --gold: 38 100% 24%; /* #7A4F00 */
+    --gold-deep: 38 100% 24%;
+    --ink: 0 0% 0%;
+    --ink2: 0 0% 10%; /* #1A1A1A */
+    --ink3: 0 0% 24%; /* #3D3D3D */
+    --on-brand: 0 0% 100%;
+    --secondary: 0 0% 94%; /* #F0F0F0 */
+    --border: 0 0% 0%;
+    --dash: 0 0% 0%;
+    --input: 0 0% 0%;
+    --success: 120 100% 20%; /* #006600 */
+    --success-bg: 120 37% 90%;
+    --error: 0 100% 40%; /* #CC0000 */
+    --error-bg: 0 60% 93%;
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 25%);
+    --shadow-md: 0 6px 16px rgb(0 0 0 / 25%);
+    --shadow-lg: 0 12px 32px rgb(0 0 0 / 25%);
+    --locked-opacity: 1;
+    --page-end: 0 0% 100%;
+    --brand-grad: hsl(var(--forest)); /* solid brand, без градиентов */
+    --totem-mint-bg: 120 37% 90%; --totem-mint-fg: 120 100% 20%;
+    --totem-peach-bg: 33 100% 90%; --totem-peach-fg: 21 100% 26%;
+    --totem-lavender-bg: 251 60% 92%; --totem-lavender-fg: 262 83% 32%;
+    --totem-blue-bg: 226 100% 94%; --totem-blue-fg: 225 100% 32%;
   }
 }
 
@@ -119,18 +204,21 @@
   }
 
   body {
-    @apply bg-background text-foreground;
-    font-family: 'Manrope', 'Noto Sans', system-ui, sans-serif;
+    @apply text-foreground;
+    background: linear-gradient(180deg, hsl(var(--mint)) 0%, hsl(var(--page-end)) 100%);
+    background-attachment: fixed;
+    font-family: 'Inter', 'Noto Sans', system-ui, sans-serif;
     font-size: 16px;
     line-height: 1.5;
     overflow-x: clip;
   }
   .font-display {
-    font-family: 'Dela Gothic One', 'Manrope', system-ui, sans-serif;
-    font-weight: 400;
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
   .font-serifbian {
-    font-family: 'Manrope', system-ui, sans-serif;
+    font-family: 'Inter', system-ui, sans-serif;
     font-weight: 600;
   }
   /* Бесплатный аналог Verdana для мелких подписей */
@@ -167,7 +255,7 @@
     @apply opacity-40 cursor-not-allowed;
   }
   .btn-push:focus-visible {
-    outline: 3px solid hsl(var(--ring));
+    outline: 2px solid hsl(var(--ring));
     outline-offset: 2px;
   }
 
@@ -180,8 +268,108 @@
   .tile:active:not(:disabled) { transform: scale(0.95); }
   .tile:disabled { @apply opacity-35 cursor-not-allowed; }
   .tile:focus-visible {
-    outline: 3px solid hsl(var(--ring));
+    outline: 2px solid hsl(var(--ring));
     outline-offset: 2px;
+  }
+
+  /* Шапка экрана: полупрозрачная + blur, вместо бордера — тонкая тень */
+  .screen-header {
+    background: hsl(var(--paper) / 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: var(--shadow-sm);
+    border-bottom: none;
+  }
+
+  /* Фирменный градиент — только главные кнопки и активный таб */
+  .btn-gradient {
+    background: var(--brand-grad);
+    color: hsl(var(--on-brand));
+  }
+
+  /* Ховер кликабельных карточек: тинт-фон, тень sm -> md, 120ms;
+     нажатие scale 0.97, 100ms */
+  .lift {
+    transition: background-color 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      box-shadow 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 100ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .lift:hover:not(:disabled) {
+    background-color: hsl(var(--tint));
+    box-shadow: var(--shadow-md);
+  }
+  .lift:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  /* Появление галочки пройденного: pop 0.8 -> 1 */
+  .check-pop {
+    animation: check-pop 200ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  /* Дорожка уроков: вертикальный трек 2px с нодами состояний */
+  .road {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 24px;
+  }
+  .road::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 12px;
+    bottom: 12px;
+    width: 2px;
+    border-radius: 2px;
+    background: hsl(var(--border));
+  }
+  .road > li {
+    position: relative;
+    list-style: none;
+  }
+  .road-node {
+    position: absolute;
+    left: -21px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: hsl(var(--tint));
+  }
+  .pulse-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: hsl(var(--primary));
+    animation: road-pulse 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+  }
+  /* Тихий редкий пунктир 1px: длинные штрихи 10px через 10px,
+     рисуется градиентами (нативный dashed слишком частый и жирный) */
+  .dash-quiet {
+    border: 1px solid transparent;
+    background-image:
+      repeating-linear-gradient(90deg, hsl(var(--dash)) 0 16px, transparent 16px 30px),
+      repeating-linear-gradient(90deg, hsl(var(--dash)) 0 16px, transparent 16px 30px),
+      repeating-linear-gradient(0deg, hsl(var(--dash)) 0 16px, transparent 16px 30px),
+      repeating-linear-gradient(0deg, hsl(var(--dash)) 0 16px, transparent 16px 30px);
+    background-position: top left, bottom left, top left, top right;
+    background-size: 100% 1px, 100% 1px, 1px 100%, 1px 100%;
+    background-repeat: no-repeat;
+  }
+  .lesson-locked {
+    border-width: 1px;
+  }
+  /* В теме высокого контраста состояние «закрыто» — не прозрачностью,
+     а пунктирной обводкой 2px + иконкой замка */
+  [data-theme='contrast'] .dash-quiet {
+    background-image: none;
+    border: 2px dashed hsl(var(--border));
   }
 
   /* Pop-in with playful bounce */
@@ -235,6 +423,14 @@
   }
 }
 
+@keyframes check-pop {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes road-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 hsl(var(--tint)); }
+  50% { box-shadow: 0 0 0 6px hsl(var(--tint)); }
+}
 @keyframes pop-in {
   from { opacity: 0; transform: scale(0.85) translateY(8px); }
   to { opacity: 1; transform: scale(1) translateY(0); }
@@ -268,7 +464,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pop-in, .pop-in-stagger > *, .slide-up, .wiggle, .float-slow, .star-pop, .hint-swipe, .card-enter, .hint-swipe.card-enter {
+  .pop-in, .pop-in-stagger > *, .slide-up, .wiggle, .float-slow, .star-pop, .hint-swipe, .card-enter, .hint-swipe.card-enter, .pulse-dot, .check-pop {
     animation: none !important;
   }
   * { transition-duration: 0.01ms !important; }

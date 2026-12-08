@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import type { MorphemeBuildExercise, Script } from '../../types';
 import { sr } from '../../lib/transliterate';
 import { cn } from '@/lib/utils';
@@ -30,22 +30,29 @@ export function MorphemeBuildExerciseView({ exercise, script, selected, onChange
     [exercise]
   );
 
-  const [usedIdx, setUsedIdx] = useState<number[]>([]);
-
-  // Сброс стейта при смене упражнения не нужен: раннер ремоунтит
-  // контейнер упражнения по key.
+  // Занятые плитки банка выводим из selected (единый источник истины),
+  // чтобы внешний сброс selected (кнопка «Повторить») освобождал банк.
+  const usedIdx = useMemo(() => {
+    const used: number[] = [];
+    const taken = new Set<number>();
+    for (const m of selected) {
+      const idx = bank.findIndex((b, i) => b === m && !taken.has(i));
+      if (idx >= 0) {
+        taken.add(idx);
+        used.push(idx);
+      }
+    }
+    return used;
+  }, [bank, selected]);
 
   const pick = (bankIndex: number) => {
     if (checked !== null) return;
-    const morpheme = bank[bankIndex];
-    setUsedIdx([...usedIdx, bankIndex]);
-    onChange([...selected, morpheme]);
+    onChange([...selected, bank[bankIndex]]);
   };
 
   const unpick = (selIndex: number) => {
     if (checked !== null) return;
     onChange(selected.filter((_, i) => i !== selIndex));
-    setUsedIdx(usedIdx.filter((_, i) => i !== selIndex));
   };
 
   return (
@@ -60,8 +67,8 @@ export function MorphemeBuildExerciseView({ exercise, script, selected, onChange
       {/* Зона сборки */}
       <div
         className={cn(
-          'mb-4 flex min-h-[64px] flex-wrap items-center gap-1 rounded-xl border border-dashed px-3 py-3 transition-colors',
-          checked === null && 'border-border bg-secondary/40',
+          'mb-4 flex min-h-[64px] flex-wrap items-center gap-1 rounded-xl border px-3 py-3 transition-colors',
+          checked === null && 'dash-quiet bg-secondary/40',
           checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
           checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
         )}

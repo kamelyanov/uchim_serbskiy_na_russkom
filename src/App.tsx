@@ -27,7 +27,7 @@ const GrammarTrainerScreen = lazy(() =>
   import('./sections/GrammarTrainerScreen').then((m) => ({ default: m.GrammarTrainerScreen }))
 );
 
-import { PALETTES, nextPalette, type Palette } from './lib/palettes';
+import { nextPalette, normalizePalette, type Palette } from './lib/palettes';
 import { initTts } from './lib/tts';
 import { AppFooter } from './components/AppFooter';
 
@@ -57,30 +57,38 @@ export default function App() {
     return saved === 'cyrillic' ? 'cyrillic' : 'latin';
   });
   const { progress, completeLesson, unlockSection, markWordLearned, resetProgress, importProgress, recordError, fixError } = useProgress();
-  const [palette, setPalette] = useState<Palette>(() => {
-    const saved = localStorage.getItem(PALETTE_KEY);
-    return PALETTES.includes(saved as Palette) ? (saved as Palette) : 'white';
-  });
+  const [palette, setPalette] = useState<Palette>(() => normalizePalette(localStorage.getItem(PALETTE_KEY)));
   useEffect(() => {
-    if (palette === 'white') document.documentElement.removeAttribute('data-palette');
-    else document.documentElement.dataset.palette = palette;
+    if (palette === 'light') document.documentElement.removeAttribute('data-theme');
+    else document.documentElement.dataset.theme = palette;
     localStorage.setItem(PALETTE_KEY, palette);
   }, [palette]);
   const togglePalette = useCallback(() => {
     setPalette((p) => nextPalette(p));
   }, []);
 
-  // Позиция скролла на главной: сохраняем при уходе в урок/марафон
-  // и восстанавливаем при возврате, чтобы не «прыгать» в самый верх
-  const homeScrollY = useRef(0);
-  useLayoutEffect(() => {
-    if (view === 'home') {
-      window.scrollTo(0, homeScrollY.current);
-    }
-  }, [view]);
-  const rememberHomeScroll = useCallback(() => {
-    homeScrollY.current = window.scrollY;
+  // Позиции скролла экранов: сохраняем при прокрутке и восстанавливаем
+  // при возврате (в т.ч. по кнопке «назад»), чтобы не «прыгать» в самый верх.
+  // Полноэкранные раннеры (урок/марафон/итог) не трогаем — они управляют
+  // скроллом сами.
+  const grammarOpen = grammarCtx !== null;
+  const screenKey = grammarOpen ? 'grammar' : view;
+  const scrollPositions = useRef<Record<string, number>>({});
+  const screenKeyRef = useRef(screenKey);
+  useEffect(() => {
+    screenKeyRef.current = screenKey;
+  }, [screenKey]);
+  useEffect(() => {
+    const onScroll = () => {
+      scrollPositions.current[screenKeyRef.current] = window.scrollY;
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
+  useLayoutEffect(() => {
+    if (screenKey === 'lesson' || screenKey === 'marathon' || screenKey === 'summary') return;
+    window.scrollTo(0, scrollPositions.current[screenKey] ?? 0);
+  }, [screenKey]);
 
   useEffect(() => {
     localStorage.setItem(SCRIPT_KEY, script);
@@ -88,7 +96,6 @@ export default function App() {
 
   // Кнопка/жест «назад» браузера ведёт внутрь приложения, а не наружу:
   // сначала закрывает грамматику поверх экрана, затем возвращает на главную
-  const grammarOpen = grammarCtx !== null;
   useEffect(() => {
     if (view !== 'home') window.history.pushState({ app: view }, '');
   }, [view]);
@@ -111,10 +118,9 @@ export default function App() {
   }, [grammarOpen, view]);
 
   const startLesson = useCallback((lessonId: string) => {
-    rememberHomeScroll();
     setActiveLessonId(lessonId);
     setView('lesson');
-  }, [rememberHomeScroll]);
+  }, []);
 
   const finishLesson = useCallback(
     (lessonId: string, xp: number, mistakes: number) => {
@@ -135,20 +141,18 @@ export default function App() {
     (sectionIndex: number) => {
       const plan = buildMarathon(sectionIndex, progress.completedLessons);
       if (!plan || plan.exercises.length === 0) return;
-      rememberHomeScroll();
       setMarathon(plan);
       setView('marathon');
     },
-    [progress.completedLessons, rememberHomeScroll]
+    [progress.completedLessons]
   );
 
   const startWeakMarathon = useCallback(() => {
     const plan = buildWeakMarathon(progress.errorStats);
     if (!plan || plan.exercises.length === 0) return;
-    rememberHomeScroll();
     setMarathon(plan);
     setView('marathon');
-  }, [progress.errorStats, rememberHomeScroll]);
+  }, [progress.errorStats]);
 
   const finishMarathon = useCallback(
     (xp: number, _correct: number, mistakes: number) => {

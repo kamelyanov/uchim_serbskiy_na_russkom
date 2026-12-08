@@ -3,6 +3,7 @@ import { BookOpen, Check, Heart, Lightbulb, X } from 'lucide-react';
 import type { Script } from '../types';
 import type { LessonLocation } from '../data';
 import type { Exercise } from '../types';
+import { shuffleExerciseOptions } from '../lib/shuffle-exercise';
 import { ChoiceExerciseView } from '../components/exercises/ChoiceExercise';
 import { BuildExerciseView } from '../components/exercises/BuildExercise';
 import { BlankExerciseView } from '../components/exercises/BlankExercise';
@@ -75,7 +76,11 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
   }, [completed, attempt]);
 
   const exerciseIndex = plan[0];
-  const exercise = exercises[exerciseIndex];
+  // Варианты ответа перемешиваются один раз на упражнение (стабильно при
+  // «Повторить» и при возврате упражнения в конец очереди), чтобы правильный
+  // ответ не был всегда первым.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const exercise = useMemo(() => shuffleExerciseOptions(exercises[exerciseIndex]), [exercises[exerciseIndex]]);
   const totalUnits = exercises.length + requeued;
   const progress = (completed + (checked ? 1 : 0)) / totalUnits;
 
@@ -188,7 +193,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
         <div className="flex flex-col gap-3 w-full max-w-xs">
           <button
             type="button"
-            className="btn-push bg-[hsl(var(--primary))] text-[hsl(var(--primary-foreground))] px-6 py-3"
+            className="btn-push btn-gradient px-6 py-3"
             onClick={() => {
               setPlan(exercises.map((_, i) => i));
               setCompleted(0);
@@ -221,7 +226,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
   }
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-5">
       {/* Top bar */}
       <div className="flex items-center gap-3 pt-2 pb-2">
         <button
@@ -329,7 +334,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
       <div className="flex-1" />
 
       {/* Bottom: проверка/фидбек + грамматика, приколочены к низу экрана */}
-      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="sticky bottom-0 -mx-5 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto w-full lg:w-[600px]">
           {/* Фидбек занимает место всегда — кнопка не прыгает при появлении */}
           <div className="mb-3 flex min-h-[32px] items-center">
@@ -370,7 +375,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
             ) : (
               <button
                 type="button"
-                className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))]"
+                className="btn-push btn-gradient w-full px-5 py-3"
                 disabled={!canCheck}
                 onClick={check}
               >

@@ -65,12 +65,18 @@ export function useProgress() {
     });
   }, []);
 
+  // Открываем модуль и все предыдущие: если пользователь прошёл марафон
+  // дальнего модуля, промежуточные закрытыми висеть не должны.
   const unlockSection = useCallback((sectionIndex: number) => {
-    setProgress((p) =>
-      p.unlockedSections.includes(sectionIndex)
+    setProgress((p) => {
+      const missing: number[] = [];
+      for (let i = 0; i <= sectionIndex; i++) {
+        if (!p.unlockedSections.includes(i)) missing.push(i);
+      }
+      return missing.length === 0
         ? p
-        : { ...p, unlockedSections: [...p.unlockedSections, sectionIndex] }
-    );
+        : { ...p, unlockedSections: [...p.unlockedSections, ...missing] };
+    });
   }, []);
 
   const markWordLearned = useCallback((wordId: string) => {

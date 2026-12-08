@@ -51,7 +51,7 @@ export function WordLabScreen({ script, onBack }: Props) {
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -61,7 +61,7 @@ export function WordLabScreen({ script, onBack }: Props) {
           >
             <ArrowLeft className="h-5 w-5" />
           </button>
-          <h1 className="flex items-center gap-2 font-display text-lg text-[hsl(var(--primary))]">
+          <h1 className="flex items-center gap-2 font-display text-2xl text-[hsl(var(--primary))]">
             <Beaker className="h-5 w-5" aria-hidden="true" />
             Лаборатория слов
           </h1>
@@ -116,18 +116,18 @@ function RootList({ onPick, onMixed, onQuiz, script }: { onPick: (id: string) =>
         <button
           type="button"
           onClick={onMixed}
-          className="btn-push rounded-xl border border-[hsl(var(--primary)/0.4)] bg-[hsl(var(--primary)/0.08)] p-4 text-left transition-colors hover:bg-[hsl(var(--primary)/0.15)] cursor-pointer"
+          className="btn-push lift rounded-[20px] border border-[hsl(var(--primary)/0.4)] bg-[hsl(var(--primary)/0.08)] p-5 text-left cursor-pointer"
         >
-          <p className="text-sm font-medium text-[hsl(var(--primary))]">Смешанная тренировка</p>
-          <p className="mt-1 text-xs font-semibold text-muted-foreground">10 случайных слов из всех семей</p>
+          <p className="text-[15px] font-medium text-[hsl(var(--primary))]">Смешанная тренировка</p>
+          <p className="mt-1 text-[13px] text-muted-foreground">10 случайных слов из всех семей</p>
         </button>
         <button
           type="button"
           onClick={onQuiz}
-          className="btn-push rounded-xl border border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
+          className="btn-push lift rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
         >
-          <p className="text-sm font-medium">Понимаешь ли?</p>
-          <p className="mt-1 text-xs font-semibold text-muted-foreground">10 слов → выбрать перевод</p>
+          <p className="text-[15px] font-medium">Понимаешь ли?</p>
+          <p className="mt-1 text-[13px] text-muted-foreground">10 слов → выбрать перевод</p>
         </button>
       </div>
 
@@ -137,13 +137,16 @@ function RootList({ onPick, onMixed, onQuiz, script }: { onPick: (id: string) =>
             key={r.id}
             type="button"
             onClick={() => onPick(r.id)}
-            className="btn-push rounded-xl border border-border bg-card p-4 text-left transition-colors hover:bg-secondary cursor-pointer"
+            className="btn-push lift rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
           >
-            <p className="font-serifbian text-2xl font-medium text-[hsl(var(--primary))]">
+            <p className="text-[11px] font-semibold uppercase leading-tight tracking-[0.04em] text-[hsl(var(--ink3))]">
+              Корень
+            </p>
+            <p className="font-serifbian text-[17px] text-[hsl(var(--primary))]">
               {sr(r.root, script)}-
             </p>
-            <p className="mt-1 text-sm font-medium">{r.gloss}</p>
-            <p className="mt-1 text-xs font-semibold text-muted-foreground">
+            <p className="mt-1 text-[15px] font-medium">{r.gloss}</p>
+            <p className="mt-1 text-xs font-medium tabular-nums text-muted-foreground">
               {r.members.length} слов в семье
             </p>
           </button>
@@ -164,7 +167,7 @@ function RootDetail({
 }) {
   return (
     <div>
-      <div className="mb-4 rounded-xl border border-border bg-card p-4">
+      <div className="mb-4 rounded-[20px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
         <p className="font-serifbian text-3xl font-medium text-[hsl(var(--primary))]">
           {sr(root.root, script)}-
         </p>
@@ -206,7 +209,7 @@ function RootDetail({
       <button
         type="button"
         onClick={onTrain}
-        className="btn-push w-full rounded-xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white"
+        className="btn-push btn-gradient w-full rounded-xl px-4 py-3 font-medium uppercase tracking-wide"
       >
         Тренировать: собрать {root.members.length} слов
       </button>
@@ -317,13 +320,13 @@ function BuildRunner({
         wrongMarks={wrongMarks}
       />
 
-      <div className="sticky bottom-0 -mx-4 mt-4 border-t-2 border-border bg-background/95 px-4 py-4 backdrop-blur">
+      <div className="sticky bottom-0 -mx-5 mt-4 border-t border-border bg-background/95 px-4 py-4 backdrop-blur">
         {checked === null ? (
           <button
             type="button"
             onClick={check}
             disabled={!canCheck}
-            className="btn-push w-full rounded-xl bg-[hsl(var(--primary))] px-4 py-3 font-medium uppercase tracking-wide text-white disabled:opacity-40"
+            className="btn-push btn-gradient w-full rounded-xl px-4 py-3 font-medium uppercase tracking-wide disabled:opacity-40"
           >
             Проверить
           </button>
@@ -464,7 +467,7 @@ function RecognizeRunner({ script }: { script: Script }) {
       </div>
 
       {picked !== null && (
-        <div className="sticky bottom-0 -mx-4 mt-4 border-t-2 border-border bg-background/95 px-4 py-4 backdrop-blur">
+        <div className="sticky bottom-0 -mx-5 mt-4 border-t border-border bg-background/95 px-4 py-4 backdrop-blur">
           <button
             type="button"
             onClick={next}

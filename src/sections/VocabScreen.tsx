@@ -72,23 +72,23 @@ function ThemeList({
               className="flex w-full cursor-pointer items-center justify-between gap-3 px-4 py-3 text-left hover:bg-secondary"
             >
               <span className="min-w-0">
-                <span className="block truncate font-medium">{theme.titleRu}</span>
+                <span className="block truncate text-[15px] font-medium">{theme.titleRu}</span>
                 {theme.description && (
-                  <span className="block truncate text-xs text-muted-foreground">
+                  <span className="block truncate text-[13px] text-muted-foreground">
                     {theme.description}
                   </span>
                 )}
               </span>
-              <span className="shrink-0 text-sm font-medium text-muted-foreground">
+              <span className="shrink-0 text-xs font-medium tabular-nums text-muted-foreground">
                 {learned}/{theme.words.length}
               </span>
             </button>
             {open && (
-              <div className="flex flex-col gap-2 border-t-2 border-border px-4 py-3">
+              <div className="flex flex-col gap-2 border-t border-border px-4 py-3">
                 <button
                   type="button"
                   onClick={() => onStart(theme.words)}
-                  className="btn-push bg-[hsl(var(--primary))] px-4 py-2.5 font-medium text-[hsl(var(--primary-foreground))]"
+                  className="btn-push btn-gradient px-4 py-2.5 font-medium"
                 >
                   Начать изучение темы
                 </button>
@@ -368,7 +368,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         </div>
         </div>
 
-        <div className="sticky bottom-0 -mx-4 bg-background px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+        <div className="sticky bottom-0 -mx-5 bg-background px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
           {revealed ? (
             <div className="flex gap-3">
               <button
@@ -413,7 +413,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         <div className="flex w-full max-w-xs flex-col gap-3">
           <button
             type="button"
-            className="btn-push bg-[hsl(var(--primary))] px-6 py-3 text-[hsl(var(--primary-foreground))]"
+            className="btn-push btn-gradient px-6 py-3"
             onClick={() => startSession(pool)}
           >
             Повторить ещё раз
@@ -433,8 +433,8 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
   // ----------------------------------------------------------------- themes
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
+      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -444,7 +444,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
           >
             <ArrowLeft className="h-5 w-5" />
           </button>
-          <h1 className="font-display text-lg text-[hsl(var(--primary))]">Слова</h1>
+          <h1 className="font-display text-2xl text-[hsl(var(--primary))]">Слова</h1>
           <span className="ml-auto text-sm font-medium text-muted-foreground">
             выучено: {learnedCount}
           </span>
@@ -454,7 +454,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
       <button
         type="button"
         onClick={() => startSession(coreVocabWords)}
-        className="btn-push mb-3 w-full bg-[hsl(var(--primary))] px-6 py-4 text-lg font-medium text-[hsl(var(--primary-foreground))]"
+        className="btn-push btn-gradient mb-3 w-full px-6 py-4 text-lg font-medium"
       >
         Начать изучение слов
       </button>
@@ -492,7 +492,7 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
       {extraVocabThemes.length > 0 && (
         <section className="mt-5">
           <div className="mb-3 rounded-xl border border-border bg-card px-4 py-4">
-            <h2 className="flex items-center gap-2 font-display text-lg text-[hsl(var(--primary))]">
+            <h2 className="flex items-center gap-2 font-display text-base text-[hsl(var(--primary))]">
               <Layers className="h-5 w-5" aria-hidden="true" />
               Ещё больше слов
             </h2>

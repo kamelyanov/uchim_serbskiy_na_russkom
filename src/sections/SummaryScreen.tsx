@@ -62,7 +62,7 @@ export function SummaryScreen({ xp, total, mistakes, streak, nextLessonTitle, on
 
       <button
         type="button"
-        className="btn-push w-full bg-[hsl(var(--primary))] px-6 py-3.5 text-[hsl(var(--primary-foreground))]"
+        className="btn-push btn-gradient w-full px-6 py-3.5"
         onClick={onContinue}
       >
         Продолжить

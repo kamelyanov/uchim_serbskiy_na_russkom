@@ -159,8 +159,8 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
   const shown = (metas ?? []).filter((m) => m.level === activeLevel);
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-4 pb-10">
-      <header className="sticky top-0 z-40 -mx-4 mb-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
+      <header className="screen-header sticky top-0 z-40 -mx-5 mb-4 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -170,7 +170,7 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
           >
             <ArrowLeft className="h-5 w-5" />
           </button>
-          <h1 className="flex items-center gap-2 font-display text-lg text-[hsl(var(--primary))]">
+          <h1 className="flex items-center gap-2 font-display text-2xl text-[hsl(var(--primary))]">
             <Dumbbell className="h-5 w-5" aria-hidden="true" />
             Тренажёр грамматики
           </h1>
@@ -378,7 +378,7 @@ function TopicRunner({
         <div className="flex w-full max-w-xs flex-col gap-3">
           <button
             type="button"
-            className="btn-push bg-[hsl(var(--primary))] px-6 py-3 text-[hsl(var(--primary-foreground))]"
+            className="btn-push btn-gradient px-6 py-3"
             onClick={() => {
               setStage('menu'); setExIdx(0); setTaskIdx(0);
               setDone(topic.exercises.map(() => false));
@@ -411,8 +411,8 @@ function TopicRunner({
     `${taskIdx + 1}/${exercise.tasks.length}`;
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
-      <header className="sticky top-0 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-5">
+      <header className="screen-header sticky top-0 z-40 -mx-5 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -423,7 +423,7 @@ function TopicRunner({
             <ArrowLeft className="h-5 w-5" />
           </button>
           <div className="min-w-0 flex-1">
-            <p className="truncate text-sm font-medium">{topic.titleRu || topic.titleEn}</p>
+            <p className="truncate text-[15px] font-medium">{topic.titleRu || topic.titleEn}</p>
             <p className="truncate text-xs text-muted-foreground">
               {stage === 'exercise'
                 ? `${EXERCISE_TYPE_LABELS[exercise.type]} · ${exercise.tasks.length} заданий`
@@ -432,15 +432,27 @@ function TopicRunner({
           </div>
           <span className="shrink-0 text-sm font-medium text-muted-foreground">{counter}</span>
         </div>
-        <div className="mt-2 h-2 overflow-hidden rounded-full bg-secondary" role="progressbar" aria-valuenow={Math.round(progress * 100)} aria-valuemin={0} aria-valuemax={100}>
-          <div className="h-full rounded-full bg-[hsl(var(--primary))] transition-all" style={{ width: `${progress * 100}%` }} />
+        <div className="mt-2 flex items-center gap-1.5" role="progressbar" aria-valuenow={Math.round(progress * 100)} aria-valuemin={0} aria-valuemax={100} aria-label="Прогресс темы">
+          {topic.exercises.map((ex, i) => (
+            <span
+              key={ex.id}
+              className={cn(
+                'h-2 w-2 rounded-full transition-colors',
+                done[i]
+                  ? 'bg-[hsl(var(--success))]'
+                  : stage === 'exercise' && i === exIdx
+                    ? 'bg-[hsl(var(--primary))]'
+                    : 'bg-secondary'
+              )}
+            />
+          ))}
         </div>
       </header>
 
       <div className="mx-auto w-full py-4 lg:w-[680px]">
         {stage === 'rule' && (
           <div className="rounded-xl border border-border bg-card px-4 py-4">
-            <p className="mb-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">Правило</p>
+            <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.04em] text-[hsl(var(--ink3))]">Правило</p>
             <RuleText text={topic.rule.summaryRu} />
             {topic.rule.examples?.length > 0 && (
               <ul className="mt-3 space-y-1">
@@ -513,12 +525,13 @@ function TopicRunner({
 
         {stage === 'exercise' && showRule && (
           <div className="mb-5 rounded-xl border border-border bg-card px-4 py-3">
-            <p className="mb-2 text-xs font-medium uppercase tracking-wider text-muted-foreground">Правило</p>
+            <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.04em] text-[hsl(var(--ink3))]">Правило</p>
             <RuleText text={topic.rule.summaryRu} />
           </div>
         )}
 
         {cur && (
+          <div className="rounded-[28px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
           <TaskView
             key={`${exercise.id}-${cur.id}`}
             exercise={exercise}
@@ -533,13 +546,18 @@ function TopicRunner({
             orderUsed={orderUsed}
             setOrderUsed={setOrderUsed}
             checked={checked}
+            onEnter={() => {
+              if (checked === null) { if (canCheck()) check(); }
+              else handleNext();
+            }}
           />
+          </div>
         )}
       </div>
 
       <div className="flex-1" />
 
-      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="sticky bottom-0 -mx-5 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto w-full lg:w-[680px]">
           <div className="mb-3 min-h-[28px]">
             {checked && (
@@ -556,7 +574,7 @@ function TopicRunner({
           {stage === 'rule' ? (
             <button
               type="button"
-              className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))]"
+              className="btn-push btn-gradient w-full px-5 py-3"
               onClick={handleNext}
             >
               К упражнениям
@@ -568,16 +586,33 @@ function TopicRunner({
           ) : checked === null ? (
             <button
               type="button"
-              className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))] disabled:opacity-50"
+              className="btn-push btn-gradient w-full px-5 py-3 disabled:opacity-50"
               disabled={!canCheck()}
               onClick={check}
             >
               Проверить
             </button>
+          ) : checked === 'wrong' ? (
+            <div className="flex gap-3">
+              <button
+                type="button"
+                className="btn-push flex-1 bg-secondary px-5 py-3 text-secondary-foreground"
+                onClick={resetAnswer}
+              >
+                Повторить
+              </button>
+              <button
+                type="button"
+                className="btn-push btn-gradient flex-1 px-5 py-3"
+                onClick={handleNext}
+              >
+                {taskIdx + 1 >= exercise.tasks.length ? 'Завершить' : 'Дальше'}
+              </button>
+            </div>
           ) : (
             <button
               type="button"
-              className={cn('btn-push w-full px-5 py-3 text-white', checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]')}
+              className="btn-push w-full bg-[hsl(var(--success))] px-5 py-3 text-white"
               onClick={handleNext}
             >
               {taskIdx + 1 >= exercise.tasks.length ? 'Завершить упражнение' : 'Дальше'}
@@ -665,7 +700,7 @@ function WeakRunner({
         <div className="flex w-full max-w-xs flex-col gap-3">
           <button
             type="button"
-            className="btn-push bg-[hsl(var(--primary))] px-6 py-3 text-[hsl(var(--primary-foreground))]"
+            className="btn-push btn-gradient px-6 py-3"
             onClick={onBack}
           >
             К списку тем
@@ -676,8 +711,8 @@ function WeakRunner({
   }
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-4">
-      <header className="sticky top-0 z-40 -mx-4 border-b border-border bg-background/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-5">
+      <header className="screen-header sticky top-0 z-40 -mx-5 px-4 py-3">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -688,7 +723,7 @@ function WeakRunner({
             <ArrowLeft className="h-5 w-5" />
           </button>
           <div className="min-w-0 flex-1">
-            <p className="truncate text-sm font-medium">Слабые места</p>
+            <p className="truncate text-[15px] font-medium">Слабые места</p>
             <p className="truncate text-xs text-muted-foreground">
               {cur?.topicTitle ?? ''}
             </p>
@@ -702,6 +737,7 @@ function WeakRunner({
 
       <div className="mx-auto w-full py-4 lg:w-[680px]">
         {cur && (
+          <div className="rounded-[28px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
           <TaskView
             key={`${cur.exercise.id}-${cur.task.id}-${pos}`}
             exercise={cur.exercise}
@@ -716,13 +752,18 @@ function WeakRunner({
             orderUsed={[]}
             setOrderUsed={() => undefined}
             checked={checked}
+            onEnter={() => {
+              if (checked === null) { if (canCheck()) check(); }
+              else handleNext();
+            }}
           />
+          </div>
         )}
       </div>
 
       <div className="flex-1" />
 
-      <div className="sticky bottom-0 -mx-4 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
+      <div className="sticky bottom-0 -mx-5 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
         <div className="mx-auto w-full lg:w-[680px]">
           <div className="mb-3 min-h-[28px]">
             {checked && (
@@ -739,16 +780,33 @@ function WeakRunner({
           {checked === null ? (
             <button
               type="button"
-              className="btn-push w-full bg-[hsl(var(--primary))] px-5 py-3 text-[hsl(var(--primary-foreground))] disabled:opacity-50"
+              className="btn-push btn-gradient w-full px-5 py-3 disabled:opacity-50"
               disabled={!canCheck()}
               onClick={check}
             >
               Проверить
             </button>
+          ) : checked === 'wrong' ? (
+            <div className="flex gap-3">
+              <button
+                type="button"
+                className="btn-push flex-1 bg-secondary px-5 py-3 text-secondary-foreground"
+                onClick={resetAnswer}
+              >
+                Повторить
+              </button>
+              <button
+                type="button"
+                className="btn-push btn-gradient flex-1 px-5 py-3"
+                onClick={handleNext}
+              >
+                {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
+              </button>
+            </div>
           ) : (
             <button
               type="button"
-              className={cn('btn-push w-full px-5 py-3 text-white', checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]')}
+              className="btn-push w-full bg-[hsl(var(--success))] px-5 py-3 text-white"
               onClick={handleNext}
             >
               {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
@@ -773,6 +831,7 @@ function TaskView({
   orderUsed,
   setOrderUsed,
   checked,
+  onEnter,
 }: {
   exercise: TrainerExercise;
   task: TrainerTask;
@@ -786,6 +845,8 @@ function TaskView({
   orderUsed: number[];
   setOrderUsed: (v: number[]) => void;
   checked: 'correct' | 'wrong' | null;
+  /** Enter в поле ввода: проверить ответ / перейти дальше. */
+  onEnter?: () => void;
 }) {
   const t = exercise.type;
   const isChoiceLike = t === 'choice' || t === 'match';
@@ -813,7 +874,7 @@ function TaskView({
 
   return (
     <div className="w-full">
-      <p className="mb-1 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+      <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.04em] text-[hsl(var(--ink3))]">
         {exercise.instructionRu || exercise.titleEn || 'Задание'}
       </p>
       {exercise.text && (
@@ -824,7 +885,7 @@ function TaskView({
 
       {showPrompt && (
         <div className="mb-4 rounded-xl border bg-card px-4 py-4">
-          <p className="font-serifbian text-xl leading-relaxed">{sr(promptText, script)}</p>
+          <p className="font-serifbian text-[17px] leading-relaxed">{sr(promptText, script)}</p>
         </div>
       )}
 
@@ -842,7 +903,7 @@ function TaskView({
                 disabled={checked !== null}
                 onClick={() => onSelect(opt)}
                 className={cn(
-                  'w-full rounded-xl border px-4 py-3 text-left text-base font-medium transition-all',
+                  'w-full rounded-xl border px-4 py-3 text-left text-[15px] font-medium transition-all',
                   checked === null && (isSelected ? 'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]' : 'border-border bg-card hover:bg-secondary'),
                   showCorrect && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]',
                   showWrong && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))]',
@@ -859,8 +920,8 @@ function TaskView({
       {isOrder && (
         <div>
           <div className={cn(
-            'mb-4 flex min-h-[56px] flex-wrap items-center gap-2 rounded-xl border border-dashed px-3 py-3',
-            checked === null && 'border-border bg-secondary/40',
+            'mb-4 flex min-h-[56px] flex-wrap items-center gap-2 rounded-xl border px-3 py-3',
+            checked === null && 'dash-quiet bg-secondary/40',
             checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
             checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
           )}>
@@ -911,10 +972,10 @@ function TaskView({
             value={textInput}
             disabled={checked !== null}
             onChange={(e) => onTextInput(e.target.value)}
-            onKeyDown={(e) => { if (e.key === 'Enter') { /* handled by outer button via form? no */ } }}
+            onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); onEnter?.(); } }}
             placeholder="Введите ответ по-сербски…"
             className={cn(
-              'w-full rounded-xl border bg-card px-4 py-3 text-base outline-none transition-colors',
+              'w-full rounded-xl border bg-card px-4 py-3 text-[15px] outline-none transition-colors',
               checked === null && 'border-border focus:border-[hsl(var(--primary))]',
               checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
               checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
