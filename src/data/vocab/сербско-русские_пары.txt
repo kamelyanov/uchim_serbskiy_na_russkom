@@ -150,7 +150,7 @@ lopta - мяч
 mač - меч
 medalja - медаль
 nogomet - футбол
-odigrao - играл
+odigrati - играть
 okovratnik - воротник
 olimpijski - олимпийский
 pehar - кубок
@@ -171,7 +171,7 @@ sportista - спортсмен
 stadion - стадион
 start - старт
 sudac - судья
-svirao - играл
+svirati - играть
 svirati - играть (на инструменте)
 tenis - теннис
 teretana - спортзал
@@ -182,7 +182,7 @@ trka - гонка
 trčanje - бег
 turnir - турнир
 utakmica - матч
-završi - заверши
+završiti - завершить
 šah - шах
 šampion - чемпион
 šampionat - чемпионат
@@ -224,7 +224,7 @@ most - мост
 motocikl - мотоцикл
 način - способ
 obeležje - знак
-otputovao - путешествовал
+otputovati - путешествовать
 park - парк
 parket - паркет
 parobrod - пароход
@@ -499,7 +499,7 @@ muž - муж
 nacija - нация
 nad - над
 nadimak - прозвище
-nadolazi - надвигается
+nadolaziti - надвигаться
 narav - характер
 narod - народ
 narodna - народная
@@ -607,7 +607,7 @@ nos - нос
 obrazac - образец
 obrazovanje - образование
 omara - шкаф
-opala - упала
+opasti - упасть
 opekotina - ожог
 osećati - чувствовать | Osećam se dobro. — Я чувствую себя хорошо.
 očni - глазной
@@ -731,7 +731,7 @@ miš - мышь
 more - море
 močvara - болото
 mraz - мороз
-napušta - покидает
+napuštati - покидать
 nebo - небо
 nedelja - неделя
 ništavilo - ничтожество
@@ -740,7 +740,7 @@ noć - ночь
 noći - ночь
 obalu - морской берег
 okean - океан
-ostavlja - оставляет
+ostavljati - оставлять
 ostrvo - остров
 otok - остров
 pesak - песок
@@ -760,7 +760,7 @@ priroda - природа
 privremeno - временно
 proleće - весна
 prosta - простой год
-pukla - лопнула
+pući - лопнуть
 raj - рай
 reka - река
 rosa - роса
@@ -983,7 +983,7 @@ naredio - приказал
 narediti - приказать
 naređenje - приказание
 narudžba - заказ
-naručio - заказал
+naručiti - заказать
 nastavnik - учитель
 nezaposlenost - безработица
 norma - норма
@@ -1042,7 +1042,7 @@ profesor - профессор
 proizvod - продукт
 provera - проверка
 proveravati - проверять
-rade - работают
+raditi - работать
 radeći - работающий
 radila - работала
 radnik - рабочий
@@ -1353,7 +1353,7 @@ nafta - нефть
 star - старейший
 naprava - устройство
 napredak - прогресс
-napreduje - прогрессирует
+napredovati - прогрессировать
 napuniti - зарядить | Napuni bateriju. — Заряди батарею.
 nauk - наука
 odbrana - защита
@@ -1469,7 +1469,7 @@ turista - турист
 turizam - туризм
 tvrđava - крепость
 vezan - связанный
-želela - хотела
+želeti - хотеть
 
 # Тема: ⏰ Числа, время и меры
 april - апрель
@@ -1533,7 +1533,7 @@ mnogi - многие
 mnogo - много
 momenat - момент
 nadaleko - далеко
-našla - нашла
+naći - найти
 nedelja - воскресенье
 nijednom - ни разу
 nikad - никогда
@@ -1629,7 +1629,7 @@ delimično - частично
 deo - части
 deo - часть
 dika - гордость
-diplomirao - закончил
+diplomirati - закончить
 dobrodošli - добро пожаловать
 dobrota - доброта
 dobrovoljac - доброволец
@@ -1654,12 +1654,12 @@ hrabrosti - храбрость
 hulja - мошенник
 humor - юмор
 hvala - похвала
-ide - идёт
+ići - идти
 imbecil - дурак
 inat - упрямство
 interes - интерес
 interesovati - интересовать
-ispričao - сказал
+ispričati - сказать
 istina - истина
 izdaja - измена
 izraditi - обмануть
@@ -1773,7 +1773,7 @@ skromnost - скромность
 slabost - слабость
 sluh - слух
 smeh - смех
-smeju - смеются
+smejati - смеяться
 smejurija - смехота
 snagom - с силой
 sovjetski - советский
@@ -2067,7 +2067,7 @@ uhvatiti - поймать
 uključiti - включить | Uključi telefon. — Включи телефон.
 ukloniti - удалять
 umreti - умереть
-uništi - уничтожь
+uništiti - уничтожить
 upasti - ворваться
 upitati - спросить
 upotrebiti - употребить
@@ -2151,7 +2151,7 @@ generalan - общий
 genetski - генетический
 genije - гений
 glavni - основной
-glumi - играет
+glumiti - играть
 gluv - глухой
 gorivo - горючее
 gornji - верхний
@@ -2240,7 +2240,7 @@ pečenje - жаркое
 pobedom - победой
 pod - под
 podatak - данное
-podelio - разделил
+podeliti - разделить
 pokoj - покой
 politički - политический
 pop - священник
@@ -2293,7 +2293,7 @@ specifičan - специфический
 sporedna - второстепенная
 srednji - средний
 stabilna - стабильная
-stani - постой
+stati - постоять
 stražar - часовой
 strog - строгий
 stvaran - настоящий
@@ -2457,7 +2457,7 @@ preći - перейти
 prihvatio - принято
 prijatno - приятно
 prirodno - естественно
-pristao - согласился
+pristati - согласиться
 prisustvo - присутствие
 proizveo - произвёл
 prokletstvo - проклятие
@@ -2485,7 +2485,7 @@ sredstvo - средство
 stado - стадо
 stanovništvo - население
 starateljstvo - опекунство
-strašilo - пугало
+strašiti - пугать
 stvarajući - создавая
 svesti - свести
 svojevremeno - своевременно
@@ -2514,7 +2514,7 @@ verno - верно
 veselo - весело
 veslo - весло
 vođstvo - руководство
-vrti - вертит
+vrteti - вертеть
 zabranjeno - запрещено
 zabuna - смятение
 zajedno - вместе

@@ -84,7 +84,7 @@ meze - закуска
 mistrija - мастерок
 mrkva - морковь
 mršavo - нежирное мясо
-naišao - столкнулся
+naići - столкнуться
 natrenik - хлеб из крутого теста
 njakinja - поздний фрукт
 nol - ночной ресторан
@@ -182,7 +182,7 @@ stolnjak - скатерть
 stono - столовое вино
 strugarnica - токарная мастерская
 sumporač - жёлтая фасоль
-suočio - столкнулся
+suočiti - столкнуться
 suvomrazica - сухой мороз
 sušac - сухой снег
 svežina - свежесть
@@ -510,7 +510,7 @@ minderluk - диван
 mrzikuća - плохой хозяин
 muharnik - шкаф
 naslolača - кресло
-nastaju - становится
+nastajati - становиться
 nastrešnica - навес над окно
 navrh - над домом
 njak - пробковое дерево
@@ -531,8 +531,8 @@ polelej - люстра
 poličar - домашний вор
 pomada - помада
 pomeđaš - сосед
-postaje - становится
-postane - становится
+postajati - становиться
+postati - становиться
 potkuplje - чердак
 potpetica - каблук
 predsoblje - прихожая
@@ -723,7 +723,7 @@ izvedrilo - лицо
 jednorukac - однорукий человек
 jetrva - невестка
 kajanik - кающийся человек
-karakteriše - характеризует
+karakterisati - характеризовать
 karakterišu - характеризовать
 kilavac - человек
 kletvenik - человек
@@ -874,7 +874,7 @@ urazdaleko - далеко друг от друга
 uročnik - человек
 usedelica - засидевшаяся в девушках
 utoskalo - муж
-uzme - брать
+uzeti - брать
 učajnik - человек
 uživati - име
 varošanče - городской ребёнок
@@ -985,7 +985,7 @@ lekarija - лекарство
 lekarina - плата врачу
 lekarnica - аптека
 levaka - левая рука
-leče - лечить
+lečiti - лечить
 lečere - лечение
 lečnik - врач
 lokalica - нос
@@ -1251,7 +1251,7 @@ ostrvljanin - островитянин
 osvarivare - рассвет
 osvit - рассвет
 otočanin - островитянин
-pazite - берегись
+paziti - беречься
 pelud - цветень
 pepina - пещера
 pečurka - гриб
@@ -1437,7 +1437,7 @@ hrastovo - дуб
 ijubre - навоз
 ijubrere - удобрение
 ijubrivo - удобрение
-ishrani - кормить
+ishraniti - кормить
 ispaša - пастбище
 iva - ива
 ivovina - ива
@@ -1754,7 +1754,7 @@ navoj - завод
 neprava - документ
 normala - норма
 noševina - плата за перенос
-odbila - отказался
+odbiti - отказаться
 odbio - отказался
 odeto - переводится процент
 odvetnik - адвокат
@@ -1967,7 +1967,7 @@ metodičar - методист
 ministareka - решение
 mobilni telefon - мобильный телефон
 modla - форма для теста
-napiše - писать
+napisati - писать
 notna - нотная бумага
 oblikovale - формовка
 oblikovanje - формовка
@@ -1983,7 +1983,7 @@ pisaljka - карандаш
 pisanka - тетрадь
 pisarnica - канцелярия
 pitale - вопрос
-pitam - спрашивать
+pitati - спрашивать
 pohodno - походная форма
 poslovnica - канцелярия
 povesnica - история
@@ -2058,7 +2058,7 @@ dohodak - доход
 doljite - приходи
 donos - приход
 dostoinstvom - пара
-dođite - приходить
+doći - приходить
 dragoviću - дорогой мой
 duđan - лавка
 evropejac - евро
@@ -2263,7 +2263,7 @@ tarifski - тарифная ставка
 tebrija - теория
 telalin - старьёвщик
 truljar - старьёвщик
-uključuju - включать
+uključivati - включать
 upravjač - руль
 ure - устройство
 ustrojstvo - устройство
@@ -2692,7 +2692,7 @@ plašnja - испуг
 podbeležnik - помощник нотариуса
 podvaladžija - обманщик
 pogonska - движущая сила
-pohvale - хвалить
+pohvaliti - хвалить
 pojubac - поцелуй
 pokretlivost - живость
 pombć - помощь
@@ -2781,7 +2781,7 @@ sušta - сущая правда
 svetski - мир
 svetski - мира
 svetskoj - к миру
-sviđa - нравится
+sviđati - нравиться
 takmičar - участник состязания
 tako - так сказать
 takt - такт
@@ -2949,10 +2949,10 @@ zovem - я зову
 # Тема: 🏃 Глаголы общего значения
 ajkavo - халгурить
 aludirati - намекать
-baci - бросать
-bavi - занимается
+baciti - бросать
+baviti - заниматься
 beliti - белить
-beži - убегать
+bežati - убегать
 biberiti - перчить
 blagodat - благодать
 blagodet - благодать
@@ -2970,21 +2970,21 @@ dil - поднять
 dim - курить
 dobacivati - подавать
 dodavati - добавлять
-dodeli - назначать
-dolazi - приближается
+dodeliti - назначать
+dolaziti - приближаться
 doleteti - прилететь
-dominiraju - доминировать
+dominirati - доминировать
 doneti - приносить
 dopremiti - доставить
-doprinose - способствовать
+doprinositi - способствовать
 doterati - прижать
-dovode - приносить
+dovoditi - приносить
 dovoziti - привозить
 doznačiti - сделать перевод
-dozvoli - позволять
+dozvoliti - позволять
 dozvoljavaju - позволять
 dozvoljavati - позволять
-dođi - приезжать
+doći - приезжать
 doživeti - потерпеть крах
 dresirati - дрессировать
 drhtati - дрожать
@@ -2994,9 +2994,9 @@ eksploatirati - эксплуатировать
 eksportovati - экспортировать
 ekstrakt - извлекать
 emitovana - транслировать
-emituju - транслировать
+emitovati - транслировать
 evakuisati - эвакуировать
-fokusira - фокусируется
+fokusirati - фокусироваться
 gajiti - интать надежду
 gakati - крякать
 galamiti - шуметь
@@ -3018,7 +3018,7 @@ hipnotizirati - гипнотизировать
 hramati - хромать
 hrkati - храпеть
 hvatanje - ловить
-identifikuju - идентифицировать
+identifikovati - идентифицировать
 idu - собираются
 imajte - иметь
 imaju - иметь
@@ -3037,7 +3037,7 @@ istovarivati - разгружать
 izbegavajte - избегать
 izbegne - избегать
 izda - умереть
-izgradi - строить
+izgraditi - строить
 izgubiti - терять
 izmelati - просклонять
 izolirati - изолировать
@@ -3048,14 +3048,14 @@ izvaditi - получить удо
 izvojevati - победить
 izvoziti - импортировать
 iščeznuti - исчезнуть
-jesi - являются
-juri - мчится
+biti - являться
+juriti - мчаться
 kapirati - понимать
 katran - дёготь
 kašljati - кашлять
 kisnuti - промокнуть
 kititi - украшать
-kliknite - щелкнуть
+kliknuti - щёлкнуть
 kljuvati - клевать
 kokodakati - кудахтать
 kolaju - ширятся
@@ -3070,7 +3070,7 @@ kontati - понимать
 krajeva - заканчивается
 kreirati - создать
 kreketati - квакать
-kreće - движется
+kretati - двигаться
 kritikovati - критиковать
 krpiti - чинить кастрюли
 krtina - мякоть
@@ -3114,26 +3114,26 @@ navući - нахмурить брови
 nimalo - ничуть
 nokautirati - нокаутировать
 nuditi - предлагать
-obezbede - предоставлять
-obezbeđuju - предоставлять
+obezbediti - предоставлять
+obezbeđivati - предоставлять
 obijati - обивать
-obratite - повернуть
+obratiti - повернуть
 obučavati - обучать
 odbijati - отскакивать
 odgonetnuti - отгадать
 odmetati - ставить
 odnostiti - уносить
-odražavaju - отражать
-određuju - определять
+odražavati - отражать
+određivati - определять
 odricati - отрицать
 odsustvovati - отсутствовать
 odsvirati - исполнить гимн
 odviti - открутить
 odvrtati - откручивать
 ograničavati - ограничивать
-okreće - поворачивается
+okretati - поворачиваться
 oladiti - прекрюить
-omogućavaju - включить
+omogućavati - включить
 opet - опять
 opominjati - предупреждать
 opremati - оборудовать
@@ -3144,11 +3144,11 @@ orati - пахать
 osakatiti - изувечить
 osedlati - оседлать
 ostvarivati - осуществлять
-otkrije - обнаружить
+otkriti - обнаружить
 otpraviti - отправить
 otpravjati - исполнить
 označavati - означать
-očistite - убирать
+očistiti - убирать
 oštećenja - повреждать
 oštriti - точить
 pakovati - упаковать
@@ -3159,36 +3159,36 @@ patiti - страдать
 patosirati - нокаутировать
 patrolirati - патрулировать
 perut - перхоть
-pitajte - просить
+pitati - просить
 pleviti - полоть
 pljačkati - грабить
 pljuvati - плевать
 pobediti - победить
-pobegne - убегать
+pobeći - убегать
 poboljšati - улучшать
-poboljšava - улучшается
+poboljšavati - улучшаться
 pobosti - водрузить флаг
 pocrneti - загореть
 podeliti - отщеплять
 podmetati - подставлять
 podrška - поддерживать
-podržao - поддерживается
-podržavaju - поддерживать
-podrži - поддерживать
+podržati - поддерживаться
+podržavati - поддерживать
+podržati - поддерживать
 podvući - подчеркнуть
-pogledajte - смотреть
+pogledati - смотреть
 pognuti - опустить голову
 pohota - похоть
-pojavi - появляется
-pojavljuje - появляется
+pojaviti - появляться
+pojavljivati - появляться
 poklaiati - обращать
 pokolebati - подорвать
-pokrene - начинать
+pokrenuti - начинать
 pokretanje - запускать
 pokretati - давать ход
-pokreće - начинается
+pokretati - начинаться
 poletati - взлетать
-pomera - движется
+pomerati - двигаться
 pomilovati - погладить
 pomrsiti - расстроить
 ponižavati - унижать
@@ -3200,14 +3200,14 @@ postaviti - настраивать
 postigne - достигать
 potkovati - подковать
 potplatiti - подкупить
-potražite - искать
+potražiti - искать
 potražnja - требовать
 potreban - требуется
-poveća - увеличивать
+povećati - увеличивать
 povećanja - увеличивать
 povećavati - увеличивать
 povikati - накричать
-povredio - повредить
+povrediti - повредить
 povređen - повредить
 pozdravljati - приветствовать
 pozirati - позировать
@@ -3232,9 +3232,9 @@ pretiti - угрожать
 pretpostavljati - предполагать
 pretrčati - перебежать
 pretući - избить
-pretvara - поворачивается
+pretvarati - поворачиваться
 preuba - хоть чуть
-preuzme - перенимать
+preuzeti - перенимать
 previti - перевязать
 prevoditi - переводить
 prezirati - презирать
@@ -3244,18 +3244,18 @@ prigovarati - возражать
 prigrabiti - улучить
 prikazan - отображается
 prilepiti - приклеивать
-primaju - получать
-primenjuje - применяется
+primati - получать
+primenjivati - применяться
 primiti - получать
 prinuđavati - принуждать
-pripadaju - принадлежать
+pripadati - принадлежать
 pripitomljavati - приручать
 pripremiti - подготовить
 prislušati - подслушивать
 pristajati - приставать
 pritezati - подтягивать
 privlačiti - привлекать
-pričaj - разговаривать
+pričati - разговаривать
 proceniti - оценивать
 prodavnici - хранить
 prodirati - проникать
@@ -3264,19 +3264,19 @@ prognozirati - прогнозировать
 promeniti - изменять
 promuvati - пройтись
 pronalaziti - изобретать
-pronađite - находить
+pronaći - находить
 propaskati - покалякать
 propitati - спросить
 proseći - пробить дорогу
 prosipati - пролить
 protestovati - передать
 protestvovati - протестовать
-proteže - тянется
+protezati - тянуться
 proučavanje - изучать
 provoci - возбуждать
 provocirati - провоцировать
 pročišćavati - прочищать
-pružaju - предоставлять
+pružati - предоставлять
 psovati - ругать
 puniti - наполнять
 puziti - ползать
@@ -3284,7 +3284,7 @@ pušiti - курить
 puštati - линять
 raskriliti - распахнуть
 raskrstiti - прервать
-raspada - распадается
+raspadati - распадаться
 raspisati - издать
 raspravjati - приглаживать
 razapeti - разбить пала
@@ -3306,7 +3306,7 @@ ritnuti - лягнуть
 roniti - ронять
 rzati - ржать
 rđati - ржаветь
-sadrže - содержать
+sadržati - содержать
 sagnuti - склонить голову
 sagoreti - сгореть
 sahranjivati - хоронить
@@ -3320,7 +3320,7 @@ slegati - пожимать
 sleći - пожать плеча
 slušaj - слушать
 smarati - надоедать
-smatra - считается
+smatrati - считаться
 smazati - слопать
 smejati - хохотать
 smeniti - заменить
@@ -3331,10 +3331,10 @@ spasavanje - спасать
 spasavati - спасать
 spase - спасать
 spečaliti - заработать
-sprovode - руководить
+sprovoditi - руководить
 spuštati - опускать
 stas - стать
-stavili - помещать
+staviti - помещать
 stavio - помещать
 stegnuti - пожать руку
 stenjati - стонать
@@ -3343,7 +3343,7 @@ stiskati - пожимать
 strugati - строгать
 studirati - изучать
 sugerišu - предлагать
-suočavaju - сталкиваются
+suočavati - сталкиваться
 suzbiti - ликвидировать
 svrdlati - сверлить
 svršavati - заканчивать
@@ -3361,7 +3361,7 @@ tsja - увидеть
 tužiti - подать жалобу
 ucenjivati - шантажировать
 udahnuti - сделать вдох
-udari - ударять
+udariti - ударять
 udarit - вломить
 ugoniti - уличить во лжи
 ugrožavati - угрожать
@@ -3377,16 +3377,16 @@ unajmiti - взять напрокат
 uperiti - обратить
 upirati - устремлять взор
 upoređivati - сравнивать
-upravljaju - управлять
+upravljati - управлять
 uprošćavati - упрощать
 upućivati - отправлять
 uraditi - делать
 uređivati - приводить в порядок
 usaditi - вбить в голову
 usitniti - укоротить шаг
-uspostavi - учреждать
+uspostaviti - учреждать
 ustreliti - застрелить
-utrti - пробить
+utreti - пробить
 uvređivati - оскорблять
 uzdahnuti - вздохнуть
 uzdisati - вздохнуть
@@ -3394,11 +3394,11 @@ učiniti - делать
 uživo - жить
 vagati - взвешивать
 vajat - клеть
-varira - варьируется
+varirati - варьироваться
 venuti - вянуть
 vešati - вешать
 vojcka - рать
-vraća - возвращается
+vraćati - возвращаться
 vreti - кипеть
 vrištati - визжать
 vulkanizovati - вулканизировать
@@ -3435,7 +3435,7 @@ zevati - зевать
 zgazigi - стереть
 zviždati - свистеть
 ćef - прихоть
-čine - делать
+činiti - делать
 činiti - угождать
 čovečje - плоть
 čuditi - удивлять
@@ -4169,7 +4169,7 @@ namirivati - удовлетво
 naseobina - поселение
 nasilno - гоиство
 natajno - втайне
-navršilo - прошло
+navršiti - пройти
 načelo - начало
 nedejstvo - бездействие
 neimarstvo - зодчество
@@ -4933,7 +4933,7 @@ bomoa - бомба
 bon - бонн
 boraks - бура
 boravka - проживания
-borili - дрался
+boriti - драться
 borio - дрался
 borovka - брусника
 borovnica - черника
@@ -5241,7 +5241,7 @@ daktilograf - переписчик на машинке
 daktilografija - машинопись
 daktiloskopija - дактилоскопия
 dalj - даль
-dala - отдал
+dati - отдать
 dalija - георгин
 dalmatinac - далматинец
 dame - дамка
@@ -5274,7 +5274,7 @@ debeljuša - толстуха
 debelo - ягодица
 debeloglavka - подснежник
 debi - дебют
-debitovala - дебютировал
+debitovati - дебютировать
 debitovao - дебютировал
 deblo - ствол дерева
 decenijama - в течение десятилетий
@@ -5310,7 +5310,7 @@ delitej - делитель
 deljaonica - верстак резчика по дереву
 delovale - действие
 delovanja - действия
-delovao - действовал
+delovati - действовать
 demagog - демагог
 demarkacija - демаркация
 dembel - лентяй
@@ -5345,7 +5345,7 @@ desetačka - десяти ведёрная бочка
 desetina - десятки
 desetoboj - десятиборье
 desetorica - десятеро
-desilo - случилось
+desiti - случиться
 despot - самодур
 despotizam - деспотизм
 destilacija - дистилляция
@@ -5463,7 +5463,7 @@ dodati - добавлен
 dodatno - кроме того
 dodavanje - добавление
 dodejivale - присуждение
-dodeljuje - назначает
+dodeljivati - назначать
 dogaljaj - случай
 dogled - вид
 dogma - догма
@@ -5471,7 +5471,7 @@ dogmatizam - догматизм
 dogmatičar - догматик
 dogod - пока
 dogoditi - случилось
-dogodio - случилось
+dogoditi - случиться
 dogola - догола
 dogoljaj - мероприятие
 dogon - подвоз
@@ -5486,7 +5486,7 @@ doktrina - доктрина
 doktrinar - доктринёр
 dolama - доломан
 dolet - прилёт
-dolijao - доигрался
+dolijati - доиграться
 domah - досягаемость
 domak - досягаемость
 domapi - обиход
@@ -5502,7 +5502,7 @@ donekle - отчасти
 doneti - принести
 donosilac - податель
 doonda - до тех пор
-dopao - понравилось
+dopasti - понравиться
 dopisna - почто
 dopisni - член-корреспондент
 dopisnik - корреспондент
@@ -5519,7 +5519,7 @@ dosetjivost - смекалка
 dosetka - догадка
 doskočica - острота
 doskočiti - справи
-dostigao - достиг
+dostići - достигнуть
 dostigla - достиг
 dostignuće - достижения
 dostojanstvenik - сановник
@@ -5528,7 +5528,7 @@ dostup - допуск
 dotacija - дотация
 doticaj - прикосновение
 dotle - до тех пор
-dotrčao - прибежал
+dotrčati - прибежать
 dovde - до сих пор
 dovoz - подвоз
 dovršetak - окончание
@@ -5742,7 +5742,7 @@ elektrozavarivač - электросварщик
 element - элемент
 elevacija - поднятие
 eliksir - эликсир
-eliminiše - устраняет
+eliminisati - устранять
 elisa - пропеллер
 elita - элита
 emajl - эмаль
@@ -5752,7 +5752,7 @@ emigracija - эмиграция
 emigrant - эмигрант
 emisar - эмиссар
 emitovanje - вещание
-emitovao - транслировался
+emitovati - транслироваться
 emituje - передачи
 enara - псарня
 energetika - энергетика
@@ -5997,7 +5997,7 @@ genealogija - генеалогия
 generalizacija - обобщение
 generalno - в целом
 generator - генератор
-generiše - генерирует
+generisati - генерировать
 geneza - генезис
 geodet - геодезист
 geodezija - геодезия
@@ -6053,7 +6053,7 @@ glodalica - фреза
 glodač - фреза
 glogonja - верзила
 glombt - шум
-glumio - действовал
+glumiti - действовать
 gluvarele - скитание
 gluvopa - глухота
 gmeždenik - пюре из фасоли
@@ -6570,11 +6570,11 @@ isleđenje - следствие
 isparivač - испаритель
 ispeci - подумай
 ispirač - золотоискатель
-ispituje - исследует
+ispitivati - исследовать
 ispolac - лейка
 ispolin - исполин
 ispolnitelni - исполком
-isporučuje - доставляет
+isporučivati - доставлять
 isposnik - подвижник
 ispostava - отделение учреждения
 ispotiha - исподтишка
@@ -6585,17 +6585,17 @@ ispravak - исправление
 ispravjač - исправитель
 ispravnost - исправность
 ispros - сватовство
-ispružio - растяну
+ispružiti - растянуть
 isruuvak - плевок
-istakao - указал
+istaći - указать
 istanbul - стамбул
 istek - истечеине
 istoplemenik - единоплеменник
 istoričar - историк
 istovar - разгрузка
 istražni - следователь
-istražuje - исследует
-istražuju - расследуют
+istraživati - исследовать
+istraživati - расследовать
 istrebjivač - истребитель
 istupiti - уйти
 isušele - осушение
@@ -6620,7 +6620,7 @@ izazivaju - причина
 izazivač - возбудитель
 izbavilac - избавитель
 izbačaj - жим
-izbegli - сбежал
+izbeći - сбежать
 izbeglica - беженец
 izbečiti - напасть
 izbirak - остатки
@@ -6637,7 +6637,7 @@ izder - износ
 izdrpanko - оборванец
 izdubak - углубление
 izelica - обжора
-izgledalo - казалось
+izgledati - казаться
 izgnanik - изгнанник
 izgradili - построен
 izgradio - построен
@@ -6646,7 +6646,7 @@ izgraditi - построен
 izgred - беспорядок
 izgrednik - нарушитель порядка
 izjalovile - наде
-izjavio - заявил
+izjaviti - заявить
 izlaganje - экспонент
 izlagač - экспонент
 izlazni - дуло
@@ -7725,7 +7725,7 @@ leštarka - рябчик
 ležak - лежебока
 ležati - лежа
 ležavkinja - лежебока
-leže - лечь
+ležati - лечь
 ležepke - лёжа
 ležnica - ложе
 liban - ливан
@@ -8410,7 +8410,7 @@ nacrtaj - нападение
 nadahnjivač - вдохновитель
 nadahnupe - наитие
 nadahnuće - вдохновение
-nadao - надеялся
+nadati - надеяться
 nadbiskup - архиепископ
 nadbiskupija - архиепископство
 nadev - фарш
@@ -8453,7 +8453,7 @@ naftovbd - нефтепровод
 naftovod - нефтепровод
 nagib - клон
 naglas - вслух
-naglašava - подчеркивает
+naglašavati - подчёркивать
 nagnječina - ушиб
 nagodba - соглашение
 nagorkinja - фея гор
@@ -8614,7 +8614,7 @@ natuštenost - мрачность
 nausnica - пушок на верхней
 nautika - навигация
 nautičar - навигатор
-naučili - научился
+naučiti - научиться
 naučio - научился
 naučnost - учёность
 navala - натиск
@@ -8622,7 +8622,7 @@ navađanje - упоминание
 naveden - внесен в список
 navedenih - упомянул
 navedeno - заявил
-naveo - заявил
+navesti - заявить
 navesti - подвести
 navezak - надвязка
 navigacija - навигация
@@ -8754,7 +8754,7 @@ neslana - недосол
 nespavare - бодрствование
 nesporazum - недоразумение
 nesrepa - беда
-nestaje - исчезает
+nestajati - исчезать
 nestanak - исчезновение
 nestašica - недостаток
 nestaško - шалун
@@ -8904,10 +8904,10 @@ obeda - клевета
 obeleživač - разметчик
 obelisk - обелиск
 obesiti - повис
-obezbedila - предоставил
+obezbediti - предоставить
 obezbedio - предоставил
 obezbeđivanje - обеспечение
-obezbeđuje - обеспечивает
+obezbeđivati - обеспечивать
 obešelak - озорник
 obigravati - подли
 obijač - взломщик
@@ -8920,7 +8920,7 @@ obitavalac - обитатель
 objaviti - опубликовано
 objavljen - опубликовано
 objavljivanje - публикация
-objavljuje - публикует
+objavljivati - публиковать
 oblac - горошек
 oblaet - область
 oblanda - облатка
@@ -8968,7 +8968,7 @@ obrtuška - вертушка
 obrukanac - осрамившийся
 obruč - обруч
 obuhvat - обхват
-obuhvata - включает
+obuhvatati - включать
 obupar - сапожник
 obustava - прекращение
 obućar - обувщик
@@ -9043,8 +9043,8 @@ odron - обвал
 odrpanac - оборванец
 odrubak - обрубок
 održati - держал
-održao - держал
-održava - поддерживает
+održati - держать
+održavati - поддерживать
 održi - подожди
 odsejenik - переселенец
 odsek - отдел
@@ -9112,13 +9112,13 @@ okomak - круча
 okovratnica - галстук
 okoštavale - окостенение
 okrajak - край
-okrenuo - повернулся
+okrenuti - повернуться
 okret - оборот
 okretaj - оборот
 okretnost - подвижность
 okrugao - люк
 okruglina - округлость
-okružuje - окружает
+okruživati - окружать
 oksid - окись
 oksidacija - окисление
 oksigen - кислород
@@ -9143,7 +9143,7 @@ omama - заманивание
 omaška - промах
 om - стригун
 omladina - молодёжь
-omogućava - позволяет
+omogućavati - позволять
 omogućavajući - возможность
 omogućila - включено
 omorina - духота
@@ -9178,7 +9178,7 @@ opiranje - отпор
 opirača - мочалка
 opis - описание
 opisati - описал
-opisao - описал
+opisati - описать
 opjačkati - огра
 opkop - окоп
 oplazade - огрех
@@ -9208,7 +9208,7 @@ opservacija - наблюдение
 opservatorija - обсерватория
 opsesir - бзик
 opskrba - снабжение
-opslužuje - служит
+opsluživati - служить
 opstanak - существование
 opstrukcija - обструкция
 opterećele - загрузка
@@ -9244,7 +9244,7 @@ orepina - лисья шкура
 organ - орган
 organizam - организм
 organizator - организатор
-organizuje - организует
+organizovati - организовать
 organičen - тупица
 orgujar - органист
 orgujaš - органист
@@ -9299,7 +9299,7 @@ osoljaj - щепотка соли
 osovina - ось
 ostaci - останки
 ostanak - остаток
-ostao - остались
+ostati - остаться
 ostataka - останки
 ostavljajući - уход
 ostavština - имущество
@@ -9702,7 +9702,7 @@ plavnost - затопляемость
 plavojka - блондинка
 plavuša - блондинка
 plavušan - блондин
-plaća - платит
+plaćati - платить
 plaćanja - платежи
 plaćenik - наёмник
 plačjivac - гтакса
@@ -9767,7 +9767,7 @@ plutača - буй
 pluton - плутон
 plućna - плевра
 pnsac - сценарист
-pobede - побеждает
+pobediti - побеждать
 pobedilac - победитель
 pobeditelj - победитель
 pobedišac - победитель
@@ -9828,7 +9828,7 @@ pododbor - подкомитет
 pododeljak - подсекция
 podoficir - унтер-офицер
 podole - немного ниже
-podrazumeva - подразумевает
+podrazumevati - подразумевать
 podražavalac - подражатель
 podrepak - подхвостник
 podrepaš - прихвостень
@@ -9895,7 +9895,7 @@ pogrj - ругань
 pogromaš - погромщик
 pogubljenje - казнь
 pohara - грабёж
-pohađao - присутствовал
+pohađati - присутствовать
 pohlepa - жадность
 pohlepnost - жадность
 pohod - поход
@@ -9907,7 +9907,7 @@ pojale - пение
 pojanje - пение
 pojava - возникиовение
 pojaviti - появился
-pojavio - появился
+pojaviti - появиться
 pojavu - внешность
 pojačale - усиление
 poje - поле
@@ -9926,7 +9926,7 @@ pokolj - резня
 pokopavanje - погребение
 pokor - укор
 pokrajina - область
-pokrenula - начал
+pokrenuti - начать
 pokrenuli - запущен
 pokrenuo - запущен
 pokrenuti - запущен
@@ -10009,7 +10009,7 @@ pomer - сдвиг
 pomeranje - перемещение
 pometla - путаница
 pomije - помои
-pominje - упоминает
+pominjati - упоминать
 pomodar - модник
 pomognemo - давайте поможем
 pomol - видимость
@@ -10119,7 +10119,7 @@ postelja - постель
 postići - достигнуто
 postignuće - достижение
 postizanje - достижение
-postiže - достигает
+postizati - достигать
 postojala - существовал
 postojanost - постоянство
 postoje - пьедестал
@@ -10151,7 +10151,7 @@ potkop - подкоп
 potkova - подкова
 potkovica - набойка
 potkradivač - казнокрад
-potkrala - вкралась
+potkrasti - вкрасться
 potkralj - вице-король
 potkrovje - мансарда
 potlačitelj - угнетатель
@@ -10193,7 +10193,7 @@ potrošla - потребление
 potrošnja - потребление
 potutkač - подстрекатель
 potvora - клевета
-potvrđuje - подтверждает
+potvrđivati - подтверждать
 pouka - поучение
 pouzdanost - надёжность
 povbj - пелёнки
@@ -10201,13 +10201,13 @@ poveska - повязка
 povesničar - историк
 povezane - связано
 povezivanje - связь
-povezuje - соединяет
+povezivati - соединять
 povećanjem - увеличение
 povećati - увели
 povećavanje - увеличение
 povik - крик
 povlačenje - отступление
-povlači - уходит
+povlačiti - уходить
 povod - повод
 povodanj - паводок
 povoj - пелёнки
@@ -10227,7 +10227,7 @@ pozamentar - позумент
 pozivati - прив
 pozla - золочение
 pozlata - позолота
-poznaje - знает
+poznavati - знать
 poznati - известен
 poznatost - известность
 poznavalac - знаток
@@ -10245,7 +10245,7 @@ pošiljalac - отправитель
 pošta - почёт
 pošteda - пощада
 poštovale - почтение
-poštuje - уважает
+poštovati - уважать
 požiljak - шрам
 pra - прачка
 prababa - прабабушка
@@ -10352,7 +10352,7 @@ predumišjaj - преднамеренность
 predupređaj - предупреждение
 preduzeće - предприятие
 predvodilac - предводитель
-predvodio - вел
+predvoditi - вести
 predvodnica - предводи
 predvodnik - вожак
 predznak - предзнаменование
@@ -10379,7 +10379,7 @@ prekršaj - нарушение
 prekršilac - нарушитель
 prekup - откуп
 prela - прялка
-prelazi - проходит
+prelaziti - проходить
 preliv - оттенок
 prelja - пряха
 preljuba - прелюбодеяние
@@ -10441,7 +10441,7 @@ presek - разрез
 presija - давление
 preslica - прялка
 presolac - пересол
-prestala - остановился
+prestati - остановиться
 prestanak - окончание
 prestao - остановился
 prestbnica - столица
@@ -10470,7 +10470,7 @@ pretpostavka - предположение
 pretpostavlja - предполагает
 pretprega - подстава
 pretres - шмон
-pretrpeo - пострадал
+pretrpeti - пострадать
 pretsednik - президент
 pretvarati - раз
 pretvornik - притворщик
@@ -10518,7 +10518,7 @@ pridodatak - прибавка
 pridolica - долинка
 pridošlica - пришелец
 pridružiti - присоединился
-pridružio - присоединился
+pridružiti - присоединиться
 prigodnica - стихи
 prigrada - пристройка
 prigreb - бредень
@@ -10645,7 +10645,7 @@ probijač - пробойник
 probisvet - проходимец
 probod - прокол
 proboj - пробоина
-probudio - проснулся
+probuditi - проснуться
 procedura - процедура
 procenilac - оценщик
 procenjivač - оценщик
@@ -10680,10 +10680,10 @@ promaja - сквозняк
 promašaj - промах
 promer - поперечник
 promet - движение
-promoviše - продвигает
-pronalazi - находит
+promovisati - продвигать
+pronalaziti - находить
 pronalaženje - нахождение
-proneo - распространились
+proneti - распространиться
 pronevera - растрата
 propaganda - пропаганда
 propalica - негодяй
@@ -10763,7 +10763,7 @@ proviđenje - провидение
 provodacija - сват
 provodadžija - сват
 provodaj - сваха
-provodi - тратит
+provoditi - тратить
 provokacija - провокация
 provokator - провокатор
 proz - перекличка
@@ -10792,7 +10792,7 @@ prugao - клубок
 prus - пруссак
 prusac - иноходец
 prut - прут
-pruža - обеспечивает
+pružati - обеспечивать
 pružanje - предоставление
 pružina - хижина
 pružio - при условии
@@ -10969,7 +10969,7 @@ rastenje - рост
 rastile - растения
 rastilo - рассадник
 rastop - раствор
-rastu - растут
+rasti - расти
 rasturilo - расс
 rastvor - раствор жидкости
 rastvorno - раствори
@@ -11003,11 +11003,11 @@ razilazak - расхождение
 razilaženje - расхождение
 razilažere - расхождение
 razlika - различия
-razlikuje - отличает
+razlikovati - отличать
 različak - василёк
 razlomak - дробь
 razložnik - распоряжающийся
-razmatra - рассматривает
+razmatrati - рассматривать
 razmatrač - наблюдатель
 razmažen - баловень
 razmaženost - избалованность
@@ -11040,7 +11040,7 @@ razrokost - косоглазие
 razrušilac - разрушитель
 razumevanje - понимание
 razvalina - развалина
-razvalio - развали
+razvaliti - развалить
 razvaruša - лепёшка
 razvađač - примиритель
 razvode - водораздел
@@ -11062,7 +11062,7 @@ ražal - вертел
 ražulja - рожь
 rbđaj - рождение
 rcavo - огрех
-reaguje - реагирует
+reagovati - реагировать
 reakcionar - реакционер
 reakcioner - реакционер
 realista - реалист
@@ -11096,7 +11096,7 @@ regres - регресе
 regrut - рекрут
 regulacija - регулировка
 regulisanje - регулировка
-reguliše - регулирует
+regulisati - регулировать
 rejak - мужик
 rejon - район
 reketaš - рэкетир
@@ -11451,7 +11451,7 @@ saturn - сатурн
 sauna - сауна
 saučenik - соученик
 savana - саванна
-savetovao - посоветовал
+savetovati - посоветовать
 savez - союз
 saveznik - союзник
 savijutak - изгиб
@@ -11480,7 +11480,7 @@ sedamnaestogodišlica - семнадца
 sedef - перламутр
 sedeljka - посиделки
 sedećke - сидя
-sedi - присаживайся
+sediti - присаживаться
 sediment - осадок
 sedina - седина
 sedište - место
@@ -11530,14 +11530,14 @@ sesti - сесть
 setva - сев
 seul - сеул
 sezam - кунжут
-seća - помнит
+sećati - помнить
 sečenje - резка
 sečimice - лезвием
 sečivica - резец
 sfera - сфера
 shema - схема
 shodište - клуб
-shvata - понимает
+shvatati - понимать
 sibirac - сибиряк
 sida - спид
 sidro - якорь
@@ -11718,7 +11718,7 @@ službeno - командировка
 službu - оказание услуг
 služele - служение
 služenje - служение
-služila - служил
+služiti - служить
 služitelj - служитель
 smak - гибель
 smanjenje - снижение
@@ -11847,12 +11847,12 @@ sprdia - издёвка
 spreda - спереди
 spremale - подготовка
 sprezale - соединение
-sprečava - предотвращает
+sprečavati - предотвращать
 sprečica - помеха
 sprečiti - предотвращено
 spro - провести
 sprovod - сопровождение
-sprovodi - реализует
+sprovoditi - реализовать
 sprovodno - сопроводи
 sprovoljele - проведение
 sprovođenje - реализация
@@ -11872,7 +11872,7 @@ sredloškolski - пре
 srednji - середина
 srednjih - средние
 sredstvima - означает
-sreo - встретились
+sresti - встретиться
 srepnik - счастливец
 sretnik - счастливец
 srez - уезд
@@ -11909,7 +11909,7 @@ stanje - состояние
 stanju - условие
 stanodavac - квартирохозяин
 stanovište - точка зрения
-stao - остановился
+stati - остановиться
 staralac - опекун
 staratelj - опекун
 starešina - настоятель
@@ -11925,7 +11925,7 @@ statua - статуя
 status - штат
 statut - статут
 stavka - отставка
-stavlja - ставит
+stavljati - ставить
 stearin - стеарин
 steg - стяг
 stega - зажим
@@ -12459,7 +12459,7 @@ trozubac - трезубец
 tročlan - трёхчлен
 trošadžija - расточитель
 trošarinac - таможенник
-troši - тратит
+trošiti - тратить
 trošice - немножко
 troškica - крошка
 trpanac - теснота
@@ -12502,7 +12502,7 @@ tulajka - трубочка
 tulum - бурдюк
 tumač - толкователь
 tumačenje - интерпретация
-tumači - интерпретирует
+tumačiti - интерпретировать
 tumbe - стоймя
 tuna - тунец
 tundra - тундра
@@ -12539,7 +12539,7 @@ tvrda - наст
 tvrdnja - претензии
 tvrdili - заявлено
 tvrdina - твёрдость
-tvrdio - утверждал
+tvrditi - утверждать
 tvrdla - утверждение
 tvrdnja - утверждение
 tvrdo - яйцовкрутую
@@ -12616,7 +12616,7 @@ ujna - тётка
 ukaz - указ
 ukinupe - отмена
 uklada - заклад
-uklanja - удаляет
+uklanjati - удалять
 uklanjanje - удаление
 uklija - уклейка
 uključene - включено
@@ -12674,7 +12674,7 @@ unikum - уникум
 union - союз
 unisono - унисон
 univerzitetski - профес
-uništava - разрушает
+uništavati - разрушать
 uništavalac - истребитель
 unovčavanje - ликвидация имущества
 unošele - внесение
@@ -12763,7 +12763,7 @@ usov - лавина
 uspeti - удалось
 uspijuša - жеманница
 usporavale - замедление
-uspostavio - учредил
+uspostaviti - учредить
 uspostavljanje - учреждение
 ustanak - восстание
 ustanik - повстанец
@@ -12859,7 +12859,7 @@ uzdrmati - возбуди
 uzemljenje - заземление
 uzengij - стремя
 uzeće - взятие
-uzgaja - растет
+uzgajati - расти
 uzglavje - изголовье
 uzglavlje - изголовье
 uzima - берет
@@ -12908,7 +12908,7 @@ užba - полнолуние
 uže - верёвка
 uženje - сужение
 uživa - наслаждается этим
-uživali - развлекались
+uživati - развлекаться
 uživjue - услада
 užurbanost - суматоха
 vackrcnuće - воскресение
@@ -12985,7 +12985,7 @@ venera - венера
 venitlacija - вентиляция
 venjak - беседка
 ventilacija - вентиляция
-venčali - женился
+venčati - жениться
 venčanje - венчание
 venčić - венчик
 veo - вуаль
@@ -13133,7 +13133,7 @@ vojskovođa - полководец
 vojvoda - герцог
 vojvodina - воеводство
 volga - волга
-voli - любит
+voliti - любить
 volja - вождь
 voljere - вождение
 volnički - кашевар
@@ -13158,7 +13158,7 @@ vraibina - колдовство
 vral - колдовство
 vratanca - дверца
 vratila - вернул обратно
-vratili - вернулся
+vratiti - вернуться
 vratimo - давай вернемся
 vratina - поворот
 vratio - вернулся
@@ -13201,7 +13201,7 @@ vrša - верша
 vršak - кончик
 vršalica - молотилка
 vršana - гумно
-vrši - делает
+vršiti - делать
 vršiak - ровня
 vršidba - обмолот
 vrškara - улей
@@ -13242,7 +13242,7 @@ zadovoljni - удовлетворен
 zadribalda - прост
 zadrijaka - прост
 zadržao - держал
-zadržava - держит
+zadržavati - держать
 zadržavale - задержка
 zadržavanje - задержка
 zadu - надолго
@@ -13308,7 +13308,7 @@ zamašaj - взмах
 zambezi - замбези
 zamenica - местоимение
 zamenik - заместитель
-zamenjuje - заменяет
+zamenjivati - заменять
 zamera - упрёк
 zamet - нанос
 zametnik - зачитцик
@@ -13419,11 +13419,11 @@ zaton - залив
 zator - гибель
 zatočenik - узник
 zatočnik - поборник
-zatražio - просил
+zatražiti - просить
 zatrka - разбег
 zatvarač - затвор
 zauzetost - занятость
-zauzima - берет
+zauzimati - брать
 zauzvrat - взамен
 zaušnica - оплеуха
 zavera - заговор
@@ -13514,7 +13514,7 @@ zenit - зенит
 zerde - зёрде
 zev - зевок
 zezale - развлечение
-zezaš - шалишь
+zezati - шалить
 zečić - зайчонок
 zečevina - зайчатина
 zečić - зайчик
