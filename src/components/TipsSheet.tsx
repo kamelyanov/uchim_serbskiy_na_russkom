@@ -1,5 +1,7 @@
 import { X } from 'lucide-react';
 import type { Script, Theme } from '../types';
+import { useLockBodyScroll } from '../hooks/useLockBodyScroll';
+import { useSwipeDownDismiss } from '../hooks/useSwipeDownDismiss';
 import { sr } from '../lib/transliterate';
 import { Owl } from './Owl';
 
@@ -10,6 +12,9 @@ interface Props {
 }
 
 export function TipsSheet({ theme, script, onClose }: Props) {
+  useLockBodyScroll(true);
+  const { ref: scrollRef, dragY, dragging } = useSwipeDownDismiss<HTMLDivElement>({ onClose });
+
   return (
     <div
       className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 sm:items-center"
@@ -23,7 +28,13 @@ export function TipsSheet({ theme, script, onClose }: Props) {
         if (e.key === 'Escape') onClose();
       }}
     >
-      <div className="slide-up flex max-h-[88dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-2xl bg-background sm:rounded-3xl">
+      <div
+        className="slide-up flex max-h-[88dvh] w-full max-w-lg flex-col overflow-hidden rounded-t-2xl bg-background sm:rounded-3xl"
+        style={{
+          transform: dragY ? `translateY(${dragY}px)` : undefined,
+          transition: dragging ? 'none' : 'transform 200ms ease',
+        }}
+      >
         <div
           className="flex items-center justify-between gap-3 px-5 py-4"
           style={{ backgroundColor: `hsl(${theme.color})` }}
@@ -47,7 +58,10 @@ export function TipsSheet({ theme, script, onClose }: Props) {
           </button>
         </div>
 
-        <div className="overflow-y-auto px-5 py-5 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
+        <div
+          ref={scrollRef}
+          className="overflow-y-auto px-5 py-5 pb-[max(1.5rem,env(safe-area-inset-bottom))]"
+        >
           <p className="mb-4 text-xs font-medium uppercase tracking-widest text-muted-foreground">
             Справочник по грамматике
           </p>

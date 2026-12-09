@@ -25,7 +25,7 @@ interface Props {
   onMistake?: () => void;
 }
 
-const MAX_HEARTS = 5;
+const MAX_HEARTS = 9;
 
 export function LessonRunner({ location, script, onExit, onComplete, onOpenGrammar, onMistake }: Props) {
   const { theme, lessonIndex } = location;

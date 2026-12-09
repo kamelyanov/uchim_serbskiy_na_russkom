@@ -2,7 +2,9 @@ import { Suspense, lazy, useCallback, useEffect, useLayoutEffect, useRef, useSta
 import type { Script } from './types';
 import { findLesson, findNextLessonId } from './data';
 import { grammarTopicForLesson } from './data/grammar-map';
+import { useLockBodyScroll } from './hooks/useLockBodyScroll';
 import { useProgress } from './hooks/useProgress';
+import { useSwipeDownDismiss } from './hooks/useSwipeDownDismiss';
 import { buildMarathon, buildWeakMarathon, type MarathonPlan } from './lib/marathon';
 import { Home } from './sections/Home';
 import { LessonRunner } from './sections/LessonRunner';
@@ -72,6 +74,13 @@ export default function App() {
   // Полноэкранные раннеры (урок/марафон/итог) не трогаем — они управляют
   // скроллом сами.
   const grammarOpen = grammarCtx !== null;
+  const closeGrammar = useCallback(() => setGrammarCtx(null), []);
+  useLockBodyScroll(grammarOpen);
+  const { ref: grammarRef, dragY: grammarDragY, dragging: grammarDragging } =
+    useSwipeDownDismiss<HTMLDivElement>({
+      onClose: closeGrammar,
+      enabled: grammarOpen,
+    });
   const screenKey = grammarOpen ? 'grammar' : view;
   const scrollPositions = useRef<Record<string, number>>({});
   const screenKeyRef = useRef(screenKey);
@@ -289,11 +298,18 @@ export default function App() {
       </main>
       {showFooter && <AppFooter />}
       {grammarCtx && (
-        <div className="fixed inset-0 z-50 overflow-y-auto bg-background">
+        <div
+          ref={grammarRef}
+          className="fixed inset-0 z-50 overflow-y-auto bg-background"
+          style={{
+            transform: grammarDragY ? `translateY(${grammarDragY}px)` : undefined,
+            transition: grammarDragging ? 'none' : 'transform 200ms ease',
+          }}
+        >
           <Suspense fallback={<div className="min-h-dvh" />}>
             <GrammarScreen
               script={script}
-              onBack={() => setGrammarCtx(null)}
+              onBack={closeGrammar}
               initialTopicId={grammarCtx.topicId}
             />
           </Suspense>

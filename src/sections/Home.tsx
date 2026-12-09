@@ -174,6 +174,10 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
         const moduleLessons = section.units.flatMap((u) => u.lessons.filter((l) => !l.hidden));
         const moduleDone = moduleLessons.filter((l) => progress.completedLessons.includes(l.id)).length;
         const modulePct = moduleLessons.length ? Math.round((moduleDone / moduleLessons.length) * 100) : 0;
+        const moduleOpen =
+          moduleDone > 0 ||
+          moduleLessons.some((l) => l.id === nextLessonId) ||
+          progress.unlockedSections.includes(section.index);
         const RING_R = 26;
         const RING_C = 2 * Math.PI * RING_R;
         return (
@@ -332,11 +336,11 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
                             {locked && (
                               <>
                                 <span className="block text-xs text-[hsl(var(--ink3))]">
-                                  {remaining > 0
+                                  {moduleOpen && remaining > 0
                                     ? `Откроется через ${remaining} ${remaining === 1 ? 'урок' : remaining < 5 ? 'урока' : 'уроков'}`
-                                    : 'Откроется после предыдущего модуля'}
+                                    : 'Прогресс будет доступен после прохождения предыдущего модуля'}
                                 </span>
-                                {remaining > 0 && (
+                                {moduleOpen && remaining > 0 && (
                                   <span className="mt-1 block h-[3px] w-full max-w-[160px] overflow-hidden rounded-full bg-secondary">
                                     <span
                                       className="block h-full rounded-full bg-[hsl(var(--primary))]"

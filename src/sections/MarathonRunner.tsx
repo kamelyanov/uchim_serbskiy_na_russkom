@@ -13,7 +13,7 @@ import { TransformExerciseView } from '../components/exercises/TransformExercise
 import { Owl } from '../components/Owl';
 import { cn } from '@/lib/utils';
 
-const MAX_HEARTS = 5;
+const MAX_HEARTS = 9;
 
 interface Props {
   exercises: Exercise[];
