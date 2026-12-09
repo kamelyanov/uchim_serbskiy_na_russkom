@@ -53,7 +53,7 @@ export function WordLabScreen({ script, onBack, onNavigate }: Props) {
   };
 
   return (
-    <div className="mx-auto min-h-dvh w-full max-w-xl px-4 pb-10">
+    <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
       <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
       <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
         <div className="flex items-center gap-2">
@@ -122,7 +122,7 @@ function RootList({ onPick, onMixed, onQuiz, script }: { onPick: (id: string) =>
         <button
           type="button"
           onClick={onMixed}
-          className="btn-push lift rounded-[20px] border border-[hsl(var(--primary)/0.4)] bg-[hsl(var(--primary)/0.08)] p-5 text-left cursor-pointer"
+          className="lift w-full rounded-[20px] border border-[hsl(var(--primary)/0.4)] bg-[hsl(var(--primary)/0.08)] p-5 text-left cursor-pointer"
         >
           <p className="text-[15px] font-medium text-[hsl(var(--primary))]">Смешанная тренировка</p>
           <p className="mt-1 text-[13px] text-muted-foreground">10 случайных слов из всех семей</p>
@@ -130,20 +130,20 @@ function RootList({ onPick, onMixed, onQuiz, script }: { onPick: (id: string) =>
         <button
           type="button"
           onClick={onQuiz}
-          className="btn-push lift rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
+          className="lift w-full rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
         >
           <p className="text-[15px] font-medium">Понимаешь ли?</p>
           <p className="mt-1 text-[13px] text-muted-foreground">10 слов → выбрать перевод</p>
         </button>
       </div>
 
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
         {wordLabRoots.map((r) => (
           <button
             key={r.id}
             type="button"
             onClick={() => onPick(r.id)}
-            className="btn-push lift rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
+            className="lift w-full rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
           >
             <p className="text-[11px] font-semibold uppercase leading-tight tracking-[0.04em] text-[hsl(var(--ink3))]">
               Корень
@@ -215,7 +215,7 @@ function RootDetail({
       <button
         type="button"
         onClick={onTrain}
-        className="btn-push btn-gradient w-full rounded-xl px-4 py-3 font-medium uppercase tracking-wide"
+        className="btn-push btn-gradient w-full rounded-xl px-4 py-2.5 font-medium uppercase tracking-wide"
       >
         Тренировать: собрать {root.members.length} слов
       </button>
@@ -293,7 +293,7 @@ function BuildRunner({
             setMistakes(0);
             setDone(false);
           }}
-          className="btn-push rounded-xl bg-secondary px-6 py-3 font-medium uppercase tracking-wide text-secondary-foreground"
+          className="btn-push rounded-xl bg-secondary px-6 py-2.5 font-medium uppercase tracking-wide text-secondary-foreground"
         >
           Ещё раз
         </button>
@@ -332,7 +332,7 @@ function BuildRunner({
             type="button"
             onClick={check}
             disabled={!canCheck}
-            className="btn-push btn-gradient w-full rounded-xl px-4 py-3 font-medium uppercase tracking-wide disabled:opacity-40"
+            className="btn-push btn-gradient w-full rounded-xl px-4 py-2.5 font-medium uppercase tracking-wide disabled:opacity-40"
           >
             Проверить
           </button>
@@ -345,7 +345,7 @@ function BuildRunner({
             <button
               type="button"
               onClick={next}
-              className="btn-push ml-auto rounded-xl bg-[hsl(var(--success))] px-6 py-3 font-medium uppercase tracking-wide text-white"
+              className="btn-push ml-auto rounded-xl bg-[hsl(var(--success))] px-6 py-2.5 font-medium uppercase tracking-wide text-white"
             >
               {pos + 1 >= order.length ? 'Готово' : 'Дальше'}
             </button>
@@ -359,7 +359,7 @@ function BuildRunner({
             <button
               type="button"
               onClick={retry}
-              className="btn-push ml-auto flex items-center gap-1.5 rounded-xl bg-[hsl(var(--error))] px-6 py-3 font-medium uppercase tracking-wide text-white"
+              className="btn-push ml-auto flex items-center gap-1.5 rounded-xl bg-[hsl(var(--error))] px-6 py-2.5 font-medium uppercase tracking-wide text-white"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               Повторить
@@ -418,7 +418,7 @@ function RecognizeRunner({ script }: { script: Script }) {
         <button
           type="button"
           onClick={() => { setPos(0); setPicked(null); setCorrectCount(0); setDone(false); }}
-          className="btn-push rounded-xl bg-secondary px-6 py-3 font-medium uppercase tracking-wide text-secondary-foreground"
+          className="btn-push rounded-xl bg-secondary px-6 py-2.5 font-medium uppercase tracking-wide text-secondary-foreground"
         >
           Ещё раз
         </button>
@@ -478,7 +478,7 @@ function RecognizeRunner({ script }: { script: Script }) {
             type="button"
             onClick={next}
             className={cn(
-              'btn-push w-full rounded-xl px-4 py-3 font-medium uppercase tracking-wide text-white',
+              'btn-push w-full rounded-xl px-4 py-2.5 font-medium uppercase tracking-wide text-white',
               picked === q.ru ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]'
             )}
           >

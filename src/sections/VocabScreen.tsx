@@ -202,7 +202,7 @@ function ThemeList({
                 <button
                   type="button"
                   onClick={() => onStart(theme.words)}
-                  className="btn-push btn-gradient px-4 py-2.5 font-medium"
+                  className="btn-push btn-gradient w-full px-4 py-2.5 text-[15px] font-medium uppercase tracking-wide"
                 >
                   Начать изучение темы
                 </button>
@@ -210,10 +210,10 @@ function ThemeList({
                   type="button"
                   disabled={learned === 0}
                   onClick={() => onReview(theme.words)}
-                  className="btn-push flex items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-4 py-2 font-medium text-[hsl(var(--ink))] disabled:cursor-not-allowed disabled:opacity-50"
+                  className="btn-push flex w-full items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-4 py-2.5 text-center text-[15px] font-medium uppercase leading-snug tracking-wide text-[hsl(var(--ink))] disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   <RotateCcw className="h-4 w-4" aria-hidden="true" />
-                  Повторить выученные слова этой темы ({learned})
+                  Повторить слова темы
                 </button>
               </div>
             )}
@@ -680,31 +680,37 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack, onNav
         <p className="mb-3 text-sm text-muted-foreground">Введите хотя бы 2 символа.</p>
       ) : (
         <>
-      <button
-        type="button"
-        onClick={() => startSession(coreVocabWords)}
-        className="btn-push btn-gradient mb-3 w-full px-6 py-4 text-lg font-medium"
-      >
-        Начать изучение слов
-      </button>
-
-      <button
-        type="button"
-        onClick={() => startSession(coreCognateWords)}
-        className="btn-push mb-4 flex w-full items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
-      >
-        <Zap className="h-4 w-4" aria-hidden="true" />
-        Когнат-буст ({coreCognateWords.length.toLocaleString('ru-RU')} знакомых корней)
-      </button>
+      <div className="mb-4 grid grid-cols-2 gap-3">
+        <button
+          type="button"
+          onClick={() => startSession(coreVocabWords)}
+          className="lift w-full rounded-[20px] border border-[hsl(var(--primary)/0.4)] bg-[hsl(var(--primary)/0.08)] p-5 text-left cursor-pointer"
+        >
+          <p className="text-[15px] font-medium text-[hsl(var(--primary))]">Начать изучение слов</p>
+          <p className="mt-1 text-[13px] text-muted-foreground">
+            Все темы ядра · {coreVocabWords.length.toLocaleString('ru-RU')} слов
+          </p>
+        </button>
+        <button
+          type="button"
+          onClick={() => startSession(coreCognateWords)}
+          className="lift w-full rounded-[20px] border border-border bg-card p-5 text-left cursor-pointer"
+        >
+          <p className="text-[15px] font-medium">Похожие на русские слова</p>
+          <p className="mt-1 text-[13px] text-muted-foreground">
+            {coreCognateWords.length.toLocaleString('ru-RU')} слова с общим корнем
+          </p>
+        </button>
+      </div>
 
       {openThemeId === null && learnedCount > 0 && (
         <button
           type="button"
           onClick={() => startReview(allVocabWords)}
-          className="btn-push mb-4 flex w-full items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 font-medium text-[hsl(var(--ink))]"
+          className="btn-push mb-4 flex w-full items-center justify-center gap-2 border border-[hsl(var(--gold-deep))] bg-[hsl(var(--gold))] px-6 py-2.5 text-center text-base font-medium uppercase tracking-wide text-[hsl(var(--ink))]"
         >
-          <RotateCcw className="h-4 w-4" aria-hidden="true" />
-          Повторить выученные слова из разных тем
+          <RotateCcw className="h-4 w-4 shrink-0" aria-hidden="true" />
+          Повторить из разных тем
         </button>
       )}
       {openThemeId !== null && <div className="mb-3" />}
@@ -733,9 +739,9 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack, onNav
             <button
               type="button"
               onClick={() => startSession(extraVocabWords)}
-              className="btn-push mt-3 w-full bg-secondary px-4 py-2.5 font-medium text-secondary-foreground"
+              className="btn-push mt-3 w-full bg-secondary px-4 py-2.5 text-base font-medium uppercase tracking-wide text-secondary-foreground"
             >
-              Учить слова из «Ещё больше слов»
+              Учить слова сверх ядра
             </button>
           </div>
           <ThemeList
