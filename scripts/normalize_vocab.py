@@ -194,6 +194,7 @@ def choose_lemma(entry: dict, lookup: dict[str, list[tuple[str, str, float]]]) -
             + 2.0 * len(cand["forms"])
             + (3.0 if in_forms else 0.0)
             + (2.0 if cand["first"] == 0 else 0.0)
+            + (2.0 if cand["first"] == 0 and cand["lemma"].lower() == forms[0].lower() else 0.0)
             + math.log10(1.0 + cand["freq"])
         )
 
@@ -209,13 +210,18 @@ def choose_lemma(entry: dict, lookup: dict[str, list[tuple[str, str, float]]]) -
         ),
     )
     best = ordered[0]
+    lemma = best["lemma"]
+    # В словаре все статьи строчными; не тащим заглавные буквы из srLex
+    # (Kamenar, Estonac, NACE — это не имена собственные в наших темах).
+    if entry["sr"] == entry["sr"].lower():
+        lemma = lemma.lower()
     if not (best["uposes"] & POS_SETS[expected]):
         flags.add("pos_mismatch")
-    if not any(f.lower() == best["lemma"].lower() for f in forms):
+    if not any(f.lower() == lemma.lower() for f in forms):
         flags.add("derived")
     if len(ordered) > 1:
         flags.add("multi_lemma")
-    return best["lemma"], flags
+    return lemma, flags
 
 
 def main() -> None:
@@ -289,11 +295,23 @@ def main() -> None:
 
     # Омонимы: одно слово, разные переводы — это не дубли, их не трогаем.
     homonyms: dict[str, set[str]] = {}
+    by_sr: dict[str, list[dict]] = {}
     for e in entries:
         if e.get("deleted"):
             continue
-        homonyms.setdefault(e.get("new_sr", e["sr"]).casefold(), set()).add(e["ru"].casefold())
+        sr_key = e.get("new_sr", e["sr"]).casefold()
+        homonyms.setdefault(sr_key, set()).add(e["ru"].casefold())
+        by_sr.setdefault(sr_key, []).append(e)
     homonym_count = sum(1 for rus in homonyms.values() if len(rus) > 1)
+    homonym_lines = []
+    for sr_key, rus in sorted(homonyms.items()):
+        if len(rus) < 2:
+            continue
+        for e in by_sr[sr_key]:
+            homonym_lines.append(
+                f'{e["file"]}:{e["idx"] + 1}  {e.get("new_sr", e["sr"])} — {e["ru"]}'
+            )
+        homonym_lines.append("")
 
     summary = [
         f'Статей с формами « / »: {stats["multi"]}',
@@ -311,6 +329,8 @@ def main() -> None:
     if args.report:
         args.report.parent.mkdir(parents=True, exist_ok=True)
         report = ["\n".join(summary), "", "=== ЗАМЕНЫ ===", *changes, "", "=== УДАЛЁННЫЕ ДУБЛИ ===", *removed]
+        if homonym_lines:
+            report += ["", "=== ОМОНИМЫ (сохранены) ===", *homonym_lines]
         if flagged:
             report += ["", "=== ТРЕБУЮТ ВНИМАНИЯ ===", *flagged]
         args.report.write_text("\n".join(report) + "\n", encoding="utf-8")

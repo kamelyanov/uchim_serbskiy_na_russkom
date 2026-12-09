@@ -9,7 +9,9 @@ import { join } from 'node:path';
 const VOCAB_DIR = join(process.cwd(), 'src', 'data', 'vocab');
 const CORE_FILE = 'сербско-русские_пары.txt';
 const EXTRA_FILE = 'еще-больше-слов.txt';
-const CORE_TARGET = 3500;
+// Минимальный размер ядра: защищает от случайной обрезки файла,
+// но не мешает чистить дубли (после нормализации статей стало меньше).
+const CORE_MIN = 3400;
 
 const SERB = /[a-zA-ZčćžšđČĆŽŠĐ]/;
 const CYR = /[а-яёА-ЯЁ]/;
@@ -25,7 +27,9 @@ const warn = (kind, file, line, message) => {
   warnings.push({ kind, message: `${file}:${line} — ${message}` });
 };
 
-/** Сербские слова, встреченные в предыдущих файлах (для кросс-файловых дублей). */
+/** Пары «сербское + перевод», встреченные в предыдущих файлах (точные дубли). */
+const globalPairs = new Map();
+/** Сербские слова по всем файлам (для омонимов с разными переводами). */
 const globalSr = new Map();
 
 function checkFile(name, requireTarget) {
@@ -36,6 +40,7 @@ function checkFile(name, requireTarget) {
   let themeLine = 0;
   let words = 0;
   const seen = new Map();
+  const seenSr = new Map();
   const themes = new Set();
 
   lines.forEach((rawLine, i) => {
@@ -130,19 +135,43 @@ function checkFile(name, requireTarget) {
       }
     }
     if (/ \/ /.test(sr)) {
-      warn('несколько форм в одной статье', name, lineNo, `«${sr}»`);
+      report(name, lineNo, `в статье несколько форм, оставьте одну лемму: «${sr}»`);
     }
 
-    const prev = seen.get(sr);
+    const pairKey = `${sr}\u0000${ru}`;
+    const prev = seen.get(pairKey);
     if (prev !== undefined) {
-      report(name, lineNo, `дубль «${sr}» (уже был в строке ${prev})`);
+      report(name, lineNo, `дубль пары «${sr} — ${ru}» (уже был в строке ${prev})`);
     } else {
-      seen.set(sr, lineNo);
-      const other = globalSr.get(sr);
-      if (other) {
-        warn('слово повторяется между файлами', name, lineNo, `«${sr}» уже есть в ${other}`);
+      seen.set(pairKey, lineNo);
+      const prevRu = seenSr.get(sr);
+      if (prevRu !== undefined && prevRu !== ru) {
+        warn(
+          'омонимы (одно слово, разные переводы)',
+          name,
+          lineNo,
+          `«${sr}»: «${prevRu}» и «${ru}» — это разные статьи, не дубль`,
+        );
+      }
+      seenSr.set(sr, ru);
+
+      const otherPair = globalPairs.get(pairKey);
+      if (otherPair) {
+        report(name, lineNo, `дубль пары «${sr} — ${ru}» (уже есть в ${otherPair})`);
       } else {
-        globalSr.set(sr, `${name}:${lineNo}`);
+        globalPairs.set(pairKey, `${name}:${lineNo}`);
+      }
+
+      const other = globalSr.get(sr);
+      if (!other) {
+        globalSr.set(sr, { place: `${name}:${lineNo}`, file: name, ru });
+      } else if (other.ru !== ru && other.file !== name) {
+        warn(
+          'омоним в разных файлах',
+          name,
+          lineNo,
+          `«${sr}» — «${ru}», а в ${other.place} — «${other.ru}»`,
+        );
       }
     }
     words += 1;
@@ -152,8 +181,8 @@ function checkFile(name, requireTarget) {
   if (theme !== null && themeLine && words === 0) {
     report(name, themeLine, 'тема без слов');
   }
-  if (requireTarget && words !== CORE_TARGET) {
-    report(name, 1, `в ядре ${words} пар, ожидалось ${CORE_TARGET}`);
+  if (requireTarget && words < CORE_MIN) {
+    report(name, 1, `в ядре ${words} пар, ожидалось не меньше ${CORE_MIN}`);
   }
   return { words, themes: themes.size };
 }

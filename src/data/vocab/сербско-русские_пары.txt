@@ -13,10 +13,9 @@ gorka so - горькая соль
 grašak - горох
 grožđe - виноград
 gust - густой
-hleb / hleba / hlebac - хлеб
 hranjenje - питание
 imali - имели
-ishrane / ishranu - питание
+ishrana - питание
 iznad - над
 jaja - яйца
 jaje - яйцо
@@ -25,10 +24,8 @@ jelovnik - меню
 jesti - есть
 jestivo - съедобное
 juha - суп
-kafu / kafe / kafa - кофе
 kazan - котёл
 kaša - каша
-kašika / kašičica - ложка
 kiselo - кислое
 klopa - еда
 kolač - пирог, пирожное
@@ -37,19 +34,18 @@ konzerva - консерва
 kotao - котёл
 krastavac - огурец
 kruh - хлеб
-kuhinju / kuhinja / kuhinje - кухня
+kuhinja - кухня
 kupus - капуста
 limun - лимон
 limunada - лимонад
 luk - лук
-majstor / majstora - мастер
+majstor - мастер
 mali - маленький
 maslac - сливочное масло
 mast - жир
 mek - мягкий
 meni - меню
-meso / mesa - мясо
-mleko / mleka - молоко
+meso - мясо
 mrsan - скоромный
 muka - мучение
 ulje - масло
@@ -69,19 +65,16 @@ peć - печь
 peći - печь
 peškir - полотенце
 piti - пить | Pijem kafu. — Я пью кофе.
-pivo / piva - пиво
 ploča - плита
 porcija - порция
-povrće / povrća - овощи
+povrće - овощи
 predjelo - закуска
 pribor - прибор
 radionica - мастерская
-restoran / restoranu - ресторан
 riba - рыба
 ručati - обедать
 ručnik - полотенце
 salata - салат
-salvet / salveta - салфетка
 seći - резать
 sir - сыр
 sirup - сироп
@@ -95,24 +88,19 @@ staklena čaša - стакан
 sto - стол
 posuđe - посуда
 sudar - столкновение
-supu / supa - суп
 suv - сухой
-svež / sveže - свежий
+svež - свежий
 sveže meso - парное мясо
 tanjir - тарелка
 torta - торт
 tortu - торт
 trpezarija - столовая
 ujed - укус
-ukus / ukusa - вкус
 ukusno - вкусно
-ulje / uljem - масло
 večerati - ужинать
 večeri - вечера
-večeru / večera / večere - ужин
 viljuška - вилка
 vinogradar - виноградарь
-vino / vina - вино
 vinograd - виноградник
 vruć - горячий
 čajnik - чайник
@@ -121,7 +109,6 @@ vruć - горячий
 čašica - рюмка
 čorba - суп
 šargarepa - морковь
-šećer / šećera - сахар
 šljiva - слива
 šporet - плита
 što - что
@@ -130,13 +117,13 @@ vruć - горячий
 
 # Тема: ⚽ Спорт
 beg - бег
-bicikl / bicikla - велосипед
+bicikl - велосипед
 boks - бокс
 bokser - боксёр
 borac - борец
 brojanje - счёт
 brojač - счётчик
-disk / diska - диск
+disk - диск
 diskusija - дискуссия
 dres - спортивная одежда
 ekipa - команда
@@ -148,7 +135,7 @@ igrajući - играя
 igrali - играли
 igranje - игра
 igrati - играть
-igrač / igrača / igrači / igrače / igračima - игрок
+igrač - игрок
 kapija - ворота
 karate - карате
 kockanje - азартная игра
@@ -157,12 +144,11 @@ koplje - копьё
 košarka - баскетбол
 košulju - рубашку
 leteći - летающий
-lige / liga / ligi / ligu - лига
+liga - лига
 lopte - мячи
-loptu / lopta / loptica - мяч
+lopta - мяч
 mač - меч
 medalja - медаль
-medala / medalju / medalje / medalja - медаль
 nogomet - футбол
 odigrao - играл
 okovratnik - воротник
@@ -170,11 +156,10 @@ olimpijski - олимпийский
 pehar - кубок
 plej - игрок
 plivač - пловец
-poraz / poraza - поражение
+poraz - поражение
 posada - экипаж
-prvenstvo / prvenstva / prvenstvu - чемпионат
+prvenstvo - чемпионат
 punjenje - зарядка
-račun / računa - счёт
 reket - ракетка
 rekord - рекорд
 rekorder - рекордсмен
@@ -183,31 +168,31 @@ rvač - борец
 sekcija - секция
 sport - спорт
 sportista - спортсмен
-stadion / stadionu - стадион
+stadion - стадион
 start - старт
-sudac / sudija - судья
+sudac - судья
 svirao - играл
 svirati - играть (на инструменте)
 tenis - теннис
 teretana - спортзал
-tim / tima / timu / timom - команда
-trener / trenera - тренер
+tim - команда
+trener - тренер
 trening - тренировка
 trka - гонка
 trčanje - бег
-turnir / turniru / turnira - турнир
-utakmicu / utakmica / utakmice - матч
+turnir - турнир
+utakmica - матч
 završi - заверши
 šah - шах
-šampion / šampiona - чемпион
+šampion - чемпион
 šampionat - чемпионат
 
 # Тема: 🏙️ Улица и город
 aerodrom - аэропорт
-auto / autu - машина
-autobus / autobusa / autobusom - автобус
+auto - машина
+autobus - автобус
 automobil - автомобиль
-avion / avionom - самолёт
+avion - самолёт
 barka - лодка
 bitanga - бродяга
 bolnica - больница
@@ -220,11 +205,11 @@ jahta - яхта
 helikopter - вертолёт
 kanalizacija - канализация
 karta - билет
-kartu / karta / karticu / kartica - карта
+karta - карта
 kasa - касса
 kofer - чемодан
 kočija - карета
-kola / kolu / kolima - машина
+kola - машина
 kolima - на автомобиле
 kondukter - кондуктор
 kriminal - преступность
@@ -232,22 +217,21 @@ krivični - уголовный
 krojač - портной
 kut - угол
 lokomotiva - локомотив
-luke / luka / luku / luci - порт
-mapa / mapi - карта
-mašina / mašinu - машина
-metra / metar / metro / metroa - метр
+luka - порт
+mapa - карта
+metar - метр
 most - мост
 motocikl - мотоцикл
 način - способ
 obeležje - знак
 otputovao - путешествовал
-park / parku / parka - парк
+park - парк
 parket - паркет
 parobrod - пароход
 pasoš - паспорт
 peron - перрон
 pijaca - рынок
-platformu / platforma - платформа
+platforma - платформа
 pločnik - тротуар
 podmornica - подводная лодка
 portret - портрет
@@ -255,14 +239,14 @@ postaja - станция
 površina - поверхность
 poznanstvo - знакомство
 pozorište - театр
-prevoz / prevoza - транспорт
-prečac / prečica - кратчайший путь
+prevoz - транспорт
+prečac - кратчайший путь
 pristanište - причал
 prtljag - багаж
 prtljažnik - багажник
 put - путь
 putnik - пассажир
-putovao / putovanje / putovanju - путешествие
+putovanje - путешествие
 putuje - путешествует
 raskrsnica - перекрёсток
 raspon - пролёт моста
@@ -279,28 +263,26 @@ tašna - портфель
 toalet - туалет
 toplotni - тепловой
 tramvaj - трамвай
-transport / transporta - транспорт
+transport - транспорт
 trg - площадь
 trotoar - тротуар
 ugalj - уголь
 ugao - угол
 ugljen - уголь
-uglu / ugla - угол
 ulazak - вход
-ulaz / ulazi / ulaza / ulazak - вход
 ulazna vrata - входная дверь
 ulaznica - билет
-ulici / ulica / ulicu - улица
+ulica - улица
 unos - ввод
 uzgred - кстати
 vagon - вагон
 viza - виза
 vodeni - водяной
-voz / voza / vozom - поезд
+voz - поезд
 vozilo - транспортное средство
 vratar - вратарь
-znak / znaci / znake - знак
-ćoše / ćošak - угол
+znak - знак
+ćoše - угол
 čamac - лодка
 šofer - шофёр
 železnica - железная дорога
@@ -312,18 +294,16 @@ beton - бетон
 brava - замок
 bušilica - дрель
 cement - цемент
-cigle / cigla - кирпич
+cigla - кирпич
 daska - доска
 divan - диван
-dom / domu - дом
-domaćin / domaćina - хозяин
-drvo / drveta / drveće / drveća / drvetu - дерево
+dom - дом
+domaćin - хозяин
 ekser - гвоздь
 elektricitet - электричество
 farba - краска
 kremen - кремень
 fotelja - кресло
-gas / gasa - газ
 gazda - хозяин
 gazdarica - хозяйка
 golman - вратарь
@@ -334,21 +314,18 @@ jastuk - подушка
 katanac - навесной замок
 kauč - диван
 klinac - гвоздь
-ključ / ključeve - ключ
 ključni - ключевой
 kofa - ведро
-komšije / komšija - сосед
+komšija - сосед
 komšiluk - соседство
 komšinica - соседка
 koridor - коридор
-krema / kreme - крем
 krov - крыша
 kupa - чаша
 kupatilo - ванная
 kuća - дом
-kuće / kućama - дома
+kuća - дома
 kući - домой
-kuću / kuća - дом
 kuče - щенок
 kučence - щенок
 lampa - лампа
@@ -357,7 +334,6 @@ ludnica - сумасшедший дом
 metla - метла
 odaja - комната
 odvijač - отвёртка
-ogledalo / ogledala - зеркало
 orman - шкаф
 ormar - шкаф
 patos - пол
@@ -368,27 +344,25 @@ plin - газ
 pločice - плитка
 podrum - подвал
 pokrivač - одеяло
-popravak / popravka - поправка
-popravke / popravku / popravka - ремонт
+popravak - поправка
 popravljati - ремонтировать
-prostoriji / prostorija - комната
+prostorija - комната
 prozor - окно
 razvaliti - взломать
 renoviranje - ремонт
 retrovizor - зеркало заднего вида
 ruž - помада
 sapun - мыло
-sobu / sobi / soba - комната
 spol - пол
 sprat - этаж
 stanar - квартирант
 standard - стандарт
-stepenik / stepenice - лестница
+stepenik - лестница
 stepenište - лестница
 stolica - стул
-struje / struju - электричество
+struja - электричество
 stube - лестница
-sused / susedi - сосед
+sused - сосед
 susedstvo - соседство
 tapete - обои
 tavan - чердак
@@ -404,12 +378,11 @@ vrelo - источник
 zakup - аренда
 zamak - замок
 zavese - шторы
-zid / zidu / zida - стена
 ćebe - одеяло
 čekić - молоток
 čistilište - чистилище
 čistiti - чистить
-čišćenje / čišćenja - уборка
+čišćenje - уборка
 šampon - шампунь
 
 # Тема: 👕 Одежда и обувь
@@ -420,7 +393,7 @@ debeo - толстый
 džep - карман
 farmerke - джинсы
 garderoba - гардероб
-haljina / haljine - платье
+haljina - платье
 jakna - куртка
 kaiš - ремень
 kapa - шапка
@@ -428,7 +401,6 @@ kaput - пальто
 kačket - кепка
 kostim - костюм
 košulja - рубашка
-kožu / kože / koža / koži - кожа
 krpice - одежда
 krsta - крест
 krzno - мех
@@ -441,9 +413,8 @@ munja - молния
 nositi - носить
 odelo - костюм
 odeći - одеться
-odeću / odeća / odeće - одежда
+odeća - одежда
 ogrtač - плащ
-pamuk / pamuka - хлопок
 pantalone - брюки
 papuče - тапочки
 patike - кроссовки
@@ -455,10 +426,10 @@ prsten - кольцо
 remen - ремень
 rublje - бельё
 rukav - рукав
-rukavice / rukavica - перчатки
+rukavica - перчатки
 ružan - некрасивый
 sako - пиджак
-sandale / sandala - сандалии
+sandala - сандалии
 sinu - сыну
 star - старый | Star auto. — Старая машина.
 svila - шёлк
@@ -476,56 +447,55 @@ vuna - шерсть
 baba - бабушка
 babo - отец
 baka - бабушка
-bato / bata - братец
+bat - братец
 beba - младенец
 braca - братья
 bratstvo - братство
-brat / brata / braća / braće / bratom - брат
-bratan / bratanac - племянник
+brat - брат
+bratan - племянник
 bratić - племянник
 bračni - супружеский
 blizanac - близнец
 cura - девушка
-deca / dece / decom - дети
-ded / deda - дед
+dete - дети
+deda - дед
 deda - дедушка
 demokratija - демократия
-dete / deteta / detetu - ребёнок
+dete - ребёнок
 detektiv - детектив
 dečak - мальчик
 drugačiji - другой
 drugde - в другом месте
 drugi - другой
-drugo / druga / drugog - другой
 dvadesetak - около двадцати
 familija - семья
 frajer - парень
 mladić - юноша
-gost / gošća - гость
-goste / gostima - гости
+gost - гость
+gost - гости
 građanin - гражданин
-identitet / identiteta - личность
+identitet - личность
 imanje - имение
 ime - имя
 kakav - какой
-karakter / karaktera - характер
-karakteristike / karakteristika / karakteristikama - характеристики
+karakter - характер
+karakteristika - характеристики
 keva - мать
 kći - дочь
 licemer - лицемер
 ličnost - личность
 ličnosti - личность
-ljudi / ljude - люди
-ljudsko / ljudska / ljudski / ljudske / ljudskog - человек
+čovek - люди
+ljudski - человек
 starac - старик
 mama - мама
 mati - мать
 matorac - пожилой человек
 maćeha - мачеха
 mladoženja - жених
-momak / momče - парень
+momak - парень
 muškarac - мужчина
-muž / muža - муж
+muž - муж
 nacija - нация
 nad - над
 nadimak - прозвище
@@ -536,16 +506,15 @@ narodna - народная
 nevesta - невеста
 nećak - племянник
 osoba - человек
-osobu / osobi - человек
 ostalo - остальное
 očuh - отчим
 papa - папа
 pojedinac - индивидуум
 polusestra - сводная сестра
-porodica / porodicom - семья
+porodica - семья
 porodični - семья
 prezime - фамилия
-prijatelj / prijateljem - друг
+prijatelj - друг
 prosti - простой
 raja - народ
 ratna - военная
@@ -555,65 +524,64 @@ razne - разные
 rod - род
 rođeni brat - родной брат
 rođak - родственник
-rus / ruski / ruske / ruska / ruskog - русский
-samac / samica - одинокий человек
+ruski - русский
+samac - одинокий человек
 samohrana - одинокая мать
-sestra / sestru / sestrom - сестра
+sestra - сестра
 sestričina - племянница
 sin - сын
 sirota - сирота
-stanovnik / stanovnici / stanovnika - житель
+stanovnik - житель
 stranac - иностранец
 stric - дядя
-suprug / supruga - супруг
-supruga / suprugom - жена
+suprug - супруг
+supruga - жена
 sutradan - на другой день
 svekrva - свекровь
 svetac - святой человек
 svojstvo - свойство
 tast - тесть
-tata / tatica - папа
-teta / tetka - тётя
+tata - папа
+teta - тётя
 trudnica - беременная женщина
 udata - замужняя
-unuk / unuci - внук
+unuk - внук
 unuka - внучка
 vlastito ime - собственное имя
-ćerka / ćerku / ćerkom - дочь
+ćerka - дочь
 čovek - человек
-žena / žene / ženi / ženom - женщина
+žena - женщина
 ženu - женщину
 
 # Тема: 🧑‍⚕️ Тело и здоровье
 alergija - аллергия
 apoteka - аптека
 apotekar - аптекарь
-bolest / bolešću - болезнь
-brada / bradica - борода
+bolest - болезнь
+brada - борода
 bubreg - почка
 dijabetičar - диабетик
-dijagnozu / dijagnoza - диагноз
 dići - поднять
 dlan - ладонь
 doktor - доктор
 droga - наркотик
 duše - души
-dušu / duša - душа
+duša - душа
 gips - гипс
-glas / glasa / glasak / glasova - голос
-glasanje / glasanja - голосование
+glas - голос
+glasanje - голосование
 glasati - голосовать
 glava - глава
 glavobolja - головная боль
 glavonja - головастый
-glavu / glavi / glava / glavom / glavica - голова
+glava - голова
 glazura - глазурь
 grip - грипп
 grlo - горло
 grudi - грудь
 injekcija - укол
 instalacije - установки
-jetre / jetra - печень
+jetra - печень
 kada - ванна
 kašalj - кашель
 kosa - волосы
@@ -622,7 +590,7 @@ krv - кровь
 krvlju - кровь
 krvni - кровь
 lagati - врать
-lek / leka / lekove / lekovi / lekovima - лекарство
+lek - лекарство
 lekar - доктор
 lekarski - врачебный
 lečenje - лечение
@@ -631,18 +599,16 @@ ljudskost - человечность
 medicina - медицина
 mišić - мышца
 mozak - мозг
-mozga / mozgu - мозг
 mustra - образец
 namestiti - установить
 načela - начала
-nogu / noga - нога
-nos / nosa - нос
+noga - нога
+nos - нос
 obrazac - образец
-obrazovanje / obrazovanja / obrazovanju - образование
+obrazovanje - образование
 omara - шкаф
 opala - упала
 opekotina - ожог
-operaciju / operacija / operacije / operaciji / operacijama - операция
 osećati - чувствовать | Osećam se dobro. — Я чувствую себя хорошо.
 očni - глазной
 peta - пятка
@@ -668,9 +634,9 @@ srž - сердцевина
 stomak - живот
 stop - стопа
 stopalo - ступня
-telo / telu - тело
+telo - тело
 telohranitelj - телохранитель
-temperatura / temperaturu / temperature / temperaturi / temperaturama - температура
+temperatura - температура
 toplotu - жара
 trava - трава
 trbuh - живот
@@ -680,9 +646,9 @@ ubojica - убийца
 uho - ухо
 umor - усталость
 usijana - раскалённая
-usta / ustima - рот
+usta - рот
 uvo - ухо
-uzor / uzorak / uzorka - образец
+uzor - образец
 vakcine - вакцина
 vitamin - витамин
 vrat - шея
@@ -690,13 +656,13 @@ vrelina - жара
 vrućina - жар
 vući - тянуть
 zdravica - здравица
-zdravlje / zdravlja - здоровье
+zdravlje - здоровье
 zdravstveni - медицинский
 zub - зуб
 zubni - зубной
-čelu / čelo - лоб
+čelo - лоб
 četa - рота
-čovečanstvo / čovečanstva - человечество
+čovečanstvo - человечество
 šakal - шакал
 šetnja - прогулка
 žar - жар
@@ -723,7 +689,7 @@ razglas - громкоговоритель
 glasno - громко
 glina - глина
 gljiva - гриб
-godina / godinu / godini - год
+godina - год
 godinama - годами
 godište - год
 grad - град
@@ -732,14 +698,14 @@ hala - зал
 visoravan - плато
 horizont - горизонт
 istok - исток
-istočno / istočnom - на восток
-izvor / izvori / izvore / izvorima - источник
+istočno - на восток
+izvor - источник
 jagoda - клубника
 jesen - осень
 jezero - озеро
-jutro / jutra - утро
+jutro - утро
 jutros - этим утром
-kamen / kamena - камень
+kamen - камень
 kamenolom - каменоломня
 predeo - край
 kiša - дождь
@@ -751,64 +717,63 @@ kroz - через
 krš - скала
 lakše - полегче
 lane - в прошлом году
-led / leda / ledu - лёд
-leta / leto / letnje / letnjim - лето
+leto - лето
 letak - листовка
 leteća zvezda - падающая звезда
 leti - летом
-list / lišće / listić - лист
+list - лист
 litica - отвесная скала
-malina / malinjak - малина
+malina - малина
 meko - мягко
-mesec / meseca / mesecu / mesecima - месяц
+mesec - месяц
 međuvremenu - тем временем
 miš - мышь
-more / moru - море
+more - море
 močvara - болото
 mraz - мороз
 napušta - покидает
-nebo / neba / nebu - небо
-nedelja / nedelji - неделя
+nebo - небо
+nedelja - неделя
 ništavilo - ничтожество
 novi - новый
-noć / noću - ночь
+noć - ночь
 noći - ночь
 obalu - морской берег
-okean / okeana / okeanu - океан
+okean - океан
 ostavlja - оставляет
-ostrvo / ostrva / ostrvu / ostrvima - остров
+ostrvo - остров
 otok - остров
-pesak / peska - песок
+pesak - песок
 pećina - пещера
-planina / planinu - гора
+planina - гора
 pljusak - ливень
 podne - полдень
 ponoć - полночь
 poplava - наводнение
 popodne - после обеда
-poreklo / porekla / poreklu / poreklom - источник
+poreklo - источник
 potres - землетрясение
 povetarac - лёгкий ветерок
 požar - пожар
 preksinoć - позавчера вечером
-prirode / priroda / prirodi / prirodu - природа
+priroda - природа
 privremeno - временно
-proleće / proleća - весна
+proleće - весна
 prosta - простой год
 pukla - лопнула
 raj - рай
-reku / reka - река
+reka - река
 rosa - роса
 sedmica - неделя
 seme - семя
-sever / severu - север
-severno / severnom - север
-sezon / sezona / sezonu - сезон
-sezona / sezoni - время года
+sever - север
+severno - север
+sezona - сезон
+sezona - время года
 sile - силы
 sinoć - вчера вечером
 smrzao - замёрз
-sneg / snega - снег
+sneg - снег
 sposoban - способный
 stena - камень
 stranka - партия
@@ -824,7 +789,7 @@ ujutro - утром
 uma - ума
 uveče - вечером
 vatrogasni - пожарный
-vazduh / vazduha / vazduhu - воздух
+vazduh - воздух
 vetar - ветер
 veterinar - ветеринар
 veče - вечер
@@ -834,16 +799,16 @@ vol - вол
 vreme - время
 vremenom - через некоторое время
 vremenski - временной
-zapad / zapadu / zapada - запад
+zapad - запад
 zapadno - запад
-zemlja / zemljom / zemljak - земля
-zemlji / zemlju / zemlja - страна
-zemljotres / zemljotresa - землетрясение
-zvezda / zvezdica - звезда
+zemlja - земля
+zemlja - страна
+zemljotres - землетрясение
+zvezda - звезда
 zvezdana noć - звёздная ночь
 zvučnik - громкоговоритель
 šljam - шлак
-šumi / šume / šumama - леса
+šuma - леса
 šumu - лес
 žbun - куст
 žurka - вечеринка
@@ -851,19 +816,19 @@ zvučnik - громкоговоритель
 # Тема: 🐾 Животные и растения
 ajkula - акула
 bašta - огород
-baštu / bašta - сад
+bašta - сад
 bor - сосна
 breskva - персик
 buba - жук
 crv - червь
 flora - флора
 gnezdo - гнездо
-golub / golube / golubac / golubica - голубь
+golub - голубь
 grana - ветка
 granata - граната
 guja - змея
 gusenica - гусеница
-gušter / gušterica - ящерица
+gušter - ящерица
 hraniti - кормить
 hrast - дуб
 hrčak - хомяк
@@ -874,18 +839,18 @@ jelen - олень
 kam - камень
 kamila - верблюд
 kit - кит
-kišna / kišnica - дождевая вода
+kišnica - дождевая вода
 kljun - клюв
 komad - штука
 komarac - комар
-konj / konja / konjak - конь
+konj - конь
 kora - кора
 koral - коралл
 kornjača - черепаха
 koza - коза
 kočijaš - кучер
-krab / kraba - краб
-krava / kravica - корова
+kraba - краб
+krava - корова
 krokodil - крокодил
 kupiti - купить
 lasica - ласка
@@ -896,11 +861,11 @@ leptir - бабочка
 lipa - липа
 los - лось
 magarac - осёл
-majmun / majmuna - обезьяна
+majmun - обезьяна
 mazga - мул
 mačak - кот
 mače - котёнок
-mačka / mačku - кошка
+mačka - кошка
 meduza - медуза
 mrav - муравей
 muha - муха
@@ -924,7 +889,7 @@ plod - плод
 pomorski - морской
 ptica - птица
 pčela - пчела
-rak / raka - рак
+rak - рак
 rakun - енот
 rep - хвост
 ručna granata - ручная граната
@@ -940,20 +905,20 @@ već - уже
 vrabac - воробей
 vrt - сад
 vuk - волк
-zver / zverka - зверь
+zver - зверь
 đubre - навоз
 đubrivo - удобрение
 štene - щенок
-žaba / žabac / žabica - лягушка
+žaba - лягушка
 žalosna vrba - плакучая ива
 
 # Тема: 💼 Работа и профессии
 advokat - адвокат
 alatka - инструмент
-arhitekt / arhitekta - архитектор
-armija / armije - армия
+arhitekt - архитектор
+armija - армия
 bankar - банкир
-banke / banku / banka / banaka - банк
+banka - банк
 bankomat - банкомат
 bankrot - банкрот
 barmen - бармен
@@ -966,17 +931,16 @@ biznismen - бизнесмен
 brak - брак
 dadilja - няня
 dakle - поэтому
-dela / delo - работа
+delo - работа
 delo - дело
-detalj / detalji - деталь
-direktor / direktora - директор
-dobavljač / dobavljača - поставщик
+detalj - деталь
+direktor - директор
+dobavljač - поставщик
 dogovor - договор
-dokument / dokumenat - документ
-drugar / drugarica - товарищ
+drugar - товарищ
 društvo - компания
 električar - электрик
-fabrika / fabriku - фабрика
+fabrika - фабрика
 farmer - фермер
 firma - фирма
 fotograf - фотограф
@@ -986,34 +950,28 @@ grafikon - график
 guvernanta - гувернантка
 honorar - гонорар
 instrument - инструмент
-inženjer / inženjera - инженер
+inženjer - инженер
 isprava - документ
-izjavu / izjava / izjave - заявление
+izjava - заявление
 izvesti - вывести
-izveštaj / izveštaju - отчёт
-izvođač / izvođača - исполнитель
 izvršiti - выполнить
 kabinet - кабинет
 kamata - процент
-kancelariji / kancelariju / kancelarija - офис
-kelner / kelnerica - официант
+kelner - официант
 kesa - пакет
-klijenta / klijentima - клиент
+klijent - клиент
 knjigovođa - бухгалтер
 kob - судьба
-kolega / kolege / kolegama - коллега
-kompanija / kompanije / kompaniju / kompaniji / kompanijom - компания
+kolega - коллега
+kompanija - компания
 kompozitor - композитор
-konferenciji / konferencija / konferencije - конференция
-konobar / konobarica - официант
 kupac - покупатель
 kurir - курьер
-kvalitet / kvaliteta - качество
 lovac - охотник
 malarija - малярия
-materijal / materijala - материал
-menadžer / menadžera - менеджер
-milicij / milicija - милиция
+materijal - материал
+menadžer - менеджер
+milicija - милиция
 mokra - мокрая
 monah - монах
 murija - полиция
@@ -1026,7 +984,7 @@ narediti - приказать
 naređenje - приказание
 narudžba - заказ
 naručio - заказал
-nastavnik / nastavnika / nastavnici - учитель
+nastavnik - учитель
 nezaposlenost - безработица
 norma - норма
 novinar - журналист
@@ -1034,38 +992,37 @@ novinarstvo - журналистика
 obaveza - обязанность
 objava - объявление
 odbijanje - отказ
-odmoru / odmora - отпуск
+odmor - отпуск
 odreda - отряда
 odsto - процент
-oficir / oficira - офицер
+oficir - офицер
 okružni - окружной
-opremu / oprema / opreme - оборудование
-osiguranje / osiguranja - страховка
+oprema - оборудование
+osiguranje - страховка
 otkaz - отказ
 pandur - полицейский
-partner / partnera - партнёр
+partner - партнёр
 partnerstvo - партнёрство
 patent - патент
-penziju / penzija - пенсия
-pevač / pevača / pevačica - певец
+pevač - певец
 pevačica - певица
-pisac / pisca / pisci / pisaca - писатель
+pisac - писатель
 pismeni - письменный
 plan - план
-planiranje / planiranja - планирование
+planiranje - планирование
 planirati - планировать
 plantaža - плантация
 plata - заработная плата
 plesač - танцор
 pogodba - сделка
 policajac - полицейский
-policija / policiju / policije / policiji - полиция
+policija - полиция
 policijski - полицейский
 posao - дело
 poslodavac - работодатель
-poslovni / poslovne / poslovnih / poslovanja / poslovanje - бизнес
+poslovanje - бизнес
 postotak - процент
-poter / potera - погоня
+potera - погоня
 potraga - погоня
 potrošač - потребитель
 pozicija - позиция
@@ -1077,13 +1034,12 @@ prevodilac - переводчик
 prijava - заявление
 prijem - приём
 proba - проба
-procenat / procenata - процент
-prodavac / prodavač / prodavačica - продавец
-produkcija / produkciju / produkciji - производство
+procenat - процент
+prodavac - продавец
+produkcija - производство
 profesija - профессия
-profesor / profesora - профессор
+profesor - профессор
 proizvod - продукт
-projekat / projekta / projektu - проект
 provera - проверка
 proveravati - проверять
 rade - работают
@@ -1119,9 +1075,9 @@ sudnica - зал суда
 sudu - в суд
 suradnik - сотрудник
 suđenje - судебный процесс
-sveštenik / sveštenika - священник
+sveštenik - священник
 tegla - стеклянная банка
-tehnika / tehniku / tehnike - техника
+tehnika - техника
 tehničar - техник
 termin - срок
 trgovački - торговый
@@ -1130,24 +1086,21 @@ tvornica - фабрика
 tvrtka - фирма
 udarati - бить
 udes - несчастный случай
-ugovor / ugovora / ugovoru - договор
-umetnik / umetnika / umetnici - художник
 urednik - редактор
 uverenje - удостоверение
-učitel / učitelj / učitelja / učiteljica - учитель
-vojna / vojno - военнослужащий
+učitelj - учитель
+vojni - военнослужащий
 vojnik - солдат
-vojska / vojsku / vojske / vojsci - армия
+vojska - армия
 vrtlar - садовник
-zadatak / zadataka - задание
-zadaća / zadatak / zadatke - задача
+zadatak - задание
 zanimanje - профессия
 zapeo - застрял
 zapovest - приказ
 zavod - завод
 zla - злая
 zvaničnik - служащий
-čistač / čistačica - уборщик
+čistač - уборщик
 čuvar - охранник
 šef - шеф
 štampa - пресса
@@ -1158,34 +1111,32 @@ zvaničnik - служащий
 adresar - адресная книга
 atlas - атлас
 atomska - атомная бомба
-biblioteci / biblioteku / biblioteka / biblioteke - библиотека
+biblioteka - библиотека
 biti - быть
-diplomat / diplomata - дипломат
-diplomu / diploma - диплом
+diplomat - дипломат
 dnevnik - дневник
 domaćinstvo - домашнее хозяйство
 drška - ручка
 držač - держатель
 dugme - кнопка
-engleski / engleske / englesku / engleska / engleskog - английский
+engleski - английский
 fajl - файл
 fiks - навязчивая идея
 fini - тонкий
-formacija / formacije - формация
+formacija - формация
 formi - форма
 formiraju - формируют
-formiranje / formiranja - формирование
+formiranje - формирование
 formirati - формировать
 formula - формула
 formular - формуляр
-francuski / francuske / francuska / francusku / francuskoj - французский
+francuski - французский
 globus - глобус
 hemija - химия
-ideja / ideju - идея
 institucija - институт
-institut / instituta / institutu - институт
-ispit / ispita - экзамен
-istoriji / istoriju / istorija / istorije - история
+institut - институт
+ispit - экзамен
+istorija - история
 javiti - дайте мне знать
 jezik - язык
 kako - как
@@ -1193,11 +1144,11 @@ kalendar - календарь
 kamera - камера
 klasa - класс
 klasik - классик
-klasični / klasične - классический
-knjigu / knjiga / knjizi - книга
+klasičan - классический
+knjiga - книга
 književnost - литература
 književnosti - литература
-koledž / koledžu / koledža - колледж
+koledž - колледж
 krpa - тряпка
 laptop - ноутбук
 lekcija - урок
@@ -1205,32 +1156,26 @@ lekcije - уроки
 linija - линейка
 mark - марка
 marker - маркер
-matematike / matematika - математика
+matematika - математика
 matični - материнский
 mentalitet - склад ума
 metalno - металлическое
-metod / metoda / metodom - метод
 naučiti - выучить, научиться | Naučio sam. — Я выучил.
-nemački / nemačke / nemačkog / nemačkih - немецкий
-novine / novina / novinama - газета
-oblik / obliku / oblika / obličje - форма
+nemački - немецкий
+novina - газета
+oblik - форма
 obuka - учёба
-ocenu / ocena / ocenom - оценка
 odgovarati - отвечать | Odgovaram na pitanje. — Я отвечаю на вопрос.
 odgovor - ответ
 odgovorio - ответил
 odgovoriti - ответить
 odgovornost - ответственность
-odluka / odluku - решение
 odmor - перерыв
 odora - одеяние
 ogranak - ответвление
-olovku / olovka - карандаш
 pamtiti - помнить
-papir / papira - бумага
 petica - пятёрка
 pisati - писать | Pišem pismo. — Я пишу письмо.
-pitanje / pitanju - вопрос
 plakat - плакат
 plakati - плакать | Ona plače. — Она плачет.
 poludeti - сойти с ума
@@ -1238,10 +1183,9 @@ pomeriti - передвинуть
 ponavljati - повторять
 poruka - сообщение
 poziv - звонок
-predmet / predmeta - предмет
-procenu / procena / procene - оценка
+predmet - предмет
+procena - оценка
 prodavnica - магазин
-program / programa / programu - программа
 programer - программист
 proći - сдать экзамен
 pročitati - читать
@@ -1249,71 +1193,65 @@ raspored - расписание
 računati - считать
 rečnik - словарь
 rešavanje - решение
-rešenje / rešenja - решение
 rit - зад
 rođeni - родной
 sat - час
 satima - часами
 seminar - семинар
 smernice - методические рекомендации
-softver / softvera - программное обеспечение
-strana / stranica / stranicu / stranici - страница
+softver - программное обеспечение
+strana - страница
 student - студент
 studentkinja - студентка
 sunđer - губка
 sveska - тетрадь
 sveučilište - университет
 tip - тип
-torbu / torba - сумка
 tržište - рынок
 uniforma - униформа
 univerzitet - университет
 ured - канцелярия
 usna - губа
 uspomena - воспоминание
-učenik / učenje / učenika / učenica - ученик
+učenik - ученик
 učionica - класс
 učiti - учить (что-то) | Učim srpski. — Я учу сербский.
 veli - говорит
 vladar - правитель
 zaboraviti - забыть | Zaboravio sam reč. — Я забыл слово.
-znanje / znanja - знание
+znanje - знание
 znati - знать | Znam odgovor. — Я знаю ответ.
-časopis / časopisa / časopisu - журнал
+časopis - журнал
 čitati - читать | Čitam knjigu. — Я читаю книгу.
 školska klupa - парта
 školski - школьный
-školu / školi / škola - школа
+škola - школа
 
 # Тема: 🛒 Магазины и деньги
 akcija - акция
 berza - биржа
-bogatstvo / bogatstva - богатство
+bogatstvo - богатство
 carina - таможня
-cenu / cena - цена
 dinar - динар
 dolar - доллар
 dolazak - приход
 doprinos - вклад
 dostava - доставка
-draga / dragi - дорогой
+draga - дорогой
 dug - долг
 dućan - лавка
 dužina - длина
 dužnost - долг
 europa - европа
-evra / evro - евро
+evro - евро
 evrope - европа
-evropski / evropske / evropska / evropskog / evropskom - европейский
+evropski - европейский
 investicija - инвестиция
-isporuku / isporuka / isporuke - доставка
 izlog - витрина
 kapacitet - вместимость
 kiosk - киоск
 klupa - скамья
-kredit / kredita - кредит
 kupovati - покупать | Kupujem hleb. — Я покупаю хлеб.
-kupovinu / kupovina / kupovine - покупка
 kusur - сдача
 menjati - менять
 mesara - мясная лавка
@@ -1321,46 +1259,42 @@ namirnica - пищевой продукт
 ništarija - ничтожество
 novčanik - бумажник
 novčić - мелкая монета
-padobran / padobranac - парашют
+padobran - парашют
 paket - пакет
 paklica - пачка
-par / para - пара
 parada - парад
 paradoks - парадокс
 paragraf - параграф
 paraliza - паралич
 parazit - паразит
 pekara - булочная
-plati / platiti / plaćati - платить
+platiti - платить
 plaćanje - оплата
 podešavanje - настройка
 popust - скидка
 poreska - налоговая
-porez / poreza - налог
 pozajmiti - взять в долг
 preduzetnik - предприниматель
-prihod / prihoda - доход
-prodaja / prodaji - продажа
 prodaja - продажа
 prodavati - продавать | On prodaje auto. — Он продаёт машину.
 produkt - продукт
 proizvesti - произвести
 proizvoditi - производить
 proizvodnja - производство
-proizvođač / proizvođača / proizvođači - производитель
+proizvođač - производитель
 promena - изменение
 promenu - изменение
 rasprodaja - распродажа
 reklama - реклама
 rublja - рубль
 sef - сейф
-siromaštvo / siromaštva - бедность
+siromaštvo - бедность
 sitnica - мелочь
 skup - дорогой | Skupa cena. — Дорогая цена.
 supermarket - супермаркет
 trgovina - торговля
 trošak - расход
-ulog / uložak - вклад
+ulog - вклад
 uložiti - сделать вклад
 valuta - валюта
 vrednost - стоимость
@@ -1371,7 +1305,6 @@ zarada - заработок
 # Тема: 📱 Техника и связь
 akumulator - аккумулятор
 analizirati - анализировать
-analizu / analiza / analize / analizi - анализ
 antena - антенна
 aparat - аппарат
 benzin - бензин
@@ -1381,26 +1314,24 @@ bioskop - кинотеатр
 bočni - боковой
 branik - бампер
 broj - номер
-brzinu / brzina / brzine / brzinom - скорость
-datoteka / datoteku - файл
+brzina - скорость
+datoteka - файл
 dizel - дизель
 doušnik - доносчик
 dvogled - бинокль
-ekran / ekranu / ekrana - экран
+ekran - экран
 faks - факс
 fotoaparat - фотоаппарат
 haker - хакер
 inteligencija - интеллект
-internet / internetu / interneta - интернет
 isključiti - выключить | Isključi računar. — Выключи компьютер.
 isporuka - доставка
 izgladiti - сгладить
 izolacija - изоляция
 izum - изобретение
-jednostavna / jednostavne / jednostavnim - простой
+jednostavan - простой
 kabel - кабель
-kabl / kabal - кабель
-kanal / kanala / kanalu - канал
+kanal - канал
 kolo - круг
 komora - камера
 kompjuter - компьютер
@@ -1410,7 +1341,6 @@ kormilo - руль
 kotač - колесо
 koverat - конверт
 kočnica - тормоз
-kutiju / kutija / kutije / kutiji / kutica - коробка
 lula - трубка
 marka - марка
 mehanika - механика
@@ -1420,14 +1350,13 @@ monitor - монитор
 motor - мотор
 nadgledanje - мониторинг
 nafta - нефть
-najstariji / najstarija / najstarijih - старейший
-napon / napona - напряжение
+star - старейший
 naprava - устройство
 napredak - прогресс
 napreduje - прогрессирует
 napuniti - зарядить | Napuni bateriju. — Заряди батарею.
-nauk / nauka / nauke / nauku - наука
-odbrane / odbranu / odbrana / odbrani - защита
+nauk - наука
+odbrana - защита
 odraz - отражение
 oka - мера веса
 oklada - пари
@@ -1435,33 +1364,30 @@ osigurač - предохранитель
 otvoriti - открыть | Otvori fajl. — Открой файл.
 pojačalo - усилитель
 pokretač - двигатель
-poštu / pošta / pošte - почта
+pošta - почта
 praćenje - мониторинг
 predaja - передача
-prenos / prenosi - передача
 prenos - передача
 pretvoriti - конвертировать
 preuzeti - скачать | Preuzeo sam aplikaciju. — Я скачал приложение.
 pripravnik - практикант
-profil / profila - профиль
+profil - профиль
 progres - прогресс
-pronalazak / pronalazač - изобретение
+pronalazak - изобретение
 punjač - зарядное устройство
-radio / radiju / radija - радио
-ravnotežu / ravnoteže - баланс
+radio - радио
+ravnoteža - баланс
 razvoj - развитие
 računar - компьютер
-sajtu / sajta - сайт
-sen / senka - тень
+sajt - сайт
+sen - тень
 server - сервер
-signal / signala - сигнал
 sigurnost - безопасность
 slušalica - наушник
 snimak - снимок
 sobe - комнаты
 spoljašnji - внешний
-spoljni / spoljne / spoljnih - внешний
-spor / spora - спор
+spoljni - внешний
 srce - сердце
 staklena - стеклянная
 staklenik - теплица
@@ -1472,64 +1398,61 @@ strana - сторона
 sunčev - солнечный
 svetlosni - световой
 tehničke - технический
-telefon / telefona / telefonom - телефон
 telefonska - телефонная
 telegram - телеграмма
 teleskop - телескоп
-televiziji / televiziju / televizije / televizija - телевидение
+televizija - телевидение
 televizijski - телевизионный
 televizor - телевизор
-teorija / teoriju / teorije / teoriji - теория
 točak - колесо
 transfer - передача
 ugasiti - погасить
 upaliti - включить
-uređaj / uređaja / uređaje / uređajima - устройство
+uređaj - устройство
 vesti - вести
 vetrobran - ветровое стекло
 videlo - свет
-virus / virusa - вирус
+virus - вирус
 zatvoriti - закрыть | Zatvori program. — Закрой программу.
-zaštitu / zaštite / zaštita - защита
+zaštita - защита
 znanost - наука
 čaše - стаканы
 štampač - принтер
 
 # Тема: ✈️ Путешествия и отдых
 cirkus - цирк
-crkvi / crkva - церковь
-crkvu / crkva - храм
+crkva - церковь
+crkva - храм
 domovina - родина
 doček - встреча
-dvor / dvorac - дворец
-gradski / gradske / gradsko - городской
-granica / granicu - граница
+dvor - дворец
+gradski - городской
+granica - граница
 grob - могила
-groblju / groblja - кладбище
+groblje - кладбище
 grobnica - гробница
-hotel / hotelu - отель
+hotel - отель
 hram - храм
 htela - хотела
-igračke / igračka - игрушки
+igračka - игрушки
 inostranstvo - заграница
 izlet - экскурсия
-kampanju / kampanje / kampanja / kampanji - кампания
-kampusu / kampusa - кампус
+kampanja - кампания
+kampus - кампус
 klima - климат
-klimatske / klimatsko - климатический
+klimatski - климатический
 kompas - компас
 koncert - концерт
 mrtvački - гробовой
-muzej / muzeju / muzeja - музей
 odlazak - отъезд
 otići - уехать | Otišao je juče. — Он уехал вчера.
 palata - палата
-palate / palata - дворец
+palata - дворец
 pansion - пансион
 piknik - пикник
 pitati - спросить | Pitam za put. — Я спрашиваю дорогу.
 platiti - оплатить | Platio sam karticom. — Я оплатил картой.
-plaži / plažu / plaže / plaža - пляж
+plaža - пляж
 poklon - подарок
 polazak - отправление
 poternica - розыск
@@ -1538,11 +1461,10 @@ praznik - праздник
 prisutan - присутствующий
 putovati - путешествовать | Putujem u Srbiju. — Я путешествую в Сербию.
 sanatorijum - санаторий
-sastanak / sastanku / sastanka / sastanke - встреча
 spektakl - зрелище
-spomenik / spomenika - памятник
+spomenik - памятник
 suvenir - сувенир
-tendenciju / tendencija - тенденция
+tendencija - тенденция
 turista - турист
 turizam - туризм
 tvrđava - крепость
@@ -1550,31 +1472,30 @@ vezan - связанный
 želela - хотела
 
 # Тема: ⏰ Числа, время и меры
-april / aprila / aprilu - апрель
+april - апрель
 avgust - август
 bezbroj - очень много
 blisko - близко
 blizak - близкий
 centa - центнер
 centimetar - сантиметр
-dalek / daleki - далёкий
+dalek - далёкий
 daljinu - расстояние
-današnji / današnje - сегодня
-datum / datuma - дата
-decembra / decembar / decembru - декабрь
+današnje - сегодня
+datum - дата
+decembar - декабрь
 dimenzija - размер
 dohvat - расстояние досягаемости
-dubine / dubina - глубина
-dubok / duboko / duboke - глубокий
-dužine / dužina / dužinu - длина
-dva / dve - два
+dubina - глубина
+dubok - глубокий
+dva - два
 dve - две
 dvojica - двое
-ere / eri - эпоха
-februar / februara / februaru - февраль
+era - эпоха
+februar - февраль
 frekvencija - частота
 gde - где
-godišnje / godišnjeg - ежегодно
+godišnje - ежегодно
 gram - грамм
 gramofon - граммофон
 hiljada - тысяча
@@ -1582,18 +1503,18 @@ hip - мгновение
 ikada - когда-либо
 iznenada - внезапно
 iznos - сумма
-januar / januara - январь
-jedan / jedna / jedno / jedne / jedni - один
+januar - январь
+jedan - один
 jednom - один раз
-jul / jula - июль
+jul - июль
 juče - вчера
 kadgod - иногда
-kasno / kasnih / kasnog - поздно
+kasno - поздно
 kašnjenje - опоздание
 kilo - килограмм
 kilogram - килограмм
 kilometar - километр
-količinu / količina / količinama - количество
+količina - количество
 litar - литр
 maj - май
 malo - мало
@@ -1602,36 +1523,36 @@ mera - мера
 mesečno - ежемесячно
 mili - милли
 milijarder - миллиардер
-milijardi / milijarda - миллиард
+milijarda - миллиард
 milijun - миллион
 milimetar - миллиметр
-milion / miliona - миллион
+milion - миллион
 milioner - миллионер
 minut - минута
 mnogi - многие
-mnogo / mnogi / mnoge / mnoga / mnogih - много
+mnogo - много
 momenat - момент
 nadaleko - далеко
 našla - нашла
-nedelje / nedelju / nedelja / nedeljom - воскресенье
+nedelja - воскресенье
 nijednom - ни разу
-nikad / nikada - никогда
+nikad - никогда
 nizak - низкий
-novembra / novembar / novembru - ноябрь
+novembar - ноябрь
 odjedanput - сразу
 okolina - окрестность
 okrugla - круглая
 okruženje - окружение
-oktobra / oktobar / oktobru - октябрь
+oktobar - октябрь
 opklada - пари
 osam - восемь
 par - пара
-period / periodu - период
+period - период
 petak - пятница
 plitak - мелкий
-polovina / polovine / polovini - половина
+polovina - половина
 ponekad - иногда
-porodice / porodicama - семьи
+porodica - семьи
 porodici - к семье
 posle - позже
 postepeno - постепенно
@@ -1646,11 +1567,11 @@ razmak - расстояние
 sada - сейчас
 sedam - семь
 sekund - секунда
-septembra / septembar / septembru - сентябрь
+septembar - сентябрь
 singl - холостой
 sredina - середина
 stotka - сотня
-subotu / subota - суббота
+subota - суббота
 suma - сумма
 sutra - завтра
 svagda - всегда
@@ -1665,9 +1586,8 @@ tona - тонн
 trajekt - паром
 tren - миг
 trenirati - тренировать
-trenutak / trenutku / trenutka - момент
-trenuće / trenutak - мгновение
-treća / treću / trećem / trećoj - третий
+trenutak - момент
+trenutak - мгновение
 treći - третий
 tri - три
 trio - трио
@@ -1678,18 +1598,18 @@ utorak - вторник
 uvek - всегда
 uveliko - значительно
 uzak - узкий
-vek / veka / veku - век
-vekova / vekovima - века
+vek - век
+vek - века
 veličina - величина
-veličine / veličina / veličinu - размер
+veličina - размер
 zimi - зимой
 časak - миг
 često - часто
 četiri - четыре
 šesti - шестой
 šestorica - шестеро
-širine / širina - ширина
-širok / široko / široka / široke / široku - широкий
+širina - ширина
+širok - широкий
 živa - живая
 
 # Тема: 😊 Чувства, характер и общение
@@ -1706,8 +1626,8 @@ cmok - поцелуй
 dar - дар
 debil - дурак
 delimično - частично
-delom / delovi / delova / delovima - части
-deo / del / delu / delom - часть
+deo - части
+deo - часть
 dika - гордость
 diplomirao - закончил
 dobrodošli - добро пожаловать
@@ -1716,8 +1636,8 @@ dobrovoljac - доброволец
 doduše - правда
 dosada - досада
 drskost - дерзость
-duh / duha - дух
-energije / energiju / energija / energijom - энергия
+duh - дух
+energija - энергия
 gaćice - трусики
 glasine - слухи
 glasnik - вестник
@@ -1727,7 +1647,7 @@ glupost - глупость
 gnev - гнев
 gol - голый
 govoriti - говорить | Govorim malo srpski. — Я немного говорю по-сербски.
-heroj / heroja - герой
+heroj - герой
 hrabar - смелый, храбрый
 hrabrost - храбрость
 hrabrosti - храбрость
@@ -1737,11 +1657,11 @@ hvala - похвала
 ide - идёт
 imbecil - дурак
 inat - упрямство
-interes / interesa - интерес
+interes - интерес
 interesovati - интересовать
 ispričao - сказал
 istina - истина
-izdaja / izdajica - измена
+izdaja - измена
 izraditi - обмануть
 izvinjenje - извинение
 junak - герой
@@ -1752,16 +1672,16 @@ krelac - дурак
 krivica - вина
 krivina - кривизна
 kukavičluk - трусость
-laž / laži / laže / laža - ложь
+laž - ложь
 lažov - лжец
 lenj - ленивый
-ljubav / ljubavi - любовь
+ljubav - любовь
 ljubavlju - с любовью
 ljubazan - любезный, вежливый
 ljubiti - целовать
 ljubomora - ревность
 ljubomoran - ревнивый
-ljut / ljuta - злой
+ljut - злой
 ljuti - злой
 ljutnja - злоба
 ludak - сумасшедший
@@ -1770,12 +1690,12 @@ ludost - безумие
 mentol - дурак
 veselje - веселье
 milost - милость
-mir / miru - мир
+mir - мир
 miran - спокойный
 miro - миро
-moral / morala - мораль
+moral - мораль
 moron - дурак
-mrzeti / mrziti - ненавидеть | Mrzim to. — Я это ненавижу.
+mrziti - ненавидеть | Mrzim to. — Я это ненавижу.
 mržnja - ненависть
 muškost - мужество
 naterati - заставить
@@ -1800,8 +1720,8 @@ osigurati - страховать
 pamet - разум
 pametan - умный
 parfem - духи
-pazi / pažnju / pažnja / pažnje - внимание
-plač / plače - плач
+pažnja - внимание
+plač - плач
 plašiti - пугать
 pohvala - похвала
 poljubac - поцелуй
@@ -1810,24 +1730,22 @@ pomagač - помощник
 pomirenje - примирение
 pomoći - помочь
 pomoć - помощь
-pomoćnik / pomoćnica - помощник
+pomoćnik - помощник
 ponos - гордость
 ponosan - гордый
 ponuditi - предложить
-ponudu / ponuda / ponudi / ponude - предложение
-poveren / poverenje - доверие
+ponuda - предложение
+poverenje - доверие
 povrediti - ранить
 pozor - внимание
 poštenje - честность
 pravda - справедливость
-pravde / pravda - справедливость
 praviti - делать
 pravnik - правовед
-predlog / predloga - предложение
 predstavljanje - презентация
 prevara - обман
 prevarant - обманщик
-prijateljstvo / prijateljstva - дружба
+prijateljstvo - дружба
 pripovedač - рассказчик
 pristanak - согласие
 pružiti - предложить
@@ -1841,7 +1759,6 @@ razum - разум
 rekao - сказал
 rekli - сказал
 reći - сказать
-rečenica / rečenicu / rečenice - предложение
 rečeno - сказал
 saglasnost - согласие
 sala - зал
@@ -1849,7 +1766,7 @@ saučesnik - соучастник
 saučesništvo - соучастие
 saučešće - соболезнование
 savest - совесть
-savet / saveta / savete / savetu - совет
+savet - совет
 savetnik - советник
 seta - печаль
 skromnost - скромность
@@ -1859,9 +1776,9 @@ smeh - смех
 smeju - смеются
 smejurija - смехота
 snagom - с силой
-sovjetski / sovjetskog - советский
+sovjetski - советский
 sposobnost - способность
-sreća / srećom - счастье
+sreća - счастье
 srećan - счастливый
 stid - стыд
 stidljiv - застенчивый
@@ -1874,17 +1791,17 @@ svađa - ссора
 svemir - вселенная
 svest - сознание
 taktika - тактика
-talent / talenat - талант
+talenat - талант
 terati - гнать
-tih / tiho - тихий
+tih - тихий
 trema - волнение
 tužan - грустный, печальный
 umoran - усталый
 upornost - упорство
-uslugu / usluge / usluga / uslugama - услуга
-učesnik / učesnici / učesnika - участник
+usluga - услуга
+učesnik - участник
 učestvovati - участвовать
-učešće / učešća - участие
+učešće - участие
 užitak - наслаждение
 varalica - мошенник
 varka - обман
@@ -1899,7 +1816,6 @@ vrlina - добродетель
 zabava - забава
 zabavno - весело
 zahvaljivati - благодарить
-zakon / zakonu - закон
 zaljubljen - влюблённый
 zao - злой
 zapadni - западный
@@ -1915,8 +1831,8 @@ zlikovac - злодей
 žaljenje - жалость
 žalost - печаль
 živ - живой
-život / životu / životom - жизнь
-životni / životnu - жизнь
+život - жизнь
+životni - жизнь
 
 # Тема: 🔗 Служебные слова
 aja - нет
@@ -1931,7 +1847,7 @@ kao - словно
 kog - кого
 koje - которые
 koji - который
-mal / malo - чуть не
+mala - чуть не
 manje - меньше
 mog - мой
 moj - мой
@@ -1944,14 +1860,14 @@ nje - её
 njega - его
 njih - их
 nju - её
-oni / one - они
+oni - они
 ono - оно
-ove / ovi - эти
+ovaj - эти
 ovo - этот
-popreko / poprečice - поперёк
+popreko - поперёк
 sav - весь
 sme - можно
-sve / svi / sva / svu - все
+sve - все
 svi - все до одного
 onaj - тот
 tik - как раз
@@ -1979,7 +1895,7 @@ desiti - случилось
 dignuti - поднять
 dirati - трогать
 dizati - поднимать
-dobiti / dobiju - получить
+dobiti - получить
 dodati - добавлять
 dohvatiti - достать
 dolaziti - приезжать
@@ -2103,7 +2019,7 @@ proveriti - проверить
 proširiti - расширять
 pucati - стрелять
 puknuti - лопнуть
-pusti / pustite / pustiti - отпустить
+pustiti - отпустить
 raditi - делать
 rasturiti - разгромить
 razbiti - разбить
@@ -2111,7 +2027,7 @@ razgovarati - разговаривать
 razlikovati - различать
 razljutiti - рассердить
 razočarati - разочаровать
-razumeti / razumevati - понимать | Ne razumem. — Я не понимаю.
+razumeti - понимать | Ne razumem. — Я не понимаю.
 rešavati - разрешать
 rizikovati - рисковать
 sarađivati - сотрудничать
@@ -2148,8 +2064,8 @@ ubiti - убить
 udariti - ударить
 uhvati - поймай
 uhvatiti - поймать
-uključiti / uključite / uključivati - включить | Uključi telefon. — Включи телефон.
-ukloniti / uklonite - удалять
+uključiti - включить | Uključi telefon. — Включи телефон.
+ukloniti - удалять
 umreti - умереть
 uništi - уничтожь
 upasti - ворваться
@@ -2179,7 +2095,7 @@ zapamtiti - запомнить
 zaplakati - заплакать
 zaspati - заснуть
 zauzeti - занять
-zaštiti / zaštititi - защищать
+zaštititi - защищать
 značiti - значить
 zvati - звать / звонить | Zovem te. — Я тебя зову.
 čekati - ждать | Čekam te. — Я тебя жду.
@@ -2187,114 +2103,113 @@ zvati - звать / звонить | Zovem te. — Я тебя зову.
 čuti - слышать | Čujem muziku. — Я слышу музыку.
 čuvati - хранить
 šokirati - шокировать
-želeti / želiti - желать | Želim kafu. — Я хочу кофе.
+želeti - желать | Želim kafu. — Я хочу кофе.
 živeti - жить | Živim u Beogradu. — Я живу в Белграде.
 
 # Тема: 🎨 Прилагательные общего значения
 aktivna - действующая
 american - американский
-američke / američka / američku / američko / američkih - американский
+američki - американский
 anestetik - обезболивающее
 arapski - арабский
 automatsko - автоматический
 beli - белый
 bliži - ближний
-blu / blue - синий
+blu - синий
 boja - цвет
 bolju - лучший
 britanski - британский
-britanski / britanske / britanska / britanskog / britanskih - британский
 brz - быстрый | Brz voz. — Быстрый поезд.
 buduće - будущее
 budući - будущее
 budućnost - будущее
 budućnosti - будущее
 crno - чёрное
-demokratski / demokratske - демократический
-digitalni / digitalne - цифровой
+demokratski - демократический
+digitalni - цифровой
 direktan - прямой
-divlje / divlji - дикий
+divlji - дикий
 dnevni - дневной
 dnevno - дневной
-dobar / dobra / dobru / dobrim / dobrom - хороший | Dobar dan. — Добрый день.
+dobar - хороший | Dobar dan. — Добрый день.
 dobijanje - получение
-donji / donje / donjem / donjeg - нижний
+donji - нижний
 doživotna - пожизненная
-drevni / drevne - древний
+drevan - древний
 državno - государственное
 dugačke - длинная
-dvostruko / dvostruki / dvostrukim - двойной
-ekonomski / ekonomske / ekonomska / ekonomskih / ekonomskog - экономический
-električni / električne / električna / električnu / električnih - электрический
+dvostruk - двойной
+ekonomski - экономический
+električan - электрический
 figurativno - переносное
 fina - изящная
-fizičke / fizičko / fizička / fizičkih - физический
+fizički - физический
 fosil - ископаемое
 gadura - гадина
 gala - гала
-generalni / generalnog - общий
+generalan - общий
 genetski - генетический
 genije - гений
-glavno / glavnog - основной
+glavni - основной
 glumi - играет
 gluv - глухой
 gorivo - горючее
-gornji / gornje / gornjem / gornjeg - верхний
+gornji - верхний
 govoreći - говорящий
-građanski / građanskog - гражданский
-grčki / grčke / grčkoj - греческий
+građanski - гражданский
+grčki - греческий
 gvozdena - железная
 hemijske - химический
 hladan - холодный | Hladna voda. — Холодная вода.
 holandski - голландский
 hrana - еда
-indijski / indijska / indijske / indijskog / indijskom - индийский
+indijski - индийский
 insekt - насекомое
-irske / irski / irsku - ирландский
+irski - ирландский
 iskren - искренний
-istorijski / istorijske / istorijskog / istorijskih / istorijskim - исторический
-italijanski / italijanskog - итальянский
+istorijski - исторический
+italijanski - итальянский
 ivice - края
 iza - за
-japanski / japanske / japanska / japanskog - японский
+japanski - японский
 jato - стая
 jednako - в равной степени
 jeftin - дешёвый | Jeftina karta. — Дешёвый билет.
 jezgro - ядро
 još - ещё
 kanadski - канадский
-katolička / katolički - католическая
+katolički - католическая
 kej - набережная
-kineski / kineska / kineske - китайский
+kineski - китайский
 klinički - клинический
 klozet - уборная
 koma - запятая
 komentar - комментарий
-komercijalni / komercijalne - коммерческий
-kraljevski / kraljevska / kraljevskog - королевский
+komercijalan - коммерческий
+kraljevski - королевский
 lagano - легко
 lep - хороший
 letnji - летний
 lisica - лиса
-loš / loše / loša / lošeg - плохой | Loše vreme. — Плохая погода.
+loš - плохой | Loše vreme. — Плохая погода.
 malen - маленький | Malen pas. — Маленькая собака.
 masna - масляная
 masovna - массовое
-medicinski / medicinske / medicinsku - медицинский
+medicinski - медицинский
 mehanički - механический
 merkur - Меркурий
 miraz - приданое
-mlad / mladi / mlade / mladog - молодая
+mlad - молодая
 mokar - промокший
 morfijum - морфий
-morski / morskog / morskih - морской
-muški / muške - мужской
+morski - морской
+muški - мужской
 naivan - наивный
 najbolja - лучший
-najbolje / najboljeg / najboljim - лучшее
+dobar - лучшее
 najmanje - наименее
 najnoviji - новейший
-najvažnije / najvažnija / najvažniji / najvažnijih - самое важное
+važan - самое важное
 nalik - похожий
 naopako - превратное
 napadač - нападающий
@@ -2307,49 +2222,48 @@ nestao - исчезнувший
 neudata - незамужняя
 nešto - что-то
 niko - никто
-norveški / norveškoj - норвежский
+norveški - норвежский
 nov - новый | Nov telefon. — Новый телефон.
 novo - новая
-noćne / noćni - ночной
+noćni - ночной
 nuklearna - ядерная
 obalska - каботажное
 odlučan - решающий
-ograničen / ograničena / ograničeno / ograničeni / ograničene - ограниченное
-opšte / opštim - общий
+ograničiti - ограниченное
 opšti - общий
 organski - органический
 osnovni - основной
 ozbiljan - искренний
 pali - пали
 pametni - умная
-pečenje / pečenka / pečenica - жаркое
+pečenje - жаркое
 pobedom - победой
 pod - под
 podatak - данное
 podelio - разделил
 pokoj - покой
-politički / politička / političku / političkih / političkim - политический
+politički - политический
 pop - священник
 poslastica - сладкое
-poslednji / poslednje / poslednja / poslednju / poslednjeg - последний
+poslednji - последний
 počevši - начиная
 počinje - начиная
 prateći - следующий
 pravi - настоящий
-pravni / pravne - юридический
+pravni - юридический
 pravog - настоящий
-prazan / prazna - пустой
+prazan - пустой
 prazna - пустая
 pred - перед
-prednji / prednje - передний
+prednji - передний
 prelaze - пересекая
 prelepe - красивая
-prešli / prešla - прошедший
+preći - прошедший
 prizemlje - первый этаж
 prljav - грязный | Prljave cipele. — Грязная обувь.
 proseku - среднее
-prosečna / prosečnom - средний
-prosjak / prosjače - нищий
+prosečan - средний
+prosjak - нищий
 prošao - прошедший
 prošle - на прошлой
 prošlost - прошлое
@@ -2359,8 +2273,7 @@ ranije - ранее
 realnom - настоящий
 redak - редкий
 redov - рядовой
-retka / retke / retki - редкий
-rimski / rimskog - римский
+rimski - римский
 robota - барщина
 roj - рой
 rukom - рукой
@@ -2370,41 +2283,41 @@ scenarija - сценария
 scenario - сценарий
 siromašan - нищий
 sladoled - мороженое
-sledeće / sledeća / sledeću / sledećeg / sledećem - следующее
+sledeći - следующее
 sledeći - следующий
-slep / slepac - слепой
-sličan / slične / slični / slična / sličnu - похожий
-sloj / sloja - слой
+slep - слепой
+sličan - похожий
+sloj - слой
 smešno - смешной
-specifičan / specifične / specifičnih / specifičnim - специфический
+specifičan - специфический
 sporedna - второстепенная
-srednje / srednju / srednja / srednji - средний
+srednji - средний
 stabilna - стабильная
 stani - постой
 stražar - часовой
 strog - строгий
-stvarne / stvarnom - настоящий
+stvaran - настоящий
 subjekat - подлежащее
 svadbena - свадебная
 svemogući - всемогущий
-sveta / svetog - святой
+svet - святой
 svetlost - свет
 svetska - мировой
 taj - тот
-takav / takva / takvu / takvo / takvi - такой
+takav - такой
 tehnološki - технологический
 teška - тяжёлая
 teže - труднее
 tobom - тобой
 topao - тёплый | Topao dan. — Тёплый день.
 trajati - длиться
-trenutni / trenutna - текущий
+trenutan - текущий
 trgovinski - торговый
 trudna - беременная
 turski - турецкий
 uključujući - включая
-univerzum / univerzuma / univerzumu - вселенная
-unutrašnje / unutrašnji / unutrašnja / unutrašnjih / unutrašnjeg - внутренний
+univerzum - вселенная
+unutrašnji - внутренний
 upravnik - управляющий
 usporeno - замедленно
 uzimajući - принимая
@@ -2416,18 +2329,18 @@ vodeći - ведущий
 vodećih - ведущий
 voditelj - ведущий
 vratilo - вал
-zadnji / zadnjak - задний
-zajednički / zajednička / zajedničke / zajedničkog / zajedničkim - общий
+zadnji - задний
+zajednički - общий
 zastoj - застой
 zatvorite - закройте
 zimski - зимний
-zlatni / zlatne / zlatnu / zlatan - золотой
+zlatan - золотой
 čaj - чай
 čist - чистый | Čista soba. — Чистая комната.
 šampanjac - шампанское
-škotske / škotski - шотландский
+škotski - шотландский
 šljunak - гравий
-španski / španske / španskog - испанский
+španski - испанский
 švedskoj - шведский
 ženski - женский
 žestok - резкий
@@ -2437,7 +2350,7 @@ zlatni / zlatne / zlatnu / zlatan - золотой
 apsolutno - абсолютно
 avokado - авокадо
 besnilo - бешенство
-besplatno / besplatan / besplatne - бесплатно
+besplatno - бесплатно
 bezbedno - безопасно
 blago - хорошо
 blagoslov - благословение
@@ -2449,10 +2362,10 @@ dajući - давая
 davno - давно
 definitivno - определенно
 desno - направо
-domino / domine - домино
+domino - домино
 dosadno - скучно
 dostojanstvo - достоинство
-dovoljno / dovoljna / dovoljan - достаточно
+dovoljno - достаточно
 državljanstvo - гражданство
 džez - джаз
 efikasno - эффективно
@@ -2479,7 +2392,7 @@ kakao - какао
 kazino - казино
 kongo - конго
 korito - русло
-kraljevstvo / kraljevstva / kraljevstvu - королевство
+kraljevstvo - королевство
 kratko - недолго
 krivokletstvo - клятвопреступление
 levo - налево
@@ -2490,7 +2403,7 @@ mentalno - умственно
 mesto - место
 međusobno - взаимно
 milo - приятно
-ministarstvo / ministarstva - министерство
+ministarstvo - министерство
 mnoštvo - множество
 mrtvo - мёртвое
 nadesno - вправо
@@ -2508,20 +2421,20 @@ nedavno - недавно
 nedovoljno - недостаточно
 nekoliko - немного
 nemarno - небрежно
-nepoštovane / nepoštovanje - неуважение
+nepoštovanje - неуважение
 neprestano - постоянно
 nerado - неохота
 nesumnjivo - несомненно
 neverovatno - невероятно
 nezavisno - независимо
 objavio - опубликовано
-odavno / odavna - давно
-odsustvo / odsustvu - отсутствие
+odavno - давно
+odsustvo - отсутствие
 obala - берег
 omogućio - обеспечил
 opasno - опасно
 opomena - предупреждение
-osnov / osnovu / osnovi / osnova / osnovao - основа
+osnov - основа
 očinstvo - отцовство
 oštro - резко
 paziti - следить
@@ -2545,7 +2458,7 @@ prihvatio - принято
 prijatno - приятно
 prirodno - естественно
 pristao - согласился
-prisustvo / prisustva - присутствие
+prisustvo - присутствие
 proizveo - произвёл
 prokletstvo - проклятие
 proročanstvo - пророчество
@@ -2560,7 +2473,7 @@ salo - сало
 samoubistvo - самоубийство
 savršenstvo - совершенство
 sedlo - седло
-seno / senjak - сено
+seno - сено
 sestrinstvo - сестринство
 sečivo - лезвие
 sličnosti - сходство
@@ -2568,10 +2481,9 @@ smisao - значение
 smrtonosno - смертельно
 snimio - записано
 solo - соло
-srebro / srebra - серебро
-sredstvo / sredstava - средство
+sredstvo - средство
 stado - стадо
-stanovništvo / stanovništva - население
+stanovništvo - население
 starateljstvo - опекунство
 strašilo - пугало
 stvarajući - создавая
@@ -2584,7 +2496,7 @@ tornado - торнадо
 toronto - торонто
 tradicionalno - традиционно
 trajno - постоянно
-ubistvo / ubistva - убийство
+ubistvo - убийство
 ubrzo - скоро
 udesno - направо
 uhvatilo - поймало
@@ -2594,12 +2506,12 @@ ulevo - налево
 upravni - правление
 uputstvo - наставление
 uskoro - скоро
-uslov / uslove / uslovi / uslova / uslovima - условие
+uslov - условие
 uspešno - успешно
 uzajamno - взаимно
 uzvodno - вверх по течению
 verno - верно
-veselo / veselje - весело
+veselo - весело
 veslo - весло
 vođstvo - руководство
 vrti - вертит
@@ -2608,7 +2520,6 @@ zabuna - смятение
 zajedno - вместе
 zakonski - законный
 zaradio - заработано
-zlato / zlata - золото
 znatno - существенно
 značajno - существенно
 zrno - зерно
@@ -3538,9 +3449,9 @@ Zovi me kasnije. - Позвони мне позже.
 beo - белый
 braon - коричневый
 crn - чёрный
-crven / crveno - красный
-plav / plava / plavi / plave / plavu - синий
+crven - красный
+plav - синий
 roze - розовый
 siv - серый
-zelen / zelenjak - зелёный
+zelen - зелёный
 žut - жёлтый

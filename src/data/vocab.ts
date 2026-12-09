@@ -71,6 +71,8 @@ function parseFile(raw: string, collection: VocabCollection): VocabTheme[] {
   const themes: VocabTheme[] = [];
   let current: VocabTheme | null = null;
 
+  const idCounts = new Map<string, number>();
+
   for (const line of raw.split(/\r?\n/)) {
     const trimmed = line.trim();
     if (!trimmed) continue;
@@ -117,7 +119,14 @@ function parseFile(raw: string, collection: VocabCollection): VocabTheme[] {
     }
     if (!isValidPair(sr, rest, current.titleRu.includes('Разговорные фразы'))) continue;
 
-    current.words.push({ id: `${current.id}:${sr}`, sr, ru: rest, example, cognate: isCognate(sr, rest) });
+    // Омонимы (одно слово, разные переводы) остаются отдельными статьями,
+    // поэтому id получает суффикс: первый сохраняет прежний id (прогресс жив).
+    const baseId = `${current.id}:${sr}`;
+    const seenTimes = (idCounts.get(baseId) ?? 0) + 1;
+    idCounts.set(baseId, seenTimes);
+    const id = seenTimes === 1 ? baseId : `${baseId}#${seenTimes}`;
+
+    current.words.push({ id, sr, ru: rest, example, cognate: isCognate(sr, rest) });
   }
 
   return themes.filter((t) => t.words.length > 0);
