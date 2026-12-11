@@ -138,7 +138,7 @@ const files = import.meta.glob('./vocab/*.txt', {
   eager: true,
 }) as Record<string, string>;
 
-const EXTRA_FILE = 'еще-больше-слов.txt';
+const EXTRA_FILE = '02_Ещё_больше_слов.txt';
 
 export const vocabThemes: VocabTheme[] = Object.entries(files)
   .filter(([path]) => !path.endsWith('00-primer.txt'))

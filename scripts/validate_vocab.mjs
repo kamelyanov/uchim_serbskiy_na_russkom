@@ -7,11 +7,11 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const VOCAB_DIR = join(process.cwd(), 'src', 'data', 'vocab');
-const CORE_FILE = 'сербско-русские_пары.txt';
-const EXTRA_FILE = 'еще-больше-слов.txt';
+const CORE_FILE = '01_Самые_употребляемые.txt';
+const EXTRA_FILE = '02_Ещё_больше_слов.txt';
 // Минимальный размер ядра: защищает от случайной обрезки файла,
 // но не мешает чистить дубли (после нормализации статей стало меньше).
-const CORE_MIN = 3400;
+const CORE_MIN = 3000;
 
 const SERB = /[a-zA-ZčćžšđČĆŽŠĐ]/;
 const CYR = /[а-яёА-ЯЁ]/;
