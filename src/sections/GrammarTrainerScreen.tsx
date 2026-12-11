@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, Target, X } from 'lucide-react';
 import type { Script } from '../types';
 import { sr } from '../lib/transliterate';
@@ -317,6 +317,10 @@ function TopicRunner({
   const [mistakes, setMistakes] = useState(0);
   const [showRule, setShowRule] = useState(false);
   const [finished, setFinished] = useState(false);
+  const nextTimer = useRef<number | null>(null);
+  useEffect(() => () => {
+    if (nextTimer.current !== null) window.clearTimeout(nextTimer.current);
+  }, []);
 
   const exercise = topic.exercises[exIdx];
   const cur = stage === 'exercise' ? exercise.tasks[taskIdx] : undefined;
@@ -357,11 +361,18 @@ function TopicRunner({
       ok = isCorrectAnswer(textInput, cur);
     }
     setChecked(ok ? 'correct' : 'wrong');
-    if (ok) setCorrectCount((n) => n + 1);
-    else setMistakes((n) => n + 1);
+    if (ok) {
+      setCorrectCount((n) => n + 1);
+      // Автопереход: «Проверить» + «Далее» в один клик
+      nextTimer.current = window.setTimeout(handleNext, 650);
+    } else setMistakes((n) => n + 1);
   };
 
   const handleNext = () => {
+    if (nextTimer.current !== null) {
+      window.clearTimeout(nextTimer.current);
+      nextTimer.current = null;
+    }
     if (stage === 'rule') {
       setStage('menu');
       return;
@@ -557,9 +568,8 @@ function TopicRunner({
         )}
 
         {cur && (
-          <div className="rounded-[28px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
+          <div key={`${exercise.id}-${cur.id}`} className="slide-up rounded-[28px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
           <TaskView
-            key={`${exercise.id}-${cur.id}`}
             exercise={exercise}
             task={cur}
             script={script}
@@ -669,6 +679,10 @@ function WeakRunner({
   const [correctCount, setCorrectCount] = useState(0);
   const [fixed, setFixed] = useState(0);
   const [finished, setFinished] = useState(false);
+  const nextTimer = useRef<number | null>(null);
+  useEffect(() => () => {
+    if (nextTimer.current !== null) window.clearTimeout(nextTimer.current);
+  }, []);
 
   const cur = tasks[pos];
 
@@ -695,10 +709,16 @@ function WeakRunner({
       setCorrectCount((n) => n + 1);
       onFixError?.(cur.grammarTopic);
       setFixed((n) => n + 1);
+      // Автопереход: «Проверить» + «Далее» в один клик
+      nextTimer.current = window.setTimeout(handleNext, 650);
     }
   };
 
   const handleNext = () => {
+    if (nextTimer.current !== null) {
+      window.clearTimeout(nextTimer.current);
+      nextTimer.current = null;
+    }
     if (pos + 1 >= tasks.length) {
       setFinished(true);
       return;
@@ -763,9 +783,8 @@ function WeakRunner({
 
       <div className="mx-auto w-full py-4 lg:w-[680px]">
         {cur && (
-          <div className="rounded-[28px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
+          <div key={`${cur.exercise.id}-${cur.task.id}-${pos}`} className="slide-up rounded-[28px] border border-border bg-card p-5 shadow-[var(--shadow-sm)]">
           <TaskView
-            key={`${cur.exercise.id}-${cur.task.id}-${pos}`}
             exercise={cur.exercise}
             task={cur.task}
             script={script}
