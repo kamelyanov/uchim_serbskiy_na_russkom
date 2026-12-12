@@ -198,6 +198,10 @@
   * {
     @apply border-border;
   }
+  button {
+    user-select: none;
+    -webkit-user-select: none;
+  }
   html {
     -webkit-tap-highlight-color: transparent;
     overflow-x: clip;

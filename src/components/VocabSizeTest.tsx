@@ -108,7 +108,7 @@ export function VocabSizeTest({ script, words, onClose }: Props) {
             <span className="text-xs tabular-nums text-muted-foreground">{index + 1}/{questions.length}</span>
           </div>
 
-          <div className="flex h-56 flex-col rounded-2xl border border-border bg-card px-6 py-6 text-center shadow-[var(--shadow-sm)]">
+          <div className="flex h-56 select-none flex-col rounded-2xl border border-border bg-card px-6 py-6 text-center shadow-[var(--shadow-sm)]">
             <p className="text-xs text-muted-foreground">Выбери перевод</p>
             <div className="flex flex-1 items-center justify-center gap-1">
               <span className="font-display text-3xl text-[hsl(var(--primary))]">{sr(current.word.sr, script)}</span>

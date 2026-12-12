@@ -268,6 +268,7 @@ export function VocabScreen({ script, learnedWords, initialMode = 'themes', onMa
     setDragX(0);
     setHintSwipe(true);
     setMode('session');
+    window.scrollTo({ top: 0 });
   };
 
   // повторение: в урок попадают только уже выученные слова
@@ -361,7 +362,7 @@ export function VocabScreen({ script, learnedWords, initialMode = 'themes', onMa
 
   if (mode === 'session' && !done) {
     return (
-      <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-4xl flex-col px-4">
+      <div className="mx-auto flex h-[calc(100dvh-6.5rem)] min-h-0 w-full max-w-xl lg:max-w-4xl flex-col px-4">
         <div className="flex items-center gap-3 pt-4 pb-2">
           <button
             type="button"
@@ -390,14 +391,14 @@ export function VocabScreen({ script, learnedWords, initialMode = 'themes', onMa
           </span>
         </div>
 
-        <div className="flex flex-1 flex-col items-center justify-center gap-4 py-4">
-          <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
+        <div className="relative flex flex-1 items-center justify-center py-4">
+          <p className="absolute left-1/2 top-4 -translate-x-1/2 whitespace-nowrap text-xs font-medium uppercase tracking-widest text-muted-foreground">
             {dir === 'sr2ru' ? 'сербский → русский' : 'русский → сербский'}
             {current?.cognate && (
               <span className="ml-2 text-[hsl(var(--gold-deep))]">· когнат</span>
             )}
           </p>
-        <div className="relative w-full max-w-[545px] mx-auto">
+        <div className="relative mx-auto h-1/2 w-full max-w-[545px]">
           {current && (
             <SpeakerButton
               text={current.sr}
@@ -417,7 +418,7 @@ export function VocabScreen({ script, learnedWords, initialMode = 'themes', onMa
               setDragX(0);
             }}
             className={cn(
-              'flex min-h-[268px] max-sm:min-h-[60vh] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-xl border border-border bg-card px-6 py-10 text-center select-none',
+              'flex h-full min-h-[220px] w-full mx-auto cursor-pointer touch-pan-y flex-col items-center justify-center gap-3 rounded-xl border border-border bg-card px-6 py-8 text-center select-none',
               revealed && 'cursor-default',
               hintSwipe && !revealed && !dragX && 'hint-swipe',
               !exitDir && 'card-enter',
@@ -634,7 +635,7 @@ export function VocabScreen({ script, learnedWords, initialMode = 'themes', onMa
                 return (
                   <li
                     key={word.id}
-                    className="flex items-start gap-2 rounded-xl border border-border bg-card px-3 py-2.5"
+                    className="flex select-none items-start gap-2 rounded-xl border border-border bg-card px-3 py-2.5"
                   >
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-2">

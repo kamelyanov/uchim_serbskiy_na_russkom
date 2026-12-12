@@ -21,6 +21,11 @@ export function ExerciseView({ exercise, script, answer, onMatchComplete }: Prop
     checked: answer.checked,
     wrongMarks: answer.wrongMarks,
   };
+  const content = getExerciseContent(exercise, shared, answer, script, onMatchComplete);
+  return <div className="select-none">{content}</div>;
+}
+
+function getExerciseContent(exercise: Exercise, shared: Pick<ExerciseAnswerState, 'checked' | 'wrongMarks'> & { script: Script }, answer: ExerciseAnswerState, script: Script, onMatchComplete: (mistakes: number) => void) {
   if (exercise.type === 'choice') {
     return <ChoiceExerciseView {...shared} exercise={exercise} selected={answer.choiceSel} onChange={answer.setChoiceSel} />;
   }
