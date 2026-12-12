@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Beaker, Check, Lightbulb, RotateCcw, X } from 'lucide-react';
+import { ArrowLeft, Beaker, Check, Lightbulb, RotateCcw } from 'lucide-react';
 import type { MorphemeBuildExercise, Script } from '../types';
 import { wordLabRoots, wordLabDistractors, otherParts, type WordLabRoot } from '../data/wordlab';
 import { MorphemeBuildExerciseView } from '../components/exercises/MorphemeBuildExercise';
 import { SpeakerButton } from '../components/SpeakerButton';
+import { ExerciseActionBar, ExerciseButton } from '../components/ExerciseActions';
 import { sr } from '../lib/transliterate';
 import { cn } from '@/lib/utils';
 import { shuffle } from '../lib/random';
@@ -314,47 +315,23 @@ function BuildRunner({
         wrongMarks={wrongMarks}
       />
 
-      <div className="sticky bottom-0 -mx-5 mt-4 border-t border-border bg-background/95 px-4 py-4 backdrop-blur">
+      <ExerciseActionBar className="mt-4">
         {checked === null ? (
-          <button
-            type="button"
-            onClick={check}
-            disabled={!canCheck}
-            className="btn-push btn-gradient w-full rounded-xl px-4 py-2.5 font-medium uppercase tracking-wide disabled:opacity-40"
-          >
+          <ExerciseButton onClick={check} disabled={!canCheck}>
             Проверить
-          </button>
+          </ExerciseButton>
         ) : checked === 'correct' ? (
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 font-medium text-[hsl(var(--success))]">
-              <Check className="h-5 w-5" aria-hidden="true" />
-              {sr(exercise.word, script)}
-            </span>
-            <button
-              type="button"
-              onClick={next}
-              className="btn-push ml-auto rounded-xl bg-[hsl(var(--success))] px-6 py-2.5 font-medium uppercase tracking-wide text-white"
-            >
-              {pos + 1 >= order.length ? 'Готово' : 'Дальше'}
-            </button>
-          </div>
+          <ExerciseButton tone="success" onClick={next}>
+            <Check className="h-5 w-5" aria-hidden="true" />
+            {sr(exercise.word, script)} · {pos + 1 >= order.length ? 'Готово' : 'Дальше'}
+          </ExerciseButton>
         ) : (
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 font-medium text-[hsl(var(--error))]">
-              <X className="h-5 w-5" aria-hidden="true" />
-              Не так
-            </span>
-            <button
-              type="button"
-              onClick={retry}
-              className="btn-push ml-auto flex items-center gap-1.5 rounded-xl bg-[hsl(var(--error))] px-6 py-2.5 font-medium uppercase tracking-wide text-white"
-            >
-              <RotateCcw className="h-4 w-4" aria-hidden="true" />
-              Повторить
-            </button>
-          </div>
+          <ExerciseButton tone="error" onClick={retry}>
+            <RotateCcw className="h-4 w-4" aria-hidden="true" />
+            Повторить
+          </ExerciseButton>
         )}
-      </div>
+      </ExerciseActionBar>
     </div>
   );
 }
@@ -461,18 +438,11 @@ function RecognizeRunner({ script }: { script: Script }) {
       </div>
 
       {picked !== null && (
-        <div className="sticky bottom-0 -mx-5 mt-4 border-t border-border bg-background/95 px-4 py-4 backdrop-blur">
-          <button
-            type="button"
-            onClick={next}
-            className={cn(
-              'btn-push w-full rounded-xl px-4 py-2.5 font-medium uppercase tracking-wide text-white',
-              picked === q.ru ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--primary))]'
-            )}
-          >
+        <ExerciseActionBar className="mt-4">
+          <ExerciseButton tone={picked === q.ru ? 'success' : 'primary'} onClick={next}>
             {pos + 1 >= questions.length ? 'Готово' : 'Дальше'}
-          </button>
-        </div>
+          </ExerciseButton>
+        </ExerciseActionBar>
       )}
     </div>
   );

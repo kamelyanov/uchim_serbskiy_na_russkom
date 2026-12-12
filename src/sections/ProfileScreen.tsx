@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, BookMarked, Dumbbell, Flame, LogOut, Palette as PaletteIcon, RotateCcw, Settings2, Target, Zap } from 'lucide-react';
+import { ArrowLeft, BookMarked, Dumbbell, Flame, Gauge, LogOut, Palette as PaletteIcon, RotateCcw, Settings2, Target, Zap } from 'lucide-react';
 import type { Progress, Script } from '../types';
 import type { AuthUser } from '../types/auth';
 import { DAILY_GOALS, type DailyGoal, type TrainerProgressStore } from '../types/profile';
@@ -21,13 +21,14 @@ interface Props {
   progress: Progress;
   onBack: () => void;
   onOpenVocab: () => void;
+  onOpenVocabTest: () => void;
   onStartWeakMarathon: () => void;
   onToggleScript: () => void;
   onSelectPalette: (palette: Palette) => void;
   onLogout: () => void;
 }
 
-export function ProfileScreen({ user, script, palette, progress, onBack, onOpenVocab, onStartWeakMarathon, onToggleScript, onSelectPalette, onLogout }: Props) {
+export function ProfileScreen({ user, script, palette, progress, onBack, onOpenVocab, onOpenVocabTest, onStartWeakMarathon, onToggleScript, onSelectPalette, onLogout }: Props) {
   const { preferences, updatePreferences } = useUserPreferences();
   const [trainerProgress] = useState<TrainerProgressStore>(loadTrainerProgress);
   const [totalTrainerTopics, setTotalTrainerTopics] = useState(0);
@@ -135,6 +136,10 @@ export function ProfileScreen({ user, script, palette, progress, onBack, onOpenV
             </div>
             <button type="button" onClick={onOpenVocab} className="text-sm font-medium text-[hsl(var(--primary))] hover:underline">Открыть</button>
           </div>
+          <button type="button" onClick={onOpenVocabTest} className="mt-3 flex w-full items-center gap-3 rounded-xl bg-[hsl(var(--tint))] px-3 py-2.5 text-left text-[hsl(var(--primary))] transition-colors hover:bg-[hsl(var(--primary)/0.12)]">
+            <Gauge className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span className="text-sm font-medium">Тест словарного запаса · 50 вопросов</span>
+          </button>
           {learnedWords.length > 0 ? (
             <ul className="mt-3 space-y-2">
               {learnedWords.slice(0, 5).map((word) => (

@@ -15,6 +15,7 @@ const CORE_MIN = 3000;
 
 const SERB = /[a-zA-ZčćžšđČĆŽŠĐ]/;
 const CYR = /[а-яёА-ЯЁ]/;
+const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1']);
 const examples = new Set(['00-primer.txt']);
 
 let errors = 0;
@@ -81,8 +82,24 @@ function checkFile(name, requireTarget) {
     const rest = line.slice(dash + 3).trim();
     const pipe = rest.indexOf(' | ');
     const ru = (pipe === -1 ? rest : rest.slice(0, pipe)).trim();
-    const example = pipe === -1 ? null : rest.slice(pipe + 3).trim();
+    let example = null;
+    let level = null;
+    if (pipe !== -1) {
+      const tail = rest.slice(pipe + 3).trim();
+      const levelSep = tail.lastIndexOf(' | ');
+      const tailEnd = levelSep === -1 ? tail : tail.slice(levelSep + 3).trim();
+      if (LEVELS.has(tailEnd)) {
+        level = tailEnd;
+        if (levelSep !== -1) example = tail.slice(0, levelSep).trim();
+      } else {
+        example = tail;
+      }
+    }
     const isPhrases = theme.includes('Разговорные фразы');
+
+    if (!level) {
+      report(name, lineNo, `нет уровня A1–C1: «${line}»`);
+    }
 
     if (!sr || !ru) {
       report(name, lineNo, `пустая часть пары: «${line}»`);

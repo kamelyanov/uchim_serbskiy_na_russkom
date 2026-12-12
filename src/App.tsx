@@ -45,7 +45,7 @@ import type { MainSection } from './components/MainMenu';
 // TTS: load voices on app start.
 initTts();
 
-type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'reading' | 'lab' | 'trainer' | 'auth' | 'profile';
+type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'vocab-test' | 'reading' | 'lab' | 'trainer' | 'auth' | 'profile';
 
 const SCRIPT_KEY = 'ucimo-srpski-script';
 const PALETTE_KEY = 'ucimo-srpski-palette';
@@ -321,6 +321,7 @@ export default function App() {
         progress={progress}
         onBack={() => setView('home')}
         onOpenVocab={() => setView('vocab')}
+        onOpenVocabTest={() => setView('vocab-test')}
         onStartWeakMarathon={startWeakMarathon}
         onToggleScript={() => setScript((s) => (s === 'latin' ? 'cyrillic' : 'latin'))}
         onSelectPalette={setPalette}
@@ -329,11 +330,12 @@ export default function App() {
     );
   } else if (view === 'grammar') {
     content = <GrammarScreen script={script} onBack={() => setView('home')} />;
-  } else if (view === 'vocab') {
+  } else if (view === 'vocab' || view === 'vocab-test') {
     content = (
       <VocabScreen
         script={script}
         learnedWords={progress.learnedWords}
+        initialMode={view === 'vocab-test' ? 'test' : 'themes'}
         onMarkLearned={markWordLearned}
         onBack={() => setView('home')}
       />
@@ -362,7 +364,7 @@ export default function App() {
   }
 
   const showFooter = view !== 'lesson' && view !== 'marathon';
-  const mainSection = view === 'vocab' || view === 'grammar' || view === 'trainer' || view === 'reading' || view === 'lab' ? view : undefined;
+  const mainSection: MainSection | undefined = view === 'vocab-test' ? 'vocab' : view === 'vocab' || view === 'grammar' || view === 'trainer' || view === 'reading' || view === 'lab' ? view : undefined;
   const showMainHeader = view === 'home' || mainSection !== undefined;
 
   return (

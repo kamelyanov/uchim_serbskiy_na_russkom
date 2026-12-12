@@ -3,6 +3,7 @@ import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, Target, X } from 'l
 import type { Script } from '../types';
 import { sr } from '../lib/transliterate';
 import { RuleText } from '../components/RuleText';
+import { ExerciseActionBar, ExerciseButton } from '../components/ExerciseActions';
 import { buildWeakTrainerSet, weakGrammarTopics, type WeakSet } from '../lib/trainer-weak';
 import { grammarSections } from '../data/grammar';
 import { cn } from '@/lib/utils';
@@ -519,8 +520,7 @@ function TopicRunner({
 
       <div className="flex-1" />
 
-      <div className="sticky bottom-0 -mx-5 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
-        <div className="mx-auto w-full lg:w-[680px]">
+      <ExerciseActionBar>
           <div className="mb-3 min-h-[28px]">
             {checked && (
               <div className={cn('flex items-start gap-2 text-sm font-medium', checked === 'correct' ? 'text-[hsl(var(--success))]' : 'text-[hsl(var(--error))]')}>
@@ -534,54 +534,32 @@ function TopicRunner({
             )}
           </div>
           {stage === 'rule' ? (
-            <button
-              type="button"
-              className="btn-push btn-gradient w-full px-5 py-3"
-              onClick={handleNext}
-            >
+            <ExerciseButton onClick={handleNext}>
               К упражнениям
-            </button>
+            </ExerciseButton>
           ) : stage === 'menu' ? (
             <p className="py-3 text-center text-sm text-muted-foreground">
               Выберите упражнение, чтобы начать. Каждое можно пройти в любом порядке.
             </p>
           ) : checked === null ? (
-            <button
-              type="button"
-              className="btn-push btn-gradient w-full px-5 py-3 disabled:opacity-50"
-              disabled={!canCheck()}
-              onClick={check}
-            >
+            <ExerciseButton disabled={!canCheck()} onClick={check}>
               Проверить
-            </button>
+            </ExerciseButton>
           ) : checked === 'wrong' ? (
             <div className="flex gap-3">
-              <button
-                type="button"
-                className="btn-push flex-1 bg-secondary px-5 py-3 text-secondary-foreground"
-                onClick={resetAnswer}
-              >
+              <ExerciseButton tone="secondary" className="flex-1" onClick={resetAnswer}>
                 Повторить
-              </button>
-              <button
-                type="button"
-                className="btn-push btn-gradient flex-1 px-5 py-3"
-                onClick={handleNext}
-              >
+              </ExerciseButton>
+              <ExerciseButton className="flex-1" onClick={handleNext}>
                 {taskIdx + 1 >= exercise.tasks.length ? 'Завершить' : 'Дальше'}
-              </button>
+              </ExerciseButton>
             </div>
           ) : (
-            <button
-              type="button"
-              className="btn-push w-full bg-[hsl(var(--success))] px-5 py-3 text-white"
-              onClick={handleNext}
-            >
+            <ExerciseButton tone="success" onClick={handleNext}>
               {taskIdx + 1 >= exercise.tasks.length ? 'Завершить упражнение' : 'Дальше'}
-            </button>
+            </ExerciseButton>
           )}
-        </div>
-      </div>
+      </ExerciseActionBar>
     </div>
   );
 }
@@ -710,8 +688,7 @@ function WeakRunner({
 
       <div className="flex-1" />
 
-      <div className="sticky bottom-0 -mx-5 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
-        <div className="mx-auto w-full lg:w-[680px]">
+      <ExerciseActionBar>
           <div className="mb-3 min-h-[28px]">
             {checked && (
               <div className={cn('flex items-start gap-2 text-sm font-medium', checked === 'correct' ? 'text-[hsl(var(--success))]' : 'text-[hsl(var(--error))]')}>
@@ -725,42 +702,24 @@ function WeakRunner({
             )}
           </div>
           {checked === null ? (
-            <button
-              type="button"
-              className="btn-push btn-gradient w-full px-5 py-3 disabled:opacity-50"
-              disabled={!canCheck()}
-              onClick={check}
-            >
+            <ExerciseButton disabled={!canCheck()} onClick={check}>
               Проверить
-            </button>
+            </ExerciseButton>
           ) : checked === 'wrong' ? (
             <div className="flex gap-3">
-              <button
-                type="button"
-                className="btn-push flex-1 bg-secondary px-5 py-3 text-secondary-foreground"
-                onClick={resetAnswer}
-              >
+              <ExerciseButton tone="secondary" className="flex-1" onClick={resetAnswer}>
                 Повторить
-              </button>
-              <button
-                type="button"
-                className="btn-push btn-gradient flex-1 px-5 py-3"
-                onClick={handleNext}
-              >
+              </ExerciseButton>
+              <ExerciseButton className="flex-1" onClick={handleNext}>
                 {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
-              </button>
+              </ExerciseButton>
             </div>
           ) : (
-            <button
-              type="button"
-              className="btn-push w-full bg-[hsl(var(--success))] px-5 py-3 text-white"
-              onClick={handleNext}
-            >
+            <ExerciseButton tone="success" onClick={handleNext}>
               {pos + 1 >= tasks.length ? 'Завершить' : 'Дальше'}
-            </button>
+            </ExerciseButton>
           )}
-        </div>
-      </div>
+      </ExerciseActionBar>
     </div>
   );
 }

@@ -1,8 +1,9 @@
 // Словарь для вкладки «Слова». Парсит текстовые файлы из src/data/vocab/.
 // Формат (единый для всех тем):
 //   # Тема: 🍎 Название темы
-//   srpska reč - русский перевод [| Пример. — Перевод примера.]
+//   srpska reč - русский перевод [| Пример. — Перевод примера.] [| A1]
 // Допускается и длинное тире вместо дефиса: «reč — перевод».
+// Уровень необязателен для старых строк; новые словарные файлы должны иметь A1–C1.
 // Данные собираются скриптом scripts/build_vocab.py:
 //   • сербско-русские_пары.txt — ядро (collection: 'core');
 //   • еще-больше-слов.txt — дополнительные слова (collection: 'extra').
@@ -10,6 +11,13 @@
 import { isCognate } from '../lib/cognates';
 
 export type VocabCollection = 'core' | 'extra';
+export type VocabLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+
+const VOCAB_LEVELS = new Set<VocabLevel>(['A1', 'A2', 'B1', 'B2', 'C1']);
+
+function isVocabLevel(value: string): value is VocabLevel {
+  return VOCAB_LEVELS.has(value as VocabLevel);
+}
 
 export interface VocabWord {
   /** Уникальный id: тема + сербское слово. */
@@ -17,6 +25,8 @@ export interface VocabWord {
   sr: string;
   ru: string;
   example?: string;
+  /** Приблизительный учебный уровень слова; для теста словарного запаса. */
+  level?: VocabLevel;
   /** Когнат: сербское слово и перевод сходны корнем (эвристика, см. lib/cognates.ts). */
   cognate: boolean;
 }
@@ -115,9 +125,18 @@ function parseFile(raw: string, collection: VocabCollection): VocabTheme[] {
     let rest = pair.rest;
 
     let example: string | undefined;
+    let level: VocabLevel | undefined;
     const exSep = rest.indexOf(' | ');
     if (exSep !== -1) {
-      example = rest.slice(exSep + 3).trim();
+      const tail = rest.slice(exSep + 3).trim();
+      const levelSep = tail.lastIndexOf(' | ');
+      const tailEnd = levelSep === -1 ? tail : tail.slice(levelSep + 3).trim();
+      if (isVocabLevel(tailEnd)) {
+        level = tailEnd;
+        if (levelSep !== -1) example = tail.slice(0, levelSep).trim();
+      } else {
+        example = tail;
+      }
       rest = rest.slice(0, exSep).trim();
     }
     if (!isValidPair(sr, rest, current.titleRu.includes('Разговорные фразы'))) continue;
@@ -129,7 +148,7 @@ function parseFile(raw: string, collection: VocabCollection): VocabTheme[] {
     idCounts.set(baseId, seenTimes);
     const id = seenTimes === 1 ? baseId : `${baseId}#${seenTimes}`;
 
-    current.words.push({ id, sr, ru: rest, example, cognate: isCognate(sr, rest) });
+    current.words.push({ id, sr, ru: rest, example, level, cognate: isCognate(sr, rest) });
   }
 
   return themes.filter((t) => t.words.length > 0);

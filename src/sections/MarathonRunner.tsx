@@ -7,6 +7,7 @@ import { ExerciseView } from '../components/exercises/ExerciseView';
 import { useExerciseAnswer } from '../hooks/useExerciseAnswer';
 import { useAutoAdvance } from '../hooks/useAutoAdvance';
 import { Owl } from '../components/Owl';
+import { ExerciseActionBar, ExerciseButton } from '../components/ExerciseActions';
 import { cn } from '@/lib/utils';
 
 const MAX_HEARTS = 9;
@@ -182,8 +183,7 @@ export function MarathonRunner({
       <div className="flex-1" />
 
       {/* Bottom: проверка/фидбек + грамматика, приколочены к низу экрана */}
-      <div className="sticky bottom-0 -mx-5 border-t border-border bg-background/95 px-4 pt-3 backdrop-blur pb-[max(1rem,env(safe-area-inset-bottom))]">
-        <div className="mx-auto w-full lg:w-[600px]">
+      <ExerciseActionBar>
           {/* Фидбек занимает место всегда — кнопка не прыгает при появлении */}
           <div className="mb-3 flex min-h-[32px] items-center">
             {checked !== null && (
@@ -215,22 +215,13 @@ export function MarathonRunner({
                 Соедините все пары, чтобы продолжить
               </p>
             ) : (
-              <button
-                type="button"
-                className="btn-push btn-gradient w-full px-5 py-3"
-                disabled={!canCheck}
-                onClick={check}
-              >
+              <ExerciseButton disabled={!canCheck} onClick={check}>
                 Проверить
-              </button>
+              </ExerciseButton>
             )
           ) : (
-            <button
-              type="button"
-              className={cn(
-                'btn-push w-full px-5 py-3 text-white',
-                checked === 'correct' ? 'bg-[hsl(var(--success))]' : 'bg-[hsl(var(--error))]'
-              )}
+            <ExerciseButton
+              tone={checked === 'correct' ? 'success' : 'error'}
               onClick={checked === 'wrong' && exercise.type !== 'match' ? retry : next}
               disabled={checked === 'correct'}
             >
@@ -239,7 +230,7 @@ export function MarathonRunner({
                 : checked === 'wrong' && exercise.type !== 'match'
                   ? 'Повторить'
                   : 'Продолжить'}
-            </button>
+            </ExerciseButton>
           )}
           <button
             type="button"
@@ -249,8 +240,7 @@ export function MarathonRunner({
             <BookOpen className="h-4 w-4" aria-hidden="true" />
             Грамматика
           </button>
-        </div>
-      </div>
+      </ExerciseActionBar>
     </div>
   );
 }

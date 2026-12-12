@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BookOpenCheck, Check, Layers, RotateCcw, Search, X, Zap } from 'lucide-react';
+import { ArrowLeft, BookOpenCheck, Check, Gauge, Layers, RotateCcw, Search, X, Zap } from 'lucide-react';
 import type { Script } from '../types';
 import {
   allVocabWords,
@@ -14,6 +14,7 @@ import {
 } from '../data/vocab';
 import { sr } from '../lib/transliterate';
 import { SpeakerButton } from '../components/SpeakerButton';
+import { VocabSizeTest } from '../components/VocabSizeTest';
 import { cn } from '@/lib/utils';
 import { shuffle } from '../lib/random';
 
@@ -135,6 +136,7 @@ function searchVocab(query: string, filter: VocabFilter): { total: number; items
 interface Props {
   script: Script;
   learnedWords: string[];
+  initialMode?: 'themes' | 'test';
   onMarkLearned: (wordId: string) => void;
   onBack: () => void;
 }
@@ -213,8 +215,8 @@ function ThemeList({
   );
 }
 
-export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Props) {
-  const [mode, setMode] = useState<'themes' | 'session'>('themes');
+export function VocabScreen({ script, learnedWords, initialMode = 'themes', onMarkLearned, onBack }: Props) {
+  const [mode, setMode] = useState<'themes' | 'session' | 'test'>(initialMode);
   const [openThemeId, setOpenThemeId] = useState<string | null>(null);
   const [pool, setPool] = useState<VocabWord[]>([]);
   const [queue, setQueue] = useState<VocabWord[]>([]);
@@ -350,6 +352,10 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
     () => (searchActive ? searchVocab(searchQuery, searchFilter) : null),
     [searchActive, searchQuery, searchFilter]
   );
+
+  if (mode === 'test') {
+    return <VocabSizeTest script={script} words={allVocabWords} onClose={() => setMode('themes')} />;
+  }
 
   // ---------------------------------------------------------------- session
 
@@ -668,6 +674,20 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Pro
         <p className="mb-3 text-sm text-muted-foreground">Введите хотя бы 2 символа.</p>
       ) : (
         <>
+      <button
+        type="button"
+        onClick={() => setMode('test')}
+        className="lift mb-4 flex w-full items-center gap-4 rounded-2xl border border-border bg-card p-4 text-left cursor-pointer"
+      >
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--tint))] text-[hsl(var(--primary))]">
+          <Gauge className="h-5 w-5" aria-hidden="true" />
+        </span>
+        <span>
+          <span className="block text-[15px] font-semibold">Тест словарного запаса</span>
+          <span className="mt-0.5 block text-xs text-muted-foreground">50 вопросов · оценка уровня A1–C1</span>
+        </span>
+      </button>
+
       <div className="mb-4 grid grid-cols-2 gap-3">
         <button
           type="button"
