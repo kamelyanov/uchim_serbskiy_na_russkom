@@ -24,6 +24,8 @@ import { shuffle } from '../lib/random';
 import { useTrainerAnswer } from '../hooks/useTrainerAnswer';
 import { useAutoAdvance } from '../hooks/useAutoAdvance';
 import { normalizeAnswer } from '../lib/trainer-answers';
+import { loadTrainerProgress, saveTrainerProgress } from '../lib/trainer-progress';
+import type { TrainerProgressStore } from '../types/profile';
 
 interface Props {
   script: Script;
@@ -49,26 +51,10 @@ const EXERCISE_TYPE_LABELS: Record<TrainerExerciseType, string> = {
   correct: 'Исправьте ошибку',
 };
 
-const PROGRESS_KEY = 'ucimo-srpski-trainer-v1';
-
 /** Названия грамматических тем (id из errorStats) для чипов слабых мест. */
 const GRAMMAR_TOPIC_TITLES: Record<string, string> = Object.fromEntries(
   grammarSections.flatMap((section) => section.topics.map((topic) => [topic.id, topic.titleRu]))
 );
-
-function loadTrainerProgress(): Record<string, { done: number; total: number; best: number }> {
-  try {
-    const raw = localStorage.getItem(PROGRESS_KEY);
-    if (!raw) return {};
-    return JSON.parse(raw) as Record<string, { done: number; total: number; best: number }>;
-  } catch {
-    return {};
-  }
-}
-
-function saveTrainerProgress(p: Record<string, { done: number; total: number; best: number }>) {
-  try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); } catch { /* ignore */ }
-}
 
 export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError, onNavigate }: Props) {
   const [phase, setPhase] = useState<Phase>('list');
@@ -76,7 +62,7 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError, o
   const [activeLevel, setActiveLevel] = useState<TrainerLevelId>('beginner');
   const [topic, setTopic] = useState<TrainerTopic | null>(null);
   const [loadingTopic, setLoadingTopic] = useState(false);
-  const [tProgress, setTProgress] = useState<Record<string, { done: number; total: number; best: number }>>(loadTrainerProgress);
+  const [tProgress, setTProgress] = useState<TrainerProgressStore>(loadTrainerProgress);
   const [weakSet, setWeakSet] = useState<WeakSet | null>(null);
   const [weakLoading, setWeakLoading] = useState<string | null>(null);
 

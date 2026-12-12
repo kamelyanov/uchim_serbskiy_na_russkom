@@ -28,15 +28,21 @@ const WordLabScreen = lazy(() =>
 const GrammarTrainerScreen = lazy(() =>
   import('./sections/GrammarTrainerScreen').then((m) => ({ default: m.GrammarTrainerScreen }))
 );
+const ProfileScreen = lazy(() =>
+  import('./sections/ProfileScreen').then((m) => ({ default: m.ProfileScreen }))
+);
 
 import { nextPalette, normalizePalette, type Palette } from './lib/palettes';
 import { initTts } from './lib/tts';
 import { AppFooter } from './components/AppFooter';
+import { AuthScreen } from './sections/AuthScreen';
+import { useAuth } from './hooks/useAuth';
+import type { MainSection } from './components/MainMenu';
 
 // TTS: load voices on app start.
 initTts();
 
-type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'reading' | 'lab' | 'trainer';
+type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'reading' | 'lab' | 'trainer' | 'auth' | 'profile';
 
 const SCRIPT_KEY = 'ucimo-srpski-script';
 const PALETTE_KEY = 'ucimo-srpski-palette';
@@ -59,6 +65,10 @@ export default function App() {
     return saved === 'cyrillic' ? 'cyrillic' : 'latin';
   });
   const { progress, completeLesson, unlockSection, markWordLearned, resetProgress, importProgress, recordError, fixError } = useProgress();
+  const { user, register, login, logout } = useAuth();
+  const navigate = useCallback((section: MainSection) => {
+    setView(section === 'profile' && !user ? 'auth' : section);
+  }, [user]);
   const [palette, setPalette] = useState<Palette>(() => normalizePalette(localStorage.getItem(PALETTE_KEY)));
   useEffect(() => {
     if (palette === 'light') document.documentElement.removeAttribute('data-theme');
@@ -251,8 +261,32 @@ export default function App() {
         }
       />
     );
+  } else if (view === 'auth') {
+    content = (
+      <AuthScreen
+        onBack={() => setView('home')}
+        onAuthenticated={() => setView('profile')}
+        register={register}
+        login={login}
+      />
+    );
+  } else if (view === 'profile' && user) {
+    content = (
+      <ProfileScreen
+        user={user}
+        script={script}
+        palette={palette}
+        progress={progress}
+        onBack={() => setView('home')}
+        onOpenVocab={() => setView('vocab')}
+        onStartWeakMarathon={startWeakMarathon}
+        onToggleScript={() => setScript((s) => (s === 'latin' ? 'cyrillic' : 'latin'))}
+        onSelectPalette={setPalette}
+        onLogout={() => { logout(); setView('auth'); }}
+      />
+    );
   } else if (view === 'grammar') {
-    content = <GrammarScreen script={script} onBack={() => setView('home')} onNavigate={(section) => setView(section)} />;
+    content = <GrammarScreen script={script} onBack={() => setView('home')} onNavigate={navigate} />;
   } else if (view === 'vocab') {
     content = (
       <VocabScreen
@@ -260,15 +294,15 @@ export default function App() {
         learnedWords={progress.learnedWords}
         onMarkLearned={markWordLearned}
         onBack={() => setView('home')}
-        onNavigate={(section) => setView(section)}
+        onNavigate={navigate}
       />
     );
   } else if (view === 'reading') {
-    content = <ReadingScreen script={script} onBack={() => setView('home')} onNavigate={(section) => setView(section)} />;
+    content = <ReadingScreen script={script} onBack={() => setView('home')} onNavigate={navigate} />;
   } else if (view === 'lab') {
-    content = <WordLabScreen script={script} onBack={() => setView('home')} onNavigate={(section) => setView(section)} />;
+    content = <WordLabScreen script={script} onBack={() => setView('home')} onNavigate={navigate} />;
   } else if (view === 'trainer') {
-    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} onNavigate={(section) => setView(section)} />;
+    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} onNavigate={navigate} />;
   } else {
     content = (
       <Home
@@ -284,7 +318,7 @@ export default function App() {
         onImportProgress={importProgress}
         onStartWeakMarathon={startWeakMarathon}
         hasWeakSpots={Object.values(progress.errorStats).some((n) => n >= 2)}
-        onNavigate={(section) => setView(section)}
+        onNavigate={navigate}
       />
     );
   }

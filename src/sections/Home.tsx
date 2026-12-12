@@ -26,7 +26,8 @@ import { sr } from '../lib/transliterate';
 import { TipsSheet } from '../components/TipsSheet';
 import { Owl } from '../components/Owl';
 import { MainMenu, type MainSection } from '../components/MainMenu';
-import { PALETTE_NAMES, PALETTE_SWATCH, PALETTES, nextPalette, type Palette } from '../lib/palettes';
+import { PALETTE_NAMES, nextPalette, type Palette } from '../lib/palettes';
+import { PalettePicker } from '../components/PalettePicker';
 import { cn } from '@/lib/utils';
 
 const ICONS: Record<string, LucideIcon> = {
@@ -474,30 +475,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
             Цветовая гамма
           </p>
           <div className="flex flex-wrap justify-center gap-2.5">
-            {PALETTES.map((p) => (
-              <button
-                key={p}
-                type="button"
-                onClick={() => onSelectPalette(p)}
-                aria-pressed={palette === p}
-                aria-label={PALETTE_NAMES[p]}
-                title={PALETTE_NAMES[p]}
-                className={cn(
-                  'flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border transition-all',
-                  palette === p
-                    ? 'scale-110 border-[hsl(var(--primary))]'
-                    : 'border-transparent hover:scale-105'
-                )}
-              >
-                <span
-                  className="h-5 w-5 rounded-full border border-black/15"
-                  style={{
-                    background: `linear-gradient(90deg, ${PALETTE_SWATCH[p][0]} 50%, ${PALETTE_SWATCH[p][1]} 50%)`,
-                  }}
-                  aria-hidden="true"
-                />
-              </button>
-            ))}
+            <PalettePicker value={palette} onChange={onSelectPalette} />
           </div>
         </div>
       </footer>

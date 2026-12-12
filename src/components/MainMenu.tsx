@@ -1,8 +1,8 @@
-import { BookMarked, Library, Dumbbell, Newspaper, Beaker } from 'lucide-react';
+import { BookMarked, Library, Dumbbell, Newspaper, Beaker, UserRound } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useHideOnScroll } from '../hooks/useHideOnScroll';
 
-export type MainSection = 'vocab' | 'grammar' | 'trainer' | 'reading' | 'lab';
+export type MainSection = 'vocab' | 'grammar' | 'trainer' | 'reading' | 'lab' | 'profile';
 
 const TABS: { id: MainSection; icon: typeof BookMarked; label: string }[] = [
   { id: 'vocab', icon: BookMarked, label: 'Слова' },
@@ -10,6 +10,7 @@ const TABS: { id: MainSection; icon: typeof BookMarked; label: string }[] = [
   { id: 'trainer', icon: Dumbbell, label: 'Тренажёр' },
   { id: 'reading', icon: Newspaper, label: 'Чтение' },
   { id: 'lab', icon: Beaker, label: 'Лаборатория' },
+  { id: 'profile', icon: UserRound, label: 'Кабинет' },
 ];
 
 interface Props {
