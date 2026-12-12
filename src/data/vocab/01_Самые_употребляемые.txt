@@ -44,7 +44,7 @@ nikad - никогда | Nikad ne kasnim. — Я никогда не опазд�
 godina - год | Nova godina počinje. — Новый год начинается.
 put - путь | Put je dug. — Путь длинный.
 dan - день | Dan je lep. — День хороший.
-meni - меню | Meni je na stolu. — Меню на столе.
+meni - меню | Donesi meni, molim. — Принеси меню, пожалуйста.
 mama - мама | Mama kuva ručak. — Мама готовит обед.
 dobar - хороший | Dobar dan! — Добрый день!
 tata - папа | Tata radi. — Папа работает.
@@ -168,7 +168,7 @@ muž - муж | Moj muž kuva. — Мой муж готовит.
 porodica - семья | Moja porodica je velika. — Моя семья большая.
 morati - быть должным | Moram ići. — Мне нужно идти.
 doktor - доктор | Doktor je dobar. — Доктор хороший.
-napraviti - делать | Moram napraviti kolač. — Мне нужно сделать пирог.
+napraviti - сделать | Moram napraviti kolač. — Мне нужно сделать пирог.
 ostalo - остальное | Ostalo je u redu. — Остальное в порядке.
 uzeti - взять | Mogu uzeti jednu? — Можно мне взять одну?
 jutros - сегодня утром | Jutros sam ustao rano. — Сегодня утром я встал рано.
@@ -212,7 +212,7 @@ počinjati - начинать | Volim počinjati nove projekte. — Я любл�
 leđa - спина | Boli me leđa. — У меня болит спина.
 čast - честь | Čast mi je. — Для меня честь.
 osam - восемь | Osam sati. — Восемь часов.
-ostaviti - оставлять | Ostavi me na miru. — Оставь меня в покое.
+ostaviti - оставить | Ostavi me na miru. — Оставь меня в покое.
 kog - кого | Kog čekaš? — Кого ты ждёшь?
 iznad - над | Iznad kuće je mesec. — Над домом луна.
 slika - картина | Slika je lepa. — Картина красивая.
@@ -274,7 +274,7 @@ sir - сыр | Sir je ukusan. — Сыр вкусный.
 opasno - опасно | Opasno je. — Опасно.
 proći - пройти | Moram proći. — Мне нужно пройти.
 čudo - чудо | To je čudo. — Это чудо.
-početi - начинать | Moramo početi. — Нам нужно начать.
+početi - начать | Moramo početi. — Нам нужно начать.
 mir - мир | Mir je važan. — Мир важен.
 mišljenje - мнение | Cenim tvoje mišljenje. — Я ценю твоё мнение.
 budala - дурак | Ne budi budala. — Не будь дураком.
@@ -411,7 +411,7 @@ biskvit - бисквит
 kafana - кафана
 bokal - кувшин
 čašica - рюмка
-ishrana - кормление
+ishrana - питание
 paprika - перец
 salveta - салфетка
 viljuška - вилка
@@ -496,7 +496,6 @@ fudbaler - футболист
 golman - вратарь
 rvač - борец
 rekorder - рекордсмен
-plej - игрок
 olimpijada - олимпиада
 
 # Тема: 🏙️ Улица и город
@@ -746,7 +745,7 @@ teksas - деним
 sako - пиджак
 jakna - куртка
 ogrtač - плащ
-tkivo - ткань (биологическая)
+tkivo - ткань
 munja - молния
 šal - шарф
 patika - кроссовка
@@ -883,7 +882,7 @@ operacija - операция
 prst - палец
 stomak - живот
 ubojica - убийца
-peta - каблук
+peta - пятка
 nosila - носилки
 zdravlje - здоровье
 droga - наркотик
@@ -1236,7 +1235,7 @@ izjava - заявление
 pop - священник
 termin - срок
 plata - заработная плата
-potraga - погоня
+potraga - поиск
 armija - армия
 detalj - деталь
 prodavac - продавец
@@ -2825,7 +2824,7 @@ gel - гель
 kapacitet - вместимость
 dobijanje - получение
 plastika - пластик
-brijač - бритва
+britva - бритва
 paradoks - парадокс
 dvojka - двойка
 rebro - ребро
@@ -2930,7 +2929,7 @@ koverta - конверт
 prepad - внезапное нападение
 bojler - бойлер
 anestetik - обезболивающее
-upravni - правление
+uprava - управление
 šljunak - гравий
 opomena - предупреждение
 mustra - образец
@@ -3279,4 +3278,4 @@ bordo - бордо
 indigo - индиго
 siv - серый
 žut - жёлтый
-smaragd - изумруд
+smaragdan - изумрудный
