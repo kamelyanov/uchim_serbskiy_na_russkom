@@ -583,7 +583,7 @@ raskrsnica - перекрёсток
 lokomotiva - локомотив
 parobrod - пароход
 fenjer - фонарь
-auto-put - автомагистраль
+autoput - автомагистраль
 ćoše - угол
 klupica - скамейка
 prečac - кратчайший путь
@@ -593,7 +593,7 @@ ulazna vrata - входная дверь
 vitrina - витрина
 
 # Тема: 🏠 Дом и квартира
-klinac - гвоздь
+klin - клин
 zid - стена
 kutija - коробка
 kupatilo - ванная комната
@@ -1360,7 +1360,6 @@ vinogradar - виноградарь
 
 # Тема: 📚 Школа и образование
 odmor - отдых
-mark - марка
 poruka - сообщение
 škola - школа
 ured - канцелярия
@@ -2525,7 +2524,7 @@ lagano - легко
 tajno - тайно
 prerano - преждевременно
 glasno - громко
-javno - явно
+javno - публично
 ukusno - вкусно
 naopako - наоборот
 međusobno - взаимно

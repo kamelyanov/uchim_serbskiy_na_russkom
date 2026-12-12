@@ -19,7 +19,7 @@ ječam - ячмень
 kompot - компот
 krčag - кувшин
 kujna - кухня
-medovina - мёд
+medovina - медовуха
 mrkva - морковь
 ocat - уксус
 ovčetina - баранина
@@ -67,7 +67,6 @@ kat - этаж
 toranj - башня
 trgovac - торговец
 teritorija - территория
-autoput - шоссе
 magacin - склад
 region - регион
 činovnik - чиновник
@@ -205,7 +204,7 @@ perut - перхоть
 pletenica - коса
 podbradak - подбородок
 pomada - помада
-prsi - грудь
+prsa - грудь
 šija - шея
 škrga - жабра
 srednjak - средний палец
@@ -294,7 +293,7 @@ bumbar - шмель
 fazan - фазан
 grgeč - окунь
 griva - грива
-hrastovina - дуб
+hrastovina - дубрава
 jarebica - куропатка
 jasika - осина
 jazavičar - такса
@@ -491,7 +490,6 @@ emajl - эмаль
 mazivo - смазка
 mobilni telefon - мобильный телефон
 naftalin - нафталин
-netvork - сеть
 numera - номер
 obnova - обновление
 odvrtač - отвёртка
@@ -1006,7 +1004,7 @@ znoj - пот
 bodež - кинжал
 čvor - узел
 zagonetka - загадка
-meka - мекка
+Meka - Мекка
 napor - усилие
 katolik - католик
 materija - материя
@@ -1021,7 +1019,7 @@ fraza - фраза
 kiselina - кислота
 žrtvovanje - жертвоприношение
 paljenje - зажигание
-kinez - китаец
+Kinez - китаец
 republika - республика
 abortus - аборт
 organizam - организм
@@ -1123,7 +1121,7 @@ sekta - секта
 odlomak - обломок
 tačnost - точность
 obolenje - заболевание
-ilinois - иллинойс
+Ilinois - Иллинойс
 opterećenje - нагрузка
 dopisnik - корреспондент
 kontrast - контраст
@@ -1201,7 +1199,6 @@ domena - домен
 dopuna - дополнение
 dreser - дрессировщик
 dvovlašće - двоевластие
-eksperimenat - эксперимент
 ekstrakt - экстракт
 elektrika - электричество
 esperanto - эсперанто
@@ -1374,14 +1371,14 @@ seljaštvo - крестьянство
 shema - схема
 silicijum - кремний
 šilo - шило
-šiptar - албанец
+Albanac - албанец
 siromaština - бедность
 slovenstvo - славянство
 slušalac - слушатель
 sneško - снеговик
 sopstvenik - собственник
 šovinizam - шовинизм
-špago - шпага
+špaga - шпага
 spavač - спящий
 sprečavanje - профилактика
 srp - серп
@@ -1393,7 +1390,7 @@ suvlasništvo - совладение
 sveštenstvo - духовенство
 svetovnjak - мирянин
 svežina - свежесть
-tane - пуля
+metak - пуля
 težnja - стремление
 tonaža - тоннаж
 trenje - трение
