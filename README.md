@@ -18,13 +18,14 @@
   слова, быстрый повтор слабых тем, дневная цель и настройки интерфейса
 - **Озвучка (TTS)**, латиница/кириллица, XP и серия дней, 5 цветовых схем, PWA
 
-Прогресс — в localStorage, есть экспорт/импорт JSON. Кабинет включает
-frontend-only демо-авторизацию: регистрация, вход и сессия хранятся только в
-браузере, без серверной синхронизации. Выход из аккаунта не удаляет прогресс.
+Прогресс сохраняется локально, синхронизируется с аккаунтом и поддерживает
+экспорт/импорт JSON. Пароли хешируются на сервере через Argon2id; access token
+хранится в памяти, refresh token — в HttpOnly SameSite=Strict cookie.
 
 ## Технологии
 
 React 19 + TypeScript + Vite 7 + Tailwind CSS v3, lucide-react, canvas-confetti.
+Backend: Fastify, Prisma, PostgreSQL, Zod, Argon2id, JWT, Stripe и Nodemailer.
 
 ## Запуск
 
@@ -34,5 +35,20 @@ npm run dev    # разработка
 npm run build  # продакшн-сборка
 ```
 
-Каждый пуш в `main` автоматически публикуется на GitHub Pages
-(`.github/workflows/deploy.yml`).
+Для API нужен PostgreSQL. Скопируйте `server/.env.example` в `server/.env`,
+заполните конфигурацию и запустите:
+
+```bash
+npm --prefix server install
+npm --prefix server run prisma:generate
+npm --prefix server run prisma:migrate
+npm --prefix server run prisma:seed  # требуется STRIPE_PRICE_ID
+npm run dev:server
+```
+
+Vite проксирует `/api` на `127.0.0.1:4000`. Тесты API: `npm run test:server`.
+В production frontend и API должны находиться на одном сайте (например,
+`app.example.com` и `api.example.com`) за HTTPS reverse proxy.
+
+Каждый пуш в `main` автоматически публикует frontend на GitHub Pages
+(`.github/workflows/deploy.yml`); API и PostgreSQL разворачиваются отдельно.

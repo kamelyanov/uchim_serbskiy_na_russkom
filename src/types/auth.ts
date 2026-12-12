@@ -1,16 +1,9 @@
+import type { ApiUser } from '../../shared/types/api';
+
 export type AuthMode = 'login' | 'register';
 export type AuthField = 'name' | 'email' | 'password' | 'confirmPassword';
 export type AuthErrors = Partial<Record<AuthField, string>>;
-
-export interface AuthUser {
-  id: string;
-  name: string;
-  email: string;
-}
-
-export interface StoredAuthAccount extends AuthUser {
-  password: string;
-}
+export type AuthUser = ApiUser;
 
 export interface AuthFormValues {
   name: string;

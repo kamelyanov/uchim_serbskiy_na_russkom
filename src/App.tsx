@@ -37,6 +37,8 @@ import { initTts } from './lib/tts';
 import { AppFooter } from './components/AppFooter';
 import { AuthScreen } from './sections/AuthScreen';
 import { useAuth } from './hooks/useAuth';
+import { getSettings, patchSettings, syncProgress } from './lib/api';
+import { savePreferences } from './lib/preferences';
 import type { MainSection } from './components/MainMenu';
 
 // TTS: load voices on app start.
@@ -65,11 +67,11 @@ export default function App() {
     return saved === 'cyrillic' ? 'cyrillic' : 'latin';
   });
   const { progress, completeLesson, unlockSection, markWordLearned, resetProgress, importProgress, recordError, fixError } = useProgress();
-  const { user, register, login, logout } = useAuth();
-  const navigate = useCallback((section: MainSection) => {
-    setView(section === 'profile' && !user ? 'auth' : section);
-  }, [user]);
+  const { user, loading: authLoading, register, login, logout } = useAuth();
+  const navigate = useCallback((section: MainSection) => setView(section), []);
+  const openAccount = useCallback(() => setView(user ? 'profile' : 'auth'), [user]);
   const [palette, setPalette] = useState<Palette>(() => normalizePalette(localStorage.getItem(PALETTE_KEY)));
+  const [settingsUserId, setSettingsUserId] = useState<string | null>(null);
   useEffect(() => {
     if (palette === 'light') document.documentElement.removeAttribute('data-theme');
     else document.documentElement.dataset.theme = palette;
@@ -78,6 +80,28 @@ export default function App() {
   const togglePalette = useCallback(() => {
     setPalette((p) => nextPalette(p));
   }, []);
+
+  useEffect(() => {
+    if (!user) return;
+    void getSettings().then((settings) => {
+      setScript(settings.script);
+      setPalette(settings.palette);
+      savePreferences({ dailyGoal: settings.dailyGoal });
+      window.dispatchEvent(new Event('ucimo-preferences-sync'));
+      setSettingsUserId(user.id);
+    }).catch(() => undefined);
+  }, [user]);
+
+  useEffect(() => {
+    if (!user || settingsUserId !== user.id) return;
+    void patchSettings({ script, palette }).catch(() => undefined);
+  }, [user, settingsUserId, script, palette]);
+
+  useEffect(() => {
+    if (!user) return;
+    const timer = window.setTimeout(() => { void syncProgress(progress).catch(() => undefined); }, 400);
+    return () => window.clearTimeout(timer);
+  }, [user, progress]);
 
   // Позиции скролла экранов: сохраняем при прокрутке и восстанавливаем
   // при возврате (в т.ч. по кнопке «назад»), чтобы не «прыгать» в самый верх.
@@ -204,7 +228,9 @@ export default function App() {
 
   let content: React.ReactNode;
 
-  if (view === 'marathon' && marathon) {
+  if (authLoading && (view === 'auth' || view === 'profile')) {
+    content = <div className="flex min-h-dvh items-center justify-center text-sm text-muted-foreground">Восстанавливаем сессию…</div>;
+  } else if (view === 'marathon' && marathon) {
     content = (
       <MarathonRunner
         key={`${marathon.sectionTitle}-${marathon.exercises.length}`}
@@ -282,7 +308,7 @@ export default function App() {
         onStartWeakMarathon={startWeakMarathon}
         onToggleScript={() => setScript((s) => (s === 'latin' ? 'cyrillic' : 'latin'))}
         onSelectPalette={setPalette}
-        onLogout={() => { logout(); setView('auth'); }}
+        onLogout={() => { setView('auth'); void logout(); }}
       />
     );
   } else if (view === 'grammar') {
@@ -319,6 +345,8 @@ export default function App() {
         onStartWeakMarathon={startWeakMarathon}
         hasWeakSpots={Object.values(progress.errorStats).some((n) => n >= 2)}
         onNavigate={navigate}
+        onOpenAccount={openAccount}
+        isAuthenticated={user !== null}
       />
     );
   }

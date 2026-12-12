@@ -65,9 +65,11 @@ interface Props {
   /** Есть ли накопленные слабые темы для персонального марафона. */
   hasWeakSpots: boolean;
   onNavigate: (section: MainSection) => void;
+  onOpenAccount: () => void;
+  isAuthenticated: boolean;
 }
 
-export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onNavigate }: Props) {
+export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onNavigate, onOpenAccount, isAuthenticated }: Props) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
 
@@ -137,6 +139,19 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
               <Zap className="h-4 w-4 fill-current" aria-hidden="true" />
               {progress.xp}
             </span>
+            <button
+              type="button"
+              onClick={onOpenAccount}
+              aria-label={isAuthenticated ? 'Личный кабинет' : 'Войти или зарегистрироваться'}
+              title={isAuthenticated ? 'Личный кабинет' : 'Войти / зарегистрироваться'}
+              className={cn(
+                'flex cursor-pointer items-center gap-1.5 rounded-full bg-secondary py-1.5 text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted',
+                isAuthenticated ? 'px-1.5' : 'px-2.5'
+              )}
+            >
+              <UserRound className="h-4 w-4" aria-hidden="true" />
+              {!isAuthenticated && <span className="text-xs font-medium">Войти / зарегистрироваться</span>}
+            </button>
             <button
               type="button"
               onClick={onTogglePalette}

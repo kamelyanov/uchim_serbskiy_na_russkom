@@ -1,39 +1,43 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import type { AuthFormValues, AuthResult, AuthUser } from '../types/auth';
-import { createAccountId, loadAccounts, loadSessionUser, normalizeEmail, saveAccounts, saveSession } from '../lib/auth';
+import { authenticate, endSession, restoreSession } from '../lib/api';
+import { normalizeEmail } from '../lib/auth';
+
+const errorResult = (error: unknown): AuthResult => ({ ok: false, error: error instanceof Error ? error.message : 'Не удалось связаться с сервером.' });
 
 export function useAuth() {
-  const [user, setUser] = useState<AuthUser | null>(loadSessionUser);
+  const [user, setUser] = useState<AuthUser | null>(null);
+  const [loading, setLoading] = useState(true);
 
-  const register = useCallback((values: AuthFormValues): AuthResult => {
-    const email = normalizeEmail(values.email);
-    const accounts = loadAccounts();
-    if (accounts.some((account) => account.email === email)) {
-      return { ok: false, error: 'Аккаунт с таким email уже существует.' };
-    }
-    const account = { id: createAccountId(), name: values.name.trim(), email, password: values.password };
-    if (!saveAccounts([...accounts, account]) || !saveSession(email)) {
-      return { ok: false, error: 'Не удалось сохранить данные в этом браузере.' };
-    }
-    setUser({ id: account.id, name: account.name, email });
-    return { ok: true };
+  useEffect(() => {
+    localStorage.removeItem('ucimo-srpski-auth-v1');
+    localStorage.removeItem('ucimo-srpski-auth-session-v1');
+    let active = true;
+    void restoreSession().then((session) => {
+      if (active) setUser(session?.user ?? null);
+    }).finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
   }, []);
 
-  const login = useCallback((emailInput: string, password: string): AuthResult => {
-    const email = normalizeEmail(emailInput);
-    const account = loadAccounts().find((item) => item.email === email);
-    if (!account || account.password !== password) {
-      return { ok: false, error: 'Неверный email или пароль.' };
-    }
-    if (!saveSession(email)) return { ok: false, error: 'Не удалось сохранить сессию.' };
-    setUser({ id: account.id, name: account.name, email: account.email });
-    return { ok: true };
+  const register = useCallback(async (values: AuthFormValues): Promise<AuthResult> => {
+    try {
+      const session = await authenticate('register', { name: values.name.trim(), email: normalizeEmail(values.email), password: values.password });
+      setUser(session.user);
+      return { ok: true };
+    } catch (error) { return errorResult(error); }
   }, []);
 
-  const logout = useCallback(() => {
-    saveSession(null);
-    setUser(null);
+  const login = useCallback(async (email: string, password: string): Promise<AuthResult> => {
+    try {
+      const session = await authenticate('login', { email: normalizeEmail(email), password });
+      setUser(session.user);
+      return { ok: true };
+    } catch (error) { return errorResult(error); }
   }, []);
 
-  return { user, register, login, logout };
+  const logout = useCallback(async () => {
+    try { await endSession(); } finally { setUser(null); }
+  }, []);
+
+  return { user, loading, register, login, logout };
 }

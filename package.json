@@ -9,7 +9,10 @@
     "build": "tsc -b && vite build",
     "validate:vocab": "node scripts/validate_vocab.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev:server": "npm --prefix server run dev",
+    "build:server": "npm --prefix server run build",
+    "test:server": "npm --prefix server test"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

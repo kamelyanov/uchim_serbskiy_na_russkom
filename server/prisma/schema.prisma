@@ -1,0 +1,145 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum ProgressItemType {
+  LESSON
+  VOCABULARY
+  GRAMMAR
+  SECTION
+}
+
+enum BillingStatus {
+  PENDING
+  ACTIVE
+  PAST_DUE
+  CANCELLED
+  EXPIRED
+  FAILED
+}
+
+model User {
+  id              String               @id @default(uuid()) @db.Uuid
+  email           String               @unique @db.Citext
+  name            String               @db.VarChar(80)
+  passwordHash    String
+  role            Role                 @default(USER)
+  createdAt       DateTime             @default(now())
+  updatedAt       DateTime             @updatedAt
+  refreshTokens   RefreshToken[]
+  resetTokens     PasswordResetToken[]
+  progress        UserProgress[]
+  settings        UserSettings?
+  subscriptions   Subscription[]
+  orders          Order[]
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique @db.Char(64)
+  familyId  String    @db.Uuid
+  expiresAt DateTime
+  usedAt    DateTime?
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId, familyId])
+  @@index([expiresAt])
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique @db.Char(64)
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId, expiresAt])
+}
+
+model UserProgress {
+  id        String           @id @default(uuid()) @db.Uuid
+  userId    String           @db.Uuid
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  itemType  ProgressItemType
+  itemId    String           @db.VarChar(160)
+  completed Boolean          @default(false)
+  xp        Int              @default(0)
+  mistakes  Int              @default(0)
+  metadata  Json?
+  createdAt DateTime         @default(now())
+  updatedAt DateTime         @updatedAt
+
+  @@unique([userId, itemType, itemId])
+  @@index([userId, updatedAt])
+}
+
+model UserSettings {
+  userId    String   @id @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dailyGoal Int      @default(10)
+  script    String   @default("latin")
+  palette   String   @default("light")
+  tts       Json     @default("{}")
+  updatedAt DateTime @updatedAt
+}
+
+model Price {
+  id            String         @id @db.VarChar(80)
+  providerPriceId String        @unique
+  name          String         @db.VarChar(120)
+  amountCents   Int
+  currency      String         @db.Char(3)
+  interval      String         @db.VarChar(20)
+  active        Boolean        @default(true)
+  subscriptions Subscription[]
+  orders        Order[]
+}
+
+model Subscription {
+  id                       String       @id @default(uuid()) @db.Uuid
+  userId                   String       @db.Uuid
+  user                     User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  priceId                  String
+  price                    Price        @relation(fields: [priceId], references: [id])
+  providerSubscriptionId   String?      @unique
+  providerCustomerId       String?
+  status                   BillingStatus @default(PENDING)
+  currentPeriodEnd         DateTime?
+  createdAt                DateTime     @default(now())
+  updatedAt                DateTime     @updatedAt
+}
+
+model Order {
+  id                   String       @id @default(uuid()) @db.Uuid
+  userId               String       @db.Uuid
+  user                 User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  priceId              String
+  price                Price        @relation(fields: [priceId], references: [id])
+  providerCheckoutId   String?      @unique
+  providerPaymentId    String?      @unique
+  status               BillingStatus @default(PENDING)
+  amountCents          Int
+  currency             String       @db.Char(3)
+  createdAt            DateTime     @default(now())
+  updatedAt            DateTime     @updatedAt
+}
+
+model WebhookEvent {
+  id          String   @id
+  processedAt DateTime @default(now())
+}

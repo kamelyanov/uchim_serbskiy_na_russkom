@@ -4,7 +4,7 @@ import { validateAuthForm } from '../../lib/auth';
 import { cn } from '@/lib/utils';
 
 interface Props {
-  onSubmit: (mode: AuthMode, values: AuthFormValues) => AuthResult;
+  onSubmit: (mode: AuthMode, values: AuthFormValues) => Promise<AuthResult>;
 }
 
 interface FieldProps extends InputHTMLAttributes<HTMLInputElement> {
@@ -39,6 +39,7 @@ export function AuthForm({ onSubmit }: Props) {
   const [values, setValues] = useState<AuthFormValues>({ name: '', email: '', password: '', confirmPassword: '' });
   const [errors, setErrors] = useState<AuthErrors>({});
   const [formError, setFormError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
 
   const patch = (field: AuthField, value: string) => {
     setValues((current) => ({ ...current, [field]: value }));
@@ -46,13 +47,18 @@ export function AuthForm({ onSubmit }: Props) {
     setFormError('');
   };
 
-  const submit = (event: FormEvent) => {
+  const submit = async (event: FormEvent) => {
     event.preventDefault();
     const nextErrors = validateAuthForm(values, mode);
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) return;
-    const result = onSubmit(mode, values);
-    if (!result.ok) setFormError(result.error ?? 'Не удалось выполнить вход.');
+    if (Object.keys(nextErrors).length > 0 || submitting) return;
+    setSubmitting(true);
+    try {
+      const result = await onSubmit(mode, values);
+      if (!result.ok) setFormError(result.error ?? 'Не удалось выполнить вход.');
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -79,17 +85,17 @@ export function AuthForm({ onSubmit }: Props) {
           <Field field="name" label="Имя" value={values.name} onChange={(e) => patch('name', e.target.value)} error={errors.name} placeholder="Как к вам обращаться?" autoComplete="name" />
         )}
         <Field field="email" label="Email" type="email" value={values.email} onChange={(e) => patch('email', e.target.value)} error={errors.email} placeholder="you@example.com" autoComplete="email" />
-        <Field field="password" label="Пароль" type="password" value={values.password} onChange={(e) => patch('password', e.target.value)} error={errors.password} placeholder="Минимум 6 символов" autoComplete={mode === 'login' ? 'current-password' : 'new-password'} />
+        <Field field="password" label="Пароль" type="password" value={values.password} onChange={(e) => patch('password', e.target.value)} error={errors.password} placeholder="Минимум 12 символов" autoComplete={mode === 'login' ? 'current-password' : 'new-password'} />
         {mode === 'register' && (
           <Field field="confirmPassword" label="Повторите пароль" type="password" value={values.confirmPassword} onChange={(e) => patch('confirmPassword', e.target.value)} error={errors.confirmPassword} placeholder="Ещё раз тот же пароль" autoComplete="new-password" />
         )}
         {formError && <p className="rounded-xl bg-[hsl(var(--error-bg))] px-3 py-2 text-sm font-medium text-[hsl(var(--error))]" aria-live="polite">{formError}</p>}
-        <button type="submit" className="btn-push btn-gradient w-full px-5 py-3 text-base">
-          {mode === 'login' ? 'Войти' : 'Создать аккаунт'}
+        <button type="submit" disabled={submitting} className="btn-push btn-gradient w-full px-5 py-3 text-base">
+          {submitting ? 'Подождите…' : mode === 'login' ? 'Войти' : 'Создать аккаунт'}
         </button>
       </form>
       <p className="mt-4 text-center text-xs leading-relaxed text-muted-foreground">
-        Демо-режим: аккаунт и сессия хранятся только в этом браузере. Прогресс обучения не удаляется при выходе.
+        Пароль передаётся на сервер по защищённому соединению и хранится только в виде криптографического хеша.
       </p>
     </div>
   );

@@ -6,13 +6,13 @@ import { Owl } from '../components/Owl';
 interface Props {
   onBack: () => void;
   onAuthenticated: () => void;
-  register: (values: AuthFormValues) => AuthResult;
-  login: (email: string, password: string) => AuthResult;
+  register: (values: AuthFormValues) => Promise<AuthResult>;
+  login: (email: string, password: string) => Promise<AuthResult>;
 }
 
 export function AuthScreen({ onBack, onAuthenticated, register, login }: Props) {
-  const submit = (mode: AuthMode, values: AuthFormValues): AuthResult => {
-    const result = mode === 'register' ? register(values) : login(values.email, values.password);
+  const submit = async (mode: AuthMode, values: AuthFormValues): Promise<AuthResult> => {
+    const result = await (mode === 'register' ? register(values) : login(values.email, values.password));
     if (result.ok) onAuthenticated();
     return result;
   };
