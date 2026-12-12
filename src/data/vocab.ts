@@ -51,7 +51,10 @@ function isValidPair(sr: string, ru: string, isPhrases: boolean): boolean {
   if (sr.includes(' + ')) return false;
   if (/\d/.test(sr)) return false;
   if (!isPhrases && /[.!?…]/.test(sr)) return false;
-  if (DICTIONARY_TAGS.has(ru.split(/\s+/)[0]?.toLowerCase() ?? '')) return false;
+  // Помета — это только первое слово многословной статьи («мед. воспаление»).
+  // Одиночный перевод, совпавший с пометой («спорт», «поэт»), — не мусор.
+  const firstToken = ru.split(/\s+/)[0]?.toLowerCase() ?? '';
+  if (DICTIONARY_TAGS.has(firstToken) && ru.trim().split(/\s+/).length > 1) return false;
   if (!/[a-zA-ZčćžšđČĆŽŠĐ]/.test(sr)) return false;
   if (!/[а-яёА-ЯЁ]/.test(ru)) return false;
   if (/[A-Za-z]/.test(ru)) return false;

@@ -1,1421 +1,1424 @@
 # Тема: 🍎 Еда и кухня
-piće - напиток
-repa - репа
-govedina - говядина
-biftek - бифштекс
-senf - горчица
-losos - лосось
-maslo - масло
-ananas - ананас
-bife - буфет
-alva - халва
-artičoka - артишок
-buter - масло
-češnjak - чеснок
-dunja - айва
-džigerica - печень
-ikra - икра
-ječam - ячмень
-kompot - компот
-krčag - кувшин
-kujna - кухня
-medovina - медовуха
-mrkva - морковь
-ocat - уксус
-ovčetina - баранина
-pečurka - гриб
-pilav - плов
-pivarstvo - пивоварение
-pomorandža - апельсин
-proso - просо
-pšenica - пшеница
-rajčica - помидор
-šafran - шафран
-skuša - скумбрия
-slačica - горчица
-štednjak - плита
-vinopija - любитель вина
-voćka - фрукт
-zakuska - закуска
-zejtin - масло
-žlica - ложка
+piće - напиток | Piće je hladno. — Напиток холодный.
+repa - репа | Repa je u zemlji. — Репа в земле.
+govedina - говядина | Kuvam govedinu. — Варю говядину.
+biftek - бифштекс | Naručio sam biftek. — Я заказал бифштекс.
+senf - горчица | Senf je ljut. — Горчица острая.
+losos - лосось | Losos je svež. — Лосось свежий.
+maslo - масло | Maslo je na hlebu. — Масло на хлебе.
+ananas - ананас | Volim svež ananas. — Люблю свежий ананас.
+bife - буфет | Jedemo u bifeu. — Едим в буфете.
+alva - халва | Alva je veoma slatka. — Халва очень сладкая.
+artičoka - артишок | Artičoka je zdravo povrće. — Артишок полезный овощ.
+buter - масло | Mažem buter na hleb. — Мажу масло на хлеб.
+češnjak - чеснок | Češnjak daje jak ukus. — Чеснок даёт сильный вкус.
+dunja - айва | Dunja lepo miriše. — Айва приятно пахнет.
+džigerica - печень | Pržim džigericu. — Жарю печень.
+ikra - икра | Ikra je skupa. — Икра дорогая.
+ječam - ячмень | Ječam raste u polju. — Ячмень растёт в поле.
+kompot - компот | Kompot je od voća. — Компот из фруктов.
+krčag - кувшин | Krčag je pun vina. — Кувшин полон вина.
+kujna - кухня | Kujna je mala. — Кухня маленькая.
+medovina - мёд | Medovina je slatka. — Медовуха сладкая.
+mrkva - морковь | Mrkva je narandžasta. — Морковь оранжевая.
+ocat - уксус | Ocat je kiseo. — Уксус кислый.
+ovčetina - баранина | Ovčetina je ukusna. — Баранина вкусная.
+pečurka - гриб | Pečurka je u šumi. — Гриб в лесу.
+pilav - плов | Pilav je sa mesom. — Плов с мясом.
+pivarstvo - пивоварение | Pivarstvo se razvija. — Пивоварение развивается.
+pomorandža - апельсин | Pomorandža je slatka. — Апельсин сладкий.
+proso - просо | Proso raste brzo. — Просо растёт быстро.
+pšenica - пшеница | Pšenica raste u polju. — Пшеница растёт в поле.
+rajčica - помидор | Rajčica je crvena. — Помидор красный.
+šafran - шафран | Šafran daje žutu boju. — Шафран даёт жёлтый цвет.
+skuša - скумбрия | Skuša je sveža. — Скумбрия свежая.
+slačica - горчица | Slačica je ljuta. — Горчица острая.
+štednjak - плита | Štednjak je star. — Плита старая.
+vinopija - любитель вина | Moj deda je pravi vinopija. — Мой дед настоящий любитель вина.
+voćka - фрукт | Voćka je zrela. — Фрукт спелый.
+zakuska - закуска | Zakuska je na stolu. — Закуска на столе.
+zejtin - масло | Zejtin je u flaši. — Масло в бутылке.
+žlica - ложка | Žlica je na stolu. — Ложка на столе.
 
 # Тема: ⚽ Спорт
-meč - матч
-zaštitnik - защитник
-bilijar - бильярд
-jahač - всадник
-bod - очко
-arbitraža - арбитраж
-atletika - атлетика
-doping - допинг
-džudista - дзюдоист
-džudo - дзюдо
-finiš - финиш
-gimnastičar - гимнаст
-hipodrom - ипподром
-košarkaš - баскетболист
-mačevanje - фехтование
-odbojka - волейбол
-odbojkaš - волейболист
-šahist - шахматист
-štafeta - эстафета
-taktičar - тактик
+meč - матч | Meč počinje u pet. — Матч начинается в пять.
+zaštitnik - защитник | Zaštitnik čuva gol. — Защитник охраняет ворота.
+bilijar - бильярд | Igrali smo bilijar. — Мы играли в бильярд.
+jahač - всадник | Jahač jaše konja. — Всадник скачет на коне.
+bod - очко | Naš tim je dobio bod. — Наша команда получила очко.
+arbitraža - арбитраж | Arbitraža rešava spor. — Арбитраж решает спор.
+atletika - атлетика | Bavim se atletikom. — Я занимаюсь атлетикой.
+doping - допинг | Doping je zabranjen. — Допинг запрещён.
+džudista - дзюдоист | Džudista nosi kimono. — Дзюдоист носит кимоно.
+džudo - дзюдо | Treniram džudo. — Я занимаюсь дзюдо.
+finiš - финиш | Trkači su blizu finiša. — Бегуны близко к финишу.
+gimnastičar - гимнаст | Gimnastičar vežba svaki dan. — Гимнаст тренируется каждый день.
+hipodrom - ипподром | Trke se održavaju na hipodromu. — Скачки проходят на ипподроме.
+košarkaš - баскетболист | Košarkaš baca loptu. — Баскетболист бросает мяч.
+mačevanje - фехтование | Bavim se mačevanjem. — Я занимаюсь фехтованием.
+odbojka - волейбол | Odbojka se igra rukama. — В волейбол играют руками.
+odbojkaš - волейболист | Odbojkaš udara loptu. — Волейболист бьёт по мячу.
+šahist - шахматист | Šahist razmišlja o potezu. — Шахматист думает о ходе.
+štafeta - эстафета | Trčimo u štafeti. — Мы бежим в эстафете.
+taktičar - тактик | Taktičar dobro razmišlja. — Тактик хорошо думает.
 
 # Тема: 🏙️ Улица и город
-kat - этаж
-toranj - башня
-trgovac - торговец
-teritorija - территория
-magacin - склад
-region - регион
-činovnik - чиновник
-provincija - провинция
-miting - митинг
-prestonica - столица
-aleja - аллея
-cevovod - трубопровод
-ćuprija - мост
-diskoteka - дискотека
-drogerija - аптека
-duvar - стена
-džamija - мечеть
-gostionica - гостиница
-kasaba - городок
-kastel - замок
-monument - памятник
-neboder - небоскрёб
-parohija - приход
-raskršće - перекрёсток
-sinagoga - синагога
-sokak - переулок
-svratište - гостиница
-taksimetar - счётчик
-varoš - город
-zakonitost - законность
-zločinstvo - преступление
+kat - этаж | Stan je na trećem katu. — Квартира на третьем этаже.
+toranj - башня | Visoki toranj vidi se izdaleka. — Высокая башня видна издалека.
+trgovac - торговец | Trgovac prodaje sveže voće. — Торговец продаёт свежие фрукты.
+teritorija - территория | Ova teritorija je zaštićena. — Эта территория охраняется.
+autoput - шоссе | Autoput vodi do mora. — Шоссе ведёт к морю.
+magacin - склад | Roba je u magacinu. — Товар на складе.
+region - регион | Ovaj region je bogat vodom. — Этот регион богат водой.
+činovnik - чиновник | Činovnik traži vaša dokumenta. — Чиновник требует ваши документы.
+provincija - провинция | Živeo je u provinciji. — Он жил в провинции.
+miting - митинг | Miting je počeo na trgu. — Митинг начался на площади.
+prestonica - столица | U prestonicu stižu gosti. — В столицу приезжают гости.
+aleja - аллея | Šetamo dugom alejom. — Мы гуляем по длинной аллее.
+cevovod - трубопровод | Cevovod prolazi kroz polje. — Трубопровод проходит через поле.
+ćuprija - мост | Preko reke vodi stara ćuprija. — Через реку ведёт старый мост.
+diskoteka - дискотека | Diskoteka radi do jutra. — Дискотека работает до утра.
+drogerija - аптека | Kupila sam kremu u drogeriji. — Я купила крем в аптеке.
+duvar - стена | Stari duvar je veoma visok. — Старая стена очень высокая.
+džamija - мечеть | Bela džamija krasi grad. — Белая мечеть украшает город.
+gostionica - гостиница | Ručali smo u staroj gostionici. — Мы пообедали в старой гостинице.
+kasaba - городок | Mirna kasaba leži kraj reke. — Тихий городок лежит у реки.
+kastel - замок | Stari kastel gleda na more. — Старый замок смотрит на море.
+monument - памятник | Monument krasi glavni trg. — Памятник украшает главную площадь.
+neboder - небоскрёб | Visoki neboder dominira gradom. — Высокий небоскрёб господствует над городом.
+parohija - приход | Parohija obuhvata nekoliko sela. — Приход охватывает несколько сёл.
+raskršće - перекрёсток | Stali smo na raskršću. — Мы остановились на перекрёстке.
+sinagoga - синагога | Stara sinagoga je obnovljena. — Старая синагога отреставрирована.
+sokak - переулок | Uski sokak vodi do trga. — Узкий переулок ведёт к площади.
+svratište - гостиница | Odseli smo u malom svratištu. — Мы остановились в маленькой гостинице.
+taksimetar - счётчик | Taksimetar je uključen. — Счётчик включён.
+varoš - город | Mala varoš leži kraj reke. — Маленький город лежит у реки.
+zakonitost - законность | Zakonitost postupka je važna. — Законность процедуры важна.
+zločinstvo - преступление | Zločinstvo je uznemirilo grad. — Преступление взбудоражило город.
 
 # Тема: 🏠 Дом и квартира
-krevet - кровать
-kamin - камин
-luster - люстра
-ručica - ручка
-avan - ступка
-dovratak - дверная рама
-golubinjak - голубятня
-kandilo - лампада
-kotlić - котелок
-krigla - кружка
-nokšir - ночной горшок
-ognjište - очаг
-perivoj - сад
-predsoblje - прихожая
-rozeta - розетка
-spavaća soba - спальня
-stolnjak - скатерть
-tavanica - потолок
-veranda - веранда
-vešalica - вешалка
-zastor - занавеска
-zemunica - землянка
-zrcalo - зеркало
+krevet - кровать | Krevet je pored prozora. — Кровать у окна.
+kamin - камин | U kaminu gori vatra. — В камине горит огонь.
+luster - люстра | Luster visi sa plafona. — Люстра висит с потолка.
+ručica - ручка | Ručica vrata je hladna. — Ручка двери холодная.
+avan - ступка | Avan stoji na stolu. — Ступка стоит на столе.
+dovratak - дверная рама | Obojio je dovratak. — Он покрасил дверную раму.
+golubinjak - голубятня | Golubinjak je na krovu. — Голубятня на крыше.
+kandilo - лампада | Kandilo gori pred ikonom. — Лампада горит перед иконой.
+kotlić - котелок | Kotlić stoji na vatri. — Котелок стоит на огне.
+krigla - кружка | Krigla je puna piva. — Кружка полна пива.
+nokšir - ночной горшок | Nokšir je ispod kreveta. — Ночной горшок под кроватью.
+ognjište - очаг | Ognjište je u sredini kuće. — Очаг в центре дома.
+perivoj - сад | Perivoj je pun cveća. — Сад полон цветов.
+predsoblje - прихожая | Predsoblje je malo, ali toplo. — Прихожая маленькая, но тёплая.
+rozeta - розетка | Rozeta je na zidu. — Розетка на стене.
+spavaća soba - спальня | Spavaća soba je tiha. — Спальня тихая.
+stolnjak - скатерть | Stolnjak je beo i čist. — Скатерть белая и чистая.
+tavanica - потолок | Tavanica je bele boje. — Потолок белого цвета.
+veranda - веранда | Veranda je hladna uveče. — Веранда прохладная вечером.
+vešalica - вешалка | Vešalica je pukla. — Вешалка сломалась.
+zastor - занавеска | Zastor je spušten. — Занавеска опущена.
+zemunica - землянка | Zemunica je stara i mračna. — Землянка старая и тёмная.
+zrcalo - зеркало | Zrcalo visi u hodniku. — Зеркало висит в коридоре.
 
 # Тема: 👕 Одежда и обувь
-kravata - галстук
-suknja - юбка
-bunda - шуба
-ešarpa - шарф
-kapuljača - капюшон
-klobuk - шляпа
-kožuh - кожух
-lisičine - лисий мех
-manžetna - манжета
-opasač - пояс
-potpetica - каблук
-ruho - одежда
-samurovina - соболий мех
-saten - сатин
-taban - подошва
+kravata - галстук | Kravata ide uz košulju. — Галстук подходит к рубашке.
+suknja - юбка | Suknja je plava i duga. — Юбка синяя и длинная.
+bunda - шуба | Zimi nosim bundu. — Зимой ношу шубу.
+ešarpa - шарф | Ešarpa je od svile. — Шарф из шёлка.
+kapuljača - капюшон | Kapuljača mi je na glavi. — Капюшон у меня на голове.
+klobuk - шляпа | Nosio je crni klobuk. — Он носил чёрную шляпу.
+kožuh - кожух | Kožuh je debeo i topao. — Кожух толстый и тёплый.
+lisičine - лисий мех | Lisičine greju zimi. — Лисий мех греет зимой.
+manžetna - манжета | Manžetna je prljava. — Манжета грязная.
+opasač - пояс | Opasač steže struk. — Пояс стягивает талию.
+potpetica - каблук | Potpetica se odlomila. — Каблук отломался.
+ruho - одежда | Svečano ruho je u ormaru. — Праздничная одежда в шкафу.
+samurovina - соболий мех | Samurovina je veoma skupa. — Соболий мех очень дорогой.
+saten - сатин | Posteljina je od satena. — Постельное бельё из сатина.
+taban - подошва | Taban cipele je mekan. — Подошва ботинка мягкая.
 
 # Тема: 👨‍👩‍👧‍👦 Семья и люди
-devojka - девушка
-ujak - дядя
-pleme - племя
-siroče - сирота
-starica - старуха
-zet - зять
-tinejdžer - подросток
-potomak - потомок
-imperator - император
-lider - лидер
-petorica - пять человек
-knez - князь
-predak - предок
-šurak - шурин
-bratimstvo - братство
-burazer - брат
-dvoženstvo - двоежёнство
-inostranac - иностранец
-inozemac - иностранец
-materinstvo - материнство
-mnogoženstvo - многожёнство
-osmorica - восемь человек
-ostrvljanin - островитянин
-otočanin - островитянин
-pastorka - падчерица
-pobratimstvo - побратимство
-praded - прадед
-praunuk - правнук
-prvenac - ребёнок-первенец
-sinovac - племянник
-sirotan - сирота
-snaha - невестка
-srodstvo - родство
-susetka - соседка
-tetak - дядя
-tridesetorica - тридцать человек
-trinaestero - тринадцать человек
-udovištvo - вдовство
+devojka - девушка | Ta devojka lepo peva. — Эта девушка красиво поёт.
+ujak - дядя | Moj ujak živi na selu. — Мой дядя живёт в деревне.
+pleme - племя | Ovo pleme živi u planinama. — Это племя живёт в горах.
+siroče - сирота | Malo siroče je plakalo. — Маленькая сирота плакала.
+starica - старуха | Starica je prodavala cveće. — Старуха продавала цветы.
+zet - зять | Moj zet je inženjer. — Мой зять инженер.
+tinejdžer - подросток | On je još tinejdžer. — Он ещё подросток.
+potomak - потомок | On je potomak stare porodice. — Он потомок старой семьи.
+imperator - император | Imperator je sedeo na prestolu. — Император сидел на троне.
+lider - лидер | On je rođeni lider. — Он прирождённый лидер.
+petorica - пять человек | Petorica su radila zajedno. — Пять человек работали вместе.
+knez - князь | Knez je vladao zemljom. — Князь правил страной.
+predak - предок | Moj predak je bio seljak. — Мой предок был крестьянином.
+šurak - шурин | Moj šurak je dobar čovek. — Мой шурин хороший человек.
+bratimstvo - братство | Bratimstvo je jaka veza. — Братимство — крепкая связь.
+burazer - брат | Moj burazer živi u gradu. — Мой брат живёт в городе.
+dvoženstvo - двоежёнство | Dvoženstvo je zabranjeno zakonom. — Двоежёнство запрещено законом.
+inostranac - иностранец | U gradu živi inostranac. — В городе живёт иностранец.
+inozemac - иностранец | On je ovde inozemac. — Он здесь иностранец.
+materinstvo - материнство | Materinstvo menja život. — Материнство меняет жизнь.
+mnogoženstvo - многожёнство | Mnogoženstvo je retko danas. — Многожёнство сегодня редкость.
+osmorica - восемь человек | Osmorica su čekala napolju. — Восемь человек ждали снаружи.
+ostrvljanin - островитянин | On je pravi ostrvljanin. — Он настоящий островитянин.
+otočanin - островитянин | Taj otočanin voli more. — Тот островитянин любит море.
+pastorka - падчерица | Njegova pastorka ide u školu. — Его падчерица ходит в школу.
+pobratimstvo - побратимство | Pobratimstvo je stara veza. — Побратимство — старая связь.
+praded - прадед | Moj praded je bio vojnik. — Мой прадед был солдатом.
+praunuk - правнук | Moj praunuk ima godinu. — Моему правнуку год.
+prvenac - ребёнок-первенец | Naš prvenac je dečak. — Наш первенец — мальчик.
+sinovac - племянник | Moj sinovac voli fudbal. — Мой племянник любит футбол.
+sirotan - сирота | Mali sirotan je gladan. — Маленький сирота голоден.
+snaha - невестка | Njegova snaha je ljubazna. — Его невестка любезна.
+srodstvo - родство | Naše srodstvo je daleko. — Наше родство далёкое.
+susetka - соседка | Naša susetka je prijatna. — Наша соседка приятная.
+tetak - дядя | Moj tetak je visok. — Мой дядя высокий.
+tridesetorica - тридцать человек | Tridesetorica su stigli. — Тридцать человек пришли.
+trinaestero - тринадцать человек | Trinaestero je sedelo za stolom. — Тринадцать человек сидели за столом.
+udovištvo - вдовство | Njeno udovištvo je teško. — Её вдовство тяжёлое.
 
 # Тема: 🧑‍⚕️ Тело и здоровье
-lice - лицо
-kuk - бедро
-masaža - массаж
-vilica - челюсть
-živac - нерв
-bradavica - бородавка
-pesnica - кулак
-manikir - маникюр
-šapa - лапа
-slina - слюна
-bedro - бедро
-dojka - грудь
-gastritis - гастрит
-hemoroid - геморрой
-higijena - гигиена
-kičmena - спинной мозг
-ključnjača - ключица
-koštica - косточка
-krajnik - миндалина
-krasta - струп
-kutnjak - коренной зуб
-nosnica - ноздря
-perut - перхоть
-pletenica - коса
-podbradak - подбородок
-pomada - помада
-prsa - грудь
-šija - шея
-škrga - жабра
-srednjak - средний палец
-stegno - бедро
-tetanus - столбняк
+lice - лицо | Njeno lice je lepo. — Её лицо красивое.
+kuk - бедро | Kuk je povređen. — Бедро повреждено.
+masaža - массаж | Masaža je prijatna. — Массаж приятный.
+vilica - челюсть | Vilica je jaka. — Челюсть сильная.
+živac - нерв | Živac je osetljiv. — Нерв чувствительный.
+bradavica - бородавка | Na ruci je bradavica. — На руке бородавка.
+pesnica - кулак | Pesnica je stisnuta. — Кулак сжат.
+manikir - маникюр | Radim manikir. — Делаю маникюр.
+šapa - лапа | Šapa je prljava. — Лапа грязная.
+slina - слюна | Slina je čista. — Слюна чистая.
+bedro - бедро | Boli me bedro. — У меня болит бедро.
+dojka - грудь | Dojka je otečena. — Грудь отёкшая.
+gastritis - гастрит | On ima gastritis. — У него гастрит.
+hemoroid - геморрой | On ima hemoroide. — У него геморрой.
+higijena - гигиена | Higijena je važna. — Гигиена важна.
+kičmena - спинной мозг | Kičmena moždina je važna. — Спинной мозг важен.
+ključnjača - ключица | Ključnjača je slomljena. — Ключица сломана.
+koštica - косточка | U trešnji je koštica. — В черешне косточка.
+krajnik - миндалина | Krajnik je otekao. — Миндалина воспалилась.
+krasta - струп | Na rani je krasta. — На ране струп.
+kutnjak - коренной зуб | Kutnjak me boli. — Коренной зуб болит.
+nosnica - ноздря | Nosnica je uska. — Ноздря узкая.
+perut - перхоть | Imam perut. — У меня перхоть.
+pletenica - коса | Ona ima dugu pletenicu. — У неё длинная коса.
+podbradak - подбородок | Podbradak je mekan. — Подбородок мягкий.
+pomada - помада | Pomada je nova. — Помада новая.
+prsi - грудь | Prsi su široke. — Грудь широкая.
+šija - шея | Šija je duga. — Шея длинная.
+škrga - жабра | Škrga je crvena. — Жабра красная.
+srednjak - средний палец | Srednjak je najduži. — Средний палец самый длинный.
+stegno - бедро | Stegno je povređeno. — Бедро повреждено.
+tetanus - столбняк | Tetanus je opasan. — Столбняк опасен.
 
 # Тема: 🌳 Природа и погода
-svetlo - свет
-dim - дым
-bara - лужа
-ruža - роза
-plamen - пламя
-vulkan - вулкан
-potok - ручей
-gaj - роща
-kanjon - каньон
-suton - сумерки
-ariš - лиственница
-bosiljak - базилик
-čempres - кипарис
-drenaža - дренаж
-fauna - фауна
-hlad - тень
-jugoistok - юго-восток
-jugozapad - юго-запад
-karanfil - гвоздика
-klisura - ущелье
-kopriva - крапива
-latica - лепесток
-maglica - лёгкий туман
-mahovina - мох
-merdžan - коралл
-oblakoder - небоскрёб
-omorika - ель
-paprat - папоротник
-pasište - пастбище
-pašnjak - пастбище
-perunika - ирис
-platan - платан
-plato - плато
-povrtnjak - огород
-prolaznik - прохожий
-rečica - речка
-ružičnjak - розарий
-senokos - сенокос
-severoistok - северо-восток
-severozapad - северо-запад
-slap - водопад
-stepa - степь
-šumarak - роща
-trska - тростник
-vrba - ива
-žega - жара
+svetlo - свет | Svetlo je jako. — Свет яркий.
+dim - дым | Dim ide gore. — Дым идёт вверх.
+bara - лужа | U dvorištu je bara. — Во дворе лужа.
+ruža - роза | Ruža lepo miriše. — Роза приятно пахнет.
+plamen - пламя | Plamen je vruć. — Пламя горячее.
+vulkan - вулкан | Vulkan se probudio. — Вулкан проснулся.
+potok - ручей | Potok teče tiho. — Ручей течёт тихо.
+gaj - роща | Gaj je tih. — Роща тихая.
+kanjon - каньон | Kanjon je dubok. — Каньон глубокий.
+suton - сумерки | Suton je tih. — Сумерки тихие.
+ariš - лиственница | Ariš raste u planini. — Лиственница растёт в горах.
+bosiljak - базилик | Bosiljak miriše lepo. — Базилик приятно пахнет.
+čempres - кипарис | Čempres raste visoko. — Кипарис растёт высоко.
+drenaža - дренаж | Drenaža je potrebna. — Дренаж нужен.
+fauna - фауна | Fauna je bogata. — Фауна богатая.
+hlad - тень | Sedim u hladu. — Сижу в тени.
+jugoistok - юго-восток | Vetar duva sa jugoistoka. — Ветер дует с юго-востока.
+jugozapad - юго-запад | Put vodi na jugozapad. — Дорога ведёт на юго-запад.
+karanfil - гвоздика | Karanfil lepo miriše. — Гвоздика приятно пахнет.
+klisura - ущелье | Klisura je uska. — Ущелье узкое.
+kopriva - крапива | Kopriva peče. — Крапива жжётся.
+latica - лепесток | Latica je bela. — Лепесток белый.
+maglica - лёгкий туман | Maglica je nad rekom. — Лёгкий туман над рекой.
+mahovina - мох | Mahovina je zelena. — Мох зелёный.
+merdžan - коралл | Merdžan je crven. — Коралл красный.
+oblakoder - небоскрёб | Oblakoder je visok. — Небоскрёб высокий.
+omorika - ель | Omorika je visoka. — Ель высокая.
+paprat - папоротник | Paprat raste u senci. — Папоротник растёт в тени.
+pasište - пастбище | Pasište je zeleno. — Пастбище зелёное.
+pašnjak - пастбище | Pašnjak je velik. — Пастбище большое.
+perunika - ирис | Perunika je plava. — Ирис синий.
+platan - платан | Platan daje senku. — Платан даёт тень.
+plato - плато | Plato je ravan. — Плато ровное.
+povrtnjak - огород | Povrtnjak je iza kuće. — Огород за домом.
+prolaznik - прохожий | Prolaznik me pita. — Прохожий меня спрашивает.
+rečica - речка | Rečica je uska. — Речка узкая.
+ružičnjak - розарий | Ružičnjak je pun cveća. — Розарий полон цветов.
+senokos - сенокос | Senokos je počeo. — Сенокос начался.
+severoistok - северо-восток | Vetar duva sa severoistoka. — Ветер дует с северо-востока.
+severozapad - северо-запад | Put vodi na severozapad. — Дорога ведёт на северо-запад.
+slap - водопад | Slap je visok. — Водопад высокий.
+stepa - степь | Stepa je prostrana. — Степь просторная.
+šumarak - роща | Šumarak je tih. — Роща тихая.
+trska - тростник | Trska raste uz vodu. — Тростник растёт у воды.
+vrba - ива | Vrba raste kraj vode. — Ива растёт у воды.
+žega - жара | Žega je teška. — Жара тяжёлая.
 
 # Тема: 🐾 Животные и растения
-kavez - клетка
-zec - заяц
-slon - слон
-vukodlak - оборотень
-krdo - стадо
-jagnje - ягнёнок
-rog - рог
-vrana - ворона
-pingvin - пингвин
-jasmin - жасмин
-guska - гусь
-kokoš - курица
-labud - лебедь
-osa - оса
-buva - блоха
-nosorog - носорог
-gavran - ворон
-som - сом
-ševa - жаворонок
-moljac - моль
-dabar - бобр
-jazavac - барсук
-bakalar - треска
-slavuj - соловей
-bestija - зверь
-breza - берёза
-bumbar - шмель
-čaplja - цапля
-čavka - галка
-čvorak - скворец
-fazan - фазан
-grgeč - окунь
-griva - грива
-hrastovina - дубрава
-jarebica - куропатка
-jasika - осина
-jazavičar - такса
-jelenak - молодой олень
-kajsija - абрикос
-kamilica - ромашка
-kesten - каштан
-koala - коала
-kolibri - колибри
-kreja - сойка
-krpelj - клещ
-kuna - куница
-kunić - кролик
-kupina - ежевика
-lasta - ласточка
-lastavica - ласточка
-maslačak - одуванчик
-menažerija - зверинец
-mravinjak - муравейник
-mravojed - муравьед
-nerast - кабан
-pastrmka - форель
-punoglavac - головастик
-slonče - слонёнок
-sojka - сойка
-stonoga - сороконожка
-štrk - аист
-štuka - щука
-svinjarstvo - свиноводство
-svitac - светляк
-svraka - сорока
-tigrić - тигрёнок
-vinogradarstvo - виноградарство
-vranac - вороной конь
-žalac - жало
-žaoka - жало
-zverinjak - зверинец
+kavez - клетка | Ptica je u kavezu. — Птица в клетке.
+zec - заяц | Zec brzo trči. — Заяц быстро бежит.
+slon - слон | Slon ima velike uši. — У слона большие уши.
+vukodlak - оборотень | Vukodlak se pojavljuje noću. — Оборотень появляется ночью.
+krdo - стадо | Krdo ide na pašu. — Стадо идёт на пастбище.
+jagnje - ягнёнок | Jagnje pije mleko. — Ягнёнок пьёт молоко.
+rog - рог | Bik ima oštar rog. — У быка острый рог.
+vrana - ворона | Vrana je crna. — Ворона чёрная.
+pingvin - пингвин | Pingvin živi na jugu. — Пингвин живёт на юге.
+jasmin - жасмин | Jasmin lepo miriše. — Жасмин приятно пахнет.
+guska - гусь | Guska pliva u jezeru. — Гусь плавает в озере.
+kokoš - курица | Kokoš nosi jaja. — Курица несёт яйца.
+labud - лебедь | Labud pliva po jezeru. — Лебедь плавает по озеру.
+osa - оса | Osa može da ujede. — Оса может ужалить.
+buva - блоха | Pas ima buve. — У собаки блохи.
+nosorog - носорог | Nosorog ima rog. — У носорога есть рог.
+gavran - ворон | Gavran leti visoko. — Ворон летит высоко.
+som - сом | Som živi u dubokoj vodi. — Сом живёт в глубокой воде.
+ševa - жаворонок | Ševa peva u polju. — Жаворонок поёт в поле.
+moljac - моль | Moljac jede odeću. — Моль ест одежду.
+dabar - бобр | Dabar gradi branu. — Бобр строит плотину.
+jazavac - барсук | Jazavac kopa jamu. — Барсук копает нору.
+bakalar - треска | Na tanjiru je bakalar. — На тарелке треска.
+slavuj - соловей | Slavuj peva noću. — Соловей поёт ночью.
+bestija - зверь | To je opasna bestija. — Это опасный зверь.
+breza - берёза | Breza ima belu koru. — У берёзы белая кора.
+bumbar - шмель | Bumbar leti oko cveta. — Шмель летает вокруг цветка.
+čaplja - цапля | Čaplja stoji u vodi. — Цапля стоит в воде.
+čavka - галка | Čavka sedi na grani. — Галка сидит на ветке.
+čvorak - скворец | Čvorak peva ujutru. — Скворец поёт утром.
+fazan - фазан | Fazan trči kroz polje. — Фазан бежит по полю.
+grgeč - окунь | Grgeč živi u reci. — Окунь живёт в реке.
+griva - грива | Lav ima veliku grivu. — У льва большая грива.
+hrastovina - дуб | Nameštaj je od hrastovine. — Мебель из дуба.
+jarebica - куропатка | Jarebica beži kroz polje. — Куропатка убегает через поле.
+jasika - осина | Jasika drhti na vetru. — Осина дрожит на ветру.
+jazavičar - такса | Moj jazavičar mnogo laje. — Моя такса много лает.
+jelenak - молодой олень | Jelenak trči kroz šumu. — Молодой олень бежит через лес.
+kajsija - абрикос | Kajsija je zrela. — Абрикос спелый.
+kamilica - ромашка | Kamilica raste na livadi. — Ромашка растёт на лугу.
+kesten - каштан | Kesten pada s drveta. — Каштан падает с дерева.
+koala - коала | Koala spava na drvetu. — Коала спит на дереве.
+kolibri - колибри | Kolibri je veoma mali. — Колибри очень маленький.
+kreja - сойка | Kreja sedi na drvetu. — Сойка сидит на дереве.
+krpelj - клещ | Krpelj je na psu. — Клещ на собаке.
+kuna - куница | Kuna živi u šumi. — Куница живёт в лесу.
+kunić - кролик | Kunić jede šargarepu. — Кролик ест морковь.
+kupina - ежевика | Kupina raste u žbunu. — Ежевика растёт в кустах.
+lasta - ласточка | Lasta leti nisko. — Ласточка летит низко.
+lastavica - ласточка | Lastavica se vraća u proleće. — Ласточка возвращается весной.
+maslačak - одуванчик | Maslačak je žut. — Одуванчик жёлтый.
+menažerija - зверинец | Deca gledaju menažeriju. — Дети смотрят зверинец.
+mravinjak - муравейник | Mravinjak je visok. — Муравейник высокий.
+mravojed - муравьед | Mravojed jede mrave. — Муравьед ест муравьёв.
+nerast - кабан | Nerast živi u šumi. — Кабан живёт в лесу.
+pastrmka - форель | Pastrmka živi u hladnoj vodi. — Форель живёт в холодной воде.
+punoglavac - головастик | Punoglavac živi u bari. — Головастик живёт в пруду.
+slonče - слонёнок | Slonče ide za majkom. — Слонёнок идёт за матерью.
+sojka - сойка | Sojka leti kroz šumu. — Сойка летит через лес.
+stonoga - сороконожка | Stonoga ima mnogo nogu. — У сороконожки много ног.
+štrk - аист | Štrk stoji na jednoj nozi. — Аист стоит на одной ноге.
+štuka - щука | Štuka lovi male ribe. — Щука ловит мелких рыб.
+svinjarstvo - свиноводство | On se bavi svinjarstvom. — Он занимается свиноводством.
+svitac - светляк | Svitac sija u mraku. — Светляк светится в темноте.
+svraka - сорока | Svraka sedi na plotu. — Сорока сидит на заборе.
+tigrić - тигрёнок | Tigrić se igra u travi. — Тигрёнок играет в траве.
+vinogradarstvo - виноградарство | Vinogradarstvo je razvijeno ovde. — Виноградарство здесь развито.
+vranac - вороной конь | Vranac trči brzo. — Вороной конь бежит быстро.
+žalac - жало | Pčela ima žalac. — У пчелы есть жало.
+žaoka - жало | Žaoka je oštra. — Жало острое.
+zverinjak - зверинец | Zverinjak je otvoren danas. — Зверинец открыт сегодня.
 
 # Тема: 💼 Работа и профессии
-rad - дело
-profesionalac - профессионал
-puk - полк
-mornar - моряк
-mornarica - морской флот
-političar - политик
-specijalist - специалист
-istraživač - исследователь
-divizija - дивизия
-bataljon - батальон
-mesar - мясник
-artiljerija - артиллерия
-blagajnik - кассир
-pekar - пекарь
-objavljivanje - публикация
-pešadija - пехота
-rukovodilac - руководитель
-drvoseča - лесоруб
-administrator - администратор
-podoficir - унтер-офицер
-arenda - аренда
-berber - парикмахер
-daktilografkinja - машинистка
-drogerista - аптекарь
-ekonomist - экономист
-epik - эпический поэт
-flotila - флотилия
-građevinar - строитель
-hranitelj - кормилец
-kalfa - подмастерье
-kamenorezac - каменотёс
-kartograf - картограф
-kasarna - казарма
-kasir - кассир
-knjigovodstvo - бухгалтерия
-kontrakt - контракт
-kozar - козий пастух
-krmar - рулевой
-letopisac - летописец
-liderstvo - лидерство
-listonoša - почтальон
-majstorstvo - мастерство
-mašinist - машинист
-mašinogradnja - машиностроение
-mašinovođa - машинист
-matroz - матрос
-mistrija - мастерок
-notar - нотариус
-paroh - приходский священник
-parohijanin - прихожанин
-pčelar - пчеловод
-pčelarstvo - пчеловодство
-personal - персонал
-pismonoša - почтальон
-podnarednik - младший сержант
-poslastičar - кондитер
-povrtar - огородник
-pravobranilaštvo - адвокатура
-razboj - ткацкий станок
-redaktor - редактор
-sekretarijat - секретариат
-slastičar - кондитер
-snabdevač - поставщик
-soldat - солдат
-spiker - диктор
-stočarstvo - животноводство
-strojar - машинист
-strugar - токарь
-švalj - швея
-tesar - плотник
-tokar - токарь
-uvoznik - импортёр
-varilac - сварщик
-većnik - советник
-veterina - ветеринария
-vinarstvo - виноделие
-vršilac - исполнитель
-vrtar - садовник
-vrtarstvo - садоводство
-zakonodavac - законодатель
-zanatlija - ремесленник
-zapovedništvo - командование
-zavarivač - сварщик
-žbuka - штукатурка
-zemljoposednik - землевладелец
-župnik - приходский священник
+rad - дело | Rad je koristan. — Дело полезно.
+profesionalac - профессионал | On je pravi profesionalac. — Он настоящий профессионал.
+puk - полк | Puk je u selu. — Полк в селе.
+mornar - моряк | Mornar gleda more. — Моряк смотрит на море.
+mornarica - морской флот | Mornarica ima mnogo brodova. — Морской флот имеет много кораблей.
+političar - политик | Političar drži govor. — Политик держит речь.
+specijalist - специалист | Specijalist zna svoj posao. — Специалист знает своё дело.
+istraživač - исследователь | Istraživač traži nove podatke. — Исследователь ищет новые данные.
+divizija - дивизия | Divizija se kreće brzo. — Дивизия движется быстро.
+bataljon - батальон | Bataljon ide napred. — Батальон идёт вперёд.
+mesar - мясник | Mesar seče meso. — Мясник режет мясо.
+artiljerija - артиллерия | Artiljerija je otvorila vatru. — Артиллерия открыла огонь.
+blagajnik - кассир | Blagajnik prima novac. — Кассир принимает деньги.
+pekar - пекарь | Pekar peče hleb. — Пекарь печёт хлеб.
+objavljivanje - публикация | Objavljivanje knjige traje dugo. — Публикация книги длится долго.
+pešadija - пехота | Pešadija ide napred. — Пехота идёт вперёд.
+rukovodilac - руководитель | Rukovodilac donosi odluke. — Руководитель принимает решения.
+drvoseča - лесоруб | Drvoseča seče drva. — Лесоруб рубит дрова.
+administrator - администратор | Administrator čuva podatke. — Администратор хранит данные.
+podoficir - унтер-офицер | Podoficir uči vojnike. — Унтер-офицер учит солдат.
+arenda - аренда | Plaćamo arendu za zemlju. — Мы платим аренду за землю.
+berber - парикмахер | Berber šiša mušterije. — Парикмахер стрижёт клиентов.
+daktilografkinja - машинистка | Daktilografkinja kuca brzo. — Машинистка быстро печатает.
+drogerista - аптекарь | Drogerista prodaje lekove. — Аптекарь продаёт лекарства.
+ekonomist - экономист | Ekonomist radi u banci. — Экономист работает в банке.
+epik - эпический поэт | Epik piše dugačke pesme. — Эпический поэт пишет длинные поэмы.
+flotila - флотилия | Flotila ulazi u luku. — Флотилия входит в порт.
+građevinar - строитель | Građevinar gradi kuću. — Строитель строит дом.
+hranitelj - кормилец | Hranitelj brine o deci. — Кормилец заботится о детях.
+kalfa - подмастерье | Kalfa pomaže majstoru. — Подмастерье помогает мастеру.
+kamenorezac - каменотёс | Kamenorezac obrađuje kamen. — Каменотёс обрабатывает камень.
+kartograf - картограф | Kartograf crta karte. — Картограф чертит карты.
+kasarna - казарма | Kasarna je izvan grada. — Казарма за городом.
+kasir - кассир | Kasir sedi za kasom. — Кассир сидит за кассой.
+knjigovodstvo - бухгалтерия | Knjigovodstvo je tačan posao. — Бухгалтерия — точная работа.
+kontrakt - контракт | Kontrakt je potpisan. — Контракт подписан.
+kozar - козий пастух | Kozar čuva koze. — Козий пастух пасёт коз.
+krmar - рулевой | Krmar drži kormilo. — Рулевой держит штурвал.
+letopisac - летописец | Letopisac piše istoriju. — Летописец пишет историю.
+liderstvo - лидерство | Liderstvo traži snagu. — Лидерство требует силы.
+listonoša - почтальон | Listonoša nosi pisma. — Почтальон носит письма.
+majstorstvo - мастерство | Majstorstvo se uči godinama. — Мастерство осваивается годами.
+mašinist - машинист | Mašinist vodi voz. — Машинист ведёт поезд.
+mašinogradnja - машиностроение | Mašinogradnja je važna grana. — Машиностроение — важная отрасль.
+mašinovođa - машинист | Mašinovođa vozi voz. — Машинист водит поезд.
+matroz - матрос | Matroz radi na brodu. — Матрос работает на корабле.
+mistrija - мастерок | Mistrija je u ruci. — Мастерок в руке.
+notar - нотариус | Notar overava dokument. — Нотариус заверяет документ.
+paroh - приходский священник | Paroh služi u crkvi. — Приходский священник служит в церкви.
+parohijanin - прихожанин | Parohijanin ide u crkvu. — Прихожанин идёт в церковь.
+pčelar - пчеловод | Pčelar gaji pčele. — Пчеловод разводит пчёл.
+pčelarstvo - пчеловодство | Pčelarstvo donosi med. — Пчеловодство приносит мёд.
+personal - персонал | Personal radi dobro. — Персонал работает хорошо.
+pismonoša - почтальон | Pismonoša nosi poštu. — Почтальон носит почту.
+podnarednik - младший сержант | Podnarednik daje naredbu. — Младший сержант отдаёт приказ.
+poslastičar - кондитер | Poslastičar pravi kolače. — Кондитер делает торты.
+povrtar - огородник | Povrtar gaji povrće. — Огородник выращивает овощи.
+pravobranilaštvo - адвокатура | Pravobranilaštvo brani državu. — Адвокатура защищает государство.
+razboj - ткацкий станок | Razboj stoji u sobi. — Ткацкий станок стоит в комнате.
+redaktor - редактор | Redaktor čita tekst. — Редактор читает текст.
+sekretarijat - секретариат | Sekretarijat radi do četiri. — Секретариат работает до четырёх.
+slastičar - кондитер | Slastičar pravi sladoled. — Кондитер делает мороженое.
+snabdevač - поставщик | Snabdevač donosi hranu. — Поставщик приносит еду.
+soldat - солдат | Soldat stoji mirno. — Солдат стоит смирно.
+spiker - диктор | Spiker čita vesti. — Диктор читает новости.
+stočarstvo - животноводство | Stočarstvo je razvijeno. — Животноводство развито.
+strojar - машинист | Strojar radi u fabrici. — Машинист работает на фабрике.
+strugar - токарь | Strugar obrađuje metal. — Токарь обрабатывает металл.
+švalj - швея | Švalj šije odeću. — Швея шьёт одежду.
+tesar - плотник | Tesar obrađuje drvo. — Плотник обрабатывает дерево.
+tokar - токарь | Tokar radi na mašini. — Токарь работает на станке.
+uvoznik - импортёр | Uvoznik donosi robu. — Импортёр привозит товар.
+varilac - сварщик | Varilac spaja metal. — Сварщик соединяет металл.
+većnik - советник | Većnik daje predlog. — Советник даёт предложение.
+veterina - ветеринария | Veterina leči životinje. — Ветеринария лечит животных.
+vinarstvo - виноделие | Vinarstvo je staro. — Виноделие древнее.
+vršilac - исполнитель | Vršilac je odgovoran. — Исполнитель ответственен.
+vrtar - садовник | Vrtar sadi drveće. — Садовник сажает деревья.
+vrtarstvo - садоводство | Vrtarstvo je lep posao. — Садоводство — красивая работа.
+zakonodavac - законодатель | Zakonodavac piše zakone. — Законодатель пишет законы.
+zanatlija - ремесленник | Zanatlija radi rukama. — Ремесленник работает руками.
+zapovedništvo - командование | Zapovedništvo daje naredbe. — Командование отдаёт приказы.
+zavarivač - сварщик | Zavarivač radi napolju. — Сварщик работает на улице.
+žbuka - штукатурка | Žbuka se suši. — Штукатурка сохнет.
+zemljoposednik - землевладелец | Zemljoposednik ima mnogo polja. — Землевладелец имеет много полей.
+župnik - приходский священник | Župnik vodi parohiju. — Приходский священник ведёт приход.
 
 # Тема: 📚 Школа и образование
-sastav - сочинение
-stepen - степень
-istoričar - историк
-nastava - преподавание
-abiturijent - абитуриент
-akademik - академик
-akustika - акустика
-bakteriologija - бактериология
-dijalekat - диалект
-docent - доцент
-estetika - эстетика
-fonetika - фонетика
-geodezija - геодезия
-glagol - глагол
-gramatičar - грамматист
-hartija - бумага
-hemijska olovka - ручка
-herbarijum - гербарий
-historija - история
-katedra - кафедра
-klasicizam - классицизм
-klasifikacija - классификация
-knjižnica - библиотека
-konzervatorijum - консерватория
-licej - лицей
-literatura - литература
-naobrazba - образование
-ortografija - орфография
-pernica - пенал
-praktikant - практикант
-rektor - ректор
-rektorat - ректорат
-specijalizacija - специализация
-teodolit - теодолит
-učilište - училище
-zemljopis - география
-žurnal - журнал
+sastav - сочинение | Sastav je gotov. — Сочинение готово.
+stepen - степень | Stepen je visok. — Степень высокая.
+istoričar - историк | Istoričar proučava prošlost. — Историк изучает прошлое.
+nastava - преподавание | Nastava počinje u osam. — Преподавание начинается в восемь.
+abiturijent - абитуриент | Abiturijent polaže prijemni ispit. — Абитуриент сдаёт вступительный экзамен.
+akademik - академик | Akademik drži predavanje. — Академик читает лекцию.
+akustika - акустика | Akustika sale je dobra. — Акустика зала хорошая.
+bakteriologija - бактериология | Bakteriologija proučava bakterije. — Бактериология изучает бактерии.
+dijalekat - диалект | Dijalekat ima svoje reči. — Диалект имеет свои слова.
+docent - доцент | Docent drži vežbe. — Доцент ведёт практические занятия.
+estetika - эстетика | Estetika je važna u umetnosti. — Эстетика важна в искусстве.
+fonetika - фонетика | Fonetika proučava glasove. — Фонетика изучает звуки.
+geodezija - геодезия | Geodezija meri zemlju. — Геодезия измеряет землю.
+glagol - глагол | Glagol označava radnju. — Глагол обозначает действие.
+gramatičar - грамматист | Gramatičar piše pravila. — Грамматист пишет правила.
+hartija - бумага | Hartija je bela. — Бумага белая.
+hemijska olovka - ручка | Treba mi hemijska olovka. — Мне нужна ручка.
+herbarijum - гербарий | Herbarijum čuva suve biljke. — Гербарий хранит сухие растения.
+historija - история | Historija uči o prošlosti. — История учит о прошлом.
+katedra - кафедра | Katedra ima mnogo profesora. — Кафедра имеет много профессоров.
+klasicizam - классицизм | Klasicizam je stari stil. — Классицизм — старый стиль.
+klasifikacija - классификация | Klasifikacija deli stvari. — Классификация делит вещи.
+knjižnica - библиотека | Knjižnica je otvorena. — Библиотека открыта.
+konzervatorijum - консерватория | Konzervatorijum uči mlade muzičare. — Консерватория учит молодых музыкантов.
+licej - лицей | Licej je stara škola. — Лицей — старая школа.
+literatura - литература | Literatura je obavezna. — Литература обязательна.
+naobrazba - образование | Naobrazba je potrebna. — Образование необходимо.
+ortografija - орфография | Ortografija ima jasna pravila. — Орфография имеет ясные правила.
+pernica - пенал | Pernica je u torbi. — Пенал в сумке.
+praktikant - практикант | Praktikant uči posao. — Практикант учится делу.
+rektor - ректор | Rektor vodi univerzitet. — Ректор руководит университетом.
+rektorat - ректорат | Rektorat je nova zgrada. — Ректорат — новое здание.
+specijalizacija - специализация | Specijalizacija traje dve godine. — Специализация длится два года.
+teodolit - теодолит | Teodolit meri uglove. — Теодолит измеряет углы.
+učilište - училище | Učilište je otvoreno. — Училище открыто.
+zemljopis - география | Zemljopis proučava zemlju. — География изучает землю.
+žurnal - журнал | Žurnal izlazi ujutru. — Журнал выходит утром.
 
 # Тема: 🛒 Магазины и деньги
-duvan - табак
-hipoteka - ипотека
-bankrotstvo - банкротство
-bilans - баланс
-članarina - членский взнос
-dividenda - дивиденд
-dohodak - доход
-drugarstvo - товарищество
-izdatak - расход
-jeftinoća - дешевизна
-konto - счёт
-kreditor - кредитор
-mesarnica - мясной магазин
-mirovina - пенсия
-moneta - монета
-pazar - базар
-poverilac - кредитор
-rabat - скидка
-samodoprinos - вклад
-skupoća - дороговизна
-svota - сумма
+duvan - табак | Duvan je skup. — Табак дорогой.
+hipoteka - ипотека | Uzeo je hipoteku na kuću. — Он взял ипотеку на дом.
+bankrotstvo - банкротство | Firma je blizu bankrotstva. — Фирма близка к банкротству.
+bilans - баланс | Sastavili smo godišnji bilans. — Мы составили годовой баланс.
+članarina - членский взнос | Plaćam članarinu svakog meseca. — Я плачу членский взнос каждый месяц.
+dividenda - дивиденд | Kompanija isplaćuje dividendu. — Компания выплачивает дивиденд.
+dohodak - доход | Njegov dohodak raste. — Его доход растёт.
+drugarstvo - товарищество | Drugarstvo nam mnogo znači. — Товарищество много для нас значит.
+izdatak - расход | To je veliki izdatak. — Это большой расход.
+jeftinoća - дешевизна | Jeftinoća robe privlači kupce. — Дешевизна товара привлекает покупателей.
+konto - счёт | Novac je na kontu. — Деньги на счёте.
+kreditor - кредитор | Kreditor traži svoj novac. — Кредитор требует свои деньги.
+mesarnica - мясной магазин | U mesarnici ima svežeg mesa. — В мясном магазине есть свежее мясо.
+mirovina - пенсия | Prima mirovinu svakog meseca. — Он получает пенсию каждый месяц.
+moneta - монета | Stara moneta je vredna. — Старая монета ценна.
+pazar - базар | Na pazaru je gužva. — На базаре толчея.
+poverilac - кредитор | Poverilac traži isplatu. — Кредитор требует выплату.
+rabat - скидка | Dali su mi rabat. — Мне дали скидку.
+samodoprinos - вклад | To je lični samodoprinos. — Это личный вклад.
+skupoća - дороговизна | Skupoća muči građane. — Дороговизна мучает граждан.
+svota - сумма | Svota je tačna. — Сумма точная.
 
 # Тема: 📱 Техника и связь
-veb - сеть
-automat - автомат
-štampanje - печать
-emajl - эмаль
-mazivo - смазка
-mobilni telefon - мобильный телефон
-naftalin - нафталин
-numera - номер
-obnova - обновление
-odvrtač - отвёртка
-opruga - пружина
-remont - ремонт
-starter - стартер
-svrdlo - сверло
-tarifa - тариф
-termoelektrana - теплоэлектростанция
-terpentin - скипидар
-utikač - штепсель
-zupčanik - шестерня
+veb - сеть | Veb je pun informacija. — Сеть полна информации.
+automat - автомат | Automat izdaje karte. — Автомат выдаёт билеты.
+štampanje - печать | Štampanje je završeno. — Печать завершена.
+emajl - эмаль | Šolja je od emajla. — Чашка из эмали.
+mazivo - смазка | Mazivo je skoro potrošeno. — Смазка почти израсходована.
+mobilni telefon - мобильный телефон | Mobilni telefon je u džepu. — Мобильный телефон в кармане.
+naftalin - нафталин | Naftalin miriše jako. — Нафталин сильно пахнет.
+netvork - сеть | Ceo netvork ne radi. — Вся сеть не работает.
+numera - номер | Ova numera je poznata. — Этот номер известен.
+obnova - обновление | Obnova zgrade je počela. — Обновление здания началось.
+odvrtač - отвёртка | Daj mi odvrtač. — Дай мне отвёртку.
+opruga - пружина | Opruga je pukla. — Пружина лопнула.
+remont - ремонт | Remont počinje u ponedeljak. — Ремонт начинается в понедельник.
+starter - стартер | Starter je pokvaren. — Стартер сломан.
+svrdlo - сверло | Svrdlo je tupo. — Сверло тупое.
+tarifa - тариф | Tarifa je promenjena. — Тариф изменён.
+termoelektrana - теплоэлектростанция | Termoelektrana radi punom snagom. — Теплоэлектростанция работает на полную мощность.
+terpentin - скипидар | Terpentin ima jak miris. — Скипидар имеет сильный запах.
+utikač - штепсель | Utikač je u struji. — Штепсель в розетке.
+zupčanik - шестерня | Zupčanik je istrošen. — Шестерня изношена.
 
 # Тема: ✈️ Путешествия и отдых
-kabina - кабина
-sidro - якорь
-karavan - караван
-karneval - карнавал
-splav - плот
-ekspedicija - экспедиция
-paluba - палуба
-navigator - штурман
-avijacija - авиация
-blagdan - праздник
-brodolom - кораблекрушение
-brodolomac - потерпевший
-carinarnica - таможня
-ekskurzija - экскурсия
+kabina - кабина | Kabina je mala ali čista. — Кабина маленькая, но чистая.
+sidro - якорь | Sidro je palo u vodu. — Якорь упал в воду.
+karavan - караван | Karavan stoji na parkingu. — Караван стоит на парковке.
+karneval - карнавал | Karneval počinje uveče. — Карнавал начинается вечером.
+splav - плот | Splav plovi niz reku. — Плот плывёт вниз по реке.
+ekspedicija - экспедиция | Ekspedicija kreće u planine. — Экспедиция отправляется в горы.
+paluba - палуба | Putnici šetaju po palubi. — Пассажиры гуляют по палубе.
+navigator - штурман | Navigator određuje pravac. — Штурман определяет направление.
+avijacija - авиация | Avijacija se brzo razvija. — Авиация быстро развивается.
+blagdan - праздник | Danas je veliki blagdan. — Сегодня большой праздник.
+brodolom - кораблекрушение | Brodolom se dogodio noću. — Кораблекрушение произошло ночью.
+brodolomac - потерпевший | Brodolomac je čekao pomoć. — Потерпевший ждал помощи.
+carinarnica - таможня | Carinarnica radi cele noći. — Таможня работает всю ночь.
+ekskurzija - экскурсия | Sutra idemo na ekskurziju. — Завтра мы едем на экскурсию.
 izgubiti se - заблудиться | Izgubio sam se. — Я заблудился.
-kartaš - картёжник
-kotva - якорь
-krmilo - руль
-kufer - чемодан
-maršruta - маршрут
-moreplovstvo - мореплавание
-parobrodarstvo - пароходство
-putovođa - гид
-ringišpil - карусель
-svetkovina - праздник
+kartaš - картёжник | On je strastven kartaš. — Он страстный картёжник.
+kotva - якорь | Brod je spustio kotvu. — Корабль бросил якорь.
+krmilo - руль | Kapetan drži krmilo. — Капитан держит руль.
+kufer - чемодан | Ostavi kufer u sobi. — Оставь чемодан в комнате.
+maršruta - маршрут | Maršruta vodi kroz planine. — Маршрут ведёт через горы.
+moreplovstvo - мореплавание | Moreplovstvo ima dugu tradiciju. — Мореплавание имеет долгую традицию.
+parobrodarstvo - пароходство | Parobrodarstvo se razvilo na reci. — Пароходство развилось на реке.
+putovođa - гид | Putovođa vodi celu grupu. — Гид ведёт всю группу.
+ringišpil - карусель | Deca vole ringišpil. — Дети любят карусель.
+svetkovina - праздник | To je velika svetkovina za grad. — Это большой праздник для города.
 
 # Тема: ⏰ Числа, время и меры
-pet - пять
-pola - половина
-dvoje - двое
-šest - шесть
-deset - десять
-devet - девять
-troje - трое
-dvadeset - двадцать
-trideset - тридцать
-dvanaest - двенадцать
-petnaest - пятнадцать
-stotina - сотня
-jedanaest - одиннадцать
-jun - июнь
-sreda - среда
-trinaest - тринадцать
-polovica - половина
-epoha - эпоха
-jubilej - юбилей
-kvantitet - количество
-odstojanje - расстояние
-osvit - рассвет
-ožujak - март
-praskozorje - рассвет
-prosinac - декабрь
-sahat - часы
-santimetar - сантиметр
-stogodišnjica - столетие
-stoleće - столетие
-štoperica - секундомер
-studeni - ноябрь
-toplomer - термометр
-veljača - февраль
+pet - пять | Imam pet knjiga. — У меня пять книг.
+pola - половина | Prošlo je pola sata. — Прошло полчаса.
+dvoje - двое | Došlo je dvoje dece. — Пришли двое детей.
+šest - шесть | Čekamo šest gostiju. — Мы ждём шесть гостей.
+deset - десять | Imam deset dinara. — У меня десять динаров.
+devet - девять | Čeka nas devet ljudi. — Нас ждут девять человек.
+troje - трое | Došlo je troje dece. — Пришли трое детей.
+dvadeset - двадцать | Ima dvadeset godina. — Ему двадцать лет.
+trideset - тридцать | Ima trideset godina. — Ему тридцать лет.
+dvanaest - двенадцать | Podne je u dvanaest. — Полдень в двенадцать.
+petnaest - пятнадцать | Čekamo petnaest minuta. — Мы ждём пятнадцать минут.
+stotina - сотня | Stotina ljudi je došla. — Сотня людей пришла.
+jedanaest - одиннадцать | Sada je jedanaest sati. — Сейчас одиннадцать часов.
+jun - июнь | U junu počinje leto. — В июне начинается лето.
+sreda - среда | U sredu imam sastanak. — В среду у меня встреча.
+trinaest - тринадцать | Sada je trinaest sati. — Сейчас тринадцать часов.
+polovica - половина | Polovica kolača je ostala. — Половина пирога осталась.
+epoha - эпоха | Živimo u novoj epohi. — Мы живём в новую эпоху.
+jubilej - юбилей | Slavimo veliki jubilej. — Мы празднуем большой юбилей.
+kvantitet - количество | Kvantitet je važniji od kvaliteta. — Количество важнее качества.
+odstojanje - расстояние | Odstojanje je preveliko. — Расстояние слишком большое.
+osvit - рассвет | Krenuli smo u osvit. — Мы отправились на рассвете.
+ožujak - март | U ožujku pada kiša. — В марте идёт дождь.
+praskozorje - рассвет | Ustao je u praskozorje. — Он встал на рассвете.
+prosinac - декабрь | U prosincu pada sneg. — В декабре идёт снег.
+sahat - часы | Sahat je stao. — Часы остановились.
+santimetar - сантиметр | Dodaj jedan santimetar. — Добавь один сантиметр.
+stogodišnjica - столетие | Slavimo stogodišnjicu. — Мы празднуем столетие.
+stoleće - столетие | Počinje novo stoleće. — Начинается новое столетие.
+štoperica - секундомер | Zaustavi štopericu. — Останови секундомер.
+studeni - ноябрь | U studenom je hladno. — В ноябре холодно.
+toplomer - термометр | Toplomer pokazuje trideset stepeni. — Термометр показывает тридцать градусов.
+veljača - февраль | U veljači pada sneg. — В феврале идёт снег.
 
 # Тема: 😊 Чувства, характер и общение
-sećanje - воспоминание
-uzbuna - тревога
-sumnja - подозрение
-raspoloženje - настроение
-skandal - скандал
-uzbuđenje - волнение
-mudrost - мудрость
-tuča - драка
-uvreda - оскорбление
-verovanje - вера (убеждение)
-kritika - критика
-pijanac - пьяница
-mamurluk - похмелье
-intuicija - интуиция
-prezir - презрение
-mučenik - мученик
-optimizam - оптимизм
-podsvest - подсознание
-neprijatnost - неприятность
-ideal - идеал
-nepoverenje - недоверие
-anegdota - анекдот
-blagodarnost - благодарность
-čuvstvo - чувство
-dvojba - сомнение
-grubost - грубость
-humorist - юморист
-kuraž - смелость
-lenjost - лень
-mirenje - примирение
-mučeništvo - мученичество
-nebriga - небрежность
-nehat - небрежность
-nelagodnost - дискомфорт
-nestrpljenje - нетерпение
-neuroza - невроз
-očajanje - отчаяние
-participacija - участие
-pohota - похоть
-polemičar - полемист
-polemika - полемика
-pošalica - шутка
-pravoslavlje - православие
-respekt - уважение
-rivalstvo - соперничество
-samost - одиночество
-samotinja - одиночество
-savetodavac - советчик
-spokojstvo - спокойствие
-suparništvo - соперничество
-svinjarija - свинство
-takt - такт
-ubeđenje - убеждение
-ushićenje - восхищение
-zamor - усталость
-zamorenost - усталость
-zaprepašćenje - изумление
-zavada - ссора
+sećanje - воспоминание | Čuvam lepo sećanje. — Я храню хорошее воспоминание.
+uzbuna - тревога | U gradu je uzbuna. — В городе тревога.
+sumnja - подозрение | Imam veliku sumnju. — У меня большое подозрение.
+raspoloženje - настроение | Danas imam dobro raspoloženje. — Сегодня у меня хорошее настроение.
+skandal - скандал | Nastao je veliki skandal. — Разразился большой скандал.
+uzbuđenje - волнение | Osećam prijatno uzbuđenje. — Я чувствую приятное волнение.
+mudrost - мудрость | Njegova mudrost me divi. — Его мудрость меня восхищает.
+tuča - драка | Nastala je prava tuča. — Началась настоящая драка.
+uvreda - оскорбление | To je bila uvreda. — Это было оскорбление.
+verovanje - вера (убеждение) | To je moje verovanje. — Это моя вера.
+kritika - критика | Primio je oštru kritiku. — Он получил резкую критику.
+pijanac - пьяница | Pijanac je pao na ulici. — Пьяница упал на улице.
+mamurluk - похмелье | Ujutru imam mamurluk. — Утром у меня похмелье.
+intuicija - интуиция | Moja intuicija me ne vara. — Моя интуиция меня не подводит.
+prezir - презрение | Gleda me s prezirom. — Он смотрит на меня с презрением.
+mučenik - мученик | On je pravi mučenik. — Он настоящий мученик.
+optimizam - оптимизм | On zrači optimizmom. — Он излучает оптимизм.
+podsvest - подсознание | To leži u podsvesti. — Это лежит в подсознании.
+neprijatnost - неприятность | Imali smo malu neprijatnost. — У нас была небольшая неприятность.
+ideal - идеал | Ovo je moj ideal. — Это мой идеал.
+nepoverenje - недоверие | Osećam nepoverenje prema njemu. — Я чувствую недоверие к нему.
+anegdota - анекдот | Ispričao je smešnu anegdotu. — Он рассказал смешной анекдот.
+blagodarnost - благодарность | Osećam duboku blagodarnost. — Я чувствую глубокую благодарность.
+čuvstvo - чувство | To je lepo čuvstvo. — Это прекрасное чувство.
+dvojba - сомнение | Osećam veliku dvojbu. — Я чувствую большое сомнение.
+grubost - грубость | Ne trpim grubost. — Я не терплю грубость.
+humorist - юморист | On je poznati humorist. — Он известный юморист.
+kuraž - смелость | Treba imati kuraž. — Нужно иметь смелость.
+lenjost - лень | Lenjost kvari svakog čoveka. — Лень портит каждого человека.
+mirenje - примирение | Mirenje je bilo uspešno. — Примирение прошло успешно.
+mučeništvo - мученичество | Mučeništvo ga je proslavilo. — Мученичество прославило его.
+nebriga - небрежность | Nebriga vodi u propast. — Небрежность ведёт к краху.
+nehat - небрежность | Rad iz nehata je loš. — Работа из небрежности плоха.
+nelagodnost - дискомфорт | Osećam blagu nelagodnost. — Я чувствую лёгкий дискомфорт.
+nestrpljenje - нетерпение | Nestrpljenje ga izjeda. — Нетерпение его гложет.
+neuroza - невроз | On pati od neuroze. — Он страдает от невроза.
+očajanje - отчаяние | Osećam duboko očajanje. — Я чувствую глубокое отчаяние.
+participacija - участие | Njegova participacija je važna. — Его участие важно.
+pohota - похоть | Pohota ga je oslepela. — Похоть его ослепила.
+polemičar - полемист | On je poznati polemičar. — Он известный полемист.
+polemika - полемика | Nastavili su oštru polemiku. — Они продолжили острую полемику.
+pošalica - шутка | Bila je to obična pošalica. — Это была обычная шутка.
+pravoslavlje - православие | Pravoslavlje je stara vera. — Православие — старая вера.
+respekt - уважение | Pokazujem mu respekt. — Я оказываю ему уважение.
+rivalstvo - соперничество | Njihovo rivalstvo je staro. — Их соперничество старое.
+samost - одиночество | Samost mi ponekad prija. — Одиночество иногда мне приятно.
+samotinja - одиночество | Samotinja je teška. — Одиночество тяжело.
+savetodavac - советчик | Angažovali su savetodavca. — Они наняли советчика.
+spokojstvo - спокойствие | Osećam duboko spokojstvo. — Я чувствую глубокое спокойствие.
+suparništvo - соперничество | Suparništvo ih razdvaja. — Соперничество их разделяет.
+svinjarija - свинство | To je prava svinjarija. — Это настоящее свинство.
+takt - такт | On ima mnogo takta. — У него много такта.
+ubeđenje - убеждение | To je moje ubeđenje. — Это моё убеждение.
+ushićenje - восхищение | Osećam veliko ushićenje. — Я чувствую большое восхищение.
+zamor - усталость | Osećam veliki zamor. — Я чувствую большую усталость.
+zamorenost - усталость | Zamorenost se vidi na licu. — Усталость видна на лице.
+zaprepašćenje - изумление | Gledao je u zaprepašćenju. — Он смотрел в изумлении.
+zavada - ссора | Njihova zavada je stara. — Их ссора старая.
 
 # Тема: 🔗 Служебные слова
-sebe - себя
-taman - как раз
-precizno - именно так
-naime - а именно
-akonto - в счёт
-kojegde - кое-где
-kojekako - кое-как
-pogdegde - кое-где
-ponegde - кое-где
+sebe - себя | Pitaj sebe. — Спроси себя.
+taman - как раз | Taman sam stigao. — Я как раз приехал.
+precizno - именно так | Rekao je to precizno. — Он сказал это именно так.
+naime - а именно | Naime, on je otišao. — А именно, он ушёл.
+akonto - в счёт | Platio sam akonto za stan. — Я заплатил в счёт квартиры.
+kojegde - кое-где | Kojegde ima snega. — Кое-где есть снег.
+kojekako - кое-как | Radim to kojekako. — Я делаю это кое-как.
+pogdegde - кое-где | Pogdegde ima ljudi. — Кое-где есть люди.
+ponegde - кое-где | Ponegde je ostao sneg. — Кое-где остался снег.
 
 # Тема: 🏃 Глаголы общего значения
-doći - приходить
-nemati - не иметь
-ostati - остаться
-uraditi - делать
-pričati - разговаривать
-postati - становиться
-misliti - думать
-promeniti - изменять
-doneti - принести
-otkriti - обнаружить
-voditi - вести
-pobediti - победить
-prodati - продавать
-pobeći - убегать
-rešiti - решать
-pojaviti - появляться
-redati - перечислять
-primiti - получать
-napisati - писать
-činiti - делать
-odbiti - отказаться
-pripremiti - подготовить
-potražiti - искать
-opisati - описать
-služiti - служить
-očistiti - убирать
-rasti - расти
-trčati - бежать
-podržati - поддержать
-nadati - надеяться
-izgraditi - строить
-kretati - двигаться
-gubiti - терять
-pušiti - курить
-patiti - страдать
-trošiti - тратить
-bežati - убегать
-reagovati - реагировать
-poboljšati - улучшить
-primati - получать
-organizovati - организовать
-identifikovati - идентифицировать
-sviđati - нравиться
-graditi - строить
-fokusirati - фокусироваться
-razviti - развить
-zabraniti - запретить
-okretati - поворачиваться
-takmičiti - конкурировать
-lečiti - лечить
-proceniti - оценивать
-pomerati - двигаться
-pripadati - принадлежать
-naneti - нанести
-podržavati - поддерживать
-zamišljati - представлять себе
-pojavljivati - появляться
-evakuisati - эвакуировать
-grliti - обнимать
-pretiti - угрожать
-aludirati - намекать
-bombardovati - бомбить
-brati - собирать
-čuditi - удивлять
-cvrkutati - чирикать
-definisati - определять
-dezertirati - дезертировать
-diskvalifikovati - дисквалифицировать
-dodavati - добавлять
-dodeliti - выделять
-dominirati - доминировать
-dopremiti - доставить
-dresirati - дрессировать
-drhtati - дрожать
-gnojiti - удобрять
-graktati - каркать
-grditi - ругать
-groktati - хрюкать
-hrkati - храпеть
-imitirati - имитировать
-informirati - информировать
-iščeznuti - исчезнуть
-ishraniti - кормить
-isprebijati - избить
-istovarivati - разгружать
-izjaviti - заявить
-izolirati - изолировать
-izvoziti - вывозить
-kapati - капать
-karakterisati - характеризовать
-kašljati - кашлять
-kisnuti - промокнуть
-kititi - украшать
-kliknuti - щёлкнуть
-kljuvati - клевать
-kokodakati - кудахтать
-komentarisati - комментировать
-kompenzirati - компенсировать
-konfiskovati - конфисковать
-konkurisati - конкурировать
-kreirati - создать
-kritikovati - критиковать
-kršiti - нарушать
-lemiti - паять
-lomiti - ломать
-malterisati - штукатурить
-manikirati - делать маникюр
-marširati - маршировать
-maštati - мечтать
-množiti - умножать
-nasleđivati - наследовать
-natočiti - налить
-nokautirati - нокаутировать
-obrazovati - образовывать
-odražavati - отражать
-određivati - определять
-odsustvovati - отсутствовать
-okruživati - окружать
-opremati - оборудовать
-optuživati - обвинять
-orati - пахать
-osedlati - оседлать
-otpraviti - отправить
-pakovati - упаковать
-patentirati - патентовать
-patrolirati - патрулировать
-pljačkati - грабить
-pljuvati - плевать
-podvući - подчеркнуть
-poletati - взлетать
-ponižavati - унижать
-poplašiti - испугать
-potvrđivati - подтверждать
-povikati - накричать
-pozdravljati - приветствовать
-precrtati - зачеркнуть
-predlagati - предлагать
-preduzimati - предпринимать
-prelamati - преломлять
-preovlađivati - преобладать
-pretući - избить
-prevoditi - переводить
-prevoziti - транспортировать
-prezirati - презирать
-prigušiti - заглушить
-primenjivati - применять
-privlačiti - привлекать
-prodirati - проникать
-prognozirati - прогнозировать
-programirati - программировать
-prosipati - разливать
-protestvovati - протестовать
-provocirati - провоцировать
-psovati - ругать
-puziti - ползать
-razgranati - разветвлять
-razmatrati - рассматривать
-registrovati - регистрировать
-reklamirati - рекламировать
-rezervisati - резервировать
-sadržati - содержать
-sagoreti - сгореть
-sahranjivati - хоронить
-šapnuti - шепнуть
-šaputati - шептать
-savetovati - советовать
-šištati - шипеть
-šiti - шить
-škripati - скрипеть
-soliti - солить
-sortirati - сортировать
-štampati - печатать
-stenjati - стонать
-svanuti - рассветать
-tonuti - тонуть
-tovariti - грузить
-treptati - моргать
-ucenjivati - шантажировать
-umetati - вставлять
-upoređivati - сравнивать
-uzdahnuti - вздохнуть
-uzdisati - вздыхать
-vagati - взвешивать
-varirati - варьироваться
-zadati - задать
-zadovoljavati - удовлетворять
-zahvatiti - захватить
-zalivati - поливать
-zasluživati - заслуживать
-zavrtati - закручивать
-zevati - зевать
-žonglirati - жонглировать
-zviždati - свистеть
-zvoniti - звонить
+doći - приходить | Želim doći ranije sutra. — Я хочу прийти раньше завтра.
+nemati - не иметь | Nemati posao je teško. — Не иметь работы тяжело.
+ostati - остаться | Želim ostati kod kuće. — Я хочу остаться дома.
+uraditi - делать | Moram da uradim zadatak. — Я должен сделать задание.
+pričati - разговаривать | Volim da pričam s tobom. — Люблю разговаривать с тобой.
+postati - становиться | Želim da postanem doktor. — Я хочу стать врачом.
+misliti - думать | Volim misliti o budućnosti. — Я люблю думать о будущем.
+promeniti - изменять | Želim da promenim plan. — Я хочу изменить план.
+doneti - принести | Možeš doneti malo vode? — Можешь принести немного воды?
+otkriti - обнаружить | Moramo otkriti pravi uzrok. — Мы должны обнаружить настоящую причину.
+voditi - вести | Moram da vodim dete kući. — Я должен вести ребёнка домой.
+pobediti - победить | Želimo pobediti u finalu. — Мы хотим победить в финале.
+prodati - продавать | Moram da prodam auto. — Я должен продать машину.
+pobeći - убегать | Moramo pobeći od opasnosti. — Мы должны убежать от опасности.
+rešiti - решать | Mogu da rešim zadatak. — Могу решить задачу.
+pojaviti - появляться | Mogu se pojaviti ujutru. — Я могу появиться утром.
+redati - перечислять | Nemoj da redaš imena. — Не перечисляй имена.
+primiti - получать | Mogu da primim paket. — Могу получить посылку.
+napisati - писать | Moram napisati pismo baki. — Я должен написать письмо бабушке.
+činiti - делать | Ne želim činiti loše stvari. — Я не хочу делать плохие вещи.
+odbiti - отказаться | Moram odbiti tu ponudu. — Я должен отказаться от этого предложения.
+pripremiti - подготовить | Moram da pripremim večeru. — Я должен подготовить ужин.
+potražiti - искать | Idem da potražim ključeve. — Пойду поищу ключи.
+opisati - описать | Možeš opisati svoj problem? — Можешь описать свою проблему?
+služiti - служить | On služi u vojsci. — Он служит в армии.
+očistiti - убирать | Moram očistiti svoju sobu. — Я должен убрать свою комнату.
+rasti - расти | Biljke rastu na suncu. — Растения растут на солнце.
+trčati - бежать | Volim da trčim ujutru. — Я люблю бегать утром.
+podržati - поддержать | Želim podržati svoju ekipu. — Я хочу поддержать свою команду.
+nadati - надеяться | Treba se nadati najboljem. — Нужно надеяться на лучшее.
+izgraditi - строить | Moramo izgraditi novi most. — Мы должны построить новый мост.
+kretati - двигаться | Voz polako počinje kretati. — Поезд медленно начинает двигаться.
+gubiti - терять | Ne želim gubiti vreme. — Я не хочу терять время.
+pušiti - курить | Nemoj da pušiš ovde. — Не кури здесь.
+patiti - страдать | Nemoj patiti zbog prošlosti. — Не страдай из-за прошлого.
+trošiti - тратить | Nemoj da trošiš novac. — Не трать деньги.
+bežati - убегать | Ne mogu bežati od problema. — Я не могу убегать от проблем.
+reagovati - реагировать | Ne znam kako da reagujem. — Не знаю, как реагировать.
+poboljšati - улучшить | Moramo poboljšati svoj rad. — Мы должны улучшить свою работу.
+primati - получать | Svakog dana primam pisma. — Каждый день я получаю письма.
+organizovati - организовать | Želimo organizovati veliki koncert. — Мы хотим организовать большой концерт.
+identifikovati - идентифицировать | Policija mora identifikovati lopova. — Полиция должна идентифицировать вора.
+sviđati - нравиться | Počinje da mi se sviđa. — Мне начинает нравиться.
+graditi - строить | Želimo graditi novu kuću. — Мы хотим строить новый дом.
+fokusirati - фокусироваться | Moram se fokusirati na posao. — Я должен сосредоточиться на работе.
+razviti - развить | Moramo da razvijemo posao. — Мы должны развить бизнес.
+zabraniti - запретить | Moram da zabranim to. — Я должен это запретить.
+okretati - поворачиваться | Točak se počinje okretati. — Колесо начинает поворачиваться.
+takmičiti - конкурировать | Želimo da se takmičimo. — Мы хотим соревноваться.
+lečiti - лечить | Lekar može lečiti ovu bolest. — Врач может лечить эту болезнь.
+proceniti - оценивать | Moram da procenim rizik. — Я должен оценить риск.
+pomerati - двигаться | Nemoj da pomeraš knjige. — Не двигай книги.
+pripadati - принадлежать | Ova kuća pripada nama. — Этот дом принадлежит нам.
+naneti - нанести | To može naneti veliku štetu. — Это может нанести большой вред.
+podržavati - поддерживать | Moramo podržavati mlade sportiste. — Мы должны поддерживать молодых спортсменов.
+zamišljati - представлять себе | Volim da zamišljam more. — Люблю представлять себе море.
+pojavljivati - появляться | On voli pojavljivati se na vestima. — Он любит появляться в новостях.
+evakuisati - эвакуировать | Moramo evakuisati celu zgradu. — Мы должны эвакуировать всё здание.
+grliti - обнимать | Volim grliti svoju decu. — Я люблю обнимать своих детей.
+pretiti - угрожать | Nemoj da mi pretiš. — Не угрожай мне.
+aludirati - намекать | Nemoj aludirati na to. — Не намекай на это.
+bombardovati - бомбить | Prestanite bombardovati grad. — Перестаньте бомбить город.
+brati - собирать | Idemo brati jabuke u vrtu. — Пойдём собирать яблоки в саду.
+čuditi - удивлять | To može čuditi svakoga. — Это может удивлять каждого.
+cvrkutati - чирикать | Ptice umeju lepo cvrkutati. — Птицы умеют красиво чирикать.
+definisati - определять | Treba definisati glavni cilj. — Нужно определить главную цель.
+dezertirati - дезертировать | Vojnik je odlučio dezertirati. — Солдат решил дезертировать.
+diskvalifikovati - дисквалифицировать | Sudija mora diskvalifikovati igrača. — Судья должен дисквалифицировать игрока.
+dodavati - добавлять | Nemoj dodavati vodu u supu. — Не добавляй воду в суп.
+dodeliti - выделять | Moramo dodeliti novac školi. — Мы должны выделить деньги школе.
+dominirati - доминировать | On želi dominirati u razgovoru. — Он хочет доминировать в разговоре.
+dopremiti - доставить | Moramo dopremiti robu do petka. — Мы должны доставить товар до пятницы.
+dresirati - дрессировать | On zna dresirati pse. — Он умеет дрессировать собак.
+drhtati - дрожать | Počinjem drhtati od hladnoće. — Я начинаю дрожать от холода.
+gnojiti - удобрять | Treba gnojiti njivu u proleće. — Нужно удобрять поле весной.
+graktati - каркать | Gavrani umeju glasno graktati. — Вороны умеют громко каркать.
+grditi - ругать | Nemoj grditi dete bez razloga. — Не ругай ребёнка без причины.
+groktati - хрюкать | Svinje umeju glasno groktati. — Свиньи умеют громко хрюкать.
+hrkati - храпеть | On ume glasno hrkati. — Он умеет громко храпеть.
+imitirati - имитировать | On ume imitirati poznate ljude. — Он умеет имитировать известных людей.
+informirati - информировать | Moram informirati šefa o svemu. — Я должен информировать начальника обо всём.
+iščeznuti - исчезнуть | Sve može iščeznuti bez traga. — Всё может исчезнуть без следа.
+ishraniti - кормить | Moramo ishraniti sve goste. — Мы должны накормить всех гостей.
+isprebijati - избить | Nemoj isprebijati tog čoveka. — Не избивай этого человека.
+istovarivati - разгружать | Radnici počinju istovarivati kamion. — Рабочие начинают разгружать грузовик.
+izjaviti - заявить | On želi izjaviti nešto važno. — Он хочет заявить что-то важное.
+izolirati - изолировать | Moramo izolirati bolesnog čoveka. — Мы должны изолировать больного человека.
+izvoziti - вывозить | Moramo izvoziti robu u inostranstvo. — Мы должны вывозить товар за границу.
+kapati - капать | Voda počinje kapati sa krova. — Вода начинает капать с крыши.
+karakterisati - характеризовать | Ova osobina može karakterisati čoveka. — Эта черта может характеризовать человека.
+kašljati - кашлять | Počinjem kašljati noću. — Я начинаю кашлять по ночам.
+kisnuti - промокнуть | Mogu kisnuti na kiši. — Я могу промокнуть под дождём.
+kititi - украшать | Volimo kititi jelku za praznik. — Мы любим украшать ёлку к празднику.
+kliknuti - щёлкнуть | Treba kliknuti na dugme. — Нужно щёлкнуть по кнопке.
+kljuvati - клевать | Ptice vole kljuvati zrna. — Птицы любят клевать зёрна.
+kokodakati - кудахтать | Kokoške umeju glasno kokodakati. — Курицы умеют громко кудахтать.
+komentarisati - комментировать | Nemoj komentarisati tuđe odluke. — Не комментируй чужие решения.
+kompenzirati - компенсировать | Firma mora kompenzirati štetu. — Фирма должна компенсировать ущерб.
+konfiskovati - конфисковать | Carina može konfiskovati robu. — Таможня может конфисковать товар.
+konkurisati - конкурировать | Želimo konkurisati na tržištu. — Мы хотим конкурировать на рынке.
+kreirati - создать | Želimo kreirati novi projekat. — Мы хотим создать новый проект.
+kritikovati - критиковать | Nemoj stalno kritikovati druge. — Не критикуй постоянно других.
+kršiti - нарушать | Nemoj kršiti pravila igre. — Не нарушай правила игры.
+lemiti - паять | On ume lemiti elektronske delove. — Он умеет паять электронные детали.
+lomiti - ломать | Nemoj lomiti ove grane. — Не ломай эти ветки.
+malterisati - штукатурить | Radnici moraju malterisati zidove. — Рабочие должны штукатурить стены.
+manikirati - делать маникюр | Volim manikirati nokte kod kuće. — Я люблю делать маникюр дома.
+marširati - маршировать | Vojnici umeju dugo marširati. — Солдаты умеют долго маршировать.
+maštati - мечтать | Volim maštati o moru. — Я люблю мечтать о море.
+množiti - умножать | Deca uče množiti brojeve. — Дети учатся умножать числа.
+nasleđivati - наследовать | Deca umeju nasleđivati imetak. — Дети умеют наследовать имущество.
+natočiti - налить | Možeš natočiti malo vode? — Можешь налить немного воды?
+nokautirati - нокаутировать | Bokser može nokautirati protivnika. — Боксёр может нокаутировать противника.
+obrazovati - образовывать | Škola mora obrazovati dobre ljude. — Школа должна образовывать хороших людей.
+odražavati - отражать | Ogledalo može odražavati svetlost. — Зеркало может отражать свет.
+određivati - определять | On voli određivati pravila. — Он любит определять правила.
+odsustvovati - отсутствовать | Ne mogu odsustvovati s posla. — Я не могу отсутствовать на работе.
+okruživati - окружать | Volim okruživati se prijateljima. — Я люблю окружать себя друзьями.
+opremati - оборудовать | Moramo opremati novu kancelariju. — Мы должны оборудовать новый офис.
+optuživati - обвинять | Nemoj optuživati druge bez dokaza. — Не обвиняй других без доказательств.
+orati - пахать | Deda zna orati njivu. — Дед умеет пахать поле.
+osedlati - оседлать | Moram osedlati svog konja. — Я должен оседлать своего коня.
+otpraviti - отправить | Moram otpraviti paket poštom. — Я должен отправить посылку почтой.
+pakovati - упаковать | Moram pakovati stvari za put. — Я должен упаковать вещи в дорогу.
+patentirati - патентовать | Firma želi patentirati novi izum. — Фирма хочет патентовать новое изобретение.
+patrolirati - патрулировать | Vojnici moraju patrolirati noću. — Солдаты должны патрулировать ночью.
+pljačkati - грабить | Razbojnici mogu pljačkati banke. — Разбойники могут грабить банки.
+pljuvati - плевать | Nemoj pljuvati na ulicu. — Не плюй на улицу.
+podvući - подчеркнуть | Moram podvući važnu reč. — Я должен подчеркнуть важное слово.
+poletati - взлетать | Avioni mogu poletati rano. — Самолёты могут взлетать рано.
+ponižavati - унижать | Nemoj da ponižavaš ljude. — Не унижай людей.
+poplašiti - испугать | Nemoj da poplašiš dete. — Не испугай ребёнка.
+potvrđivati - подтверждать | Uvek potvrđuje svoje reči. — Он всегда подтверждает свои слова.
+povikati - накричать | Nemoj da povikaš na dete. — Не накричи на ребёнка.
+pozdravljati - приветствовать | Voli da pozdravlja goste. — Он любит приветствовать гостей.
+precrtati - зачеркнуть | Nemoj da precrtaš ime. — Не зачёркивай имя.
+predlagati - предлагать | Volim da predlažem ideje. — Я люблю предлагать идеи.
+preduzimati - предпринимать | Moramo da preduzimamo korake. — Мы должны предпринимать шаги.
+prelamati - преломлять | On prelama granu. — Он преломляет ветку.
+preovlađivati - преобладать | Ovde preovlađuje tišina. — Здесь преобладает тишина.
+pretući - избить | On može da pretuče protivnika. — Он может избить противника.
+prevoditi - переводить | Mogu da prevodim sa ruskog. — Я могу переводить с русского.
+prevoziti - транспортировать | Moramo da prevozimo robu. — Мы должны перевозить товар.
+prezirati - презирать | Ne smem da prezirem ljude. — Я не должен презирать людей.
+prigušiti - заглушить | Mogu da prigušim zvuk. — Могу заглушить звук.
+primenjivati - применять | Uvek primenjujem ovo pravilo. — Я всегда применяю это правило.
+privlačiti - привлекать | Ova boja privlači pažnju. — Этот цвет привлекает внимание.
+prodirati - проникать | Voda prodire kroz zid. — Вода проникает через стену.
+prognozirati - прогнозировать | Ne mogu da prognoziram vreme. — Не могу прогнозировать погоду.
+programirati - программировать | Učim da programiram igre. — Учусь программировать игры.
+prosipati - разливать | Nemoj da prosipaš vodu. — Не разливай воду.
+protestvovati - протестовать | Oni protestvuju na ulici. — Они протестуют на улице.
+provocirati - провоцировать | Nemoj da provociraš ljude. — Не провоцируй людей.
+psovati - ругать | Nemoj da psuješ pred decom. — Не ругайся при детях.
+puziti - ползать | Beba počinje da puzi. — Малыш начинает ползать.
+razgranati - разветвлять | Put može da se razgrana. — Дорога может разветвиться.
+razmatrati - рассматривать | Moramo da razmatramo predlog. — Мы должны рассмотреть предложение.
+registrovati - регистрировать | Moram da registrujem firmu. — Я должен зарегистрировать фирму.
+reklamirati - рекламировать | Žele da reklamiraju proizvod. — Они хотят рекламировать товар.
+rezervisati - резервировать | Želim da rezervišem sto. — Я хочу забронировать столик.
+sadržati - содержать | Ovo voće sadrži šećer. — Этот фрукт содержит сахар.
+sagoreti - сгореть | Sve može da sagori. — Всё может сгореть.
+sahranjivati - хоронить | Nije lako sahranjivati prijatelje. — Нелегко хоронить друзей.
+šapnuti - шепнуть | Želim da ti šapnem nešto. — Хочу шепнуть тебе кое-что.
+šaputati - шептать | Nemoj da šapućeš na času. — Не шепчи на уроке.
+savetovati - советовать | Mogu da ti savetujem nešto. — Могу тебе кое-что посоветовать.
+šištati - шипеть | Zmija počinje da šišti. — Змея начинает шипеть.
+šiti - шить | Baka voli da šije. — Бабушка любит шить.
+škripati - скрипеть | Vrata počinju da škripe. — Дверь начинает скрипеть.
+soliti - солить | Nemoj da soliš supu. — Не соли суп.
+sortirati - сортировать | Moramo da sortiramo otpad. — Мы должны сортировать отходы.
+štampati - печатать | Moram da štampam dokument. — Я должен напечатать документ.
+stenjati - стонать | On počinje da stenje. — Он начинает стонать.
+svanuti - рассветать | Uskoro će svanuti. — Скоро рассветёт.
+tonuti - тонуть | Brod počinje da tone. — Корабль начинает тонуть.
+tovariti - грузить | Moramo da tovarimo kamion. — Мы должны грузить грузовик.
+treptati - моргать | Nemoj da treptaš brzo. — Не моргай быстро.
+ucenjivati - шантажировать | Ne smeš da ucenjuješ ljude. — Ты не смеешь шантажировать людей.
+umetati - вставлять | Mogu da umetam slike. — Могу вставлять картинки.
+upoređivati - сравнивать | Volim da upoređujem cene. — Люблю сравнивать цены.
+uzdahnuti - вздохнуть | Mogu samo da uzdahnem. — Могу только вздохнуть.
+uzdisati - вздыхать | Nemoj da uzdišeš tako. — Не вздыхай так.
+vagati - взвешивать | Moram da vagam voće. — Я должен взвешивать фрукты.
+varirati - варьироваться | Cene mogu da variraju. — Цены могут варьироваться.
+zadati - задать | Mogu da zadam pitanje. — Могу задать вопрос.
+zadovoljavati - удовлетворять | Mora da zadovoljava uslove. — Он должен удовлетворять условиям.
+zahvatiti - захватить | Vatra može da zahvati kuću. — Огонь может охватить дом.
+zalivati - поливать | Moram da zalivam cveće. — Я должен поливать цветы.
+zasluživati - заслуживать | On zaslužuje nagradu. — Он заслуживает награду.
+zavrtati - закручивать | Nemoj da zavrćeš šraf. — Не закручивай винт.
+zevati - зевать | Počinjem da zevam. — Я начинаю зевать.
+žonglirati - жонглировать | On voli da žonglira. — Он любит жонглировать.
+zviždati - свистеть | Nemoj da zviždiš u kući. — Не свисти в доме.
+zvoniti - звонить | Telefon počinje da zvoni. — Телефон начинает звонить.
 
 # Тема: 🎨 Прилагательные общего значения
-svako - каждый
-srpski - сербский
-hrvatski - хорватский
-danski - датский
-škrt - скупой
-kosmički - космический
-prav - прямой
-mađarski - венгерский
-arheološki - археологический
-beloruski - белорусский
-biografski - биографический
-botanički - ботанический
-bugarski - болгарский
-češki - чешский
-damski - дамский
-dorski - дорический
-estonski - эстонский
-finski - финский
-gladak - гладкий
-gluvonem - глухонемой
-hrom - хромой
-iskrivljen - кривой
-islandski - исландский
-kapitalistički - капиталистический
-kazaški - казахский
-keramički - керамический
-kratkovid - близорукий
-libanski - ливанский
-litvanski - литовский
-logaritamski - логарифмический
-međugradski - междугородний
-meksikanski - мексиканский
-moldavski - молдавский
-neuralgičan - невралгический
-optički - оптический
-pakistanski - пакистанский
-privredni - экономический
-rđav - плохой
-satanski - сатанинский
+svako - каждый | Svako dete zna ovo. — Каждый ребёнок знает это.
+srpski - сербский | Učim srpski jezik. — Я учу сербский язык.
+hrvatski - хорватский | Učim hrvatski jezik. — Я учу хорватский язык.
+danski - датский | Ovo je danski film. — Это датский фильм.
+škrt - скупой | On je škrt čovek. — Он скупой человек.
+kosmički - космический | Ovo je kosmički brod. — Это космический корабль.
+prav - прямой | Ovo je prav put. — Это прямой путь.
+mađarski - венгерский | Učim mađarski jezik. — Я учу венгерский язык.
+arheološki - археологический | Ovo je arheološki muzej. — Это археологический музей.
+beloruski - белорусский | Ovo je beloruski grad. — Это белорусский город.
+biografski - биографический | Ovo je biografski film. — Это биографический фильм.
+botanički - ботанический | Ovo je botanički vrt. — Это ботанический сад.
+bugarski - болгарский | Ovo je bugarski grad. — Это болгарский город.
+češki - чешский | Učim češki jezik. — Я учу чешский язык.
+damski - дамский | Ovo je damski sat. — Это дамские часы.
+dorski - дорический | Ovo je dorski stub. — Это дорическая колонна.
+estonski - эстонский | Ovo je estonski grad. — Это эстонский город.
+finski - финский | Učim finski jezik. — Я учу финский язык.
+gladak - гладкий | Ovo je gladak kamen. — Это гладкий камень.
+gluvonem - глухонемой | On je gluvonem čovek. — Он глухонемой человек.
+hrom - хромой | On je hrom čovek. — Он хромой человек.
+iskrivljen - кривой | Ovo je iskrivljen ekser. — Это кривой гвоздь.
+islandski - исландский | Ovo je islandski grad. — Это исландский город.
+kapitalistički - капиталистический | Ovo je kapitalistička zemlja. — Это капиталистическая страна.
+kazaški - казахский | Ovo je kazaški grad. — Это казахский город.
+keramički - керамический | Ovo je keramička pločica. — Это керамическая плитка.
+kratkovid - близорукий | On je kratkovid čovek. — Он близорукий человек.
+libanski - ливанский | Ovo je libanski grad. — Это ливанский город.
+litvanski - литовский | Ovo je litvanski grad. — Это литовский город.
+logaritamski - логарифмический | Ovo je logaritamska funkcija. — Это логарифмическая функция.
+međugradski - междугородний | Ovo je međugradski poziv. — Это междугородний звонок.
+meksikanski - мексиканский | Ovo je meksikanski film. — Это мексиканский фильм.
+moldavski - молдавский | Ovo je moldavski grad. — Это молдавский город.
+neuralgičan - невралгический | Ovo je neuralgični bol. — Это невралгическая боль.
+optički - оптический | Ovo je optički kabl. — Это оптический кабель.
+pakistanski - пакистанский | Ovo je pakistanski grad. — Это пакистанский город.
+privredni - экономический | Ovo je privredna kriza. — Это экономический кризис.
+rđav - плохой | Ovo je rđav čovek. — Это плохой человек.
+satanski - сатанинский | Ovo je satanski znak. — Это сатанинский знак.
 slan - солёный | Slana voda. — Солёная вода.
-slovački - словацкий
-susedni - соседний
-tečan - жидкий
-tupoglav - тупой
-turkmenski - туркменский
-uzbečki - узбекский
-vizantijski - византийский
-vunen - шерстяной
+slovački - словацкий | Ovo je slovački grad. — Это словацкий город.
+susedni - соседний | Ovo je susedna kuća. — Это соседний дом.
+tečan - жидкий | Ovo je tečni sapun. — Это жидкое мыло.
+tupoglav - тупой | On je tupoglav dečak. — Он тупой мальчик.
+turkmenski - туркменский | Ovo je turkmenski grad. — Это туркменский город.
+uzbečki - узбекский | Ovo je uzbečki grad. — Это узбекский город.
+vizantijski - византийский | Ovo je vizantijski manastir. — Это византийский монастырь.
+vunen - шерстяной | Ovo je vuneni džemper. — Это шерстяной свитер.
 
 # Тема: 💬 Наречия
-dobro - хорошо
-tako - так
-opet - опять
-teško - тяжело
-stalno - постоянно
-lako - легко
-daleko - далеко
-iskreno - искренне
-nimalo - ничуть
-uživo - вживую
-niže - ниже
-uzalud - зря
-spolja - снаружи
-naprotiv - напротив
-peške - пешком
-najpre - прежде всего
-naglas - вслух
-izdaleka - издалека
-spreda - спереди
-iznajpre - прежде всего
-kadikad - иногда
-lasno - легко
-odveć - слишком
-pokatkad - иногда
-ponajpre - прежде всего
-ponajviše - чаще всего
-pozno - поздно
-preksutra - послезавтра
-premnogo - слишком много
-šutke - молча
-vazda - всегда
+dobro - хорошо | Sve je dobro. — Всё хорошо.
+tako - так | Uradi tako. — Сделай так.
+opet - опять | Opet je zakasnio. — Он опять опоздал.
+teško - тяжело | To je teško. — Это тяжело.
+stalno - постоянно | Stalno mislim na tebe. — Я постоянно думаю о тебе.
+lako - легко | To je lako. — Это легко.
+daleko - далеко | Živi daleko odavde. — Он живёт далеко отсюда.
+iskreno - искренне | Iskreno se izvinjavam. — Я искренне извиняюсь.
+nimalo - ничуть | Nimalo se ne bojim. — Я ничуть не боюсь.
+uživo - вживую | Prenos je uživo. — Трансляция вживую.
+niže - ниже | Spusti to niže. — Опусти это ниже.
+uzalud - зря | Trudio se uzalud. — Он старался зря.
+spolja - снаружи | Spolja je hladno. — Снаружи холодно.
+naprotiv - напротив | Naprotiv, ja se slažem. — Напротив, я согласен.
+peške - пешком | Idem peške do posla. — Я иду пешком на работу.
+najpre - прежде всего | Najpre ćemo ručati. — Прежде всего мы пообедаем.
+naglas - вслух | Čitaj naglas. — Читай вслух.
+izdaleka - издалека | Došao je izdaleka. — Он пришёл издалека.
+spreda - спереди | Napao je spreda. — Он напал спереди.
+iznajpre - прежде всего | Iznajpre, da se upoznamo. — Прежде всего, давай познакомимся.
+kadikad - иногда | Kadikad idemo u bioskop. — Иногда мы ходим в кино.
+lasno - легко | Lasno je to naučiti. — Легко это выучить.
+odveć - слишком | To je odveć skupo. — Это слишком дорого.
+pokatkad - иногда | Pokatkad popijem kafu. — Иногда я выпиваю кофе.
+ponajpre - прежде всего | Ponajpre, treba da učimo. — Прежде всего, надо учиться.
+ponajviše - чаще всего | Ponajviše pije vodu. — Чаще всего он пьёт воду.
+pozno - поздно | Bilo je već pozno. — Было уже поздно.
+preksutra - послезавтра | Preksutra idemo na put. — Послезавтра мы едем в путь.
+premnogo - слишком много | Premnogo si popio. — Ты выпил слишком много.
+šutke - молча | Šutke je izašao. — Он молча вышел.
+vazda - всегда | Vazda je nasmejan. — Он всегда весел.
 
 # Тема: 📦 Прочие существительные
-imam - имам
-red - порядок
-korak - шаг
-spavanje - сон
-stanje - состояние
-zlo - зло
-selo - село
-glumica - актриса
-podrška - поддержка
-ratnik - воин
-crnac - темнокожий
-tragedija - трагедия
-ritam - ритм
-banda - банда
-hapšenje - арест
-agencija - агентство
-pauza - пауза
-pepeo - пепел
-štit - щит
-ton - тон
-rukopis - рукопись
-opis - описание
-pušenje - курение
-savez - союз
-val - вал
-trud - труд
-tok - течение
-robot - робот
-protokol - протокол
-raketa - ракета
-plavuša - блондинка
-heroin - героин
-mina - мина
-naziv - название
-revolucija - революция
-partija - партия
-dizajn - дизайн
-izdanje - издание
-kriza - кризис
-procedura - процедура
-salon - салон
-fond - фонд
-poremećaj - расстройство
-koncept - концепция
-maršal - маршал
-sektor - сектор
-minus - минус
-ekspert - эксперт
-biblija - библия
-oporavak - восстановление
-suština - суть
-vod - взвод
-vreća - мешок
-protivnik - противник
-mito - взятка
-predstavnik - представитель
-mladost - молодость
-mrlja - пятно
-fantazija - фантазия
-boginja - богиня
-ljubitelj - любитель
-flota - флот
-front - фронт
-ambasador - посол
-komandir - командир
-gutljaj - глоток
-rast - рост
-admiral - адмирал
-autor - автор
-tužilaštvo - прокуратура
-crta - черта
-faktor - фактор
-post - пост
-prorok - пророк
-zaliha - запас
-element - элемент
-mafija - мафия
-gest - жест
-gen - ген
-hol - холл
-vrisak - визг
-kompleks - комплекс
-komitet - комитет
-komisija - комиссия
-znoj - пот
-bodež - кинжал
-čvor - узел
-zagonetka - загадка
-Meka - Мекка
-napor - усилие
-katolik - католик
-materija - материя
-komesar - комиссар
-princip - принцип
-kolekcija - коллекция
-barut - порох
-poezija - поэзия
-minimum - минимум
-fokus - фокус
-fraza - фраза
-kiselina - кислота
-žrtvovanje - жертвоприношение
-paljenje - зажигание
-Kinez - китаец
-republika - республика
-abortus - аборт
-organizam - организм
-kalibar - калибр
-disciplina - дисциплина
-organ - орган
-protok - поток
-krik - крик
-zavisnost - зависимость
-predrasuda - предрассудок
-saveznik - союзник
-protest - протест
-hod - ход
-kapital - капитал
-citat - цитата
-kućica - домик
-arija - ария
-kliše - клише
-asteroid - астероид
-pukotina - трещина
-mak - мак
-režim - режим
-zasluga - заслуга
-atom - атом
-imperija - империя
-kodeks - кодекс
-tempo - темп
-katalog - каталог
-piramida - пирамида
-kradljivac - вор
-orden - орден
-bandit - бандит
-nitkov - негодяй
-entuzijazam - энтузиазм
-kovač - кузнец
-posmatrač - наблюдатель
-invalid - инвалид
-melodija - мелодия
-talac - заложник
-filozof - философ
-traktor - трактор
-ren - хрен
-administracija - администрация
-saradnja - сотрудничество
-šablon - шаблон
-osnivač - основатель
-kupola - купол
-vegetarijanac - вегетарианец
-osvetnik - мститель
-kategorija - категория
-razbojnik - разбойник
-kolona - колонна
-kosmos - космос
-križ - крест
-satana - сатана
-iskra - искра
-federacija - федерация
-balerina - балерина
-poza - поза
-arheolog - археолог
-oslobođenje - освобождение
-memorija - память
-teškoća - трудность
-imitacija - имитация
-prestup - нарушение
-fašista - фашист
-propaganda - пропаганда
-udobnost - комфорт
-finansiranje - финансирование
-vidljivost - видимость
-poslovica - пословица
-jevanđelje - евангелие
-ikona - икона
-vodonik - водород
-sorta - сорт
-mrtvačnica - морг
-sfera - сфера
-uzdah - вздох
-komunizam - коммунизм
-prostitucija - проституция
-kapitalizam - капитализм
-konstrukcija - конструкция
-perspektiva - перспектива
-mag - маг
-tampon - тампон
-pseudonim - псевдоним
-flert - флирт
-blagostanje - благосостояние
-nadbiskup - архиепископ
-vandalizam - вандализм
-rang - ранг
-saksofon - саксофон
-geolog - геолог
-stenjanje - стон
-hašiš - гашиш
-trust - трест
-delegacija - делегация
-sekta - секта
-odlomak - обломок
-tačnost - точность
-obolenje - заболевание
-Ilinois - Иллинойс
-opterećenje - нагрузка
-dopisnik - корреспондент
-kontrast - контраст
-ugljenik - углерод
-meteorit - метеорит
-distribucija - распределение
-pokojnik - покойник
-varijanta - вариант
-simfonija - симфония
-udubljenje - углубление
-vikar - викарий
-zadovoljenje - удовлетворение
-etar - эфир
-jod - йод
-jačina - сила
-refren - припев
-školarina - плата за обучение
-provokacija - провокация
-socijalizam - социализм
-abonent - абонент
-abonman - абонемент
-aforizam - афоризм
-agnosticizam - агностицизм
-agresor - агрессор
-aklimatizacija - акклиматизация
-alapača - болтунья
-alkoholizam - алкоголизм
-anarhizam - анархизм
-antologija - антология
-apsolutizam - абсолютизм
-apsurd - абсурд
-apsurdnost - абсурдность
-arhanđeo - архангел
-arhipelag - архипелаг
-arhiv - архив
-ateizam - атеизм
-autobiografija - автобиография
-autonomija - автономия
-aždaja - дракон
-balčak - эфес
-balega - навоз
-barijum - барий
-barjak - знамя
-bezboštvo - безбожие
-bibliografija - библиография
-bizmut - висмут
-blagodat - благодать
-blagodet - благодать
-blanja - рубанок
-bodrost - бодрость
-bogatun - богатей
-boksač - боксёр
-brakolomstvo - прелюбодеяние
-brojčanik - циферблат
-brvno - бревно
-brzojav - телеграмма
-budizam - буддизм
-časovničar - часовщик
-čedomorstvo - детоубийство
-ćilibar - янтарь
-cinober - киноварь
-čistota - чистота
-čovečuljak - человечек
-davalac - дающий
-debelokožac - толстокожий
-decilitar - децилитр
-defekt - дефект
-demoralizacija - деморализация
-despotizam - деспотизм
-devojaštvo - девичество
-diktatura - диктатура
-diletant - дилетант
-dleto - долото
-domena - домен
-dopuna - дополнение
-dreser - дрессировщик
-dvovlašće - двоевластие
-ekstrakt - экстракт
-elektrika - электричество
-esperanto - эсперанто
-evanđelje - евангелие
-fatalizam - фатализм
-feudalac - феодал
-feudalizam - феодализм
-filatelija - филателия
-fiziolog - физиолог
-fizionomija - физиономия
-formalizam - формализм
-format - формат
-formulacija - формулировка
-fratar - монах
-galanterija - галантерея
-gazdinstvo - хозяйство
-glavarstvo - главенство
-gledalac - зритель
-građanstvo - гражданство
-gradivo - материал
-gumno - гумно
-gusarstvo - пиратство
-harpun - гарпун
-hegemonija - гегемония
-hijerarhija - иерархия
-hinduizam - индуизм
-hren - хрен
-humanist - гуманист
-humanizam - гуманизм
-hvalisavac - хвастун
-hvastavac - хвастун
-ideologija - идеология
-idolopoklonstvo - идолопоклонство
-iguman - игумен
-imperijalizam - империализм
-impresario - импресарио
-inicijator - инициатор
-intonacija - интонация
-izgnanstvo - изгнание
-izletnik - экскурсант
-jatagan - ятаган
-javk - явка
-jeretik - еретик
-jurisdikcija - юрисдикция
-jurisprudencija - юриспруденция
-kalij - калий
-kaluđer - монах
-kapelan - капеллан
-kasacija - кассация
-katolicizam - католицизм
-kaučuk - каучук
-keramika - керамика
-kitolovac - китобой
-klijentela - клиентура
-koketerija - кокетство
-kolektiv - коллектив
-kolonizacija - колонизация
-komediograf - комедиограф
-komentator - комментатор
-komesarijat - комиссариат
-kompanjon - компаньон
-kompilacija - компиляция
-koncepcija - концепция
-konfesija - вероисповедание
-konfiskacija - конфискация
-konkurent - конкурент
-konkurs - конкурс
-konzervativac - консерватор
-konzervatizam - консерватизм
-koran - коран
-korespondencija - корреспонденция
-kovitlac - вихрь
-krematorijum - крематорий
-kriterijum - критерий
-krma - корм
-lepilo - клей
-letva - планка
-lihvarstvo - ростовщичество
-limonit - лимонит
-ljuljaška - качели
-lomača - костёр
-lovokradica - браконьер
-magnezijum - магний
-malenkost - малость
-maloletnik - несовершеннолетний
-mamut - мамонт
-mangan - марганец
-manir - манера
-manufaktura - мануфактура
-materijalist - материалист
-materijalizam - материализм
-mauzolej - мавзолей
-mecena - меценат
-mesečarstvo - лунатизм
-militarizam - милитаризм
-mnogoboštvo - многобожие
-monaštvo - монашество
-moralist - моралист
-mozaik - мозаика
-nadvojvoda - эрцгерцог
-nakana - намерение
-napis - надпись
-naseobina - поселение
-nazal - носовой звук
-nedejstvo - бездействие
-neistina - неправда
-nepokretnost - неподвижность
-nepravednost - несправедливость
-nepušač - некурящий
-nerazumevanje - непонимание
-nesavršenstvo - несовершенство
-neudobnost - неудобство
-normala - норма
-obarača - спусковой крючок
-obmanjivač - обманщик
-oboa - гобой
-oceubistvo - отцеубийство
-odlika - отличие
-ogovarač - сплетник
-opat - аббат
-opatija - аббатство
-opeka - кирпич
-oštećenik - потерпевший ущерб
-ovčarstvo - овцеводство
-pacifizam - пацифизм
-paralela - параллель
-paralelogram - параллелограмм
-paralitičar - паралитик
-parametar - параметр
-partizan - партизан
-penzioner - пенсионер
-pergament - пергамент
-pesništvo - поэзия
-podarak - подарок
-popuna - пополнение
-posredništvo - посредничество
-postojanost - постоянство
-poštovalac - поклонник
-poznavalac - знаток
-praćka - праща
-prefiks - префикс
-prehod - переход
-prehrana - пропитание
-presa - пресс
-primopredaja - передача
-proleter - пролетарий
-proroštvo - пророчество
-protivdejstvo - противодействие
-proza - проза
-ptičar - птицелов
-punoletstvo - совершеннолетие
-radijum - радий
-raspelo - распятие
-raspodela - распределение
-raspop - расстрига
-razlomak - дробь
-razvitak - развитие
-redakcija - редакция
-redovnik - монах
-reforma - реформа
-reformator - реформатор
-romb - ромб
-ružnoća - уродство
-sablja - сабля
-sagovornik - собеседник
-samopožrtvovanje - самопожертвование
-samouk - самоучка
-šap - ящур
-seljaštvo - крестьянство
-shema - схема
-silicijum - кремний
-šilo - шило
-Albanac - албанец
-siromaština - бедность
-slovenstvo - славянство
-slušalac - слушатель
-sneško - снеговик
-sopstvenik - собственник
-šovinizam - шовинизм
-špaga - шпага
-spavač - спящий
-sprečavanje - профилактика
-srp - серп
-stagnacija - стагнация
-štiglic - щегол
-stvaralaštvo - творчество
-subordinacija - субординация
-suvlasništvo - совладение
-sveštenstvo - духовенство
-svetovnjak - мирянин
-svežina - свежесть
-metak - пуля
-težnja - стремление
-tonaža - тоннаж
-trenje - трение
-ucenjivač - шантажист
-ukrotitelj - укротитель
-urna - урна
-ustupak - уступка
-uzurpator - узурпатор
-varvarstvo - варварство
-vaseljena - вселенная
-vasiona - вселенная
-veroispovest - вероисповедание
-veslanje - гребля
-vihor - вихрь
-vodokaz - водомер
-vreteno - веретено
-zaduženost - задолженность
-zakutak - угол
-žir - жёлудь
-živinarstvo - птицеводство
-živopis - живопись
-zlotvor - злодей
-žongler - жонглёр
+imam - имам | Imam vodi molitvu. — Имам ведёт молитву.
+red - порядок | U sobi vlada red. — В комнате царит порядок.
+korak - шаг | Napravi jedan korak napred. — Сделай один шаг вперёд.
+spavanje - сон | Spavanje je veoma važno. — Сон очень важен.
+stanje - состояние | Stanje je stabilno. — Состояние стабильное.
+zlo - зло | Zlo ne može pobediti. — Зло не может победить.
+selo - село | Selo je malo i tiho. — Село маленькое и тихое.
+glumica - актриса | Glumica ima glavnu ulogu. — У актрисы главная роль.
+podrška - поддержка | Podrška je važna. — Поддержка важна.
+ratnik - воин | Ratnik je bio hrabar. — Воин был храбрым.
+crnac - темнокожий | On je crnac. — Он темнокожий.
+tragedija - трагедия | To je bila prava tragedija. — Это была настоящая трагедия.
+ritam - ритм | Ritam je veoma brz. — Ритм очень быстрый.
+banda - банда | Banda je opljačkala banku. — Банда ограбила банк.
+hapšenje - арест | Hapšenje je izvršeno. — Арест произведён.
+agencija - агентство | Agencija ima mnogo klijenata. — У агентства много клиентов.
+pauza - пауза | Pauza je kratka. — Пауза короткая.
+pepeo - пепел | Pepeo je siv. — Пепел серый.
+štit - щит | Štit ga je zaštitio. — Щит его защитил.
+ton - тон | Ton njegovog glasa je tih. — Тон его голоса тихий.
+rukopis - рукопись | Rukopis leži u muzeju. — Рукопись лежит в музее.
+opis - описание | Opis je detaljan. — Описание подробное.
+pušenje - курение | Pušenje je zabranjeno ovde. — Курение здесь запрещено.
+savez - союз | Savez je sklopljen. — Союз заключён.
+val - вал | Val je udario o obalu. — Вал ударил о берег.
+trud - труд | Trud se uvek isplati. — Труд всегда окупается.
+tok - течение | Tok reke je brz. — Течение реки быстрое.
+robot - робот | Robot radi bez prestanka. — Робот работает без остановки.
+protokol - протокол | Protokol je potpisan. — Протокол подписан.
+raketa - ракета | Raketa je poletela u nebo. — Ракета взлетела в небо.
+plavuša - блондинка | Plavuša se smeje. — Блондинка смеётся.
+heroin - героин | Heroin je teška droga. — Героин — тяжёлый наркотик.
+mina - мина | Mina je eksplodirala. — Мина взорвалась.
+naziv - название | Naziv je tačan. — Название точное.
+revolucija - революция | Revolucija je promenila sve. — Революция изменила всё.
+partija - партия | Partija šaha je završena. — Партия в шахматы закончена.
+dizajn - дизайн | Dizajn je moderan. — Дизайн современный.
+izdanje - издание | Izdanje je novo. — Издание новое.
+kriza - кризис | Kriza je ozbiljna. — Кризис серьёзен.
+procedura - процедура | Procedura je veoma prosta. — Процедура очень простая.
+salon - салон | Salon je pun gostiju. — Салон полон гостей.
+fond - фонд | Fond pomaže studentima. — Фонд помогает студентам.
+poremećaj - расстройство | Poremećaj je blag. — Расстройство лёгкое.
+koncept - концепция | Koncept je dobro osmišljen. — Концепция хорошо продумана.
+maršal - маршал | Maršal komanduje vojskom. — Маршал командует армией.
+sektor - сектор | Sektor je zatvoren. — Сектор закрыт.
+minus - минус | Na termometru je minus. — На термометре минус.
+ekspert - эксперт | Ekspert daje mišljenje. — Эксперт даёт заключение.
+biblija - библия | Biblija je sveta knjiga. — Библия — священная книга.
+oporavak - восстановление | Oporavak je brz. — Восстановление быстрое.
+suština - суть | U tome je suština. — В этом суть.
+vod - взвод | Vod je krenuo napred. — Взвод двинулся вперёд.
+vreća - мешок | Vreća je puna brašna. — Мешок полон муки.
+protivnik - противник | Moj protivnik je jak. — Мой противник силён.
+mito - взятка | Mito je zabranjeno. — Взятка запрещена.
+predstavnik - представитель | On je naš predstavnik. — Он наш представитель.
+mladost - молодость | Mladost brzo prolazi. — Молодость быстро проходит.
+mrlja - пятно | Mrlja se ne skida. — Пятно не смывается.
+fantazija - фантазия | Fantazija je važna. — Фантазия важна.
+boginja - богиня | Boginja je lepa. — Богиня прекрасна.
+ljubitelj - любитель | Ljubitelj muzike dolazi često. — Любитель музыки приходит часто.
+flota - флот | Flota je isplovila. — Флот вышел в море.
+front - фронт | Front se pomera. — Фронт передвигается.
+ambasador - посол | Ambasador stiže sutra. — Посол прибывает завтра.
+komandir - командир | Komandir izdaje naredbe. — Командир отдаёт приказы.
+gutljaj - глоток | Popio je jedan gutljaj. — Он сделал один глоток.
+rast - рост | Rast cena se nastavlja. — Рост цен продолжается.
+admiral - адмирал | Admiral komanduje flotom. — Адмирал командует флотом.
+autor - автор | Autor potpisuje knjigu. — Автор подписывает книгу.
+tužilaštvo - прокуратура | Tužilaštvo vodi istragu. — Прокуратура ведёт следствие.
+crta - черта | To je važna crta. — Это важная черта.
+faktor - фактор | Faktor je odlučujući. — Фактор решающий.
+post - пост | Post je dug. — Пост долгий.
+prorok - пророк | Prorok je govorio narodu. — Пророк говорил народу.
+zaliha - запас | Zaliha je skoro potrošena. — Запас почти израсходован.
+element - элемент | Element je važan. — Элемент важен.
+mafija - мафия | Mafija je jaka. — Мафия сильна.
+gest - жест | Gest je bio lep. — Жест был красивым.
+gen - ген | Gen nosi nasledne osobine. — Ген несёт наследственные признаки.
+hol - холл | Hol je prostran. — Холл просторный.
+vrisak - визг | Čuo se oštar vrisak. — Послышался пронзительный визг.
+kompleks - комплекс | Kompleks je veliki. — Комплекс большой.
+komitet - комитет | Komitet se sastaje danas. — Комитет заседает сегодня.
+komisija - комиссия | Komisija donosi odluku. — Комиссия принимает решение.
+znoj - пот | Znoj mu je curio niz lice. — Пот тёк у него по лицу.
+bodež - кинжал | Bodež je oštar. — Кинжал острый.
+čvor - узел | Čvor je čvrst. — Узел крепкий.
+zagonetka - загадка | Zagonetka još nije rešena. — Загадка ещё не решена.
+meka - мекка | Meka privlači vernike. — Мекка привлекает верующих.
+napor - усилие | Napor je bio uzaludan. — Усилие было напрасным.
+katolik - католик | On je katolik. — Он католик.
+materija - материя | Materija je složena. — Материя сложна.
+komesar - комиссар | Komesar je strog. — Комиссар строг.
+princip - принцип | To je stvar principa. — Это дело принципа.
+kolekcija - коллекция | Kolekcija je bogata. — Коллекция богата.
+barut - порох | Barut je eksplozivan. — Порох взрывоопасен.
+poezija - поэзия | Poezija ga inspiriše. — Поэзия его вдохновляет.
+minimum - минимум | Minimum je dovoljan. — Минимум достаточен.
+fokus - фокус | Fokus je na problemu. — Фокус на проблеме.
+fraza - фраза | Fraza je kratka. — Фраза короткая.
+kiselina - кислота | Kiselina je opasna. — Кислота опасна.
+žrtvovanje - жертвоприношение | Žrtvovanje je deo obreda. — Жертвоприношение — часть обряда.
+paljenje - зажигание | Paljenje motora je teško. — Зажигание мотора затруднено.
+kinez - китаец | Kinez uči srpski. — Китаец учит сербский.
+republika - республика | To je mala republika. — Это маленькая республика.
+abortus - аборт | Abortus je teška odluka. — Аборт — тяжёлое решение.
+organizam - организм | Organizam je jak. — Организм силён.
+kalibar - калибр | Kalibar je mali. — Калибр небольшой.
+disciplina - дисциплина | Disciplina je važna. — Дисциплина важна.
+organ - орган | Organ je zdrav. — Орган здоров.
+protok - поток | Protok vode je slab. — Поток воды слабый.
+krik - крик | Čuo se glasan krik. — Раздался громкий крик.
+zavisnost - зависимость | Zavisnost je opasna. — Зависимость опасна.
+predrasuda - предрассудок | Predrasuda je loša stvar. — Предрассудок — плохая вещь.
+saveznik - союзник | On je moj saveznik. — Он мой союзник.
+protest - протест | Protest je bio miran. — Протест был мирным.
+hod - ход | Njegov hod je tih. — Его походка тихая.
+kapital - капитал | Kapital je važan za firmu. — Капитал важен для фирмы.
+citat - цитата | Citat je tačan. — Цитата точная.
+kućica - домик | Kućica je mala i bela. — Домик маленький и белый.
+arija - ария | Pevačica izvodi ariju. — Певица исполняет арию.
+kliše - клише | To je pravi kliše. — Это настоящий клише.
+asteroid - астероид | Asteroid leti kroz svemir. — Астероид летит через космос.
+pukotina - трещина | U zidu je pukotina. — В стене трещина.
+mak - мак | Mak ima crvene latice. — У мака красные лепестки.
+režim - режим | Režim je pao. — Режим пал.
+zasluga - заслуга | To je njegova zasluga. — Это его заслуга.
+atom - атом | Atom je sitna čestica. — Атом — мельчайшая частица.
+imperija - империя | Imperija se raspala. — Империя распалась.
+kodeks - кодекс | Kodeks propisuje pravila. — Кодекс устанавливает правила.
+tempo - темп | Tempo je veoma brz. — Темп очень быстрый.
+katalog - каталог | Katalog je na stolu. — Каталог на столе.
+piramida - пирамида | Piramida je stara. — Пирамида старая.
+kradljivac - вор | Kradljivac je uhvaćen. — Вор пойман.
+orden - орден | Orden je zaslužen. — Орден заслужен.
+bandit - бандит | Bandit je pobegao. — Бандит сбежал.
+nitkov - негодяй | Nitkov laže bez stida. — Негодяй лжёт без стыда.
+entuzijazam - энтузиазм | Entuzijazam je zarazan. — Энтузиазм заразителен.
+kovač - кузнец | Kovač kuje gvožđe. — Кузнец куёт железо.
+posmatrač - наблюдатель | Posmatrač sve vidi. — Наблюдатель всё видит.
+invalid - инвалид | Invalid koristi kolica. — Инвалид пользуется коляской.
+melodija - мелодия | Melodija je lepa. — Мелодия красивая.
+talac - заложник | Talac je pušten. — Заложник освобождён.
+filozof - философ | Filozof postavlja pitanja. — Философ задаёт вопросы.
+traktor - трактор | Traktor radi u polju. — Трактор работает в поле.
+ren - хрен | Ren raste u bašti. — Хрен растёт в саду.
+administracija - администрация | Administracija radi dobro. — Администрация работает хорошо.
+saradnja - сотрудничество | Saradnja je veoma važna. — Сотрудничество очень важно.
+šablon - шаблон | Šablon je prost i jasan. — Шаблон прост и ясен.
+osnivač - основатель | Osnivač je poznat. — Основатель известен.
+kupola - купол | Kupola je visoka. — Купол высокий.
+vegetarijanac - вегетарианец | On je strog vegetarijanac. — Он строгий вегетарианец.
+osvetnik - мститель | Osvetnik traži krivca. — Мститель ищет виновного.
+kategorija - категория | Ovo je važna kategorija. — Это важная категория.
+razbojnik - разбойник | Razbojnik je pobegao u šumu. — Разбойник убежал в лес.
+kolona - колонна | Kolona se polako kreće. — Колонна медленно движется.
+kosmos - космос | Kosmos je beskrajan. — Космос бесконечен.
+križ - крест | Križ visi na zidu. — Крест висит на стене.
+satana - сатана | Satana je simbol zla. — Сатана — символ зла.
+iskra - искра | Iskra je letela. — Искра летела.
+federacija - федерация | Federacija je velika. — Федерация большая.
+balerina - балерина | Balerina pleše na sceni. — Балерина танцует на сцене.
+poza - поза | Poza je prirodna. — Поза естественная.
+arheolog - археолог | Arheolog proučava prošlost. — Археолог изучает прошлое.
+oslobođenje - освобождение | Oslobođenje je blizu. — Освобождение близко.
+memorija - память | Memorija je slaba. — Память слабая.
+teškoća - трудность | Teškoća je bila velika. — Трудность была большой.
+imitacija - имитация | Imitacija nije prava. — Имитация не настоящая.
+prestup - нарушение | To je ozbiljan prestup. — Это серьёзное нарушение.
+fašista - фашист | Fašista je osuđen. — Фашист осуждён.
+propaganda - пропаганда | To je čista propaganda. — Это чистая пропаганда.
+udobnost - комфорт | Udobnost je na prvom mestu. — Комфорт на первом месте.
+finansiranje - финансирование | Finansiranje je obezbeđeno. — Финансирование обеспечено.
+vidljivost - видимость | Vidljivost je veoma slaba. — Видимость очень слабая.
+poslovica - пословица | Poslovica je mudra. — Пословица мудрая.
+jevanđelje - евангелие | Jevanđelje je sveta knjiga. — Евангелие — священная книга.
+ikona - икона | Ikona visi na zidu. — Икона висит на стене.
+vodonik - водород | Vodonik je najlakši element. — Водород — самый лёгкий элемент.
+sorta - сорт | Ovo je nova sorta. — Это новый сорт.
+mrtvačnica - морг | Mrtvačnica je pored crkve. — Морг рядом с церковью.
+sfera - сфера | To je van moje sfere. — Это вне моей сферы.
+uzdah - вздох | Čuo se težak uzdah. — Послышался тяжёлый вздох.
+komunizam - коммунизм | Komunizam je propao. — Коммунизм рухнул.
+prostitucija - проституция | Prostitucija je zabranjena zakonom. — Проституция запрещена законом.
+kapitalizam - капитализм | Kapitalizam je ekonomski sistem. — Капитализм — экономическая система.
+konstrukcija - конструкция | Konstrukcija je čvrsta. — Конструкция прочная.
+perspektiva - перспектива | Perspektiva je dobra. — Перспектива хорошая.
+mag - маг | Mag izvodi trikove. — Маг показывает фокусы.
+tampon - тампон | Tampon je u kutiji. — Тампон в коробке.
+pseudonim - псевдоним | Pisac koristi pseudonim. — Писатель использует псевдоним.
+flert - флирт | Flert je bezazlen. — Флирт безобиден.
+blagostanje - благосостояние | Ljudi žele blagostanje. — Люди хотят благосостояния.
+nadbiskup - архиепископ | Nadbiskup vodi službu. — Архиепископ ведёт службу.
+vandalizam - вандализм | Vandalizam je osuđen. — Вандализм осуждён.
+rang - ранг | Dobio je viši rang. — Он получил более высокий ранг.
+saksofon - саксофон | Saksofon zvuči veoma lepo. — Саксофон звучит очень красиво.
+geolog - геолог | Geolog proučava stene. — Геолог изучает скалы.
+stenjanje - стон | Stenjanje se čulo iz sobe. — Стон слышался из комнаты.
+hašiš - гашиш | Hašiš je droga. — Гашиш — наркотик.
+trust - трест | Trust je propao. — Трест обанкротился.
+delegacija - делегация | Delegacija je stigla. — Делегация прибыла.
+sekta - секта | Sekta je zabranjena. — Секта запрещена.
+odlomak - обломок | Odlomak je od kamena. — Обломок из камня.
+tačnost - точность | Tačnost je veoma važna. — Точность очень важна.
+obolenje - заболевание | Obolenje je teško. — Заболевание тяжёлое.
+ilinois - иллинойс | Ilinois je američka država. — Иллинойс — американский штат.
+opterećenje - нагрузка | Opterećenje je veliko. — Нагрузка большая.
+dopisnik - корреспондент | Dopisnik piše iz inostranstva. — Корреспондент пишет из-за границы.
+kontrast - контраст | Kontrast je očigledan. — Контраст очевиден.
+ugljenik - углерод | Ugljenik je svuda prisutan. — Углерод присутствует повсюду.
+meteorit - метеорит | Meteorit je pao na zemlju. — Метеорит упал на землю.
+distribucija - распределение | Distribucija robe je brza. — Распределение товаров быстрое.
+pokojnik - покойник | Pokojnik je sahranjen. — Покойник похоронен.
+varijanta - вариант | To je bolja varijanta. — Это лучший вариант.
+simfonija - симфония | Simfonija je bila prelepa. — Симфония была прекрасной.
+udubljenje - углубление | U zidu je malo udubljenje. — В стене небольшое углубление.
+vikar - викарий | Vikar služi u parohiji. — Викарий служит в приходе.
+zadovoljenje - удовлетворение | Osećam duboko zadovoljenje. — Я чувствую глубокое удовлетворение.
+etar - эфир | Etar ispunjava prostor. — Эфир наполняет пространство.
+jod - йод | Jod ubija bakterije. — Йод убивает бактерии.
+jačina - сила | Jačina zvuka je velika. — Сила звука большая.
+refren - припев | Refren je lako zapamtiti. — Припев легко запомнить.
+školarina - плата за обучение | Školarina je veoma skupa. — Плата за обучение очень дорогая.
+provokacija - провокация | To je bila obična provokacija. — Это была обычная провокация.
+socijalizam - социализм | Socijalizam je istorijska epoha. — Социализм — историческая эпоха.
+abonent - абонент | On je novi abonent. — Он новый абонент.
+abonman - абонемент | Kupio sam abonman za pozorište. — Я купил абонемент в театр.
+aforizam - афоризм | To je duhovit aforizam. — Это остроумный афоризм.
+agnosticizam - агностицизм | Agnosticizam je filozofski stav. — Агностицизм — философская позиция.
+agresor - агрессор | Agresor je napao zemlju. — Агрессор напал на страну.
+aklimatizacija - акклиматизация | Aklimatizacija traje nekoliko dana. — Акклиматизация длится несколько дней.
+alapača - болтунья | Ona je prava alapača. — Она настоящая болтунья.
+alkoholizam - алкоголизм | Alkoholizam je ozbiljna bolest. — Алкоголизм — серьёзная болезнь.
+anarhizam - анархизм | Anarhizam negira državu. — Анархизм отрицает государство.
+antologija - антология | Objavljena je nova antologija. — Опубликована новая антология.
+apsolutizam - абсолютизм | Apsolutizam je oblik vladavine. — Абсолютизм — форма правления.
+apsurd - абсурд | To je čist apsurd. — Это чистый абсурд.
+apsurdnost - абсурдность | Apsurdnost situacije je očigledna. — Абсурдность ситуации очевидна.
+arhanđeo - архангел | Arhanđeo čuva crkvu. — Архангел охраняет церковь.
+arhipelag - архипелаг | Ovaj arhipelag je prelep. — Этот архипелаг прекрасен.
+arhiv - архив | Arhiv čuva dokumente. — Архив хранит документы.
+ateizam - атеизм | Ateizam poriče Boga. — Атеизм отрицает Бога.
+autobiografija - автобиография | Napisao je autobiografiju. — Он написал автобиографию.
+autonomija - автономия | Oni traže veću autonomiju. — Они требуют большей автономии.
+aždaja - дракон | Aždaja čuva pećinu. — Дракон охраняет пещеру.
+balčak - эфес | Balčak je ukrašen srebrom. — Эфес украшен серебром.
+balega - навоз | Balega je dobro đubrivo. — Навоз — хорошее удобрение.
+barijum - барий | Barijum je hemijski element. — Барий — химический элемент.
+barjak - знамя | Barjak se vijori. — Знамя развевается.
+bezboštvo - безбожие | Bezboštvo je retka pojava. — Безбожие — редкое явление.
+bibliografija - библиография | Bibliografija je na kraju knjige. — Библиография в конце книги.
+bizmut - висмут | Bizmut je redak metal. — Висмут — редкий металл.
+blagodat - благодать | Tišina je prava blagodat. — Тишина — настоящая благодать.
+blagodet - благодать | Zdravlje je velika blagodet. — Здоровье — великое благо.
+blanja - рубанок | Blanja gladi drvo. — Рубанок строгает дерево.
+bodrost - бодрость | Bodrost se vidi na licu. — Бодрость видна на лице.
+bogatun - богатей | Bogatun živi u vili. — Богатей живёт на вилле.
+boksač - боксёр | Boksač ulazi u ring. — Боксёр выходит на ринг.
+brakolomstvo - прелюбодеяние | Brakolomstvo je težak greh. — Прелюбодеяние — тяжкий грех.
+brojčanik - циферблат | Brojčanik sata je razbijen. — Циферблат часов разбит.
+brvno - бревно | Brvno leži na travi. — Бревно лежит на траве.
+brzojav - телеграмма | Brzojav je stigao jutros. — Телеграмма пришла утром.
+budizam - буддизм | Budizam je stara religija. — Буддизм — древняя религия.
+časovničar - часовщик | Časovničar popravlja satove. — Часовщик чинит часы.
+čedomorstvo - детоубийство | Čedomorstvo je strašan zločin. — Детоубийство — страшное преступление.
+ćilibar - янтарь | Ćilibar je žut. — Янтарь жёлтый.
+cinober - киноварь | Cinober je crvena boja. — Киноварь — красная краска.
+čistota - чистота | Čistota je važna. — Чистота важна.
+čovečuljak - человечек | Mali čovečuljak stoji tamo. — Маленький человечек стоит там.
+davalac - дающий | Davalac uvek pomaže. — Дающий всегда помогает.
+debelokožac - толстокожий | Debelokožac ne oseća uvrede. — Толстокожий не чувствует обид.
+decilitar - децилитр | Decilitar je mala mera. — Децилитр — малая мера.
+defekt - дефект | Defekt je uočen brzo. — Дефект обнаружен быстро.
+demoralizacija - деморализация | Demoralizacija je zahvatila tim. — Деморализация охватила команду.
+despotizam - деспотизм | Despotizam guši slobodu. — Деспотизм душит свободу.
+devojaštvo - девичество | Devojaštvo je prošlo. — Девичество прошло.
+diktatura - диктатура | Diktatura je okrutna. — Диктатура жестока.
+diletant - дилетант | Diletant ne zna mnogo. — Дилетант знает немного.
+dleto - долото | Dleto je oštro. — Долото острое.
+domena - домен | Domena je registrovana. — Домен зарегистрирован.
+dopuna - дополнение | Dopuna je potrebna. — Дополнение необходимо.
+dreser - дрессировщик | Dreser obučava pse. — Дрессировщик обучает собак.
+dvovlašće - двоевластие | Dvovlašće je kratko trajalo. — Двоевластие длилось недолго.
+eksperimenat - эксперимент | Eksperimenat je uspeo. — Эксперимент удался.
+ekstrakt - экстракт | Ekstrakt je koncentrovan. — Экстракт концентрированный.
+elektrika - электричество | Elektrika je nestala. — Электричество пропало.
+esperanto - эсперанто | Esperanto je veštački jezik. — Эсперанто — искусственный язык.
+evanđelje - евангелие | Evanđelje se čita u crkvi. — Евангелие читают в церкви.
+fatalizam - фатализм | Fatalizam je pasivan stav. — Фатализм — пассивная позиция.
+feudalac - феодал | Feudalac je imao zemlju. — Феодал владел землёй.
+feudalizam - феодализм | Feudalizam je staro uređenje. — Феодализм — старый строй.
+filatelija - филателия | Filatelija je njegov hobi. — Филателия — его хобби.
+fiziolog - физиолог | Fiziolog proučava telo. — Физиолог изучает тело.
+fizionomija - физиономия | Njegova fizionomija je ozbiljna. — Его физиономия серьёзная.
+formalizam - формализм | Formalizam koči rad. — Формализм тормозит работу.
+format - формат | Format je mali. — Формат маленький.
+formulacija - формулировка | Formulacija je nejasna. — Формулировка неясна.
+fratar - монах | Fratar živi u manastiru. — Монах живёт в монастыре.
+galanterija - галантерея | Galanterija prodaje sitnice. — Галантерея продаёт мелочи.
+gazdinstvo - хозяйство | Gazdinstvo dobro radi. — Хозяйство хорошо работает.
+glavarstvo - главенство | Glavarstvo je priznato. — Главенство признано.
+gledalac - зритель | Gledalac prati predstavu. — Зритель следит за представлением.
+građanstvo - гражданство | Građanstvo se stiče rođenjem. — Гражданство приобретается рождением.
+gradivo - материал | Gradivo je teško. — Материал трудный.
+gumno - гумно | Gumno je prazno. — Гумно пустое.
+gusarstvo - пиратство | Gusarstvo je bilo unosno. — Пиратство было прибыльным.
+harpun - гарпун | Harpun je oštar. — Гарпун острый.
+hegemonija - гегемония | Hegemonija je opasna. — Гегемония опасна.
+hijerarhija - иерархия | Hijerarhija je jasna. — Иерархия ясна.
+hinduizam - индуизм | Hinduizam je stara religija. — Индуизм — древняя религия.
+hren - хрен | Hren je ljut. — Хрен острый.
+humanist - гуманист | Humanist pomaže ljudima. — Гуманист помогает людям.
+humanizam - гуманизм | Humanizam ceni čoveka. — Гуманизм ценит человека.
+hvalisavac - хвастун | Hvalisavac uvek preteruje. — Хвастун всегда преувеличивает.
+hvastavac - хвастун | Hvastavac se hvali. — Хвастун хвастается.
+ideologija - идеология | Ideologija menja ljude. — Идеология меняет людей.
+idolopoklonstvo - идолопоклонство | Idolopoklonstvo je staro verovanje. — Идолопоклонство — древнее верование.
+iguman - игумен | Iguman vodi manastir. — Игумен управляет монастырём.
+imperijalizam - империализм | Imperijalizam je nestao. — Империализм исчез.
+impresario - импресарио | Impresario vodi pevače. — Импресарио ведёт певцов.
+inicijator - инициатор | Inicijator je bio on. — Инициатором был он.
+intonacija - интонация | Intonacija je mirna. — Интонация спокойная.
+izgnanstvo - изгнание | Izgnanstvo je bilo teško. — Изгнание было тяжёлым.
+izletnik - экскурсант | Izletnik gleda mapu. — Экскурсант смотрит на карту.
+jatagan - ятаган | Jatagan je kriva sablja. — Ятаган — кривая сабля.
+javk - явка | Javk je obavezan. — Явка обязательна.
+jeretik - еретик | Jeretik je bio kažnjen. — Еретик был наказан.
+jurisdikcija - юрисдикция | Jurisdikcija je ograničena. — Юрисдикция ограничена.
+jurisprudencija - юриспруденция | Jurisprudencija je pravna nauka. — Юриспруденция — правовая наука.
+kalij - калий | Kalij je važan element. — Калий — важный элемент.
+kaluđer - монах | Kaluđer se moli u tišini. — Монах молится в тишине.
+kapelan - капеллан | Kapelan služi u vojsci. — Капеллан служит в армии.
+kasacija - кассация | Kasacija je pravni lek. — Кассация — правовое средство.
+katolicizam - католицизм | Katolicizam je religija. — Католицизм — религия.
+kaučuk - каучук | Kaučuk je elastičan materijal. — Каучук — эластичный материал.
+keramika - керамика | Keramika je lepa i korisna. — Керамика красива и полезна.
+kitolovac - китобой | Kitolovac lovi kitove. — Китобой охотится на китов.
+klijentela - клиентура | Klijentela je zadovoljna. — Клиентура довольна.
+koketerija - кокетство | Koketerija nije vrlina. — Кокетство не добродетель.
+kolektiv - коллектив | Kolektiv je složan. — Коллектив дружен.
+kolonizacija - колонизация | Kolonizacija je trajala dugo. — Колонизация длилась долго.
+komediograf - комедиограф | Komediograf piše komedije. — Комедиограф пишет комедии.
+komentator - комментатор | Komentator prati utakmicu. — Комментатор следит за матчем.
+komesarijat - комиссариат | Komesarijat je u centru. — Комиссариат в центре.
+kompanjon - компаньон | Kompanjon je pouzdan. — Компаньон надёжен.
+kompilacija - компиляция | Kompilacija sadrži mnogo pesama. — Компиляция содержит много песен.
+koncepcija - концепция | Koncepcija je jasna. — Концепция ясна.
+konfesija - вероисповедание | Konfesija je lična stvar. — Вероисповедание — личное дело.
+konfiskacija - конфискация | Konfiskacija je izvršena. — Конфискация проведена.
+konkurent - конкурент | Konkurent je jak. — Конкурент силён.
+konkurs - конкурс | Konkurs je otvoren. — Конкурс открыт.
+konzervativac - консерватор | Konzervativac se tome protivi. — Консерватор этому противится.
+konzervatizam - консерватизм | Konzervatizam je politički pravac. — Консерватизм — политическое направление.
+koran - коран | Koran je sveta knjiga. — Коран — священная книга.
+korespondencija - корреспонденция | Korespondencija je redovna. — Корреспонденция регулярна.
+kovitlac - вихрь | Kovitlac diže prašinu. — Вихрь поднимает пыль.
+krematorijum - крематорий | Krematorijum je van grada. — Крематорий за городом.
+kriterijum - критерий | Kriterijum je jasan. — Критерий ясен.
+krma - корм | Krma je hrana za stoku. — Корм — еда для скота.
+lepilo - клей | Lepilo se osušilo. — Клей высох.
+letva - планка | Letva je tanka. — Планка тонкая.
+lihvarstvo - ростовщичество | Lihvarstvo je zabranjeno. — Ростовщичество запрещено.
+limonit - лимонит | Limonit je ruda. — Лимонит — руда.
+ljuljaška - качели | Ljuljaška je u parku. — Качели в парке.
+lomača - костёр | Lomača je gorela celu noć. — Костёр горел всю ночь.
+lovokradica - браконьер | Lovokradica je uhvaćen. — Браконьер пойман.
+magnezijum - магний | Magnezijum je metal. — Магний — металл.
+malenkost - малость | Malenkost je važna. — Малость важна.
+maloletnik - несовершеннолетний | Maloletnik ne može da glasa. — Несовершеннолетний не может голосовать.
+mamut - мамонт | Mamut je izumro. — Мамонт вымер.
+mangan - марганец | Mangan je metal. — Марганец — металл.
+manir - манера | To je loš manir. — Это плохая манера.
+manufaktura - мануфактура | Manufaktura je zatvorena. — Мануфактура закрыта.
+materijalist - материалист | Materijalist veruje u materiju. — Материалист верит в материю.
+materijalizam - материализм | Materijalizam je filozofski pravac. — Материализм — философское направление.
+mauzolej - мавзолей | Mauzolej je veliki. — Мавзолей большой.
+mecena - меценат | Mecena pomaže umetnike. — Меценат помогает художникам.
+mesečarstvo - лунатизм | Mesečarstvo je redak poremećaj. — Лунатизм — редкое расстройство.
+militarizam - милитаризм | Militarizam jača. — Милитаризм усиливается.
+mnogoboštvo - многобожие | Mnogoboštvo je stara vera. — Многобожие — старая вера.
+monaštvo - монашество | Monaštvo traži mir. — Монашество требует покоя.
+moralist - моралист | Moralist sudi strogo. — Моралист судит строго.
+mozaik - мозаика | Mozaik je šaren. — Мозаика пёстрая.
+nadvojvoda - эрцгерцог | Nadvojvoda je plemić. — Эрцгерцог — дворянин.
+nakana - намерение | Nakana je ozbiljna. — Намерение серьёзное.
+napis - надпись | Napis je na kamenu. — Надпись на камне.
+naseobina - поселение | Naseobina je mala. — Поселение маленькое.
+nazal - носовой звук | Nazal se teško izgovara. — Носовой звук трудно произносится.
+nedejstvo - бездействие | Nedejstvo je štetno. — Бездействие вредно.
+neistina - неправда | Neistina se brzo vidi. — Неправда быстро заметна.
+nepokretnost - неподвижность | Nepokretnost je posledica bolesti. — Неподвижность — следствие болезни.
+nepravednost - несправедливость | Nepravednost je velika. — Несправедливость велика.
+nepušač - некурящий | Nepušač sedi pored prozora. — Некурящий сидит у окна.
+nerazumevanje - непонимание | Nerazumevanje stvara problem. — Непонимание создаёт проблему.
+nesavršenstvo - несовершенство | Nesavršenstvo je normalno. — Несовершенство нормально.
+neudobnost - неудобство | Neudobnost je očigledna. — Неудобство очевидно.
+normala - норма | Normala je propisana. — Норма установлена.
+obarača - спусковой крючок | Obarača je napeta. — Спусковой крючок взведён.
+obmanjivač - обманщик | Obmanjivač laže ljude. — Обманщик обманывает людей.
+oboa - гобой | Oboa zvuči toplo. — Гобой звучит тепло.
+oceubistvo - отцеубийство | Oceubistvo je strašan zločin. — Отцеубийство — страшное преступление.
+odlika - отличие | Odlika je jasna. — Отличие ясно.
+ogovarač - сплетник | Ogovarač širi priče. — Сплетник распространяет слухи.
+opat - аббат | Opat vodi manastir. — Аббат управляет монастырём.
+opatija - аббатство | Opatija je stara. — Аббатство старое.
+opeka - кирпич | Opeka je teška. — Кирпич тяжёлый.
+oštećenik - потерпевший ущерб | Oštećenik traži naknadu. — Потерпевший требует компенсацию.
+ovčarstvo - овцеводство | Ovčarstvo je razvijeno. — Овцеводство развито.
+pacifizam - пацифизм | Pacifizam se širi. — Пацифизм распространяется.
+paralela - параллель | Paralela je očigledna. — Параллель очевидна.
+paralelogram - параллелограмм | Paralelogram ima četiri strane. — У параллелограмма четыре стороны.
+paralitičar - паралитик | Paralitičar koristi kolica. — Паралитик пользуется коляской.
+parametar - параметр | Parametar je promenljiv. — Параметр изменчив.
+partizan - партизан | Partizan je u šumi. — Партизан в лесу.
+penzioner - пенсионер | Penzioner šeta parkom. — Пенсионер гуляет по парку.
+pergament - пергамент | Pergament je star. — Пергамент старый.
+pesništvo - поэзия | Pesništvo je umetnost. — Поэзия — искусство.
+podarak - подарок | Podarak je lepo umotan. — Подарок красиво завёрнут.
+popuna - пополнение | Popuna je potrebna. — Пополнение необходимо.
+posredništvo - посредничество | Posredništvo je zabranjeno. — Посредничество запрещено.
+postojanost - постоянство | Postojanost je vrlina. — Постоянство — добродетель.
+poštovalac - поклонник | Poštovalac dolazi redovno. — Поклонник приходит регулярно.
+poznavalac - знаток | Poznavalac zna mnogo. — Знаток знает много.
+praćka - праща | Praćka je u ruci. — Праща в руке.
+prefiks - префикс | Prefiks stoji na početku. — Префикс стоит в начале.
+prehod - переход | Prehod je bio težak. — Переход был трудным.
+prehrana - пропитание | Prehrana je bila oskudna. — Пропитание было скудным.
+presa - пресс | Presa je teška mašina. — Пресс — тяжёлая машина.
+primopredaja - передача | Primopredaja je završena. — Передача завершена.
+proleter - пролетарий | On je bio pravi proleter. — Он был настоящим пролетарием.
+proroštvo - пророчество | Proroštvo je bilo tačno. — Пророчество было точным.
+protivdejstvo - противодействие | Protivdejstvo je bilo snažno. — Противодействие было сильным.
+proza - проза | Volim da čitam prozu. — Люблю читать прозу.
+ptičar - птицелов | Ptičar je postavio mrežu. — Птицелов поставил сеть.
+punoletstvo - совершеннолетие | Punoletstvo se stiče sa osamnaest. — Совершеннолетие наступает в восемнадцать.
+radijum - радий | Radijum je radioaktivan element. — Радий — радиоактивный элемент.
+raspelo - распятие | Raspelo visi iznad vrata. — Распятие висит над дверью.
+raspodela - распределение | Raspodela je bila pravična. — Распределение было справедливым.
+raspop - расстрига | Raspop je napustio manastir. — Расстрига покинул монастырь.
+razlomak - дробь | Razlomak je deo celine. — Дробь — часть целого.
+razvitak - развитие | Razvitak grada je brz. — Развитие города быстрое.
+redakcija - редакция | Redakcija radi do kasno. — Редакция работает допоздна.
+redovnik - монах | Redovnik živi u manastiru. — Монах живёт в монастыре.
+reforma - реформа | Reforma je neophodna. — Реформа необходима.
+reformator - реформатор | On je veliki reformator. — Он великий реформатор.
+romb - ромб | Romb ima četiri strane. — У ромба четыре стороны.
+ružnoća - уродство | Ružnoća je u oku posmatrača. — Уродство в глазу смотрящего.
+sablja - сабля | Sablja visi o zidu. — Сабля висит на стене.
+sagovornik - собеседник | Sagovornik me je slušao. — Собеседник меня слушал.
+samopožrtvovanje - самопожертвование | Samopožrtvovanje je retka vrlina. — Самопожертвование — редкая добродетель.
+samouk - самоучка | On je pravi samouk. — Он настоящий самоучка.
+šap - ящур | Šap je bolest stoke. — Ящур — болезнь скота.
+seljaštvo - крестьянство | Seljaštvo je živelo teško. — Крестьянство жило тяжело.
+shema - схема | Shema je jasna. — Схема ясна.
+silicijum - кремний | Silicijum je u pesku. — Кремний в песке.
+šilo - шило | Šilo je u kutiji. — Шило в коробке.
+šiptar - албанец | Šiptar je moj komšija. — Албанец — мой сосед.
+siromaština - бедность | Siromaština je svuda oko nas. — Бедность повсюду вокруг нас.
+slovenstvo - славянство | Slovenstvo je zajednički pojam. — Славянство — общее понятие.
+slušalac - слушатель | Slušalac je pažljivo slušao. — Слушатель внимательно слушал.
+sneško - снеговик | Sneško stoji u dvorištu. — Снеговик стоит во дворе.
+sopstvenik - собственник | Sopstvenik je zadovoljan. — Собственник доволен.
+šovinizam - шовинизм | Šovinizam je loša pojava. — Шовинизм — плохое явление.
+špago - шпага | Špago je na stolu. — Шпагат на столе.
+spavač - спящий | Spavač se nije probudio. — Спящий не проснулся.
+sprečavanje - профилактика | Sprečavanje je bolje od lečenja. — Профилактика лучше лечения.
+srp - серп | Srp visi na zidu. — Серп висит на стене.
+stagnacija - стагнация | Stagnacija je opasna. — Стагнация опасна.
+štiglic - щегол | Štiglic peva na grani. — Щегол поёт на ветке.
+stvaralaštvo - творчество | Stvaralaštvo zahteva vreme. — Творчество требует времени.
+subordinacija - субординация | Subordinacija je jasna. — Субординация ясна.
+suvlasništvo - совладение | Suvlasništvo je često komplikovano. — Совладение часто бывает сложным.
+sveštenstvo - духовенство | Sveštenstvo je došlo na skup. — Духовенство пришло на собрание.
+svetovnjak - мирянин | Svetovnjak je sedeo među nama. — Мирянин сидел среди нас.
+svežina - свежесть | Svežina vazduha je prijala. — Свежесть воздуха была приятна.
+tane - пуля | Tane je prošlo pored njega. — Пуля прошла мимо него.
+težnja - стремление | Težnja za znanjem je jaka. — Стремление к знаниям сильно.
+tonaža - тоннаж | Tonaža broda je velika. — Тоннаж судна велик.
+trenje - трение | Trenje stvara toplotu. — Трение создаёт тепло.
+ucenjivač - шантажист | Ucenjivač je uhapšen. — Шантажист арестован.
+ukrotitelj - укротитель | Ukrotitelj je ušao u kavez. — Укротитель вошёл в клетку.
+urna - урна | Urna je na stolu. — Урна на столе.
+ustupak - уступка | To je mali ustupak. — Это небольшая уступка.
+uzurpator - узурпатор | Uzurpator je zauzeo presto. — Узурпатор захватил трон.
+varvarstvo - варварство | Varvarstvo je uništilo grad. — Варварство уничтожило город.
+vaseljena - вселенная | Vaseljena je ogromna. — Вселенная огромна.
+vasiona - вселенная | Vasiona se širi. — Вселенная расширяется.
+veroispovest - вероисповедание | Veroispovest je lična stvar. — Вероисповедание — личное дело.
+veslanje - гребля | Veslanje je težak sport. — Гребля — тяжёлый спорт.
+vihor - вихрь | Vihor je nosio lišće. — Вихрь нёс листья.
+vodokaz - водомер | Vodokaz je u podrumu. — Водомер в подвале.
+vreteno - веретено | Vreteno se vrti. — Веретено вращается.
+zaduženost - задолженность | Zaduženost firme raste. — Задолженность фирмы растёт.
+zakutak - угол | Sedeo je u mračnom zakutku. — Он сидел в тёмном углу.
+žir - жёлудь | Žir je pao sa hrasta. — Жёлудь упал с дуба.
+živinarstvo - птицеводство | Živinarstvo je važna grana. — Птицеводство — важная отрасль.
+živopis - живопись | Živopis je stara umetnost. — Живопись — древнее искусство.
+zlotvor - злодей | Zlotvor je uhvaćen. — Злодей пойман.
+žongler - жонглёр | Žongler je žonglirao loptama. — Жонглёр жонглировал мячами.
 
 # Тема: 🌈 Цвета
-ljubičast - фиолетовый
-modar - синий
-narandžast - оранжевый
+ljubičast - фиолетовый | Ljubičast cvet je lep. — Фиолетовый цветок красив.
+modar - синий | Modar cvet je lep. — Синий цветок красив.
+narandžast - оранжевый | Narandžast cvet je lep. — Оранжевый цветок красив.
