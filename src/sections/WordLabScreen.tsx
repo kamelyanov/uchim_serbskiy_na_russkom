@@ -7,6 +7,7 @@ import { SpeakerButton } from '../components/SpeakerButton';
 import { MainMenu, type MainSection } from '../components/MainMenu';
 import { sr } from '../lib/transliterate';
 import { cn } from '@/lib/utils';
+import { shuffle } from '../lib/random';
 
 interface Props {
   script: Script;
@@ -17,20 +18,11 @@ interface Props {
 
 type Mode = 'list' | 'detail' | 'train' | 'mixed' | 'quiz';
 
-function shuffled<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
 /** Упражнение «собери слово» из члена семьи + отвлекатели. */
 function buildExercise(root: WordLabRoot, memberIndex: number): MorphemeBuildExercise {
   const m = root.members[memberIndex];
-  const foreign = shuffled(otherParts(root.id)).slice(0, 3);
-  const generic = shuffled(wordLabDistractors.filter((d) => !m.parts.includes(d))).slice(0, 3);
+  const foreign = shuffle(otherParts(root.id)).slice(0, 3);
+  const generic = shuffle(wordLabDistractors.filter((d) => !m.parts.includes(d))).slice(0, 3);
   return {
     type: 'morpheme-build',
     ru: m.ru,
@@ -105,7 +97,7 @@ export function WordLabScreen({ script, onBack, onNavigate }: Props) {
 function mixedExercises(): MorphemeBuildExercise[] {
   const all: { root: WordLabRoot; i: number }[] = [];
   for (const r of wordLabRoots) r.members.forEach((_, i) => all.push({ root: r, i }));
-  return shuffled(all)
+  return shuffle(all)
     .slice(0, 10)
     .map(({ root, i }) => buildExercise(root, i));
 }
@@ -233,7 +225,7 @@ function BuildRunner({
   script: Script;
   title: string;
 }) {
-  const order = useMemo(() => shuffled(exercises.map((_, i) => i)), [exercises]);
+  const order = useMemo(() => shuffle(exercises.map((_, i) => i)), [exercises]);
   const [pos, setPos] = useState(0);
   const [selected, setSelected] = useState<string[]>([]);
   const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
@@ -375,11 +367,11 @@ function BuildRunner({
 function RecognizeRunner({ script }: { script: Script }) {
   const questions = useMemo(() => {
     const all = wordLabRoots.flatMap((r) => r.members.map((m) => ({ m, root: r })));
-    return shuffled(all)
+    return shuffle(all)
       .slice(0, 10)
       .map(({ m }) => {
-        const distractors = shuffled(all.filter((x) => x.m.ru !== m.ru)).slice(0, 3).map((x) => x.m.ru);
-        return { word: m.word, ru: m.ru, options: shuffled([m.ru, ...distractors]) };
+        const distractors = shuffle(all.filter((x) => x.m.ru !== m.ru)).slice(0, 3).map((x) => x.m.ru);
+        return { word: m.word, ru: m.ru, options: shuffle([m.ru, ...distractors]) };
       });
   }, []);
 

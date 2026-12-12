@@ -8,6 +8,7 @@ import {
   type TrainerExercise,
   type TrainerTask,
 } from '../data/grammar-trainer';
+import { shuffle } from './random';
 
 /** Мост: тема грамматики (id из grammar-map) → категория тренажёра. */
 const GRAMMAR_TO_CATEGORY: Record<string, string> = {
@@ -60,15 +61,6 @@ export interface WeakSet {
   tasks: WeakTask[];
   /** Темы, из которых собран сет (id → название). */
   topics: [string, string][];
-}
-
-function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
 }
 
 /** Слабые темы грамматики (≥1 ошибки), которые вообще можно тренировать. */

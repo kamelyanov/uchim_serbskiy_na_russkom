@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, BookOpen, Check, ChevronRight, Dumbbell, Target, X } from 'lucide-react';
 import type { Script } from '../types';
 import { sr } from '../lib/transliterate';
@@ -20,6 +20,10 @@ import {
   type TrainerTask,
 } from '../data/grammar-trainer';
 import { MainMenu, type MainSection } from '../components/MainMenu';
+import { shuffle } from '../lib/random';
+import { useTrainerAnswer } from '../hooks/useTrainerAnswer';
+import { useAutoAdvance } from '../hooks/useAutoAdvance';
+import { normalizeAnswer } from '../lib/trainer-answers';
 
 interface Props {
   script: Script;
@@ -44,31 +48,6 @@ const EXERCISE_TYPE_LABELS: Record<TrainerExerciseType, string> = {
   short: 'Краткий ответ',
   correct: 'Исправьте ошибку',
 };
-
-function normalizeAnswer(s: string): string {
-  return s
-    .trim()
-    .toLowerCase()
-    .replace(/[„“”«»"]/g, '')
-    .replace(/[.!?]+$/g, '')
-    .replace(/\s+/g, ' ')
-    .replace(/\s*\/\s*/g, '/');
-}
-
-function isCorrectAnswer(input: string, task: TrainerTask): boolean {
-  const n = normalizeAnswer(input);
-  const candidates = [task.answer, ...(task.alternatives ?? [])];
-  return candidates.some((c) => normalizeAnswer(c) === n);
-}
-
-function shuffle<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 const PROGRESS_KEY = 'ucimo-srpski-trainer-v1';
 
@@ -308,30 +287,17 @@ function TopicRunner({
   const [exIdx, setExIdx] = useState(0);
   const [taskIdx, setTaskIdx] = useState(0);
   const [done, setDone] = useState<boolean[]>(() => topic.exercises.map(() => false));
-  const [selected, setSelected] = useState<string | null>(null);
-  const [textInput, setTextInput] = useState('');
-  const [orderPick, setOrderPick] = useState<string[]>([]);
-  const [orderUsed, setOrderUsed] = useState<number[]>([]);
-  const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [mistakes, setMistakes] = useState(0);
   const [showRule, setShowRule] = useState(false);
   const [finished, setFinished] = useState(false);
-  const nextTimer = useRef<number | null>(null);
-  useEffect(() => () => {
-    if (nextTimer.current !== null) window.clearTimeout(nextTimer.current);
-  }, []);
+  const { schedule, cancel } = useAutoAdvance();
 
   const exercise = topic.exercises[exIdx];
   const cur = stage === 'exercise' ? exercise.tasks[taskIdx] : undefined;
-
-  const resetAnswer = () => {
-    setSelected(null);
-    setTextInput('');
-    setOrderPick([]);
-    setOrderUsed([]);
-    setChecked(null);
-  };
+  const answer = useTrainerAnswer(exercise.type, cur);
+  const { selected, setSelected, textInput, setTextInput, orderPick, setOrderPick, orderUsed, setOrderUsed, checked, canCheck } = answer;
+  const resetAnswer = answer.reset;
 
   const startExercise = (i: number) => {
     setExIdx(i);
@@ -341,38 +307,16 @@ function TopicRunner({
     setStage('exercise');
   };
 
-  const canCheck = (): boolean => {
-    if (!cur || checked !== null) return false;
-    const t = exercise.type;
-    if (t === 'choice' || t === 'match') return selected !== null;
-    if (t === 'order') return orderPick.length > 0;
-    return textInput.trim().length > 0;
-  };
-
   const check = () => {
-    if (!cur) return;
-    const t = exercise.type;
-    let ok = false;
-    if (t === 'choice' || t === 'match') {
-      ok = selected !== null && normalizeAnswer(selected) === normalizeAnswer(cur.answer);
-    } else if (t === 'order') {
-      ok = normalizeAnswer(orderPick.join(' ')) === normalizeAnswer(cur.answer);
-    } else {
-      ok = isCorrectAnswer(textInput, cur);
-    }
-    setChecked(ok ? 'correct' : 'wrong');
-    if (ok) {
+    if (answer.check()) {
       setCorrectCount((n) => n + 1);
       // Автопереход: «Проверить» + «Далее» в один клик
-      nextTimer.current = window.setTimeout(handleNext, 650);
-    } else setMistakes((n) => n + 1);
+      schedule(handleNext, 650);
+    } else if (cur) setMistakes((n) => n + 1);
   };
 
   const handleNext = () => {
-    if (nextTimer.current !== null) {
-      window.clearTimeout(nextTimer.current);
-      nextTimer.current = null;
-    }
+    cancel();
     if (stage === 'rule') {
       setStage('menu');
       return;
@@ -673,52 +617,28 @@ function WeakRunner({
 }) {
   const tasks = weakSet.tasks;
   const [pos, setPos] = useState(0);
-  const [selected, setSelected] = useState<string | null>(null);
-  const [textInput, setTextInput] = useState('');
-  const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
   const [fixed, setFixed] = useState(0);
   const [finished, setFinished] = useState(false);
-  const nextTimer = useRef<number | null>(null);
-  useEffect(() => () => {
-    if (nextTimer.current !== null) window.clearTimeout(nextTimer.current);
-  }, []);
+  const { schedule, cancel } = useAutoAdvance();
 
   const cur = tasks[pos];
-
-  const resetAnswer = () => {
-    setSelected(null);
-    setTextInput('');
-    setChecked(null);
-  };
-
-  const canCheck = (): boolean => {
-    if (!cur || checked !== null) return false;
-    if (cur.exercise.type === 'choice') return selected !== null;
-    return textInput.trim().length > 0;
-  };
+  const answer = useTrainerAnswer(cur.exercise.type, cur.task);
+  const { selected, setSelected, textInput, setTextInput, checked, canCheck } = answer;
+  const resetAnswer = answer.reset;
 
   const check = () => {
-    if (!cur) return;
-    const ok =
-      cur.exercise.type === 'choice'
-        ? selected !== null && normalizeAnswer(selected) === normalizeAnswer(cur.task.answer)
-        : isCorrectAnswer(textInput, cur.task);
-    setChecked(ok ? 'correct' : 'wrong');
-    if (ok) {
+    if (answer.check()) {
       setCorrectCount((n) => n + 1);
       onFixError?.(cur.grammarTopic);
       setFixed((n) => n + 1);
       // Автопереход: «Проверить» + «Далее» в один клик
-      nextTimer.current = window.setTimeout(handleNext, 650);
+      schedule(handleNext, 650);
     }
   };
 
   const handleNext = () => {
-    if (nextTimer.current !== null) {
-      window.clearTimeout(nextTimer.current);
-      nextTimer.current = null;
-    }
+    cancel();
     if (pos + 1 >= tasks.length) {
       setFinished(true);
       return;

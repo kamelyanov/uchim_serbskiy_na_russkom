@@ -1,15 +1,11 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Check, Heart, X, Zap } from 'lucide-react';
 import type { Script } from '../types';
 import type { Exercise } from '../types';
 import { shuffleExerciseOptions } from '../lib/shuffle-exercise';
-import { ChoiceExerciseView } from '../components/exercises/ChoiceExercise';
-import { BuildExerciseView } from '../components/exercises/BuildExercise';
-import { BlankExerciseView } from '../components/exercises/BlankExercise';
-import { MatchExerciseView } from '../components/exercises/MatchExercise';
-import { MorphemeBuildExerciseView } from '../components/exercises/MorphemeBuildExercise';
-import { MinimalPairExerciseView } from '../components/exercises/MinimalPairExercise';
-import { TransformExerciseView } from '../components/exercises/TransformExercise';
+import { ExerciseView } from '../components/exercises/ExerciseView';
+import { useExerciseAnswer } from '../hooks/useExerciseAnswer';
+import { useAutoAdvance } from '../hooks/useAutoAdvance';
 import { Owl } from '../components/Owl';
 import { cn } from '@/lib/utils';
 
@@ -38,11 +34,8 @@ export function MarathonRunner({
 }: Props) {
   const [index, setIndex] = useState(0);
   const [attempt, setAttempt] = useState(0);
-  const [choiceSel, setChoiceSel] = useState<number | null>(null);
-  const [buildSel, setBuildSel] = useState<string[]>([]);
-  const [blankSel, setBlankSel] = useState<string | null>(null);
-  const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
-  const [wrongMarks, setWrongMarks] = useState<string[]>([]);
+  const answer = useExerciseAnswer(exercises[index]);
+  const { checked, setChecked, setWrongMarks, canCheck } = answer;
   const [xp, setXp] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
   const [mistakes, setMistakes] = useState(0);
@@ -50,16 +43,7 @@ export function MarathonRunner({
   const [failed, setFailed] = useState(false);
   const exerciseRef = useRef<HTMLDivElement>(null);
   const isFirstExercise = useRef(true);
-  const nextTimer = useRef<number | null>(null);
-
-  // При выходе из марафона гасим таймер автоперехода, чтобы не вызвать
-  // переход/завершение уже на другом экране
-  useEffect(
-    () => () => {
-      if (nextTimer.current !== null) window.clearTimeout(nextTimer.current);
-    },
-    []
-  );
+  const { schedule } = useAutoAdvance();
 
   // При переходе к следующему упражнению мягко скроллим к его началу,
   // чтобы страница не «прыгала» в самый верх
@@ -78,39 +62,14 @@ export function MarathonRunner({
   const exercise = useMemo(() => shuffleExerciseOptions(exercises[index]), [exercises[index]]);
   const progress = (index + (checked ? 1 : 0)) / exercises.length;
 
-  const canCheck = useMemo(() => {
-    if (checked !== null) return false;
-    if (exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform') return choiceSel !== null;
-    if (exercise.type === 'build' || exercise.type === 'morpheme-build') return buildSel.length > 0;
-    if (exercise.type === 'blank') return blankSel !== null;
-    return false; // match completes automatically
-  }, [checked, exercise, choiceSel, buildSel, blankSel]);
-
   const check = () => {
-    let correct = false;
-    if (exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform') correct = choiceSel === exercise.answer;
-    if (exercise.type === 'build') correct = buildSel.join(' ') === exercise.sr;
-    if (exercise.type === 'morpheme-build') correct = buildSel.join('') === exercise.word;
-    if (exercise.type === 'blank') correct = blankSel === exercise.answer;
-    if (correct) {
-      setChecked('correct');
+    if (answer.check()) {
       setWrongMarks([]);
       setXp((x) => x + 10);
       setCorrectCount((c) => c + 1);
       // Автопереход: «Проверить» + «Продолжить» в один клик
-      nextTimer.current = window.setTimeout(next, 500);
+      schedule(next, 500);
     } else {
-      setChecked('wrong');
-      setWrongMarks((m) => [
-        ...m,
-        exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform'
-          ? String(choiceSel)
-          : exercise.type === 'blank'
-            ? blankSel!
-            : exercise.type === 'morpheme-build'
-              ? buildSel.join('')
-              : buildSel.join(' '),
-      ]);
       setMistakes((m) => m + 1);
       const h = hearts - 1;
       setHearts(h);
@@ -120,10 +79,7 @@ export function MarathonRunner({
 
   // «Повторить»: то же задание сначала, неверный выбор остаётся подсвечен красным
   const retry = () => {
-    setChoiceSel(null);
-    setBuildSel([]);
-    setBlankSel(null);
-    setChecked(null);
+    answer.retry();
     // Меняем key контейнера, чтобы дочерние упражнения (банк слов, плитки)
     // сбросили внутреннее состояние и слова снова стали доступны.
     setAttempt((a) => a + 1);
@@ -135,11 +91,7 @@ export function MarathonRunner({
       return;
     }
     setIndex((i) => i + 1);
-    setChoiceSel(null);
-    setBuildSel([]);
-    setBlankSel(null);
-    setChecked(null);
-    setWrongMarks([]);
+    answer.reset();
   };
 
   const onMatchComplete = (matchMistakes: number) => {
@@ -148,7 +100,7 @@ export function MarathonRunner({
       setXp((x) => x + 10);
       setCorrectCount((c) => c + 1);
       // Автопереход, как после «Проверить» с верным ответом
-      nextTimer.current = window.setTimeout(next, 500);
+      schedule(next, 500);
     } else {
       setChecked('wrong');
       setMistakes((m) => m + matchMistakes);
@@ -156,7 +108,7 @@ export function MarathonRunner({
       setHearts(h);
       if (h <= 0) setFailed(true);
       // Пары уже соединены — повторить нельзя, переходим дальше сами
-      nextTimer.current = window.setTimeout(next, 1500);
+      schedule(next, 1500);
     }
   };
 
@@ -222,69 +174,7 @@ export function MarathonRunner({
         >
           Marathon · {sectionTitle} · {index + 1}/{exercises.length}
         </p>
-        {exercise.type === 'choice' && (
-          <ChoiceExerciseView
-            exercise={exercise}
-            script={script}
-            selected={choiceSel}
-            onChange={setChoiceSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'build' && (
-          <BuildExerciseView
-            exercise={exercise}
-            script={script}
-            selected={buildSel}
-            onChange={setBuildSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'blank' && (
-          <BlankExerciseView
-            exercise={exercise}
-            script={script}
-            selected={blankSel}
-            onChange={setBlankSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'match' && (
-          <MatchExerciseView exercise={exercise} script={script} onComplete={onMatchComplete} />
-        )}
-        {exercise.type === 'morpheme-build' && (
-          <MorphemeBuildExerciseView
-            exercise={exercise}
-            script={script}
-            selected={buildSel}
-            onChange={setBuildSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'minimal-pair' && (
-          <MinimalPairExerciseView
-            exercise={exercise}
-            script={script}
-            selected={choiceSel}
-            onChange={setChoiceSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'transform' && (
-          <TransformExerciseView
-            exercise={exercise}
-            script={script}
-            selected={choiceSel}
-            onChange={setChoiceSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
+        <ExerciseView exercise={exercise} script={script} answer={answer} onMatchComplete={onMatchComplete} />
         </div>
       </div>
 

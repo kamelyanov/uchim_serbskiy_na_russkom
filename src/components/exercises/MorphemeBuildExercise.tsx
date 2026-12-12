@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import type { MorphemeBuildExercise, Script } from '../../types';
-import { sr } from '../../lib/transliterate';
-import { cn } from '@/lib/utils';
+import { TileAssembly } from './TileAssembly';
+import { shuffle } from '../../lib/random';
 
 interface Props {
   exercise: MorphemeBuildExercise;
@@ -14,18 +14,9 @@ interface Props {
   wrongMarks?: string[];
 }
 
-function shuffled<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
 export function MorphemeBuildExerciseView({ exercise, script, selected, onChange, checked, wrongMarks }: Props) {
   const bank = useMemo(
-    () => shuffled([...exercise.morphemes, ...exercise.extra]),
+    () => shuffle([...exercise.morphemes, ...exercise.extra]),
      
     [exercise]
   );
@@ -64,62 +55,18 @@ export function MorphemeBuildExerciseView({ exercise, script, selected, onChange
         <p className="font-serifbian text-xl">{exercise.ru}</p>
       </div>
 
-      {/* Зона сборки */}
-      <div
-        className={cn(
-          'mb-4 flex min-h-[64px] flex-wrap items-center gap-1 rounded-xl border px-3 py-3 transition-colors',
-          checked === null && 'dash-quiet bg-secondary/40',
-          checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
-          checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
-        )}
-        aria-label="Your answer"
-      >
-        {selected.length === 0 && (
-          <span className="text-muted-foreground font-semibold px-1">
-            Нажимайте на морфемы ниже…
-          </span>
-        )}
-        {selected.map((m, i) => (
-          <button
-            key={`${m}-${i}`}
-            type="button"
-            onClick={() => unpick(i)}
-            disabled={checked !== null}
-            className="tile pop-in border-[hsl(var(--primary))] text-[hsl(var(--primary))]"
-          >
-            {sr(m, script)}
-            {i < selected.length - 1 && <span className="text-muted-foreground">·</span>}
-          </button>
-        ))}
-      </div>
-
-      {/* Банк морфем */}
-      <div className="flex flex-wrap gap-2">
-        {bank.map((m, i) => (
-          <button
-            key={`${m}-${i}`}
-            type="button"
-            className="tile pop-in"
-            style={{ animationDelay: `${i * 0.04}s` }}
-            disabled={usedIdx.includes(i) || checked !== null}
-            onClick={() => pick(i)}
-          >
-            {sr(m, script)}
-          </button>
-        ))}
-      </div>
-
-      {wrongMarks && wrongMarks.length > 0 && selected.length === 0 && (
-        <p className="mb-4 font-medium text-[hsl(var(--error))]">
-          Не подходит:{' '}
-          {wrongMarks.map((w, i) => (
-            <span key={i} className="font-serifbian line-through">
-              {sr(w, script)}
-              {i < wrongMarks.length - 1 ? '; ' : ''}
-            </span>
-          ))}
-        </p>
-      )}
+      <TileAssembly
+        bank={bank}
+        selected={selected}
+        usedIndices={usedIdx}
+        script={script}
+        checked={checked}
+        wrongMarks={wrongMarks}
+        placeholder="Нажимайте на морфемы ниже…"
+        morphemes
+        onPick={pick}
+        onUnpick={unpick}
+      />
     </div>
   );
 }

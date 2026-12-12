@@ -1,16 +1,12 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { BookOpen, Check, Heart, Lightbulb, X } from 'lucide-react';
 import type { Script } from '../types';
 import type { LessonLocation } from '../data';
 import type { Exercise } from '../types';
 import { shuffleExerciseOptions } from '../lib/shuffle-exercise';
-import { ChoiceExerciseView } from '../components/exercises/ChoiceExercise';
-import { BuildExerciseView } from '../components/exercises/BuildExercise';
-import { BlankExerciseView } from '../components/exercises/BlankExercise';
-import { MatchExerciseView } from '../components/exercises/MatchExercise';
-import { MorphemeBuildExerciseView } from '../components/exercises/MorphemeBuildExercise';
-import { MinimalPairExerciseView } from '../components/exercises/MinimalPairExercise';
-import { TransformExerciseView } from '../components/exercises/TransformExercise';
+import { ExerciseView } from '../components/exercises/ExerciseView';
+import { useExerciseAnswer } from '../hooks/useExerciseAnswer';
+import { useAutoAdvance } from '../hooks/useAutoAdvance';
 import { Owl } from '../components/Owl';
 import { TipsSheet } from '../components/TipsSheet';
 import { cn } from '@/lib/utils';
@@ -39,13 +35,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
   const [completed, setCompleted] = useState(0);
   const [requeued, setRequeued] = useState(0);
   const [attempt, setAttempt] = useState(0);
-  const [choiceSel, setChoiceSel] = useState<number | null>(null);
-  const [buildSel, setBuildSel] = useState<string[]>([]);
-  const [blankSel, setBlankSel] = useState<string | null>(null);
-  const [checked, setChecked] = useState<'correct' | 'wrong' | null>(null);
-  // Ключи неверных ответов текущей попытки — подсвечены красным и копятся,
-  // пока упражнение не будет решено верно
-  const [wrongMarks, setWrongMarks] = useState<string[]>([]);
+  // Ключи неверных ответов текущей попытки копятся, пока упражнение не решено верно.
   const [hearts, setHearts] = useState(MAX_HEARTS);
   const [xp, setXp] = useState(0);
   const [mistakes, setMistakes] = useState(0);
@@ -53,16 +43,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
   const [tipsOpen, setTipsOpen] = useState(false);
   const exerciseRef = useRef<HTMLDivElement>(null);
   const isFirstExercise = useRef(true);
-  const nextTimer = useRef<number | null>(null);
-
-  // При выходе из урока гасим таймер автоперехода, чтобы не вызвать
-  // переход/завершение уже на другом экране
-  useEffect(
-    () => () => {
-      if (nextTimer.current !== null) window.clearTimeout(nextTimer.current);
-    },
-    []
-  );
+  const { schedule } = useAutoAdvance();
 
   // При переходе к следующему упражнению мягко скроллим к его началу,
   // чтобы страница не «прыгала» в самый верх
@@ -81,42 +62,19 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
   // ответ не был всегда первым.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const exercise = useMemo(() => shuffleExerciseOptions(exercises[exerciseIndex]), [exercises[exerciseIndex]]);
+  const answer = useExerciseAnswer(exercise);
+  const { checked, setChecked, wrongMarks, setWrongMarks, canCheck } = answer;
   const totalUnits = exercises.length + requeued;
   const progress = (completed + (checked ? 1 : 0)) / totalUnits;
 
-  const canCheck = useMemo(() => {
-    if (checked !== null) return false;
-    if (exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform') return choiceSel !== null;
-    if (exercise.type === 'build' || exercise.type === 'morpheme-build') return buildSel.length > 0;
-    if (exercise.type === 'blank') return blankSel !== null;
-    return false; // match completes automatically
-  }, [checked, exercise, choiceSel, buildSel, blankSel]);
-
   const check = () => {
-    let correct = false;
-    if (exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform') correct = choiceSel === exercise.answer;
-    if (exercise.type === 'build') correct = buildSel.join(' ') === exercise.sr;
-    if (exercise.type === 'morpheme-build') correct = buildSel.join('') === exercise.word;
-    if (exercise.type === 'blank') correct = blankSel === exercise.answer;
-    if (correct) {
-      setChecked('correct');
+    if (answer.check()) {
       // С первого раза — полный XP, после ошибок — урезанный
       setXp((x) => x + (wrongMarks.length ? 5 : 10));
       // Автопереход: «Проверить» + «Продолжить» в один клик. При наличии
       // инсайта автопереход отключён, чтобы пользователь успел его прочитать.
-      if (!lesson.insight) nextTimer.current = window.setTimeout(next, 500);
+      if (!lesson.insight) schedule(next, 500);
     } else {
-      setChecked('wrong');
-      setWrongMarks((m) => [
-        ...m,
-        exercise.type === 'choice' || exercise.type === 'minimal-pair' || exercise.type === 'transform'
-          ? String(choiceSel)
-          : exercise.type === 'blank'
-            ? blankSel!
-            : exercise.type === 'morpheme-build'
-              ? buildSel.join('')
-              : buildSel.join(' '),
-      ]);
       setMistakes((m) => m + 1);
       onMistake?.();
       const h = hearts - 1;
@@ -127,10 +85,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
 
   // «Повторить»: то же задание сначала; неверные ответы остаются подсвечены красным
   const retry = () => {
-    setChoiceSel(null);
-    setBuildSel([]);
-    setBlankSel(null);
-    setChecked(null);
+    answer.retry();
     setAttempt((a) => a + 1);
   };
 
@@ -148,11 +103,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
     } else {
       setPlan((p) => p.slice(1));
     }
-    setChoiceSel(null);
-    setBuildSel([]);
-    setBlankSel(null);
-    setChecked(null);
-    setWrongMarks([]);
+    answer.reset();
     setAttempt((a) => a + 1);
   };
 
@@ -164,7 +115,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
       setWrongMarks(['match']);
       onMistake?.();
     }
-    if (!lesson.insight) nextTimer.current = window.setTimeout(next, 500);
+    if (!lesson.insight) schedule(next, 500);
   };
 
   if (failed) {
@@ -199,11 +150,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
               setCompleted(0);
               setRequeued(0);
               setAttempt(0);
-              setChoiceSel(null);
-              setBuildSel([]);
-              setBlankSel(null);
-              setChecked(null);
-              setWrongMarks([]);
+              answer.reset();
               setHearts(MAX_HEARTS);
               setXp(0);
               setMistakes(0);
@@ -264,69 +211,7 @@ export function LessonRunner({ location, script, onExit, onComplete, onOpenGramm
         <p className="mb-1 text-xs font-medium uppercase tracking-widest" style={{ color: `hsl(${theme.color})` }}>
           {theme.titleRu} · {completed + 1}/{totalUnits}
         </p>
-        {exercise.type === 'choice' && (
-          <ChoiceExerciseView
-            exercise={exercise}
-            script={script}
-            selected={choiceSel}
-            onChange={setChoiceSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'build' && (
-          <BuildExerciseView
-            exercise={exercise}
-            script={script}
-            selected={buildSel}
-            onChange={setBuildSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'blank' && (
-          <BlankExerciseView
-            exercise={exercise}
-            script={script}
-            selected={blankSel}
-            onChange={setBlankSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'match' && (
-          <MatchExerciseView exercise={exercise} script={script} onComplete={onMatchComplete} />
-        )}
-        {exercise.type === 'morpheme-build' && (
-          <MorphemeBuildExerciseView
-            exercise={exercise}
-            script={script}
-            selected={buildSel}
-            onChange={setBuildSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'minimal-pair' && (
-          <MinimalPairExerciseView
-            exercise={exercise}
-            script={script}
-            selected={choiceSel}
-            onChange={setChoiceSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
-        {exercise.type === 'transform' && (
-          <TransformExerciseView
-            exercise={exercise}
-            script={script}
-            selected={choiceSel}
-            onChange={setChoiceSel}
-            checked={checked}
-            wrongMarks={wrongMarks}
-          />
-        )}
+        <ExerciseView exercise={exercise} script={script} answer={answer} onMatchComplete={onMatchComplete} />
         </div>
       </div>
 

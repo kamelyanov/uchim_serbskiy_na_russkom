@@ -1,6 +1,7 @@
 import type { BlankExercise, Script } from '../../types';
 import { sr } from '../../lib/transliterate';
 import { cn } from '@/lib/utils';
+import { AnswerOption } from './AnswerOption';
 
 interface Props {
   exercise: BlankExercise;
@@ -40,33 +41,20 @@ export function BlankExerciseView({ exercise, script, selected, onChange, checke
       </div>
 
       <div className="flex flex-wrap justify-center gap-3 pop-in-stagger">
-        {exercise.options.map((opt) => {
-          const isSelected = selected === opt;
-          const isAnswer = opt === exercise.answer;
-          return (
-            <button
-              key={opt}
-              type="button"
-              disabled={checked !== null}
-              onClick={() => onChange(opt)}
-              className={cn(
-                'tile px-5 py-3 text-lg',
-                checked === null && isSelected &&
-                  'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]',
-                checked === 'correct' && isAnswer &&
-                  'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]',
-                checked === 'correct' && !isAnswer && 'opacity-60',
-                // правильное слово при ошибке НЕ подсвечиваем
-                checked === 'wrong' && isSelected && !isAnswer &&
-                  'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))] wiggle',
-                wrongMarks?.includes(opt) &&
-                  'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))]'
-              )}
-            >
-              {sr(opt, script)}
-            </button>
-          );
-        })}
+        {exercise.options.map((opt) => (
+          <AnswerOption
+            key={opt}
+            variant="tile"
+            selected={selected === opt}
+            correct={opt === exercise.answer}
+            checked={checked}
+            wrong={wrongMarks?.includes(opt) ?? false}
+            onClick={() => onChange(opt)}
+            className="tile px-5 py-3 text-lg"
+          >
+            {sr(opt, script)}
+          </AnswerOption>
+        ))}
       </div>
     </div>
   );

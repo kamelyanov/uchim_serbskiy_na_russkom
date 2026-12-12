@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { BuildExercise, Script } from '../../types';
-import { sr } from '../../lib/transliterate';
-import { cn } from '@/lib/utils';
+import { TileAssembly } from './TileAssembly';
+import { shuffle } from '../../lib/random';
 
 interface Props {
   exercise: BuildExercise;
@@ -13,20 +13,11 @@ interface Props {
   wrongMarks?: string[];
 }
 
-function shuffled<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
 export function BuildExerciseView({ exercise, script, selected, onChange, checked, wrongMarks }: Props) {
   const solutionWords = useMemo(() => exercise.sr.split(' '), [exercise.sr]);
   // Bank tiles: solution words + distractors, shuffled once per exercise.
   const bank = useMemo(
-    () => shuffled([...solutionWords, ...exercise.extra]),
+    () => shuffle([...solutionWords, ...exercise.extra]),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [exercise]
   );
@@ -61,65 +52,17 @@ export function BuildExerciseView({ exercise, script, selected, onChange, checke
         <p className="font-serifbian text-xl">{exercise.ru}</p>
       </div>
 
-      {/* Answer area */}
-      <div
-        className={cn(
-          'mb-4 flex min-h-[64px] flex-wrap items-center gap-2 rounded-xl border px-3 py-3 transition-colors',
-          checked === null && 'dash-quiet bg-secondary/40',
-          checked === 'correct' && 'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))]',
-          checked === 'wrong' && 'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))]'
-        )}
-        aria-label="Your answer"
-      >
-        {selected.length === 0 && (
-          <span className="text-muted-foreground font-semibold px-1">
-            Нажимайте на слова ниже…
-          </span>
-        )}
-        {selected.map((w, i) => (
-          <button
-            key={`${w}-${i}`}
-            type="button"
-            onClick={() => unpick(i)}
-            disabled={checked !== null}
-            className="tile pop-in border-[hsl(var(--primary))] text-[hsl(var(--primary))]"
-          >
-            {sr(w, script)}
-          </button>
-        ))}
-      </div>
-
-      {/* Word bank */}
-      <div className="flex flex-wrap gap-2">
-        {bank.map((w, i) => {
-          const usedCount = usedIdx.filter((u) => u === i).length;
-          const used = usedCount > 0;
-          return (
-            <button
-              key={`${w}-${i}`}
-              type="button"
-              className="tile pop-in"
-              style={{ animationDelay: `${i * 0.04}s` }}
-              disabled={used || checked !== null}
-              onClick={() => pick(i)}
-            >
-              {sr(w, script)}
-            </button>
-          );
-        })}
-      </div>
-
-      {wrongMarks && wrongMarks.length > 0 && selected.length === 0 && (
-        <p className="mb-4 font-medium text-[hsl(var(--error))]">
-          Не подходит:{' '}
-          {wrongMarks.map((m, i) => (
-            <span key={i} className="font-serifbian line-through">
-              {sr(m, script)}
-              {i < wrongMarks.length - 1 ? '; ' : ''}
-            </span>
-          ))}
-        </p>
-      )}
+      <TileAssembly
+        bank={bank}
+        selected={selected}
+        usedIndices={usedIdx}
+        script={script}
+        checked={checked}
+        wrongMarks={wrongMarks}
+        placeholder="Нажимайте на слова ниже…"
+        onPick={pick}
+        onUnpick={unpick}
+      />
     </div>
   );
 }

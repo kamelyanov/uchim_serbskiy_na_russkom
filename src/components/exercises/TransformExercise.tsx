@@ -1,7 +1,7 @@
 import type { Script, TransformExercise } from '../../types';
 import { sr } from '../../lib/transliterate';
 import { SpeakerButton } from '../SpeakerButton';
-import { cn } from '@/lib/utils';
+import { AnswerOption } from './AnswerOption';
 
 interface Props {
   exercise: TransformExercise;
@@ -25,35 +25,20 @@ export function TransformExerciseView({ exercise, script, selected, onChange, ch
       </div>
       <p className="mb-4 text-sm font-semibold text-muted-foreground">{exercise.ru}</p>
       <div className="grid gap-3 pop-in-stagger">
-        {exercise.options.map((opt, i) => {
-          const isSelected = selected === i;
-          const isAnswer = i === exercise.answer;
-          return (
-            <button
-              key={i}
-              type="button"
-              disabled={checked !== null}
-              onClick={() => onChange(i)}
-              className={cn(
-                'w-full rounded-xl border px-4 py-3 text-left font-serifbian font-medium text-lg transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]',
-                checked === null &&
-                  (isSelected
-                    ? 'border-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)] text-[hsl(var(--primary))]'
-                    : 'border-border bg-card hover:bg-secondary active:scale-[0.98]'),
-                checked === 'correct' && isAnswer &&
-                  'border-[hsl(var(--success))] bg-[hsl(var(--success-bg))] text-[hsl(var(--success))]',
-                checked === 'correct' && !isAnswer && 'border-border bg-card opacity-60',
-                // правильный ответ при ошибке НЕ подсвечиваем — иначе повторение бессмысленно
-                checked === 'wrong' && isSelected && !isAnswer &&
-                  'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))] wiggle',
-                wrongMarks?.includes(String(i)) &&
-                  'border-[hsl(var(--error))] bg-[hsl(var(--error-bg))] text-[hsl(var(--error))]'
-              )}
-            >
-              {sr(opt, script)}
-            </button>
-          );
-        })}
+        {exercise.options.map((opt, i) => (
+          <AnswerOption
+            key={i}
+            variant="card"
+            selected={selected === i}
+            correct={i === exercise.answer}
+            checked={checked}
+            wrong={wrongMarks?.includes(String(i)) ?? false}
+            onClick={() => onChange(i)}
+            className="w-full rounded-xl border px-4 py-3 text-left font-serifbian font-medium text-lg transition-all duration-150 cursor-pointer focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]"
+          >
+            {sr(opt, script)}
+          </AnswerOption>
+        ))}
       </div>
     </div>
   );

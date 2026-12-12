@@ -3,14 +3,13 @@ import type { MatchExercise, Script } from '../../types';
 import { sr } from '../../lib/transliterate';
 import { SpeakerButton } from '../SpeakerButton';
 import { cn } from '@/lib/utils';
+import { shuffle } from '../../lib/random';
 
 interface Props {
   exercise: MatchExercise;
   script: Script;
   /** Fires once when all pairs are matched. mistakes = number of wrong taps. */
   onComplete: (mistakes: number) => void;
-  /** Parent listens for mismatch count changes (for XP calc). */
-  onMistakes?: (mistakes: number) => void;
 }
 
 interface Card {
@@ -20,16 +19,7 @@ interface Card {
   text: string;
 }
 
-function shuffled<T>(arr: T[]): T[] {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
-export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: Props) {
+export function MatchExerciseView({ exercise, script, onComplete }: Props) {
   const cards = useMemo<Card[]>(() => {
     const all: Card[] = [];
     exercise.pairs.forEach((p, i) => {
@@ -37,8 +27,8 @@ export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: 
       all.push({ id: `ru-${i}`, pairIndex: i, side: 'ru', text: p.ru });
     });
     // shuffle each side separately so the grid has a Serbian and a Russian column
-    const srs = shuffled(all.filter((c) => c.side === 'sr'));
-    const rus = shuffled(all.filter((c) => c.side === 'ru'));
+    const srs = shuffle(all.filter((c) => c.side === 'sr'));
+    const rus = shuffle(all.filter((c) => c.side === 'ru'));
     const out: Card[] = [];
     for (let i = 0; i < srs.length; i++) {
       out.push(srs[i], rus[i]);
@@ -88,8 +78,7 @@ export function MatchExerciseView({ exercise, script, onComplete, onMistakes }: 
     } else {
       const m = mistakes + 1;
       setMistakes(m);
-      onMistakes?.(m);
-      setWrongIds(new Set([first.id, card.id]));
+       setWrongIds(new Set([first.id, card.id]));
       setSelectedId(null);
       setTimeout(() => setWrongIds(new Set()), 450);
     }

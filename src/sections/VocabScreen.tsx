@@ -16,20 +16,12 @@ import { sr } from '../lib/transliterate';
 import { SpeakerButton } from '../components/SpeakerButton';
 import { MainMenu, type MainSection } from '../components/MainMenu';
 import { cn } from '@/lib/utils';
+import { shuffle } from '../lib/random';
 
 const LESSON_MIN = 25;
 const LESSON_MAX = 30;
 const REINSERT_MIN = 4;
 const REINSERT_MAX = 7;
-
-function shuffle<T>(input: T[]): T[] {
-  const arr = [...input];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
 
 // ---------------------------------------------------------------- поиск
 

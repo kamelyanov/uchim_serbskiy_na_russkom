@@ -1,4 +1,5 @@
 import type { Exercise } from '../types';
+import { shuffle } from './random';
 
 /**
  * Перемешивает варианты ответа упражнения, пересчитывая индекс правильного.
@@ -16,11 +17,7 @@ export function shuffleExerciseOptions(exercise: Exercise): Exercise {
   ) {
     return exercise;
   }
-  const order = exercise.options.map((_, i) => i);
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
+  const order = shuffle(exercise.options.map((_, i) => i));
   const options = order.map((i) => exercise.options[i]);
   if (exercise.type === 'blank') {
     return { ...exercise, options };
