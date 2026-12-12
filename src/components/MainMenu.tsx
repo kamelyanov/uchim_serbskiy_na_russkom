@@ -26,12 +26,12 @@ export function MainMenu({ current, onNavigate }: Props) {
     <div className={cn('mx-auto grid w-full max-w-xl px-5 transition-[grid-template-rows,opacity] duration-300 ease-out lg:max-w-4xl', hidden ? 'grid-rows-[0fr] opacity-0' : 'grid-rows-[1fr] opacity-100')}>
     <nav
       aria-label="Разделы"
-      className="screen-header pointer-events-auto relative z-10 overflow-hidden px-4 py-2"
+      className="screen-header pointer-events-auto relative z-10 overflow-hidden px-3 py-2 [box-shadow:none]"
       inert={hidden}
       aria-hidden={hidden}
     >
       <div className="overflow-x-auto scrollbar-none">
-        <div className="flex w-full gap-1 rounded-full bg-secondary p-1">
+        <div className="flex w-full gap-1 rounded-xl bg-secondary/60 p-1">
           {TABS.map(({ id, icon: TabIcon, label }) => {
             const active = current === id;
             return (
@@ -41,10 +41,10 @@ export function MainMenu({ current, onNavigate }: Props) {
                 onClick={() => onNavigate(id)}
                 aria-current={active ? 'page' : undefined}
                 className={cn(
-                  'group flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-2xl px-1 py-1.5 transition-colors',
+                  'group flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg px-1 py-1.5 outline-none transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-[hsl(var(--ring))] focus-visible:ring-offset-1',
                   active
-                    ? 'bg-card text-[hsl(var(--primary))]'
-                    : 'text-[hsl(215_20%_65%)] hover:bg-card hover:text-[hsl(var(--primary))]'
+                    ? 'bg-card font-semibold text-[hsl(var(--primary))] shadow-[var(--shadow-sm)]'
+                    : 'text-muted-foreground hover:bg-card/60 hover:text-foreground'
                 )}
               >
                 <TabIcon

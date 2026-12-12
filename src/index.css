@@ -277,13 +277,18 @@
     outline-offset: 2px;
   }
 
-  /* Шапка экрана: полупрозрачная + blur, вместо бордера — тонкая тень */
   .screen-header {
-    background: hsl(var(--paper) / 0.8);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    box-shadow: var(--shadow-sm);
-    border-bottom: none;
+    background: hsl(var(--paper) / 0.88);
+    backdrop-filter: blur(16px) saturate(1.25);
+    -webkit-backdrop-filter: blur(16px) saturate(1.25);
+    box-shadow: 0 1px 0 hsl(var(--border) / 0.75), 0 4px 16px hsl(var(--ink) / 0.035);
+  }
+
+  .section-title {
+    background: hsl(var(--paper) / 0.94);
+    border-bottom: 1px solid hsl(var(--border) / 0.65);
+    backdrop-filter: blur(16px) saturate(1.2);
+    -webkit-backdrop-filter: blur(16px) saturate(1.2);
   }
 
   /* Фирменный градиент — только главные кнопки и активный таб */

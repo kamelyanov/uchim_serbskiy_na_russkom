@@ -26,34 +26,38 @@ export function AppHeader({ current, script, palette, streak, xp, isAuthenticate
       <header className="fixed inset-x-0 top-0 z-50">
         <div className="mx-auto w-full max-w-xl px-5 lg:max-w-4xl">
         <div className="screen-header -mx-5 px-4 py-2">
-        <div className="flex items-center justify-between gap-2">
-          <button type="button" onClick={onHome} aria-label="На главную" title="Učimo srpski znajući ruski" className="flex min-w-0 cursor-pointer items-center gap-2 rounded-full transition-transform duration-200 hover:scale-105 focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]">
-            <Owl size={28} />
-            <span className="truncate font-narrow text-lg font-semibold uppercase leading-none tracking-tight text-[hsl(var(--primary))] sm:text-xl">Učimo srpski znajući ruski</span>
-          </button>
-          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--gold-deep))]" title="Streak">
-              <Flame className="h-4 w-4 fill-current" aria-hidden="true" />{streak}
-            </span>
-            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--primary))]" title="Total XP">
-              <Zap className="h-4 w-4 fill-current" aria-hidden="true" />{xp}
-            </span>
-            <button type="button" onClick={onOpenAccount} aria-label={isAuthenticated ? 'Личный кабинет' : 'Войти или зарегистрироваться'} title={isAuthenticated ? 'Личный кабинет' : 'Войти / зарегистрироваться'} className={cn('flex cursor-pointer items-center gap-1.5 rounded-full bg-secondary py-1.5 text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted', isAuthenticated ? 'px-1.5' : 'px-2.5')}>
-              <UserRound className="h-4 w-4" aria-hidden="true" />
-              {!isAuthenticated && <span className="text-xs font-medium">Войти / зарегистрироваться</span>}
+          <div className="flex items-center justify-between gap-2">
+            <button type="button" onClick={onHome} aria-label="На главную" title="Učimo srpski znajući ruski" className="group flex min-w-0 cursor-pointer items-center gap-2 rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[hsl(var(--ring))]">
+              <Owl size={28} className="shrink-0 rounded-lg transition-transform duration-200 group-hover:-rotate-3" />
+              <span className="hidden truncate font-display text-lg leading-none text-foreground sm:inline">Učimo srpski <span className="font-normal text-muted-foreground">znajući ruski</span></span>
+              <span className="hidden truncate font-display text-base leading-none text-foreground min-[400px]:inline sm:hidden">Učimo srpski</span>
             </button>
-            <button type="button" onClick={onTogglePalette} aria-label={`Цветовая гамма: ${PALETTE_NAMES[palette]}. Нажми, чтобы переключить`} title={`Гамма: ${PALETTE_NAMES[palette]} → ${PALETTE_NAMES[nextPalette(palette)]}`} className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted">
-              <PaletteIcon className="h-4 w-4" aria-hidden="true" />
-            </button>
-            <button type="button" onClick={onToggleScript} aria-label="Переключить латиницу / кириллицу" className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-sm text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted" title="Латиница / кириллица">
-              <span className="flex items-center gap-1 leading-none">
-                <span className={cn(script === 'latin' ? 'text-sm font-medium' : 'text-[10px] font-medium text-muted-foreground/60')}>ĆL</span>
-                <span className="text-[10px] text-muted-foreground/60" aria-hidden="true">↔</span>
-                <span className={cn(script === 'cyrillic' ? 'text-sm font-medium' : 'text-[10px] font-medium text-muted-foreground/60')}>ЋЛ</span>
-              </span>
-            </button>
+            <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+              <div className="flex h-8 items-center gap-2 px-1">
+                <span className="flex items-center gap-1 text-xs font-semibold tabular-nums text-[hsl(var(--gold-deep))]" title="Серия дней">
+                  <Flame className="h-3.5 w-3.5 fill-current" aria-hidden="true" />{streak}
+                </span>
+                <span className="h-3 w-px bg-border" aria-hidden="true" />
+                <span className="flex items-center gap-1 text-xs font-semibold tabular-nums text-[hsl(var(--primary))]" title="Всего XP">
+                  <Zap className="h-3.5 w-3.5 fill-current" aria-hidden="true" />{xp}
+                </span>
+              </div>
+              <button type="button" onClick={onOpenAccount} aria-label={isAuthenticated ? 'Личный кабинет' : 'Войти или зарегистрироваться'} title={isAuthenticated ? 'Личный кабинет' : 'Войти / зарегистрироваться'} className={cn('flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-lg text-muted-foreground transition-colors duration-200 hover:bg-secondary hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]', isAuthenticated ? 'w-8' : 'w-8 px-0 text-[hsl(var(--primary))] sm:w-auto sm:px-2.5')}>
+                <UserRound className="h-4 w-4" aria-hidden="true" />
+                {!isAuthenticated && <span className="hidden text-xs font-semibold sm:inline">Войти / зарегистрироваться</span>}
+              </button>
+              <button type="button" onClick={onTogglePalette} aria-label={`Цветовая гамма: ${PALETTE_NAMES[palette]}. Нажми, чтобы переключить`} title={`Гамма: ${PALETTE_NAMES[palette]} → ${PALETTE_NAMES[nextPalette(palette)]}`} className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg text-muted-foreground transition-colors duration-200 hover:bg-secondary hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]">
+                <PaletteIcon className="h-4 w-4" aria-hidden="true" />
+              </button>
+              <button type="button" onClick={onToggleScript} aria-label="Переключить латиницу / кириллицу" className="flex h-8 cursor-pointer items-center rounded-lg px-2 text-muted-foreground transition-colors duration-200 hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[hsl(var(--ring))]" title="Латиница / кириллица">
+                <span className="flex items-center gap-1 leading-none">
+                  <span className={cn('transition-all', script === 'latin' ? 'text-xs font-bold text-[hsl(var(--primary))]' : 'text-[10px] font-medium text-muted-foreground/60')}>ĆL</span>
+                  <span className="text-[9px] text-muted-foreground/50" aria-hidden="true">↔</span>
+                  <span className={cn('transition-all', script === 'cyrillic' ? 'text-xs font-bold text-[hsl(var(--primary))]' : 'text-[10px] font-medium text-muted-foreground/60')}>ЋЛ</span>
+                </span>
+              </button>
+            </div>
           </div>
-        </div>
         </div>
         </div>
       </header>

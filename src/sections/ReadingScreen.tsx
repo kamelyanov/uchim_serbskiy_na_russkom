@@ -79,7 +79,7 @@ function TextView({
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
-      <header className="screen-header sticky top-11 z-40 mb-3 px-4 py-2">
+      <header className="section-title sticky top-11 z-40 mb-3 px-4 py-2.5">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -162,7 +162,7 @@ export function ReadingScreen({ script, onBack }: Props) {
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
       <div className="sticky top-11 z-40 mb-3">
-      <header className="screen-header pointer-events-auto relative z-10 px-4 py-2">
+      <header className="section-title pointer-events-auto relative z-10 px-4 py-2.5">
         <div className="flex items-center gap-2">
           <button
             type="button"

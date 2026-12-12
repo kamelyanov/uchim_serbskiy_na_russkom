@@ -120,24 +120,28 @@ export function Home({ script, palette, onSelectPalette, progress, onStartLesson
         const RING_C = 2 * Math.PI * RING_R;
         return (
         <section key={section.id} className="mt-6 rounded-[28px] border border-border bg-[hsl(var(--tint))] p-5 shadow-[var(--shadow-md)] transition-colors">
-          <div className="sticky top-12 z-30 mb-4 flex items-center gap-4 rounded-xl bg-[hsl(var(--tint))] px-2 py-2">
+          <div className="sticky top-12 z-30 mb-4 flex items-center gap-3 rounded-2xl border border-border/80 bg-[hsl(var(--tint)/0.94)] px-3 py-2.5 shadow-[var(--shadow-sm)] backdrop-blur-xl">
             <div className="min-w-0 flex-1">
-              <h2 className="font-display text-2xl leading-tight">{section.titleRu}</h2>
-              <p className="mt-1 truncate text-sm leading-normal text-muted-foreground">{section.descriptionRu}</p>
-              <span className="mt-2 inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.04em] text-[hsl(var(--primary))]">
-                {section.units.length === 0 && <Lock className="h-3.5 w-3.5" aria-hidden="true" />}
-                CEFR {section.cefr}{section.units.length === 0 && ' · Скоро'}
-              </span>
+              <div className="mb-1 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[hsl(var(--primary))]">
+                <span>Модуль {sIdx + 1}</span>
+                <span className="h-0.5 w-0.5 rounded-full bg-current opacity-50" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1">
+                  {section.units.length === 0 && <Lock className="h-3 w-3" aria-hidden="true" />}
+                  CEFR {section.cefr}{section.units.length === 0 && ' · Скоро'}
+                </span>
+              </div>
+              <h2 className="truncate font-display text-xl leading-tight">{section.titleRu}</h2>
+              <p className="mt-0.5 truncate text-xs leading-normal text-muted-foreground">{section.descriptionRu}</p>
             </div>
             <div
-              className="relative h-16 w-16 shrink-0"
+              className="relative h-14 w-14 shrink-0 rounded-full bg-card/70"
               role="progressbar"
               aria-valuenow={modulePct}
               aria-valuemin={0}
               aria-valuemax={100}
               aria-label={`Прогресс модуля: ${modulePct}%`}
             >
-              <svg width="64" height="64" viewBox="0 0 64 64" className="-rotate-90">
+              <svg width="56" height="56" viewBox="0 0 64 64" className="-rotate-90">
                 <circle cx="32" cy="32" r={RING_R} fill="none" strokeWidth="6" className="stroke-secondary" />
                 <circle
                   cx="32" cy="32" r={RING_R} fill="none" strokeWidth="6" strokeLinecap="round"
