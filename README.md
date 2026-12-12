@@ -47,8 +47,16 @@ npm run dev:server
 ```
 
 Vite проксирует `/api` на `127.0.0.1:4000`. Тесты API: `npm run test:server`.
+Для локального PostgreSQL можно использовать `server/compose.yaml` (`docker
+compose --env-file .env -f compose.yaml up -d` из каталога `server/`).
+Выдать администратору роль после его регистрации: `npm --prefix server run
+admin:promote -- user@example.com`.
+
 В production frontend и API должны находиться на одном сайте (например,
-`app.example.com` и `api.example.com`) за HTTPS reverse proxy.
+`app.example.com` и `api.example.com`) за HTTPS reverse proxy; пример для API
+— `server/Caddyfile`. Для облачного синка пройденные уроки, выученные слова и
+разблокированные модули объединяются без потери данных, а XP и серия дней
+вычисляются сервером.
 
 Каждый пуш в `main` автоматически публикует frontend на GitHub Pages
 (`.github/workflows/deploy.yml`); API и PostgreSQL разворачиваются отдельно.

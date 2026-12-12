@@ -8,6 +8,7 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server/src/index.js",
     "prisma:seed": "tsx prisma/seed.ts",
+    "admin:promote": "tsx prisma/promote-admin.ts",
     "test": "tsx --test test/**/*.test.ts",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate deploy"

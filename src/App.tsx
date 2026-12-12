@@ -37,7 +37,7 @@ import { initTts } from './lib/tts';
 import { AppFooter } from './components/AppFooter';
 import { AuthScreen } from './sections/AuthScreen';
 import { useAuth } from './hooks/useAuth';
-import { getSettings, patchSettings, syncProgress } from './lib/api';
+import { getSettings, patchSettings, syncProgress, uploadProgress } from './lib/api';
 import { savePreferences } from './lib/preferences';
 import type { MainSection } from './components/MainMenu';
 
@@ -72,6 +72,11 @@ export default function App() {
   const openAccount = useCallback(() => setView(user ? 'profile' : 'auth'), [user]);
   const [palette, setPalette] = useState<Palette>(() => normalizePalette(localStorage.getItem(PALETTE_KEY)));
   const [settingsUserId, setSettingsUserId] = useState<string | null>(null);
+  const [progressUserId, setProgressUserId] = useState<string | null>(null);
+  const progressRef = useRef(progress);
+  useEffect(() => {
+    progressRef.current = progress;
+  }, [progress]);
   useEffect(() => {
     if (palette === 'light') document.documentElement.removeAttribute('data-theme');
     else document.documentElement.dataset.theme = palette;
@@ -99,9 +104,19 @@ export default function App() {
 
   useEffect(() => {
     if (!user) return;
-    const timer = window.setTimeout(() => { void syncProgress(progress).catch(() => undefined); }, 400);
+    let active = true;
+    void syncProgress(progressRef.current)
+      .then((merged) => { if (active) importProgress(merged); })
+      .catch(() => undefined)
+      .finally(() => { if (active) setProgressUserId(user.id); });
+    return () => { active = false; };
+  }, [user, importProgress]);
+
+  useEffect(() => {
+    if (!user || progressUserId !== user.id) return;
+    const timer = window.setTimeout(() => { void uploadProgress(progress).catch(() => undefined); }, 400);
     return () => window.clearTimeout(timer);
-  }, [user, progress]);
+  }, [user, progressUserId, progress]);
 
   // Позиции скролла экранов: сохраняем при прокрутке и восстанавливаем
   // при возврате (в т.ч. по кнопке «назад»), чтобы не «прыгать» в самый верх.

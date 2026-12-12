@@ -3,6 +3,7 @@ import type { Progress } from '../types';
 import type { UserPreferences } from '../types/profile';
 import type { Palette } from './palettes';
 import type { Script } from './transliterate';
+import { mergeRemoteProgress, type ProgressSnapshot } from './progress-sync';
 
 let accessToken: string | null = null;
 let refreshRequest: Promise<AuthResponse | null> | null = null;
@@ -63,7 +64,14 @@ export function getSettings(): Promise<{ dailyGoal: UserPreferences['dailyGoal']
   return request('/settings');
 }
 
-export function syncProgress(progress: Progress): Promise<void> {
+export async function syncProgress(progress: Progress): Promise<Progress> {
+  const remote = await request<ProgressSnapshot>('/progress');
+  const merged = mergeRemoteProgress(progress, remote);
+  await uploadProgress(merged);
+  return mergeRemoteProgress(merged, await request<ProgressSnapshot>('/progress'));
+}
+
+export function uploadProgress(progress: Progress): Promise<void> {
   const entries = [
     ...progress.completedLessons.map((itemId) => ({ itemType: 'LESSON', itemId, completed: true })),
     ...progress.learnedWords.map((itemId) => ({ itemType: 'VOCABULARY', itemId, completed: true })),
