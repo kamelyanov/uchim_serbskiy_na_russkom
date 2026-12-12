@@ -14,7 +14,6 @@ import {
 } from '../data/vocab';
 import { sr } from '../lib/transliterate';
 import { SpeakerButton } from '../components/SpeakerButton';
-import { MainMenu, type MainSection } from '../components/MainMenu';
 import { cn } from '@/lib/utils';
 import { shuffle } from '../lib/random';
 
@@ -138,8 +137,6 @@ interface Props {
   learnedWords: string[];
   onMarkLearned: (wordId: string) => void;
   onBack: () => void;
-  /** Навигация по основным разделам (меню под шапкой). */
-  onNavigate?: (section: MainSection) => void;
 }
 
 interface ThemeListProps {
@@ -216,7 +213,7 @@ function ThemeList({
   );
 }
 
-export function VocabScreen({ script, learnedWords, onMarkLearned, onBack, onNavigate }: Props) {
+export function VocabScreen({ script, learnedWords, onMarkLearned, onBack }: Props) {
   const [mode, setMode] = useState<'themes' | 'session'>('themes');
   const [openThemeId, setOpenThemeId] = useState<string | null>(null);
   const [pool, setPool] = useState<VocabWord[]>([]);
@@ -548,8 +545,8 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack, onNav
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
-      <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
-      <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
+      <div className="sticky top-11 z-40 mb-3">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-2">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -565,7 +562,6 @@ export function VocabScreen({ script, learnedWords, onMarkLearned, onBack, onNav
           </span>
         </div>
       </header>
-      {onNavigate && <MainMenu current="vocab" onNavigate={onNavigate} />}
       </div>
 
       <div className="relative mb-3">

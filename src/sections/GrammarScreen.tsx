@@ -3,15 +3,12 @@ import { ArrowLeft, BookOpen, ChevronRight } from 'lucide-react';
 import type { Script } from '../types';
 import { grammarSections, type GrammarBlock } from '../data/grammar';
 import { sr } from '../lib/transliterate';
-import { MainMenu, type MainSection } from '../components/MainMenu';
 
 interface Props {
   script: Script;
   onBack: () => void;
   /** Тема, к которой нужно проскроллить при открытии (из урока). */
   initialTopicId?: string;
-  /** Навигация по основным разделам (меню под шапкой). */
-  onNavigate?: (section: MainSection) => void;
 }
 
 function Block({ block, script }: { block: GrammarBlock; script: Script }) {
@@ -72,10 +69,9 @@ function Block({ block, script }: { block: GrammarBlock; script: Script }) {
   );
 }
 
-export function GrammarScreen({ script, onBack, initialTopicId, onNavigate }: Props) {
+export function GrammarScreen({ script, onBack, initialTopicId }: Props) {
   const [tocOpen, setTocOpen] = useState(!initialTopicId);
-  // С меню под шапкой sticky-хром выше — якоря прокручиваем с запасом.
-  const anchorClass = onNavigate ? 'scroll-mt-32' : 'scroll-mt-20';
+  const anchorClass = 'scroll-mt-32';
   const tocRef = useRef<HTMLElement>(null);
   const articlesRef = useRef<HTMLDivElement>(null);
 
@@ -119,9 +115,8 @@ export function GrammarScreen({ script, onBack, initialTopicId, onNavigate }: Pr
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
-      {/* Sticky header */}
-      <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
-      <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
+      <div className="sticky top-11 z-40 mb-3">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-2">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -145,7 +140,6 @@ export function GrammarScreen({ script, onBack, initialTopicId, onNavigate }: Pr
           </button>
         </div>
       </header>
-      {onNavigate && <MainMenu current="grammar" onNavigate={onNavigate} />}
       </div>
 
       {/* Оглавление по секциям */}

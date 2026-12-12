@@ -19,7 +19,6 @@ import {
   type TrainerExerciseType,
   type TrainerTask,
 } from '../data/grammar-trainer';
-import { MainMenu, type MainSection } from '../components/MainMenu';
 import { shuffle } from '../lib/random';
 import { useTrainerAnswer } from '../hooks/useTrainerAnswer';
 import { useAutoAdvance } from '../hooks/useAutoAdvance';
@@ -34,8 +33,6 @@ interface Props {
   errorStats?: Record<string, number>;
   /** Гасит одну ошибку по теме после верного ответа в тренировке слабых мест. */
   onFixError?: (grammarTopic: string) => void;
-  /** Навигация по основным разделам (меню под шапкой). */
-  onNavigate?: (section: MainSection) => void;
 }
 
 type Phase = 'list' | 'topic';
@@ -56,7 +53,7 @@ const GRAMMAR_TOPIC_TITLES: Record<string, string> = Object.fromEntries(
   grammarSections.flatMap((section) => section.topics.map((topic) => [topic.id, topic.titleRu]))
 );
 
-export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError, onNavigate }: Props) {
+export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }: Props) {
   const [phase, setPhase] = useState<Phase>('list');
   const [metas, setMetas] = useState<TrainerTopicMeta[] | null>(null);
   const [activeLevel, setActiveLevel] = useState<TrainerLevelId>('beginner');
@@ -133,8 +130,8 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError, o
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-10">
-      <div className="pointer-events-none sticky top-0 z-40 -mx-5 mb-4">
-      <header className="screen-header pointer-events-auto relative z-10 px-4 py-3">
+      <div className="sticky top-11 z-40 mb-3">
+      <header className="screen-header pointer-events-auto relative z-10 px-4 py-2">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -150,7 +147,6 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError, o
           </h1>
         </div>
       </header>
-      {onNavigate && <MainMenu current="trainer" onNavigate={onNavigate} />}
       </div>
 
       <p className="mb-4 text-sm font-semibold text-muted-foreground">
@@ -379,7 +375,7 @@ function TopicRunner({
 
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-5">
-      <header className="screen-header sticky top-0 z-40 -mx-5 px-4 py-3">
+      <header className="screen-header sticky top-11 z-40 px-4 py-2">
         <div className="flex items-center gap-2">
           <button
             type="button"
@@ -664,7 +660,7 @@ function WeakRunner({
 
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-xl lg:max-w-none lg:w-[900px] flex-col px-5">
-      <header className="screen-header sticky top-0 z-40 -mx-5 px-4 py-3">
+      <header className="screen-header sticky top-11 z-40 px-4 py-2">
         <div className="flex items-center gap-2">
           <button
             type="button"

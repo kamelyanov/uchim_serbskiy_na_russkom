@@ -5,7 +5,7 @@ import {
   Shirt, CalendarDays, Plane, BedDouble, Building, GraduationCap, Coffee,
   MessagesSquare, ShoppingCart, Cake, Truck, Stethoscope, TreePine, Landmark,
   Palmtree, ShoppingBag, Trophy, Briefcase, Bird, Music, CloudSun, Map,
-  Star, Lock, Check, Flame, Zap, BookOpen, House, Languages, FileText,
+  Star, Lock, Check, BookOpen, House, Languages, FileText,
   PartyPopper, Clapperboard, CalendarClock, ChefHat, Baby, ClipboardList,
   Newspaper, Drama, History, Award, ThumbsUp, Wand2, SprayCan, Tent,
   Wallet, ScrollText, Recycle, Luggage, Phone, Repeat, Medal, Wrench,
@@ -24,9 +24,7 @@ import type { Progress, Script, Theme } from '../types';
 import { sections, findLesson, findNextLessonId, firstIncompleteInSection, allLessons } from '../data';
 import { sr } from '../lib/transliterate';
 import { TipsSheet } from '../components/TipsSheet';
-import { Owl } from '../components/Owl';
-import { MainMenu, type MainSection } from '../components/MainMenu';
-import { PALETTE_NAMES, nextPalette, type Palette } from '../lib/palettes';
+import type { Palette } from '../lib/palettes';
 import { PalettePicker } from '../components/PalettePicker';
 import { cn } from '@/lib/utils';
 
@@ -52,9 +50,7 @@ const ICONS: Record<string, LucideIcon> = {
 
 interface Props {
   script: Script;
-  onToggleScript: () => void;
   palette: Palette;
-  onTogglePalette: () => void;
   onSelectPalette: (palette: Palette) => void;
   progress: Progress;
   onStartLesson: (lessonId: string) => void;
@@ -64,12 +60,9 @@ interface Props {
   onStartWeakMarathon: () => void;
   /** Есть ли накопленные слабые темы для персонального марафона. */
   hasWeakSpots: boolean;
-  onNavigate: (section: MainSection) => void;
-  onOpenAccount: () => void;
-  isAuthenticated: boolean;
 }
 
-export function Home({ script, onToggleScript, palette, onTogglePalette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots, onNavigate, onOpenAccount, isAuthenticated }: Props) {
+export function Home({ script, palette, onSelectPalette, progress, onStartLesson, onStartSection, onResetProgress, onImportProgress, onStartWeakMarathon, hasWeakSpots }: Props) {
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [tipsTheme, setTipsTheme] = useState<Theme | null>(null);
 
@@ -109,77 +102,6 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
 
   return (
     <div className="mx-auto min-h-dvh w-full max-w-xl lg:max-w-4xl px-5 pb-14">
-      {/* Sticky header + меню разделов */}
-      <div className="pointer-events-none sticky top-0 z-40 -mx-5">
-      <header className="screen-header pointer-events-auto relative z-10 px-4 py-2">
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex min-w-0 items-center gap-2">
-            <button
-              type="button"
-              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-              aria-label="Наверх"
-              title="Наверх"
-              className="flex min-w-0 cursor-pointer items-center gap-2 rounded-full transition-transform duration-200 hover:scale-105 focus-visible:outline-3 focus-visible:outline-[hsl(var(--ring))]"
-            >
-              <Owl size={28} />
-              <span
-                className="truncate font-narrow text-lg font-semibold uppercase leading-none tracking-tight text-[hsl(var(--primary))] sm:text-xl"
-                title="Učimo srpski znajući ruski"
-              >
-                Učimo srpski znajući ruski
-              </span>
-            </button>
-          </div>
-          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
-            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--gold-deep))] transition-transform duration-200 hover:scale-105" title="Streak">
-              <Flame className="h-4 w-4 fill-current" aria-hidden="true" />
-              {progress.streak}
-            </span>
-            <span className="flex items-center gap-1 text-sm font-medium text-[hsl(var(--primary))] transition-transform duration-200 hover:scale-105" title="Total XP">
-              <Zap className="h-4 w-4 fill-current" aria-hidden="true" />
-              {progress.xp}
-            </span>
-            <button
-              type="button"
-              onClick={onOpenAccount}
-              aria-label={isAuthenticated ? 'Личный кабинет' : 'Войти или зарегистрироваться'}
-              title={isAuthenticated ? 'Личный кабинет' : 'Войти / зарегистрироваться'}
-              className={cn(
-                'flex cursor-pointer items-center gap-1.5 rounded-full bg-secondary py-1.5 text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted',
-                isAuthenticated ? 'px-1.5' : 'px-2.5'
-              )}
-            >
-              <UserRound className="h-4 w-4" aria-hidden="true" />
-              {!isAuthenticated && <span className="text-xs font-medium">Войти / зарегистрироваться</span>}
-            </button>
-            <button
-              type="button"
-              onClick={onTogglePalette}
-              aria-label={`Цветовая гамма: ${PALETTE_NAMES[palette]}. Нажми, чтобы переключить`}
-              title={`Гамма: ${PALETTE_NAMES[palette]} → ${PALETTE_NAMES[nextPalette(palette)]}`}
-              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted"
-            >
-              <PaletteIcon className="h-4 w-4" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={onToggleScript}
-              aria-label="Переключить латиницу / кириллицу"
-              className="flex cursor-pointer items-center rounded-full bg-secondary px-2.5 py-1.5 text-sm text-secondary-foreground transition-all duration-200 hover:scale-105 hover:bg-muted"
-              title="Латиница / кириллица"
-            >
-              <span className="flex items-center gap-1 leading-none">
-                <span className={cn(script === 'latin' ? 'text-sm font-medium' : 'text-[10px] font-medium text-muted-foreground/60')}>ĆL</span>
-                <span className="text-[10px] text-muted-foreground/60" aria-hidden="true">↔</span>
-                <span className={cn(script === 'cyrillic' ? 'text-sm font-medium' : 'text-[10px] font-medium text-muted-foreground/60')}>ЋЛ</span>
-              </span>
-            </button>
-          </div>
-        </div>
-      </header>
-      <MainMenu onNavigate={onNavigate} />
-      </div>
-
       {sections.map((section, sIdx) => {
         // Кнопка «Начать модуль» скрыта на первом модуле и на уже начатых
         // (есть хотя бы один пройденный урок — модуль идёт по урокам).
@@ -198,8 +120,7 @@ export function Home({ script, onToggleScript, palette, onTogglePalette, onSelec
         const RING_C = 2 * Math.PI * RING_R;
         return (
         <section key={section.id} className="mt-6 rounded-[28px] border border-border bg-[hsl(var(--tint))] p-5 shadow-[var(--shadow-md)] transition-colors">
-          {/* Module header */}
-          <div className="flex items-center gap-4">
+          <div className="sticky top-12 z-30 mb-4 flex items-center gap-4 rounded-xl bg-[hsl(var(--tint))] px-2 py-2">
             <div className="min-w-0 flex-1">
               <h2 className="font-display text-2xl leading-tight">{section.titleRu}</h2>
               <p className="mt-1 truncate text-sm leading-normal text-muted-foreground">{section.descriptionRu}</p>

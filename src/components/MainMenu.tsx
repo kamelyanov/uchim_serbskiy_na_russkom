@@ -18,24 +18,15 @@ interface Props {
   onNavigate: (section: MainSection) => void;
 }
 
-/**
- * Вкладки-меню основных экранов. Живёт внутри sticky-обёртки вместе с шапкой
- * экрана: при прокрутке вниз уезжает под шапку, при прокрутке вверх
- * возвращается. Шапка и меню сами включают pointer-events — обёртка их
- * выключает, чтобы скрытое меню не перехватывало клики.
- */
+/** Меню скрывается при прокрутке вниз, а компактная шапка остаётся закреплённой. */
 export function MainMenu({ current, onNavigate }: Props) {
   const hidden = useHideOnScroll();
 
   return (
+    <div className={cn('mx-auto grid w-full max-w-xl px-5 transition-[grid-template-rows,opacity] duration-300 ease-out lg:max-w-4xl', hidden ? 'grid-rows-[0fr] opacity-0' : 'grid-rows-[1fr] opacity-100')}>
     <nav
       aria-label="Разделы"
-      className={cn(
-        'screen-header relative z-0 px-4 py-2 transition-[transform,opacity] duration-300 ease-out',
-        hidden
-          ? 'pointer-events-none -translate-y-[calc(100%+1rem)] opacity-0'
-          : 'pointer-events-auto'
-      )}
+      className="screen-header pointer-events-auto relative z-10 overflow-hidden px-4 py-2"
       inert={hidden}
       aria-hidden={hidden}
     >
@@ -71,5 +62,6 @@ export function MainMenu({ current, onNavigate }: Props) {
         </div>
       </div>
     </nav>
+    </div>
   );
 }

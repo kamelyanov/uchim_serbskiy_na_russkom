@@ -35,6 +35,7 @@ const ProfileScreen = lazy(() =>
 import { nextPalette, normalizePalette, type Palette } from './lib/palettes';
 import { initTts } from './lib/tts';
 import { AppFooter } from './components/AppFooter';
+import { AppHeader } from './components/AppHeader';
 import { AuthScreen } from './sections/AuthScreen';
 import { useAuth } from './hooks/useAuth';
 import { getSettings, patchSettings, syncProgress, uploadProgress } from './lib/api';
@@ -327,7 +328,7 @@ export default function App() {
       />
     );
   } else if (view === 'grammar') {
-    content = <GrammarScreen script={script} onBack={() => setView('home')} onNavigate={navigate} />;
+    content = <GrammarScreen script={script} onBack={() => setView('home')} />;
   } else if (view === 'vocab') {
     content = (
       <VocabScreen
@@ -335,22 +336,19 @@ export default function App() {
         learnedWords={progress.learnedWords}
         onMarkLearned={markWordLearned}
         onBack={() => setView('home')}
-        onNavigate={navigate}
       />
     );
   } else if (view === 'reading') {
-    content = <ReadingScreen script={script} onBack={() => setView('home')} onNavigate={navigate} />;
+    content = <ReadingScreen script={script} onBack={() => setView('home')} />;
   } else if (view === 'lab') {
-    content = <WordLabScreen script={script} onBack={() => setView('home')} onNavigate={navigate} />;
+    content = <WordLabScreen script={script} onBack={() => setView('home')} />;
   } else if (view === 'trainer') {
-    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} onNavigate={navigate} />;
+    content = <GrammarTrainerScreen script={script} onBack={() => setView('home')} errorStats={progress.errorStats} onFixError={fixError} />;
   } else {
     content = (
       <Home
         script={script}
-        onToggleScript={() => setScript((s) => (s === 'latin' ? 'cyrillic' : 'latin'))}
         palette={palette}
-        onTogglePalette={togglePalette}
         onSelectPalette={setPalette}
         progress={progress}
         onStartLesson={startLesson}
@@ -359,17 +357,31 @@ export default function App() {
         onImportProgress={importProgress}
         onStartWeakMarathon={startWeakMarathon}
         hasWeakSpots={Object.values(progress.errorStats).some((n) => n >= 2)}
-        onNavigate={navigate}
-        onOpenAccount={openAccount}
-        isAuthenticated={user !== null}
       />
     );
   }
 
   const showFooter = view !== 'lesson' && view !== 'marathon';
+  const mainSection = view === 'vocab' || view === 'grammar' || view === 'trainer' || view === 'reading' || view === 'lab' ? view : undefined;
+  const showMainHeader = view === 'home' || mainSection !== undefined;
 
   return (
     <div className="flex min-h-dvh flex-col">
+      {showMainHeader && (
+        <AppHeader
+          current={mainSection}
+          script={script}
+          palette={palette}
+          streak={progress.streak}
+          xp={progress.xp}
+          isAuthenticated={user !== null}
+          onHome={() => { setView('home'); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
+          onNavigate={navigate}
+          onToggleScript={() => setScript((s) => (s === 'latin' ? 'cyrillic' : 'latin'))}
+          onTogglePalette={togglePalette}
+          onOpenAccount={openAccount}
+        />
+      )}
       <main className="flex-1">
         <Suspense fallback={<div className="min-h-dvh" />}>{content}</Suspense>
       </main>
