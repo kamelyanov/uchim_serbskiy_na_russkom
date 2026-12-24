@@ -4,6 +4,7 @@ import type { Script } from '../types';
 import type { LessonLocation } from '../data';
 import type { Exercise } from '../types';
 import { shuffleExerciseOptions } from '../lib/shuffle-exercise';
+import { getLessonSessionSize, pickExerciseIndices } from '../lib/exercise-rotation';
 import { ExerciseView } from '../components/exercises/ExerciseView';
 import { useExerciseAnswer } from '../hooks/useExerciseAnswer';
 import { useAutoAdvance } from '../hooks/useAutoAdvance';
@@ -27,7 +28,19 @@ const MAX_HEARTS = 9;
 export function LessonRunner({ location, script, onExit, onComplete, onOpenGrammar, onMistake }: Props) {
   const { theme, lessonIndex } = location;
   const lesson = theme.lessons[lessonIndex];
-  const exercises: Exercise[] = lesson.exercises;
+  // Банк урока может быть в несколько раз больше одной порции. Индексы
+  // выбираются один раз при входе в урок и дальше ротируются между заходами.
+  const [sessionIndices] = useState<number[]>(() =>
+    pickExerciseIndices(
+      `lesson:${lesson.id}`,
+      lesson.exercises.length,
+      getLessonSessionSize(lesson)
+    )
+  );
+  const exercises: Exercise[] = useMemo(
+    () => sessionIndices.map((i) => lesson.exercises[i]),
+    [lesson, sessionIndices]
+  );
 
   // Очередь упражнений: индексы в порядке прохождения. Упражнение, решённое
   // не с первого раза, возвращается в конец очереди и повторяется, пока не

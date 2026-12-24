@@ -63,6 +63,8 @@ export interface TrainerTopic {
   titleSr?: string;
   titleRu?: string;
   rule: { summaryRu: string; examples: { sr: string; ru: string }[] };
+  /** Сколько упражнений показывать за прохождение темы (по умолчанию 5). */
+  sessionSize?: number;
   exercises: TrainerExercise[];
 }
 

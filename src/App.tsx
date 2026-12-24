@@ -6,6 +6,7 @@ import { useLockBodyScroll } from './hooks/useLockBodyScroll';
 import { useProgress } from './hooks/useProgress';
 import { useSwipeDownDismiss } from './hooks/useSwipeDownDismiss';
 import { buildMarathon, buildWeakMarathon, type MarathonPlan } from './lib/marathon';
+import { getLessonSessionSize } from './lib/exercise-rotation';
 import { Home } from './sections/Home';
 import { LessonRunner } from './sections/LessonRunner';
 import { MarathonRunner } from './sections/MarathonRunner';
@@ -185,9 +186,10 @@ export default function App() {
     (lessonId: string, xp: number, mistakes: number) => {
       completeLesson(lessonId, xp);
       const loc = findLesson(lessonId);
+      const lesson = loc ? loc.theme.lessons[loc.lessonIndex] : null;
       setSummary({
         xp,
-        total: loc ? loc.theme.lessons[loc.lessonIndex].exercises.length : 0,
+        total: lesson ? getLessonSessionSize(lesson) : 0,
         mistakes,
         nextLessonId: findNextLessonId([...progress.completedLessons, lessonId]),
       });

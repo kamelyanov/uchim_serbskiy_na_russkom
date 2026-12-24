@@ -21,6 +21,7 @@ import {
   type TrainerTask,
 } from '../data/grammar-trainer';
 import { shuffle } from '../lib/random';
+import { pickExerciseIndices } from '../lib/exercise-rotation';
 import { useTrainerAnswer } from '../hooks/useTrainerAnswer';
 import { useAutoAdvance } from '../hooks/useAutoAdvance';
 import { normalizeAnswer } from '../lib/trainer-answers';
@@ -96,6 +97,7 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
   if (phase === 'topic' && topic) {
     return (
       <TopicRunner
+        key={topic.id}
         topic={topic}
         script={script}
         onBack={() => { setPhase('list'); setTopic(null); }}
@@ -264,19 +266,27 @@ function TopicRunner({
   onFinish: (topicId: string, correct: number, total: number) => void;
 }) {
   type Stage = 'rule' | 'menu' | 'exercise';
-  const totalTasks = topic.exercises.reduce((n, e) => n + e.tasks.length, 0);
+  const sessionSize = topic.sessionSize ?? 5;
+  const [sessionIndices, setSessionIndices] = useState<number[]>(() =>
+    pickExerciseIndices(`trainer:${topic.id}`, topic.exercises.length, sessionSize)
+  );
+  const sessionExercises = useMemo(
+    () => sessionIndices.map((i) => topic.exercises[i]),
+    [topic, sessionIndices]
+  );
+  const totalTasks = sessionExercises.reduce((n, e) => n + e.tasks.length, 0);
 
   const [stage, setStage] = useState<Stage>('menu');
   const [exIdx, setExIdx] = useState(0);
   const [taskIdx, setTaskIdx] = useState(0);
-  const [done, setDone] = useState<boolean[]>(() => topic.exercises.map(() => false));
+  const [done, setDone] = useState<boolean[]>(() => sessionIndices.map(() => false));
   const [correctCount, setCorrectCount] = useState(0);
   const [mistakes, setMistakes] = useState(0);
   const [showRule, setShowRule] = useState(false);
   const [finished, setFinished] = useState(false);
   const { schedule, cancel } = useAutoAdvance();
 
-  const exercise = topic.exercises[exIdx];
+  const exercise = sessionExercises[exIdx];
   const cur = stage === 'exercise' ? exercise.tasks[taskIdx] : undefined;
   const answer = useTrainerAnswer(exercise.type, cur);
   const { selected, setSelected, textInput, setTextInput, orderPick, setOrderPick, orderUsed, setOrderUsed, checked, canCheck } = answer;
@@ -322,6 +332,19 @@ function TopicRunner({
     setStage('menu');
   };
 
+  const restartTopic = () => {
+    const nextIndices = pickExerciseIndices(
+      `trainer:${topic.id}`,
+      topic.exercises.length,
+      sessionSize
+    );
+    setSessionIndices(nextIndices);
+    setDone(nextIndices.map(() => false));
+    setStage('menu'); setExIdx(0); setTaskIdx(0);
+    setCorrectCount(0); setMistakes(0); setFinished(false);
+    resetAnswer(); setShowRule(false);
+  };
+
   if (finished) {
     const pct = totalTasks ? Math.round((correctCount / totalTasks) * 100) : 0;
     return (
@@ -343,12 +366,7 @@ function TopicRunner({
           <button
             type="button"
             className="btn-push btn-gradient px-6 py-3"
-            onClick={() => {
-              setStage('menu'); setExIdx(0); setTaskIdx(0);
-              setDone(topic.exercises.map(() => false));
-              setCorrectCount(0); setMistakes(0); setFinished(false);
-              resetAnswer(); setShowRule(false);
-            }}
+            onClick={restartTopic}
           >
             Пройти ещё раз
           </button>
@@ -367,11 +385,11 @@ function TopicRunner({
   const doneExCount = done.filter(Boolean).length;
   const progress =
     stage === 'rule' ? 0 :
-    stage === 'menu' ? doneExCount / Math.max(1, topic.exercises.length) :
-    (exIdx + taskIdx / Math.max(1, exercise.tasks.length)) / topic.exercises.length;
+    stage === 'menu' ? doneExCount / Math.max(1, sessionExercises.length) :
+    (exIdx + taskIdx / Math.max(1, exercise.tasks.length)) / Math.max(1, sessionExercises.length);
   const counter =
     stage === 'rule' ? 'Правило' :
-    stage === 'menu' ? `${doneExCount}/${topic.exercises.length}` :
+    stage === 'menu' ? `${doneExCount}/${sessionExercises.length}` :
     `${taskIdx + 1}/${exercise.tasks.length}`;
 
   return (
@@ -397,7 +415,7 @@ function TopicRunner({
           <span className="shrink-0 text-sm font-medium text-muted-foreground">{counter}</span>
         </div>
         <div className="mt-2 flex items-center gap-1.5" role="progressbar" aria-valuenow={Math.round(progress * 100)} aria-valuemin={0} aria-valuemax={100} aria-label="Прогресс темы">
-          {topic.exercises.map((ex, i) => (
+          {sessionExercises.map((ex, i) => (
             <span
               key={ex.id}
               className={cn(
@@ -449,7 +467,7 @@ function TopicRunner({
               </span>
               <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
             </button>
-            {topic.exercises.map((ex, i) => (
+            {sessionExercises.map((ex, i) => (
               <button
                 key={ex.id}
                 type="button"
