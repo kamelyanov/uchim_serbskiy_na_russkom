@@ -21,7 +21,11 @@ export type TopicIconName =
   | 'christmas'
   | 'easter'
   | 'holidays'
-  | 'gifts';
+  | 'gifts'
+  | 'epiphany'
+  | 'spring'
+  | 'summer'
+  | 'wedding';
 
 export interface TopicPhrase {
   sr: string;
@@ -1110,6 +1114,572 @@ export const topicPacks: TopicPack[] = [
     trainerTopics: [
       { id: 'elementary-08', titleRu: 'Дательный падеж (датив)' },
       { id: 'elementary-03', titleRu: 'Императив' },
+    ],
+    practiceSize: 12,
+  },
+  {
+    id: 'bogojavljenje',
+    titleRu: 'Богоявление и Крстовдан',
+    titleSr: 'Bogojavljenje i Krstovdan',
+    icon: 'epiphany',
+    cefr: 'A2→B1',
+    descriptionRu: 'Крещенские праздники 18–19 января: освящение воды, крестный ход, заплыв за крестом и поздравления.',
+    vocabThemeIds: [
+      'core-26-культура-и-религия',
+      'core-8-природа-и-погода',
+      'core-15-числа-время-и-меры',
+      'core-23-разговорные-фразы',
+    ],
+    wordLimit: 20,
+    extraWords: [
+      {
+        sr: 'Bogojavljenje',
+        ru: 'Богоявление (19 января)',
+        example: 'Bogojavljenje se slavi 19. januara. — Богоявление отмечают 19 января.',
+      },
+      {
+        sr: 'Krstovdan',
+        ru: 'Крстовдан (18 января, канун Богоявления)',
+        example: 'Krstovdan je dan pre Bogojavljenja. — Крстовдан — день перед Богоявлением.',
+      },
+      {
+        sr: 'bogojavljenska vodica',
+        ru: 'богоявленская (крещенская) вода',
+        example: 'Bogojavljenska vodica se nosi kući u flašici. — Богоявленскую воду приносят домой в бутылочке.',
+      },
+      {
+        sr: 'osveštati vodu',
+        ru: 'освятить воду',
+        example: 'Sveštenik osveštava vodu na Bogojavljenje. — Священник освящает воду на Богоявление.',
+      },
+      {
+        sr: 'Časni krst',
+        ru: 'Часный крест (крест, который ловят в воде)',
+        example: 'Pobednik izvlači Časni krst iz reke. — Победитель вытаскивает Часный крест из реки.',
+      },
+      {
+        sr: 'plivanje za Časni krst',
+        ru: 'заплыв за Часным крестом',
+        example: 'Plivanje za Časni krst je glavni običaj na Bogojavljenje. — Заплыв за Часным крестом — главный обычай на Богоявление.',
+      },
+      {
+        sr: 'plivač',
+        ru: 'пловец',
+        example: 'Plivači ulaze u hladnu reku. — Пловцы входят в холодную реку.',
+      },
+      {
+        sr: 'ledena voda',
+        ru: 'ледяная вода',
+        example: 'Voda je ledena, ali plivači su hrabri. — Вода ледяная, но пловцы храбры.',
+      },
+      {
+        sr: 'krst',
+        ru: 'крест',
+        example: 'Sveštenik baca krst u reku. — Священник бросает крест в реку.',
+      },
+      {
+        sr: 'sveštenik',
+        ru: 'священник',
+        example: 'Sveštenik predvodi litiju do reke. — Священник возглавляет крестный ход к реке.',
+      },
+      {
+        sr: 'litija',
+        ru: 'крестный ход',
+        example: 'Litija prolazi kroz grad do reke. — Крестный ход проходит через город к реке.',
+      },
+      {
+        sr: 'blagoslov',
+        ru: 'благословение',
+        example: 'Sveštenik daje blagoslov vernicima. — Священник даёт благословение верующим.',
+      },
+      {
+        sr: 'vernik',
+        ru: 'верующий',
+        example: 'Vernici dolaze u crkvu na Bogojavljenje. — Верующие приходят в церковь на Богоявление.',
+      },
+      {
+        sr: 'čestitka',
+        ru: 'поздравление, открытка',
+        example: 'Na Bogojavljenje se šalju čestitke. — На Богоявление отправляют поздравления.',
+      },
+      {
+        sr: 'zimsko kupanje',
+        ru: 'зимнее купание',
+        example: 'Zimsko kupanje na Bogojavljenje privlači hrabre. — Зимнее купание на Богоявление привлекает смельчаков.',
+      },
+    ],
+    phrases: [
+      { sr: 'Bog se javi!', ru: 'Бог явился!' },
+      { sr: 'Vaistinu se javi!', ru: 'Воистину явился!' },
+      { sr: 'Srećno Bogojavljenje!', ru: 'С Богоявлением!' },
+      { sr: 'Bogojavljenje se slavi 19. januara.', ru: 'Богоявление отмечают 19 января.' },
+      { sr: 'Krstovdan je dan pre Bogojavljenja.', ru: 'Крстовдан — день перед Богоявлением.' },
+      { sr: 'Na Bogojavljenje se osveštava voda.', ru: 'На Богоявление освящают воду.' },
+      { sr: 'Sveštenik baca krst u reku.', ru: 'Священник бросает крест в реку.' },
+      { sr: 'Plivači plivaju za Časni krst.', ru: 'Пловцы плывут за Часным крестом.' },
+      { sr: 'Pobednik dobija Časni krst i blagoslov.', ru: 'Победитель получает Часный крест и благословение.' },
+      { sr: 'Ljudi nose kući bogojavljensku vodicu.', ru: 'Люди несут домой богоявленскую воду.' },
+      { sr: 'Voda je ledena, ali plivači su hrabri.', ru: 'Вода ледяная, но пловцы храбры.' },
+      { sr: 'Vernici idu u crkvu na litiju.', ru: 'Верующие идут в церковь на крестный ход.' },
+      { sr: 'Čestitam ti Bogojavljenje!', ru: 'Поздравляю тебя с Богоявлением!' },
+    ],
+    cultureNotes: [
+      {
+        sr: 'Bogojavljenje je hrišćanski praznik koji se u Srbiji slavi 19. januara po julijanskom kalendaru. Dan pre njega je Krstovdan, 18. januar.',
+        ru: 'Богоявление — христианский праздник, который в Сербии отмечают 19 января по юлианскому календарю. День перед ним — Крстовдан, 18 января.',
+      },
+      {
+        sr: 'Na Krstovdan se posti i pije osveštana voda, a na Bogojavljenje se u crkvama osveštava voda koja se zove bogojavljenska vodica.',
+        ru: 'На Крстовдан постятся и пьют освящённую воду, а на Богоявление в церквях освящают воду, которую называют богоявленской.',
+      },
+      {
+        sr: 'Centralni običaj je plivanje za Časni krst: krst se baca u reku ili jezero, a plivači skaču u hladnu vodu da ga izvuku.',
+        ru: 'Главный обычай — заплыв за Часным крестом: крест бросают в реку или озеро, а пловцы прыгают в холодную воду, чтобы его вытащить.',
+      },
+      {
+        sr: 'Pre plivanja kroz grad ide litija do reke, a sveštenik osveštava vodu i baca krst. Veruje se da će pobednik biti srećan i zdrav cele godine.',
+        ru: 'Перед заплывом через город идёт крестный ход к реке, а священник освящает воду и бросает крест. Считается, что победитель будет счастлив и здоров весь год.',
+      },
+      {
+        sr: 'Na Bogojavljenje se ljudi pozdravljaju rečima „Bog se javi!” i odgovaraju: „Vaistinu se javi!”',
+        ru: 'На Богоявление люди приветствуют друг друга словами «Бог явился!» и отвечают: «Воистину явился!»',
+      },
+      {
+        sr: 'Bogojavljenska vodica se čuva u domu kao lek i zaštita, a u nekim krajevima se njome poškropi kuća i dvorište.',
+        ru: 'Богоявленскую воду хранят дома как лекарство и защиту, а в некоторых краях ею окропляют дом и двор.',
+      },
+    ],
+    trainerTopics: [
+      { id: 'elementary-06', titleRu: 'Винительный падеж (аккузатив)' },
+      { id: 'elementary-09', titleRu: 'Предложный падеж (локатив)' },
+    ],
+    practiceSize: 12,
+  },
+  {
+    id: 'djurdjevdan',
+    titleRu: 'Джурджевдан — весенний праздник',
+    titleSr: 'Đurđevdan',
+    icon: 'spring',
+    cefr: 'A2',
+    descriptionRu: 'День Святого Георгия 6 мая: встреча весны, зелень и цветы, утренняя роса, семейная слава и поздравления.',
+    vocabThemeIds: [
+      'core-26-культура-и-религия',
+      'core-8-природа-и-погода',
+      'core-6-семья-и-люди',
+      'core-23-разговорные-фразы',
+    ],
+    wordLimit: 20,
+    extraWords: [
+      {
+        sr: 'Đurđevdan',
+        ru: 'Джурджевдан (день Святого Георгия, 6 мая)',
+        example: 'Đurđevdan se slavi 6. maja. — Джурджевдан отмечают 6 мая.',
+      },
+      {
+        sr: 'Sveti Đorđe',
+        ru: 'Святой Георгий',
+        example: 'Sveti Đorđe je zaštitnik mnogih porodica. — Святой Георгий — покровитель многих семей.',
+      },
+      {
+        sr: 'proleće',
+        ru: 'весна',
+        example: 'Đurđevdan je pravi prolećni praznik. — Джурджевдан — настоящий весенний праздник.',
+      },
+      {
+        sr: 'zelenilo',
+        ru: 'зелень',
+        example: 'Kuća se kiti zelenilom i cvećem. — Дом украшают зеленью и цветами.',
+      },
+      {
+        sr: 'đurđevak',
+        ru: 'ландыш',
+        example: 'Đurđevak cveta u proleće. — Ландыш цветёт весной.',
+      },
+      {
+        sr: 'venac',
+        ru: 'венок',
+        example: 'Deca pletu vence od prolećnog cveća. — Дети плетут венки из весенних цветов.',
+      },
+      {
+        sr: 'kititi',
+        ru: 'украшать, наряжать',
+        example: 'Na Đurđevdan se kuća i kapija kite zelenilom. — На Джурджевдан дом и ворота украшают зеленью.',
+      },
+      {
+        sr: 'rosa',
+        ru: 'роса',
+        example: 'Devojke se ujutru umivaju rosom. — Девушки утром умываются росой.',
+      },
+      {
+        sr: 'u ranu zoru',
+        ru: 'на рассвете, рано утром',
+        example: 'Ljudi ustaju u ranu zoru i idu u prirodu. — Люди встают на рассвете и идут на природу.',
+      },
+      {
+        sr: 'prolećna pesma',
+        ru: 'весенняя песня',
+        example: 'Na Đurđevdan se pevaju prolećne pesme. — На Джурджевдан поют весенние песни.',
+      },
+      {
+        sr: 'uranak',
+        ru: 'уранак (ранний весенний выход на природу)',
+        example: 'Uranak je rano ustajanje na Đurđevdan. — Уранак — ранний подъём на Джурджевдан.',
+      },
+      {
+        sr: 'kapija',
+        ru: 'ворота',
+        example: 'Kapija se kiti zelenim grančicama. — Ворота украшают зелёными веточками.',
+      },
+      {
+        sr: 'grančica',
+        ru: 'веточка',
+        example: 'Ljudi nose kući mlade grančice. — Люди приносят домой молодые веточки.',
+      },
+      {
+        sr: 'zaštitnik',
+        ru: 'покровитель, защитник',
+        example: 'Sveti Đorđe je zaštitnik doma. — Святой Георгий — покровитель дома.',
+      },
+      {
+        sr: 'jagnjetina',
+        ru: 'баранина',
+        example: 'Za Đurđevdan se često peče jagnjetina. — На Джурджевдан часто жарят баранину.',
+      },
+    ],
+    phrases: [
+      { sr: 'Srećan Đurđevdan!', ru: 'С Джурджевданом!' },
+      { sr: 'Đurđevdan se slavi 6. maja.', ru: 'Джурджевдан отмечают 6 мая.' },
+      { sr: 'Sveti Đorđe je zaštitnik mnogih porodica.', ru: 'Святой Георгий — покровитель многих семей.' },
+      { sr: 'Na Đurđevdan se kiti kuća zelenilom i cvećem.', ru: 'На Джурджевдан дом украшают зеленью и цветами.' },
+      { sr: 'Kapija se kiti zelenim grančicama.', ru: 'Ворота украшают зелёными веточками.' },
+      { sr: 'Devojke se ujutru umivaju rosom.', ru: 'Девушки утром умываются росой.' },
+      { sr: 'Ljudi ustaju u ranu zoru.', ru: 'Люди встают на рассвете.' },
+      { sr: 'Deca pletu vence od prolećnog cveća.', ru: 'Дети плетут венки из весенних цветов.' },
+      { sr: 'U proleće sve cveta i miriše.', ru: 'Весной всё цветёт и благоухает.' },
+      { sr: 'Za Đurđevdan se često peče jagnjetina.', ru: 'На Джурджевдан часто жарят баранину.' },
+      { sr: 'Na Đurđevdan se pevaju prolećne pesme.', ru: 'На Джурджевдан поют весенние песни.' },
+      { sr: 'Đurđevdan je slava mnogih srpskih porodica.', ru: 'Джурджевдан — слава многих сербских семей.' },
+    ],
+    cultureNotes: [
+      {
+        sr: 'Đurđevdan, posvećen Svetom Đorđu, u Srbiji se slavi 6. maja po julijanskom kalendaru i smatra se jednim od najvećih prolećnih praznika.',
+        ru: 'Джурджевдан, посвящённый Святому Георгию, в Сербии отмечают 6 мая по юлианскому календарю и считают одним из главных весенних праздников.',
+      },
+      {
+        sr: 'Đurđevdan je i krsna slava mnogih srpskih porodica, pa se tog dana domaćini raduju gostima i spremaju slavsku trpezu.',
+        ru: 'Джурджевдан — ещё и крсна слава многих сербских семей, поэтому в этот день хозяева рады гостям и готовят славский стол.',
+      },
+      {
+        sr: 'Na Đurđevdan se od ranog jutra ide u prirodu: ljudi se umivaju jutarnjom rosom, a devojke pletu vence od prolećnog cveća.',
+        ru: 'На Джурджевдан с раннего утра выходят на природу: люди умываются утренней росой, а девушки плетут венки из весенних цветов.',
+      },
+      {
+        sr: 'Kuće i kapije se kite zelenilom i mladim grančicama, a deca pletu vence i nose ih kući kao znak proleća.',
+        ru: 'Дома и ворота украшают зеленью и молодыми веточками, а дети плетут венки и приносят их домой как знак весны.',
+      },
+      {
+        sr: 'Uranak je običaj ranog ustajanja na Đurđevdan: porodica izlazi u dvorište ili prirodu pre izlaska sunca da dočeka proleće.',
+        ru: 'Уранак — обычай раннего подъёма на Джурджевдан: семья выходит во двор или на природу до восхода солнца, чтобы встретить весну.',
+      },
+      {
+        sr: 'Za Đurđevdan se često peče jagnjetina, a mladi i gosti pevaju prolećne pesme. Veruje se da ovaj dan donosi zdravlje, sreću i dobru žetvu.',
+        ru: 'На Джурджевдан часто жарят баранину, а молодёжь и гости поют весенние песни. Считается, что этот день приносит здоровье, счастье и хороший урожай.',
+      },
+    ],
+    trainerTopics: [
+      { id: 'elementary-06', titleRu: 'Винительный падеж (аккузатив)' },
+      { id: 'elementary-10', titleRu: 'Творительный падеж (инструментал)' },
+    ],
+    practiceSize: 12,
+  },
+  {
+    id: 'letnji-praznici',
+    titleRu: 'Летние славы и праздники',
+    titleSr: 'Letnje slave i praznici',
+    icon: 'summer',
+    cefr: 'B1',
+    descriptionRu: 'Ивандан, Петровдан, Илиндан, Преображение и Велика Госпојина: даты, обычаи, виноград и летние славы.',
+    vocabThemeIds: [
+      'core-26-культура-и-религия',
+      'core-8-природа-и-погода',
+      'core-15-числа-время-и-меры',
+      'core-1-еда-и-кухня',
+      'core-6-семья-и-люди',
+    ],
+    wordLimit: 20,
+    extraWords: [
+      {
+        sr: 'Ivanjdan',
+        ru: 'Ивандан (день Иоанна Предтечи, 7 июля)',
+        example: 'Ivanjdan se slavi 7. jula. — Ивандан отмечают 7 июля.',
+      },
+      {
+        sr: 'Petrovdan',
+        ru: 'Петровдан (день Петра и Павла, 12 июля)',
+        example: 'Petrovdan se slavi 12. jula. — Петровдан отмечают 12 июля.',
+      },
+      {
+        sr: 'Ilindan',
+        ru: 'Илиндан (день Святого Илии, 2 августа)',
+        example: 'Ilindan je 2. avgusta. — Илиндан — 2 августа.',
+      },
+      {
+        sr: 'Preobraženje',
+        ru: 'Преображение (19 августа)',
+        example: 'Preobraženje se slavi 19. avgusta. — Преображение отмечают 19 августа.',
+      },
+      {
+        sr: 'Velika Gospojina',
+        ru: 'Велика Госпојина (Успение Богородицы, 28 августа)',
+        example: 'Velika Gospojina je 28. avgusta. — Велика Госпојина — 28 августа.',
+      },
+      {
+        sr: 'letnja slava',
+        ru: 'летняя слава',
+        example: 'Mnoge porodice imaju letnju slavu. — У многих семей есть летняя слава.',
+      },
+      {
+        sr: 'ivanjske vatre',
+        ru: 'иваньские костры',
+        example: 'Na Ivanjdan se pale ivanjske vatre. — На Ивандан зажигают иваньские костры.',
+      },
+      {
+        sr: 'ivanjske travke',
+        ru: 'иваньские травы',
+        example: 'Na Ivanjdan se beru ivanjske travke i pletu venci. — На Ивандан собирают иваньские травы и плетут венки.',
+      },
+      {
+        sr: 'Petrovske poklade',
+        ru: 'Петровские поклады (дни перед Петровским постом)',
+        example: 'Petrovske poklade su dani pre Petrovskog posta. — Петровские поклады — дни перед Петровским постом.',
+      },
+      {
+        sr: 'berba',
+        ru: 'сбор урожая',
+        example: 'Preobraženje najavljuje berbu grožđa. — Преображение предвещает сбор винограда.',
+      },
+      {
+        sr: 'grožđe',
+        ru: 'виноград',
+        example: 'Na Preobraženje se osveštava grožđe. — На Преображение освящают виноград.',
+      },
+      {
+        sr: 'hodočašće',
+        ru: 'паломничество',
+        example: 'Na Veliku Gospojinu mnogi idu na hodočašće. — На Велику Госпојину многие отправляются в паломничество.',
+      },
+      {
+        sr: 'manastir',
+        ru: 'монастырь',
+        example: 'Hodočasnici posećuju manastire na Veliku Gospojinu. — Паломники посещают монастыри на Велику Госпојину.',
+      },
+      {
+        sr: 'zavetina',
+        ru: 'заветина (праздник села в честь святого покровителя)',
+        example: 'Zavetina je praznik celog sela. — Заветина — праздник всего села.',
+      },
+      {
+        sr: 'verski praznik',
+        ru: 'религиозный праздник',
+        example: 'Ivanjdan, Petrovdan i Ilindan su verski praznici. — Ивандан, Петровдан и Илиндан — религиозные праздники.',
+      },
+    ],
+    phrases: [
+      { sr: 'Koji se letnji praznici slave u Srbiji?', ru: 'Какие летние праздники отмечают в Сербии?' },
+      { sr: 'Ivanjdan se slavi 7. jula.', ru: 'Ивандан отмечают 7 июля.' },
+      { sr: 'Petrovdan se slavi 12. jula.', ru: 'Петровдан отмечают 12 июля.' },
+      { sr: 'Ilindan je 2. avgusta.', ru: 'Илиндан — 2 августа.' },
+      { sr: 'Preobraženje se slavi 19. avgusta.', ru: 'Преображение отмечают 19 августа.' },
+      { sr: 'Velika Gospojina je 28. avgusta.', ru: 'Велика Госпојина — 28 августа.' },
+      { sr: 'Na Ivanjdan se pale ivanjske vatre.', ru: 'На Ивандан зажигают иваньские костры.' },
+      { sr: 'Na Preobraženje se osveštava grožđe.', ru: 'На Преображение освящают виноград.' },
+      { sr: 'Na Veliku Gospojinu idu na hodočašće.', ru: 'На Велику Госпојину отправляются в паломничество.' },
+      { sr: 'Zavetina je praznik celog sela.', ru: 'Заветина — праздник всего села.' },
+      { sr: 'Petrovske poklade su dani pre Petrovskog posta.', ru: 'Петровские поклады — дни перед Петровским постом.' },
+      { sr: 'Letnje slave se slave uz goste i pesmu.', ru: 'Летние славы отмечают с гостями и песнями.' },
+      { sr: 'Posle Ilindana leto se polako završava.', ru: 'После Илиндана лето постепенно заканчивается.' },
+    ],
+    cultureNotes: [
+      {
+        sr: 'Letnje slave i praznici raspoređeni su od jula do avgusta po julijanskom kalendaru: Ivanjdan (7. jula), Petrovdan (12. jula), Ilindan (2. avgusta), Preobraženje (19. avgusta) i Velika Gospojina (28. avgusta).',
+        ru: 'Летние славы и праздники расположены с июля по август по юлианскому календарю: Ивандан (7 июля), Петровдан (12 июля), Илиндан (2 августа), Преображение (19 августа) и Велика Госпојина (28 августа).',
+      },
+      {
+        sr: 'Na Ivanjdan se pale ivanjske vatre, devojke beru ivanjske travke i pletu vence, a veruje se da ove travke donose zdravlje i sreću.',
+        ru: 'На Ивандан зажигают иваньские костры, девушки собирают иваньские травы и плетут венки, а считается, что эти травы приносят здоровье и счастье.',
+      },
+      {
+        sr: 'Petrovske poklade su poslednji veseli dani pred Petrovski post. Na Petrovdan se porodice okupljaju za slavskom trpezom.',
+        ru: 'Петровские поклады — последние весёлые дни перед Петровским постом. На Петровдан семьи собираются за славским столом.',
+      },
+      {
+        sr: 'Ilindan je dan Svetog Ilije i česta slava u istočnoj i centralnoj Srbiji. Smatra se da na Ilindan počinje da se menja vreme i da leto polako prolazi.',
+        ru: 'Илиндан — день Святого Илии и частая слава в восточной и центральной Сербии. Считается, что на Илиндан начинает меняться погода и лето постепенно проходит.',
+      },
+      {
+        sr: 'Na Preobraženje se u crkvama osveštava grožđe; veruje se da od tog dana može da se jede novo grožđe, a najavljuje se i berba.',
+        ru: 'На Преображение в церквях освящают виноград; считается, что с этого дня можно есть новый виноград, а также предвещается сбор урожая.',
+      },
+      {
+        sr: 'Velika Gospojina je dan Uspenja Presvete Bogorodice, kada vernici idu na hodočašća u manastire, a mnoge porodice imaju slavu.',
+        ru: 'Велика Госпојина — день Успения Пресвятой Богородицы, когда верующие отправляются в паломничества по монастырям, а многие семьи празднуют славу.',
+      },
+      {
+        sr: 'Zavetina je seoski praznik posvećen svecu zaštitniku sela; tada se selo okuplja na liturgiji, slavskoj trpezi i veselju.',
+        ru: 'Заветина — сельский праздник, посвящённый святому покровителю села; тогда село собирается на литургии, славском столе и веселье.',
+      },
+    ],
+    trainerTopics: [
+      { id: 'elementary-07', titleRu: 'Родительный падеж (генитив)' },
+      { id: 'elementary-24', titleRu: 'Числительные и существительные' },
+    ],
+    practiceSize: 12,
+  },
+  {
+    id: 'svadba',
+    titleRu: 'Свадьба и семейные обычаи',
+    titleSr: 'Svadba i porodični običaji',
+    icon: 'wedding',
+    cefr: 'B1',
+    descriptionRu: 'Свадьба по-сербски: сватовство, яблоко, кум, выкуп невесты, венчание, подарки и поздравления.',
+    vocabThemeIds: [
+      'core-6-семья-и-люди',
+      'core-26-культура-и-религия',
+      'core-23-разговорные-фразы',
+      'core-16-чувства-характер-и-общение',
+    ],
+    wordLimit: 20,
+    extraWords: [
+      {
+        sr: 'svadba',
+        ru: 'свадьба',
+        example: 'Svadba je jedan od najvažnijih porodičnih događaja. — Свадьба — одно из важнейших семейных событий.',
+      },
+      {
+        sr: 'prosidba',
+        ru: 'сватовство',
+        example: 'Prosidba je prvi korak ka svadbi. — Сватовство — первый шаг к свадьбе.',
+      },
+      {
+        sr: 'prosci',
+        ru: 'сваты',
+        example: 'Prosci dolaze u kuću da zaprose devojku. — Сваты приходят в дом посватать девушку.',
+      },
+      {
+        sr: 'jabuka',
+        ru: 'яблоко (символ сватовства)',
+        example: 'Ići na jabuku znači zaprositi devojku. — «Пойти на яблоко» значит посватать девушку.',
+      },
+      {
+        sr: 'veridba',
+        ru: 'помолвка',
+        example: 'Na veridbi se razmenjuju prstenovi. — На помолвке обмениваются кольцами.',
+      },
+      {
+        sr: 'verenica',
+        ru: 'невеста (помолвленная)',
+        example: 'Verenica dobija prsten na veridbi. — Невеста получает кольцо на помолвке.',
+      },
+      {
+        sr: 'mlada',
+        ru: 'невеста',
+        example: 'Mlada nosi belu venčanicu. — Невеста в белом свадебном платье.',
+      },
+      {
+        sr: 'mladoženja',
+        ru: 'жених',
+        example: 'Mladoženja čeka mladu pred crkvom. — Жених ждёт невесту перед церковью.',
+      },
+      {
+        sr: 'kum',
+        ru: 'кум (крёстный, свидетель на свадьбе)',
+        example: 'Kum je najvažniji gost na svadbi. — Кум — самый важный гость на свадьбе.',
+      },
+      {
+        sr: 'dever',
+        ru: 'деверь (брат жениха)',
+        example: 'Dever je uz mladoženju na venčanju. — Деверь рядом с женихом на венчании.',
+      },
+      {
+        sr: 'otkup mlade',
+        ru: 'выкуп невесты',
+        example: 'Otkup mlade je veseli deo svadbe. — Выкуп невесты — весёлая часть свадьбы.',
+      },
+      {
+        sr: 'venčanje',
+        ru: 'венчание',
+        example: 'Venčanje se obavlja u crkvi. — Венчание проходит в церкви.',
+      },
+      {
+        sr: 'svatovi',
+        ru: 'сваты, свадебные гости',
+        example: 'Svatovi su gosti koji dolaze po mladu. — Сваты — гости, которые приезжают за невестой.',
+      },
+      {
+        sr: 'venčanica',
+        ru: 'свадебное платье',
+        example: 'Venčanica je duga i bela. — Свадебное платье длинное и белое.',
+      },
+      {
+        sr: 'svadbeni poklon',
+        ru: 'свадебный подарок',
+        example: 'Gosti donose svadbeni poklon. — Гости приносят свадебный подарок.',
+      },
+      {
+        sr: 'kolo',
+        ru: 'коло (народный танец)',
+        example: 'Na svadbi se igra kolo. — На свадьбе танцуют коло.',
+      },
+      {
+        sr: 'živeli',
+        ru: 'будьте здоровы (тост)',
+        example: 'Na svadbi se nazdravlja i kaže: Živeli! — На свадьбе провозглашают тост и говорят: «Будьте здоровы!»',
+      },
+    ],
+    phrases: [
+      { sr: 'Čestitam vam svadbu!', ru: 'Поздравляю вас со свадьбой!' },
+      { sr: 'Srećna svadba!', ru: 'Счастливой свадьбы!' },
+      { sr: 'Kada se igra svadba?', ru: 'Когда свадьба?' },
+      { sr: 'Prosci su došli u kuću na jabuku.', ru: 'Сваты пришли в дом на сватовство.' },
+      { sr: 'Veridba je pre svadbe.', ru: 'Помолвка — перед свадьбой.' },
+      { sr: 'Mladoženja čeka mladu pred crkvom.', ru: 'Жених ждёт невесту перед церковью.' },
+      { sr: 'Kum je najvažniji gost na svadbi.', ru: 'Кум — самый важный гость на свадьбе.' },
+      { sr: 'Svatovi donose svadbeni poklon.', ru: 'Гости приносят свадебный подарок.' },
+      { sr: 'Na svadbi se igra kolo i peva.', ru: 'На свадьбе танцуют коло и поют.' },
+      { sr: 'Venčanje se obavlja u crkvi.', ru: 'Венчание проходит в церкви.' },
+      { sr: 'Otkup mlade je veseli običaj.', ru: 'Выкуп невесты — весёлый обычай.' },
+      { sr: 'Za svadbu se zove rodbina i kumovi.', ru: 'На свадьбу приглашают родню и крёстных.' },
+      { sr: 'Mlada nosi belu venčanicu.', ru: 'Невеста в белом свадебном платье.' },
+    ],
+    cultureNotes: [
+      {
+        sr: 'Prosidba je prvi korak ka svadbi: prosci dolaze u kuću mlade, a u nekim krajevima se prosidba naziva i „jabuka” jer je jabuka znak dogovora.',
+        ru: 'Сватовство — первый шаг к свадьбе: сваты приходят в дом невесты, а в некоторых краях сватовство называют и «яблоко», потому что яблоко — знак согласия.',
+      },
+      {
+        sr: 'Veridba i prosidba prethode svadbi, a na veridbi verenici razmenjuju prstenove.',
+        ru: 'Помолвка и сватовство предшествуют свадьбе, а на помолвке жених и невеста обмениваются кольцами.',
+      },
+      {
+        sr: 'Kum je jedan od najvažnijih gostiju: on čuva mladence, a od njega se očekuje da bude uzor i zaštitnik nove porodice.',
+        ru: 'Кум — один из самых важных гостей: он оберегает молодожёнов, и от него ожидают, что он будет примером и защитником новой семьи.',
+      },
+      {
+        sr: 'Mlada nosi belu venčanicu, a mladoženja je čeka pred crkvom. U nekim krajevima dever i svatovi priređuju veselu igru „otkup mlade”.',
+        ru: 'Невеста в белом свадебном платье, а жених ждёт её перед церковью. В некоторых краях деверь и сваты устраивают весёлую игру «выкуп невесты».',
+      },
+      {
+        sr: 'Venčanje se obavlja u crkvi, posle čega sledi svadbeno veselje uz muziku, kolo, jelo i piće. Gosti donose svadbeni poklon, najčešće novac ili nešto za novi dom.',
+        ru: 'Венчание проходит в церкви, после чего следует свадебное веселье под музыку, с коло, едой и напитками. Гости приносят свадебный подарок, чаще всего деньги или что-то для нового дома.',
+      },
+      {
+        sr: 'Na svadbi se često nazdravlja rečima „Živeli!” i „Nazdravlje!”, a gosti mladencima čestitaju i žele srećan i dug zajednički život.',
+        ru: 'На свадьбе часто провозглашают тосты словами «Живели!» и «Наздравље!», а гости поздравляют молодожёнов и желают им счастливой и долгой совместной жизни.',
+      },
+    ],
+    trainerTopics: [
+      { id: 'elementary-11', titleRu: 'Звательный падеж (вокатив)' },
+      { id: 'elementary-08', titleRu: 'Дательный падеж (датив)' },
     ],
     practiceSize: 12,
   },

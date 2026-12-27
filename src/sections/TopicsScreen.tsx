@@ -11,8 +11,11 @@ import {
   Coffee,
   Compass,
   Drama,
+  Droplets,
   Egg,
+  Flower2,
   HandHeart,
+  HeartHandshake,
   House,
   Library,
   MessagesSquare,
@@ -22,6 +25,7 @@ import {
   Smartphone,
   Sparkles,
   Stethoscope,
+  Sun,
   Target,
   Trophy,
   Users,
@@ -63,6 +67,10 @@ const TOPIC_ICONS: Record<TopicIconName, LucideIcon> = {
   easter: Egg,
   holidays: CalendarDays,
   gifts: HandHeart,
+  epiphany: Droplets,
+  spring: Flower2,
+  summer: Sun,
+  wedding: HeartHandshake,
 };
 
 const TRAINER_LEVELS: Record<string, string> = {
