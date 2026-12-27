@@ -89,8 +89,9 @@ export function getTopicWordPool(topic: TopicPack): VocabWord[] {
 }
 
 /**
- * Порция слов на один заход в тему: собственные слова темы (например,
- * праздничная лексика) входят всегда, остаток добирается ротацией из словаря.
+ * Порция слов на один заход в тему. Собственные слова темы — основа захода:
+ * если их больше лимита, работает ротация по банку темы; если меньше,
+ * остаток добирается ротацией из словарных тем.
  */
 export function pickTopicWords(topic: TopicPack): VocabWord[] {
   const extra = getTopicExtraWords(topic);
@@ -98,6 +99,11 @@ export function pickTopicWords(topic: TopicPack): VocabWord[] {
   const poolSize = extra.length + base.length;
   const limit = Math.min(topic.wordLimit ?? 20, poolSize);
   if (limit <= 0) return [];
+
+  if (extra.length > limit) {
+    const indices = pickExerciseIndices(`topic:${topic.id}:extra`, extra.length, limit);
+    return indices.map((i) => extra[i]);
+  }
 
   const words = extra.slice(0, limit);
   const remaining = limit - words.length;
