@@ -9,6 +9,7 @@ import {
   type VocabWord,
 } from '../data/vocab';
 import type { TopicPack } from '../data/topics';
+import { isCognate } from './cognates';
 import { shuffle } from './random';
 import { pickExerciseIndices } from './exercise-rotation';
 
@@ -32,15 +33,40 @@ function maxLevelForCefr(cefr: string): number {
 }
 
 const themeById = new Map<string, VocabTheme>(vocabThemes.map((t) => [t.id, t]));
-const poolCache = new Map<string, VocabWord[]>();
+const basePoolCache = new Map<string, VocabWord[]>();
+const extraPoolCache = new Map<string, VocabWord[]>();
 
-/** Все подходящие слова темы (без повторов по сербскому слову). */
-export function getTopicWordPool(topic: TopicPack): VocabWord[] {
-  const cached = poolCache.get(topic.id);
+/** Собственные слова темы (которых нет в словарных файлах). */
+function getTopicExtraWords(topic: TopicPack): VocabWord[] {
+  const cached = extraPoolCache.get(topic.id);
   if (cached) return cached;
 
-  const maxLevel = maxLevelForCefr(topic.cefr);
   const seen = new Set<string>();
+  const words: VocabWord[] = [];
+  for (const word of topic.extraWords ?? []) {
+    const key = word.sr.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    words.push({
+      id: `${topic.id}:${word.sr}`,
+      sr: word.sr,
+      ru: word.ru,
+      example: word.example,
+      cognate: isCognate(word.sr, word.ru),
+    });
+  }
+  extraPoolCache.set(topic.id, words);
+  return words;
+}
+
+/** Слова из словарных тем, привязанных к теме (без собственных слов темы). */
+function getTopicBasePool(topic: TopicPack): VocabWord[] {
+  const cached = basePoolCache.get(topic.id);
+  if (cached) return cached;
+
+  const extraKeys = new Set(getTopicExtraWords(topic).map((w) => w.sr.toLowerCase()));
+  const maxLevel = maxLevelForCefr(topic.cefr);
+  const seen = new Set<string>(extraKeys);
   const words: VocabWord[] = [];
   for (const themeId of topic.vocabThemeIds) {
     const theme = themeById.get(themeId);
@@ -53,17 +79,33 @@ export function getTopicWordPool(topic: TopicPack): VocabWord[] {
       words.push(word);
     }
   }
-  poolCache.set(topic.id, words);
+  basePoolCache.set(topic.id, words);
   return words;
 }
 
-/** Порция слов на один заход в тему (ротация по банку темы). */
+/** Все подходящие слова темы (без повторов по сербскому слову). */
+export function getTopicWordPool(topic: TopicPack): VocabWord[] {
+  return [...getTopicExtraWords(topic), ...getTopicBasePool(topic)];
+}
+
+/**
+ * Порция слов на один заход в тему: собственные слова темы (например,
+ * праздничная лексика) входят всегда, остаток добирается ротацией из словаря.
+ */
 export function pickTopicWords(topic: TopicPack): VocabWord[] {
-  const pool = getTopicWordPool(topic);
-  const limit = Math.min(topic.wordLimit ?? 20, pool.length);
+  const extra = getTopicExtraWords(topic);
+  const base = getTopicBasePool(topic);
+  const poolSize = extra.length + base.length;
+  const limit = Math.min(topic.wordLimit ?? 20, poolSize);
   if (limit <= 0) return [];
-  const indices = pickExerciseIndices(`topic:${topic.id}:words`, pool.length, limit);
-  return indices.map((i) => pool[i]);
+
+  const words = extra.slice(0, limit);
+  const remaining = limit - words.length;
+  if (remaining > 0 && base.length > 0) {
+    const indices = pickExerciseIndices(`topic:${topic.id}:words`, base.length, remaining);
+    for (const i of indices) words.push(base[i]);
+  }
+  return words;
 }
 
 /** Короткое слово, пригодное для вариантов перевода (не фраза). */

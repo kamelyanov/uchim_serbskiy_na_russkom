@@ -4,22 +4,28 @@ import {
   BookOpen,
   Briefcase,
   Bus,
+  CalendarDays,
   Check,
   ChevronRight,
   CloudSun,
   Coffee,
   Compass,
   Drama,
+  Egg,
+  HandHeart,
   House,
   Library,
   MessagesSquare,
   Plane,
+  ScrollText,
   ShoppingCart,
   Smartphone,
+  Sparkles,
   Stethoscope,
   Target,
   Trophy,
   Users,
+  Wheat,
   type LucideIcon,
 } from 'lucide-react';
 import type { Script } from '../types';
@@ -52,6 +58,11 @@ const TOPIC_ICONS: Record<TopicIconName, LucideIcon> = {
   sport: Trophy,
   tech: Smartphone,
   culture: Drama,
+  slava: Wheat,
+  christmas: Sparkles,
+  easter: Egg,
+  holidays: CalendarDays,
+  gifts: HandHeart,
 };
 
 const TRAINER_LEVELS: Record<string, string> = {
@@ -158,8 +169,8 @@ export function TopicsScreen({ script, onMarkLearned, onBack }: Props) {
       </div>
 
       <p className="mb-4 text-sm font-semibold text-muted-foreground">
-        Ситуативные мини-курсы: слова, живые фразы, грамматика и итоговая практика
-        вокруг одной ситуации.
+        Ситуативные мини-курсы и сербские праздники: слова, живые фразы, грамматика
+        и итоговая практика вокруг одной темы.
       </p>
 
       <div className="grid gap-3 sm:grid-cols-2">
@@ -557,6 +568,40 @@ function TopicPage({
           onClick={() => setStep('practice')}
         />
       </div>
+
+      {topic.cultureNotes && topic.cultureNotes.length > 0 && (
+        <section className="mt-6" aria-labelledby="culture-notes-title">
+          <div className="mb-2 flex items-center gap-2 px-1">
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-secondary text-muted-foreground">
+              <ScrollText className="h-4 w-4" aria-hidden="true" />
+            </span>
+            <div className="min-w-0">
+              <h2 id="culture-notes-title" className="text-sm font-semibold">
+                Заметки культуролога
+              </h2>
+              <p className="truncate text-xs text-muted-foreground">
+                {sr('Kulturološke beleške iz Srbije', script)}
+              </p>
+            </div>
+          </div>
+          <ol className="overflow-hidden rounded-xl border border-border bg-card">
+            {topic.cultureNotes.map((note, index) => (
+              <li
+                key={note.sr}
+                className="flex gap-3 border-t border-border px-4 py-3 first:border-t-0"
+              >
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[hsl(var(--tint))] text-xs font-bold text-[hsl(var(--primary))]">
+                  {index + 1}
+                </span>
+                <div className="min-w-0 flex-1 space-y-1">
+                  <p className="text-sm leading-snug">{sr(note.sr, script)}</p>
+                  <p className="text-xs leading-snug text-muted-foreground">{note.ru}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
     </div>
   );
 }
