@@ -29,6 +29,9 @@ const WordLabScreen = lazy(() =>
 const GrammarTrainerScreen = lazy(() =>
   import('./sections/GrammarTrainerScreen').then((m) => ({ default: m.GrammarTrainerScreen }))
 );
+const TopicsScreen = lazy(() =>
+  import('./sections/TopicsScreen').then((m) => ({ default: m.TopicsScreen }))
+);
 const ProfileScreen = lazy(() =>
   import('./sections/ProfileScreen').then((m) => ({ default: m.ProfileScreen }))
 );
@@ -46,7 +49,7 @@ import type { MainSection } from './components/MainMenu';
 // TTS: load voices on app start.
 initTts();
 
-type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'grammar' | 'vocab' | 'vocab-test' | 'reading' | 'lab' | 'trainer' | 'auth' | 'profile';
+type View = 'home' | 'lesson' | 'marathon' | 'summary' | 'topics' | 'grammar' | 'vocab' | 'vocab-test' | 'reading' | 'lab' | 'trainer' | 'auth' | 'profile';
 
 const SCRIPT_KEY = 'ucimo-srpski-script';
 const PALETTE_KEY = 'ucimo-srpski-palette';
@@ -330,6 +333,14 @@ export default function App() {
         onLogout={() => { setView('auth'); void logout(); }}
       />
     );
+  } else if (view === 'topics') {
+    content = (
+      <TopicsScreen
+        script={script}
+        onMarkLearned={markWordLearned}
+        onBack={() => setView('home')}
+      />
+    );
   } else if (view === 'grammar') {
     content = <GrammarScreen script={script} onBack={() => setView('home')} />;
   } else if (view === 'vocab' || view === 'vocab-test') {
@@ -366,7 +377,7 @@ export default function App() {
   }
 
   const showFooter = view !== 'lesson' && view !== 'marathon';
-  const mainSection: MainSection | undefined = view === 'vocab-test' ? 'vocab' : view === 'vocab' || view === 'grammar' || view === 'trainer' || view === 'reading' || view === 'lab' ? view : undefined;
+  const mainSection: MainSection | undefined = view === 'vocab-test' ? 'vocab' : view === 'vocab' || view === 'topics' || view === 'grammar' || view === 'trainer' || view === 'reading' || view === 'lab' ? view : undefined;
   const showMainHeader = view === 'home' || mainSection !== undefined;
 
   return (

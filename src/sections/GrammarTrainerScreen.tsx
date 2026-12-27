@@ -254,16 +254,19 @@ export function GrammarTrainerScreen({ script, onBack, errorStats, onFixError }:
   );
 }
 
-function TopicRunner({
+export function TopicRunner({
   topic,
   script,
   onBack,
   onFinish,
+  backLabel = 'К списку тем',
 }: {
   topic: TrainerTopic;
   script: Script;
   onBack: () => void;
   onFinish: (topicId: string, correct: number, total: number) => void;
+  /** Подпись кнопки возврата (по умолчанию — «К списку тем»). */
+  backLabel?: string;
 }) {
   type Stage = 'rule' | 'menu' | 'exercise';
   const sessionSize = topic.sessionSize ?? 5;
@@ -375,7 +378,7 @@ function TopicRunner({
             className="btn-push bg-secondary px-6 py-3 text-secondary-foreground"
             onClick={onBack}
           >
-            К списку тем
+            {backLabel}
           </button>
         </div>
       </div>
@@ -399,7 +402,7 @@ function TopicRunner({
           <button
             type="button"
             onClick={() => { if (stage === 'rule') setStage('menu'); else onBack(); }}
-            aria-label={stage === 'rule' ? 'К упражнениям' : 'К списку тем'}
+            aria-label={stage === 'rule' ? 'К упражнениям' : backLabel}
             className="cursor-pointer rounded-full p-2 text-muted-foreground transition-colors hover:bg-secondary"
           >
             <ArrowLeft className="h-5 w-5" />

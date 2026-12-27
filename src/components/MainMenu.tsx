@@ -1,11 +1,12 @@
-import { BookMarked, Library, Dumbbell, Newspaper, Beaker } from 'lucide-react';
+import { BookMarked, Compass, Library, Dumbbell, Newspaper, Beaker } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useHideOnScroll } from '../hooks/useHideOnScroll';
 
-export type MainSection = 'vocab' | 'grammar' | 'trainer' | 'reading' | 'lab';
+export type MainSection = 'vocab' | 'topics' | 'grammar' | 'trainer' | 'reading' | 'lab';
 
 const TABS: { id: MainSection; icon: typeof BookMarked; label: string }[] = [
   { id: 'vocab', icon: BookMarked, label: 'Слова' },
+  { id: 'topics', icon: Compass, label: 'Темы' },
   { id: 'grammar', icon: Library, label: 'Грамматика' },
   { id: 'trainer', icon: Dumbbell, label: 'Тренажёр' },
   { id: 'reading', icon: Newspaper, label: 'Чтение' },
@@ -31,7 +32,7 @@ export function MainMenu({ current, onNavigate }: Props) {
       aria-hidden={hidden}
     >
       <div className="overflow-x-auto scrollbar-none">
-        <div className="flex w-full gap-1 rounded-xl bg-secondary/60 p-1">
+        <div className="flex w-full gap-0.5 rounded-xl bg-secondary/60 p-1 sm:gap-1">
           {TABS.map(({ id, icon: TabIcon, label }) => {
             const active = current === id;
             return (
@@ -41,7 +42,7 @@ export function MainMenu({ current, onNavigate }: Props) {
                 onClick={() => onNavigate(id)}
                 aria-current={active ? 'page' : undefined}
                 className={cn(
-                  'group flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg px-1 py-1.5 outline-none transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-[hsl(var(--ring))] focus-visible:ring-offset-1',
+                  'group flex min-w-[4.1rem] flex-1 cursor-pointer flex-col items-center justify-center gap-1 rounded-lg px-1 py-1.5 outline-none transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-[hsl(var(--ring))] focus-visible:ring-offset-1 sm:min-w-0 sm:px-1',
                   active
                     ? 'bg-card font-semibold text-[hsl(var(--primary))] shadow-[var(--shadow-sm)]'
                     : 'text-muted-foreground hover:bg-card/60 hover:text-foreground'
@@ -55,7 +56,7 @@ export function MainMenu({ current, onNavigate }: Props) {
                   strokeWidth={1.75}
                   aria-hidden="true"
                 />
-                <span className="max-w-full truncate text-[10px] font-medium leading-none">{label}</span>
+                <span className="max-w-full truncate text-[9px] font-medium leading-none sm:text-[10px]">{label}</span>
               </button>
             );
           })}
